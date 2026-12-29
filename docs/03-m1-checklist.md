@@ -83,3 +83,5 @@ Play 渠道预留同步记录（2026-12-29，用户确认现在做）：双渠�
 - [x] Playwright 手机端 E2E：390×844 触摸模拟，e2e/smoke.spec.ts 跑通进 L1→点词弹窗收藏→复习评分→刷新 IndexedDB 持久化（cards/progress/reviewLog 计数+收藏态），截图 6 张（今日/课程/L1 对话/点词弹窗/复习/我的）。npm run test:e2e，浏览器项目本地 .playwright-browsers；不进默认 npm test，CI 独立 job。
 - [x] GitHub 准备：仓库 https://github.com/sddxac/panda-chinese ；.gitignore 覆盖 keystore/密码/.env/缓存/dist/release/toolchain/node_modules/Playwright 产物；全仓密钥形态扫描无残留；.github/workflows/ci.yml push/PR 跑 validate+test，另 E2E 独立 job（Node 24）。
 - 重打：direct APK 与 play AAB 均 BUILD_OK、375 条音频在包内。
+
+推送记录（2026-12-29）：全量推送 https://github.com/sddxac/panda-chinese ，472 文件含 375 条音频，main commit 2b29ff5a（空仓先以本地 README 初始化 fddced7c 为 parent）；经 GitHub Git Data API + 保险库 token 通道推送，keystore/密钥/缓存未入仓（远端 tree 核查无 keystore 文件）。CI 首次触发：e2e job 通过，validate-and-test 因 vitest 误收 e2e/smoke.spec.ts 失败，已加 test.exclude 修复并重推。
