@@ -1,0 +1,47 @@
+{
+ "items": [
+  {
+   "credit": "HSK 3.0 word data: hsk3-vocabulary by Yujay (hanzidrill.com/open-data), CC BY 4.0.",
+   "license": "CC BY 4.0",
+   "name": "HSK 3.0 word data (300-word level 1 list, pinyin, English definitions)",
+   "note": "Word list/levels/pinyin from the HSK 3.0 exam syllabus (2025), Center for Language Education and Cooperation. Definitions and examples written for that dataset. Data version 2026.11.7. Audio from that dataset is CC BY-NC and is NOT used.",
+   "url": "github.com/itsyujay/hsk3-vocabulary"
+  },
+  {
+   "credit": "CC-CEDICT, published by MDBG.",
+   "license": "CC BY-SA 4.0",
+   "name": "CC-CEDICT (dictionary definitions, if used in later content)",
+   "note": "Share-alike: derived definition data stays CC BY-SA 4.0 with attribution.",
+   "url": "www.mdbg.net/chinese/dictionary?page=cc-cedict"
+  },
+  {
+   "credit": "Stroke graphics from Make Me a Hanzi, derived from Arphic PL KaitiM GB and Arphic PL UKai fonts, redistributed under the Arphic Public License (full text: ARPHICPL.TXT in the app).",
+   "license": "Arphic Public License (graphics.txt only; LGPL dictionary.txt not used)",
+   "name": "Make Me a Hanzi (stroke order graphics, 246-character subset)",
+   "note": "Modification: subsetted to the 246 HSK 1 recognition characters with ASCII Unicode-hex keys; stroke paths unaltered, median coordinates rounded.",
+   "url": "github.com/skishore/makemeahanzi"
+  },
+  {
+   "credit": "Open Spaced Repetition community.",
+   "license": "MIT",
+   "name": "ts-fsrs (spaced repetition scheduler)",
+   "note": "",
+   "url": "github.com/open-spaced-repetition/ts-fsrs"
+  },
+  {
+   "credit": "Pronunciation audio in this app is generated with synthetic text-to-speech voices (Microsoft Azure AI Speech, prebuilt neural voices zh-CN-XiaoxiaoNeural and zh-CN-YunxiNeural). These are AI-generated voices, not recordings of real people.",
+   "license": "Microsoft Product Terms (paid tier TTS output use)",
+   "name": "Pronunciation audio (synthetic voices)",
+   "note": "Generated on the paid Standard (S0) tier only; the Product Terms grant paid-tier customers use of prebuilt-neural-voice output including for commercial purposes. Free tier F0 audio is never shipped. Until generation runs, the app uses a clearly labelled temporary device voice.",
+   "url": "www.microsoft.com/licensing/terms/product/MicrosoftAzureServices/all"
+  },
+  {
+   "credit": "PandaChinese dialogues, explanations and exercises are original.",
+   "license": "All rights reserved (app content)",
+   "name": "Original lesson content",
+   "note": "HSK is a trademark of its owner. This app is not affiliated with CLEC or Chinese Testing International and does not claim official certification.",
+   "url": ""
+  }
+ ],
+ "schemaVersion": 1
+}

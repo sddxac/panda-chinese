@@ -1,0 +1,206 @@
+{
+ "schemaVersion": 1,
+ "contentVersion": "2026-12-29-m1.3",
+ "standard": "HSK 3.0 (2025 syllabus), level 1: 300 words, 246 recognition characters",
+ "stages": [
+  {
+   "stage": "stage0",
+   "titleEn": "Stage 0: Pronunciation that works",
+   "lessons": [
+    {
+     "lessonId": "stage0-01",
+     "file": "lessons/stage0-01.json",
+     "titleEn": "The four tones (they change the word)",
+     "titleZh": "四声",
+     "canDoEn": "Hear and tell apart the four tones in real words like mǎi (buy) vs mài (sell)."
+    },
+    {
+     "lessonId": "stage0-02",
+     "file": "lessons/stage0-02.json",
+     "titleEn": "Tricky initials: j/q/x, zh/ch/sh, z/c/s",
+     "titleZh": "声母",
+     "canDoEn": "Pronounce the initials English speakers mix up, using words you will actually say."
+    },
+    {
+     "lessonId": "stage0-03",
+     "file": "lessons/stage0-03.json",
+     "titleEn": "Finals & putting syllables together",
+     "titleZh": "韵母",
+     "canDoEn": "Read any pinyin syllable by blending initial + final + tone."
+    },
+    {
+     "lessonId": "stage0-04",
+     "file": "lessons/stage0-04.json",
+     "titleEn": "Minimal pairs: hear the difference",
+     "titleZh": "听辨",
+     "canDoEn": "Tell apart the word pairs that change meaning with one tone or sound."
+    }
+   ]
+  },
+  {
+   "stage": "hsk1",
+   "titleEn": "HSK 1: Survival Chinese (30 lessons)",
+   "lessons": [
+    {
+     "lessonId": "hsk1-01",
+     "titleEn": "Hello, nice to meet you",
+     "status": "authored",
+     "file": "lessons/hsk1-01.json",
+     "titleZh": "你好，认识你很高兴",
+     "canDoEn": "Introduce yourself to a new colleague and order a coffee together."
+    },
+    {
+     "lessonId": "hsk1-02",
+     "titleEn": "Numbers, age & phone",
+     "status": "authored",
+     "file": "lessons/hsk1-02.json",
+     "titleZh": "电话和年龄",
+     "canDoEn": "Say numbers, give your phone number digit by digit, and talk about age."
+    },
+    {
+     "lessonId": "hsk1-03",
+     "titleEn": "My family",
+     "status": "authored",
+     "file": "lessons/hsk1-03.json",
+     "titleZh": "我的家人",
+     "canDoEn": "Say how many people are in your family and who they are."
+    },
+    {
+     "lessonId": "hsk1-04",
+     "titleEn": "Where are you from?",
+     "status": "planned"
+    },
+    {
+     "lessonId": "hsk1-05",
+     "titleEn": "Days & dates",
+     "status": "planned"
+    },
+    {
+     "lessonId": "hsk1-06",
+     "titleEn": "What time is it?",
+     "status": "planned"
+    },
+    {
+     "lessonId": "hsk1-07",
+     "titleEn": "Food & drink basics",
+     "status": "planned"
+    },
+    {
+     "lessonId": "hsk1-08",
+     "titleEn": "Restaurant & shopping",
+     "status": "planned"
+    },
+    {
+     "lessonId": "hsk1-09",
+     "titleEn": "Getting around",
+     "status": "planned"
+    },
+    {
+     "lessonId": "hsk1-10",
+     "titleEn": "Places around town",
+     "status": "planned"
+    },
+    {
+     "lessonId": "hsk1-11",
+     "titleEn": "People in your life",
+     "status": "planned"
+    },
+    {
+     "lessonId": "hsk1-12",
+     "titleEn": "Work & study",
+     "status": "planned"
+    },
+    {
+     "lessonId": "hsk1-13",
+     "titleEn": "Likes, wants & can-do",
+     "status": "planned"
+    },
+    {
+     "lessonId": "hsk1-14",
+     "titleEn": "Weather, health & rest",
+     "status": "planned"
+    },
+    {
+     "lessonId": "hsk1-15",
+     "titleEn": "Home life",
+     "status": "planned"
+    },
+    {
+     "lessonId": "hsk1-16",
+     "titleEn": "Asking questions",
+     "status": "planned"
+    },
+    {
+     "lessonId": "hsk1-17",
+     "titleEn": "Saying no & small words",
+     "status": "planned"
+    },
+    {
+     "lessonId": "hsk1-18",
+     "titleEn": "Describing things",
+     "status": "planned"
+    },
+    {
+     "lessonId": "hsk1-19",
+     "titleEn": "Polite phrases & phone calls",
+     "status": "planned"
+    },
+    {
+     "lessonId": "hsk1-20",
+     "titleEn": "Tech, film & music",
+     "status": "planned"
+    },
+    {
+     "lessonId": "hsk1-21",
+     "titleEn": "This, that & measure words",
+     "status": "planned"
+    },
+    {
+     "lessonId": "hsk1-22",
+     "titleEn": "Position & direction",
+     "status": "planned"
+    },
+    {
+     "lessonId": "hsk1-23",
+     "titleEn": "Daily routine & meals",
+     "status": "planned"
+    },
+    {
+     "lessonId": "hsk1-24",
+     "titleEn": "School life",
+     "status": "planned"
+    },
+    {
+     "lessonId": "hsk1-25",
+     "titleEn": "He, she, they",
+     "status": "planned"
+    },
+    {
+     "lessonId": "hsk1-26",
+     "titleEn": "Supermarket & finding things",
+     "status": "planned"
+    },
+    {
+     "lessonId": "hsk1-27",
+     "titleEn": "And, also & giving",
+     "status": "planned"
+    },
+    {
+     "lessonId": "hsk1-28",
+     "titleEn": "A little, some, half",
+     "status": "planned"
+    },
+    {
+     "lessonId": "hsk1-29",
+     "titleEn": "Time words & ordinals",
+     "status": "planned"
+    },
+    {
+     "lessonId": "hsk1-30",
+     "titleEn": "Here, there & survival review",
+     "status": "planned"
+    }
+   ]
+  }
+ ]
+}

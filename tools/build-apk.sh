@@ -1,0 +1,218 @@
+#!/bin/bash
+# PandaChinese Android build (hand-rolled: aapt2 + javac + d8, no Gradle
+# -- same proven pattern as Little Panda). Two distribution channels:
+#
+#   npm run build:apk    # direct: sideload APK, targetSdk 34,
+#                        #   dual-source in-app update check retained
+#   npm run build:play   # play: Google Play .aab, targetSdk 36,
+#                        #   NO in-app self-update, NO
+#                        #   REQUEST_INSTALL_PACKAGES (either channel)
+#
+# Channel is injected into the frontend (VITE_PANDA_CHANNEL, see
+# src/platform/channel.ts) and the shell (generated BuildConfig.CHANNEL).
+#
+# Real audio swap-in: gen-audio.py writes public/audio/<audioId>.mp3 +
+# public/audio/manifest.json; vite copies public/ into dist/, so once
+# audio exists, simply re-run and the real clips are in:
+#
+#   npm run audio:generate   # Azure S0 via Secure Vault connector
+#   npm run build:apk        # <-- real audio now bundled
+#
+# Signing password: $PANDA_KEYSTORE_PASS, else
+# keystore/keystore-password.txt (see tools/make-keystore.sh). The same
+# keystore signs both channels (Play upload key; Play App Signing then
+# re-signs for distribution).
+# Version: version.json is the single source of truth.
+#
+# Toolchain: JDK from $PANDA_TOOLCHAIN / ./toolchain /
+# ../kids-tv-learning/toolchain. The play channel additionally needs
+# android-36 platform + build-tools 36 + bundletool, kept project-local
+# in ./toolchain (gitignored; official dl.google.com / GitHub downloads).
+set -euo pipefail
+cd "$(dirname "$0")/.."
+ROOT="$PWD"
+
+CHANNEL="${1:-direct}"
+case "$CHANNEL" in
+  direct) TARGET_SDK=34 ;;
+  play)   TARGET_SDK=36 ;;
+  *) echo "ERROR: unknown channel '$CHANNEL' (direct|play)" >&2; exit 1 ;;
+esac
+
+VERSION_NAME="$(python3 -c 'import json;print(json.load(open("version.json"))["versionName"])')"
+VERSION_CODE="$(python3 -c 'import json;print(json.load(open("version.json"))["versionCode"])')"
+PKG_VERSION="$(python3 -c 'import json;print(json.load(open("package.json"))["version"])')"
+if [ "$PKG_VERSION" != "$VERSION_NAME" ]; then
+  echo "ERROR: package.json version ($PKG_VERSION) != version.json versionName ($VERSION_NAME)." >&2
+  echo "version.json is the single source of truth; align package.json." >&2
+  exit 1
+fi
+echo "== PandaChinese $VERSION_NAME (versionCode $VERSION_CODE, channel $CHANNEL, targetSdk $TARGET_SDK) =="
+
+if [ "${SKIP_WEB:-}" != "1" ]; then
+  echo "== build:web (VITE_PANDA_CHANNEL=$CHANNEL) =="
+  VITE_PANDA_CHANNEL="$CHANNEL" npm run build:web
+fi
+
+AUDIO_COUNT="$(find dist/audio -name '*.mp3' 2>/dev/null | wc -l | tr -d ' ')"
+if [ "$AUDIO_COUNT" -gt 0 ]; then
+  AUDIO_SIZE="$(du -sh dist/audio | cut -f1)"
+  echo "== real audio bundled: $AUDIO_COUNT clips, $AUDIO_SIZE =="
+else
+  echo "== WARNING: no real audio in dist/audio yet; build will use the"
+  echo "   labelled temporary device voice. Generate + rebuild:"
+  echo "     npm run audio:generate && npm run build:apk =="
+fi
+
+# --- toolchain ---
+if [ -n "${PANDA_TOOLCHAIN:-}" ]; then TC="$PANDA_TOOLCHAIN";
+elif [ -d "$ROOT/toolchain/jdk" ]; then TC="$ROOT/toolchain";
+else TC="$ROOT/../kids-tv-learning/toolchain"; fi
+export JAVA_HOME="$TC/jdk"
+export PATH="$JAVA_HOME/bin:$PATH"
+# Project-local SDK pieces (android-36 etc.) take precedence when present.
+LOCAL_SDK="$ROOT/toolchain/android-sdk"
+SHARED_SDK="$TC/android-sdk"
+pick() { # pick <relative-path> -> first existing under local/shared SDK
+  if [ -e "$LOCAL_SDK/$1" ]; then echo "$LOCAL_SDK/$1";
+  elif [ -e "$SHARED_SDK/$1" ]; then echo "$SHARED_SDK/$1";
+  else echo ""; fi
+}
+if [ "$CHANNEL" = "play" ]; then
+  BT="$(pick build-tools/36.0.0)"
+  ANDROID_JAR="$(pick platforms/android-36/android.jar)"
+  BUNDLETOOL="$ROOT/toolchain/bundletool/bundletool.jar"
+  for need in "$BT" "$ANDROID_JAR" "$BUNDLETOOL"; do
+    if [ -z "$need" ] || [ ! -e "$need" ]; then
+      echo "ERROR: play channel needs project-local toolchain pieces:" >&2
+      echo "  toolchain/android-sdk/platforms/android-36/android.jar" >&2
+      echo "  toolchain/android-sdk/build-tools/36.0.0/" >&2
+      echo "  toolchain/bundletool/bundletool.jar" >&2
+      echo "Download (official): dl.google.com/android/repository/" >&2
+      echo "  platform-36_r02.zip, build-tools_r36_linux.zip;" >&2
+      echo "  github.com/google/bundletool releases." >&2
+      exit 1
+    fi
+  done
+else
+  BT="$(pick build-tools/34.0.0)"
+  ANDROID_JAR="$(pick platforms/android-34/android.jar)"
+fi
+APP="$ROOT/android/app/src/main"
+OUT="$ROOT/build/$CHANNEL"
+rm -rf "$OUT"
+mkdir -p "$OUT/gen" "$OUT/classes" "$OUT/dex" "$OUT/assets/www"
+
+echo "== stage assets (dist -> assets/www, minus sw.js) =="
+cp -R dist/. "$OUT/assets/www/"
+rm -f "$OUT/assets/www/sw.js"
+
+echo "== generate BuildConfig (CHANNEL=$CHANNEL) =="
+mkdir -p "$OUT/gen/com/pandachinese/app"
+cat > "$OUT/gen/com/pandachinese/app/BuildConfig.java" <<EOF
+package com.pandachinese.app;
+/** Generated by tools/build-apk.sh -- do not edit. */
+public final class BuildConfig {
+    public static final String CHANNEL = "$CHANNEL";
+    public static final int TARGET_SDK = $TARGET_SDK;
+    private BuildConfig() {}
+}
+EOF
+
+echo "== aapt2 compile =="
+"$BT/aapt2" compile --dir "$APP/res" -o "$OUT/res.zip"
+
+echo "== aapt2 link (manifest version/targetSdk substituted) =="
+sed -e "s/__VERSION_CODE__/$VERSION_CODE/" \
+    -e "s/__VERSION_NAME__/$VERSION_NAME/" \
+    -e "s/__TARGET_SDK__/$TARGET_SDK/" \
+  "$APP/AndroidManifest.xml" > "$OUT/AndroidManifest.xml"
+if [ "$CHANNEL" = "play" ]; then
+  # Proto format: bundletool requires proto manifest + resources.pb.
+  "$BT/aapt2" link --proto-format -o "$OUT/base-proto.apk" \
+    -I "$ANDROID_JAR" \
+    --manifest "$OUT/AndroidManifest.xml" \
+    -A "$OUT/assets" \
+    --java "$OUT/gen" \
+    "$OUT/res.zip"
+else
+  "$BT/aapt2" link -o "$OUT/app-unsigned.apk" \
+    -I "$ANDROID_JAR" \
+    --manifest "$OUT/AndroidManifest.xml" \
+    -A "$OUT/assets" \
+    --java "$OUT/gen" \
+    "$OUT/res.zip"
+fi
+
+echo "== javac =="
+find "$APP/java" -name "*.java" > "$OUT/sources.txt"
+find "$OUT/gen" -name "*.java" >> "$OUT/sources.txt"
+javac -encoding UTF-8 --release 8 \
+  -cp "$ANDROID_JAR" \
+  -d "$OUT/classes" @"$OUT/sources.txt"
+
+echo "== d8 =="
+"$BT/d8" --lib "$ANDROID_JAR" --min-api 24 --output "$OUT/dex" \
+  $(find "$OUT/classes" -name "*.class")
+
+# --- signing password (never logged) ---
+KS="$ROOT/keystore/panda-chinese.keystore"
+if [ ! -f "$KS" ]; then
+  echo "== no keystore yet; generating (tools/make-keystore.sh) =="
+  bash tools/make-keystore.sh
+fi
+if [ -z "${PANDA_KEYSTORE_PASS:-}" ]; then
+  if [ -f "$ROOT/keystore/keystore-password.txt" ]; then
+    PANDA_KEYSTORE_PASS="$(cat "$ROOT/keystore/keystore-password.txt")"
+    export PANDA_KEYSTORE_PASS
+  else
+    echo "ERROR: set PANDA_KEYSTORE_PASS or restore keystore/keystore-password.txt" >&2
+    exit 1
+  fi
+fi
+mkdir -p "$ROOT/release" "$HOME/workspace/your_files"
+
+if [ "$CHANNEL" = "direct" ]; then
+  echo "== package dex + zipalign =="
+  (cd "$OUT/dex" && zip -q "$OUT/app-unsigned.apk" classes*.dex)
+  "$BT/zipalign" -f 4 "$OUT/app-unsigned.apk" "$OUT/app-aligned.apk"
+  APK="$ROOT/release/panda-chinese-v$VERSION_NAME.apk"
+  echo "== apksigner sign =="
+  "$BT/apksigner" sign --ks "$KS" --ks-pass env:PANDA_KEYSTORE_PASS \
+    --key-pass env:PANDA_KEYSTORE_PASS --ks-key-alias pandachinese \
+    --out "$APK" "$OUT/app-aligned.apk"
+  unset PANDA_KEYSTORE_PASS
+  echo "== verify =="
+  "$BT/apksigner" verify --verbose "$APK" | head -5
+  "$BT/aapt2" dump badging "$APK" | grep -E "^package:|^sdkVersion:|^targetSdkVersion:|^application-label:" || true
+  "$BT/aapt2" dump permissions "$APK" || true
+  cp "$APK" "$HOME/workspace/your_files/panda-chinese.apk"
+  ls -lh "$APK" "$HOME/workspace/your_files/panda-chinese.apk"
+  echo "BUILD_OK channel=direct audio_clips=$AUDIO_COUNT"
+else
+  echo "== assemble base module zip (manifest/ dex/ res/ assets/ resources.pb) =="
+  MOD="$OUT/module"
+  mkdir -p "$MOD/manifest" "$MOD/dex"
+  (cd "$MOD" && unzip -q -o "$OUT/base-proto.apk")
+  # aapt2 proto output: AndroidManifest.xml (proto) at root -> manifest/
+  mv "$MOD/AndroidManifest.xml" "$MOD/manifest/AndroidManifest.xml"
+  cp "$OUT/dex"/classes*.dex "$MOD/dex/"
+  (cd "$MOD" && zip -q -r "$OUT/base.zip" manifest dex res assets resources.pb)
+  AAB="$ROOT/release/panda-chinese-v$VERSION_NAME-play.aab"
+  echo "== bundletool build-bundle =="
+  java -jar "$BUNDLETOOL" build-bundle \
+    --modules="$OUT/base.zip" --output="$OUT/app-unsigned.aab" --overwrite
+  echo "== jarsigner sign aab (upload key) =="
+  jarsigner -keystore "$KS" -storepass:env PANDA_KEYSTORE_PASS \
+    -keypass:env PANDA_KEYSTORE_PASS \
+    -signedjar "$AAB" "$OUT/app-unsigned.aab" pandachinese >/dev/null
+  unset PANDA_KEYSTORE_PASS
+  echo "== bundletool validate =="
+  java -jar "$BUNDLETOOL" validate --bundle="$AAB"
+  echo "== bundletool dump manifest (package/version/targetSdk/permissions) =="
+  java -jar "$BUNDLETOOL" dump manifest --bundle="$AAB" \
+    | grep -E "package=|versionCode|versionName|targetSdkVersion|minSdkVersion|uses-permission" || true
+  cp "$AAB" "$HOME/workspace/your_files/panda-chinese-v$VERSION_NAME-play.aab"
+  ls -lh "$AAB" "$HOME/workspace/your_files/panda-chinese-v$VERSION_NAME-play.aab"
+  echo "BUILD_OK channel=play audio_clips=$AUDIO_COUNT"
+fi

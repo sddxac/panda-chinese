@@ -1,0 +1,36 @@
+{
+ "dependencies": {
+  "idb": "^8.0.0",
+  "preact": "^10.24.0",
+  "ts-fsrs": "^5.0.0"
+ },
+ "description": "PandaChinese - adult Chinese communication app (Stage 0 + HSK 1, HSK 3.0 2025 syllabus)",
+ "devDependencies": {
+  "@playwright/test": "^1.66.1",
+  "@types/node": "^24.0.0",
+  "ajv": "^8.17.0",
+  "fake-indexeddb": "^6.0.0",
+  "tsx": "^4.19.0",
+  "typescript": "^5.7.0",
+  "vite": "^6.0.0",
+  "vitest": "^2.1.0"
+ },
+ "name": "panda-chinese",
+ "private": true,
+ "scripts": {
+  "build-dict": "node tools/build-dict.mjs",
+  "build:web": "tsc --noEmit && vite build",
+  "dev": "vite",
+  "test": "vitest run",
+  "validate": "tsx tools/validate-content.ts --partial",
+  "validate:full": "tsx tools/validate-content.ts",
+  "audio:dry-run": "python3 tools/gen-audio.py --dry-run",
+  "audio:generate": "python3 tools/gen-audio.py",
+  "build-strokes": "node tools/build-strokes.mjs",
+  "build:apk": "bash tools/build-apk.sh",
+  "build:play": "bash tools/build-apk.sh play",
+  "test:e2e": "PLAYWRIGHT_BROWSERS_PATH=${PLAYWRIGHT_BROWSERS_PATH:-.playwright-browsers} playwright test"
+ },
+ "type": "module",
+ "version": "0.1.0"
+}

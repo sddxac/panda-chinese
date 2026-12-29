@@ -1,0 +1,93 @@
+import { useRef, useState } from 'preact/hooks';
+import type { Sentence } from '../data/types';
+import { PlayControls } from './PlayControls';
+import { Recorder, type RecorderState } from './recorder';
+import { recognize } from './asr';
+import { putRecording } from '../data/repositories';
+
+export type SelfRating = 'again' | 'close' | 'good' | 'skipped';
+
+/**
+ * Shadowing loop: play original -> record -> play mine -> compare ->
+ * self-rate or skip. ASR is unavailable in V1 (recognize() says so);
+ * permission denial shows a clear message and the skip path, never
+ * blocking progress.
+ */
+export function RecordCompare({ sentence, lessonId, onDone }: {
+  sentence: Sentence;
+  lessonId: string;
+  onDone?: (rating: SelfRating, recorded: boolean) => void;
+}) {
+  const recorderRef = useRef<Recorder>();
+  if (!recorderRef.current) recorderRef.current = new Recorder();
+  const recorder = recorderRef.current;
+  const [state, setState] = useState<RecorderState>(recorder.state);
+  const [rating, setRating] = useState<SelfRating | null>(null);
+  const [asrNote, setAsrNote] = useState('');
+
+  const start = async () => setState(await recorder.start());
+  const stop = async () => {
+    const rec = await recorder.stop();
+    setState(recorder.state);
+    if (rec?.blob) {
+      putRecording({
+        recordingId: `${lessonId}:${sentence.id}:${Date.now()}`,
+        lessonId, sentenceId: sentence.id, blob: rec.blob,
+        durationMs: rec.durationMs, createdAt: new Date().toISOString(),
+      }).catch(() => {});
+    }
+    const asr = await recognize();
+    if (asr.status === 'unavailable') setAsrNote(asr.reason);
+  };
+  const rate = (r: SelfRating) => {
+    setRating(r);
+    onDone?.(r, state === 'ready');
+  };
+
+  return (
+    <div class="record-compare">
+      <div class="rc-row">
+        <span class="rc-label">Original</span>
+        <PlayControls audioId={sentence.audioId} zh={sentence.zh} />
+      </div>
+      <div class="rc-row">
+        <span class="rc-label">You</span>
+        {state !== 'recording' ? (
+          <button class="chip-btn rec" onClick={start}>● Record</button>
+        ) : (
+          <button class="chip-btn rec on" onClick={stop}>■ Stop recording</button>
+        )}
+        {state === 'ready' && (
+          <button class="chip-btn" onClick={() => recorder.playMine()}>▶ My recording</button>
+        )}
+      </div>
+      {state === 'recording' && <p class="muted small">Recording… speak now, then tap Stop.</p>}
+      {state === 'denied' && (
+        <p class="feedback bad">Microphone permission was denied. You can allow it in
+          your browser/app settings, or skip recording — it never blocks the lesson.</p>
+      )}
+      {state === 'unavailable' && (
+        <p class="feedback bad">Recording is not available on this device/browser.
+          Repeat out loud and rate yourself, or skip.</p>
+      )}
+      {state === 'error' && (
+        <p class="feedback bad">Recording hit a problem. Try again, or skip for now.</p>
+      )}
+      {asrNote && state === 'ready' && <p class="muted small">{asrNote}</p>}
+      <div class="rc-row">
+        <span class="rc-label">Self-rate</span>
+        {(['again', 'close', 'good'] as SelfRating[]).map((r) => (
+          <button key={r} class={`chip-btn ${rating === r ? 'on' : ''}`}
+            onClick={() => rate(r)}>
+            {r === 'again' ? '↻ Again' : r === 'close' ? 'Close' : '✓ Good'}
+          </button>
+        ))}
+        <button class={`chip-btn ${rating === 'skipped' ? 'on' : ''}`}
+          onClick={() => rate('skipped')}>Skip</button>
+      </div>
+      {rating && <p class="feedback ok">
+        {rating === 'skipped' ? 'Skipped — you can come back any time.' : 'Saved. Keep going!'}
+      </p>}
+    </div>
+  );
+}

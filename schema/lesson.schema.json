@@ -1,0 +1,412 @@
+{
+ "$defs": {
+  "block": {
+   "additionalProperties": false,
+   "properties": {
+    "charIds": {
+     "items": {
+      "type": "string"
+     },
+     "type": "array"
+    },
+    "examples": {
+     "items": {
+      "$ref": "#/$defs/sentence"
+     },
+     "type": "array"
+    },
+    "explainEn": {
+     "type": "string"
+    },
+    "grammarPointId": {
+     "type": "string"
+    },
+    "id": {
+     "type": "string"
+    },
+    "items": {
+     "items": {
+      "$ref": "#/$defs/quizItem"
+     },
+     "type": "array"
+    },
+    "mode": {
+     "enum": [
+      "trace",
+      "recall"
+     ]
+    },
+    "nodes": {
+     "items": {
+      "$ref": "#/$defs/roleplayNode"
+     },
+     "type": "array"
+    },
+    "paragraphs": {
+     "items": {
+      "items": {
+       "$ref": "#/$defs/sentence"
+      },
+      "type": "array"
+     },
+     "type": "array"
+    },
+    "pattern": {
+     "type": "string"
+    },
+    "sceneEn": {
+     "type": "string"
+    },
+    "sentenceIds": {
+     "items": {
+      "type": "string"
+     },
+     "type": "array"
+    },
+    "sentences": {
+     "items": {
+      "$ref": "#/$defs/sentence"
+     },
+     "type": "array"
+    },
+    "startNodeId": {
+     "type": "string"
+    },
+    "type": {
+     "enum": [
+      "dialogue",
+      "vocab",
+      "grammar",
+      "listening",
+      "speaking",
+      "roleplay",
+      "reading",
+      "writing",
+      "quiz"
+     ]
+    },
+    "wordIds": {
+     "items": {
+      "type": "string"
+     },
+     "type": "array"
+    },
+    "titleEn": {
+     "type": "string"
+    },
+    "noteEn": {
+     "type": "string"
+    },
+    "rows": {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+       "label",
+       "cells"
+      ],
+      "properties": {
+       "label": {
+        "type": "string"
+       },
+       "cells": {
+        "type": "array",
+        "items": {
+         "type": "string"
+        }
+       }
+      }
+     }
+    }
+   },
+   "required": [
+    "id",
+    "type"
+   ],
+   "type": "object"
+  },
+  "quizItem": {
+   "additionalProperties": false,
+   "properties": {
+    "answer": {
+     "type": "string"
+    },
+    "audioId": {
+     "type": [
+      "string",
+      "null"
+     ]
+    },
+    "dictId": {
+     "type": "string"
+    },
+    "explainEn": {
+     "type": "string"
+    },
+    "id": {
+     "type": "string"
+    },
+    "kind": {
+     "enum": [
+      "choose-word",
+      "choose-meaning",
+      "choose-pinyin",
+      "tone-choice",
+      "dictation",
+      "sentence-order",
+      "fill-blank"
+     ]
+    },
+    "optionDictIds": {
+     "items": {
+      "type": "string"
+     },
+     "type": "array"
+    },
+    "options": {
+     "items": {
+      "type": "string"
+     },
+     "type": "array"
+    },
+    "promptEn": {
+     "type": "string"
+    },
+    "sentence": {
+     "$ref": "#/$defs/sentence"
+    }
+   },
+   "required": [
+    "id",
+    "kind",
+    "answer"
+   ],
+   "type": "object"
+  },
+  "roleplayNode": {
+   "additionalProperties": false,
+   "properties": {
+    "choices": {
+     "items": {
+      "additionalProperties": false,
+      "properties": {
+       "correct": {
+        "type": "boolean"
+       },
+       "feedbackEn": {
+        "type": "string"
+       },
+       "id": {
+        "type": "string"
+       },
+       "next": {
+        "type": "string"
+       },
+       "sentence": {
+        "$ref": "#/$defs/sentence"
+       }
+      },
+      "required": [
+       "id",
+       "sentence",
+       "correct",
+       "next"
+      ],
+      "type": "object"
+     },
+     "type": "array"
+    },
+    "id": {
+     "type": "string"
+    },
+    "next": {
+     "type": "string"
+    },
+    "promptEn": {
+     "type": "string"
+    },
+    "sentence": {
+     "$ref": "#/$defs/sentence"
+    },
+    "speakMode": {
+     "enum": [
+      "choice-then-record",
+      "free-record"
+     ]
+    },
+    "speaker": {
+     "enum": [
+      "npc",
+      "learner",
+      "system"
+     ]
+    },
+    "summaryEn": {
+     "type": "string"
+    }
+   },
+   "required": [
+    "id",
+    "speaker"
+   ],
+   "type": "object"
+  },
+  "sentence": {
+   "additionalProperties": false,
+   "properties": {
+    "audioId": {
+     "type": [
+      "string",
+      "null"
+     ]
+    },
+    "en": {
+     "type": "string"
+    },
+    "id": {
+     "type": "string"
+    },
+    "speaker": {
+     "type": "string"
+    },
+    "tokens": {
+     "items": {
+      "$ref": "#/$defs/token"
+     },
+     "minItems": 1,
+     "type": "array"
+    },
+    "zh": {
+     "description": "Original Chinese text; validator checks tokens.map(t=>t.t).join('') === zh",
+     "type": "string"
+    }
+   },
+   "required": [
+    "id",
+    "zh",
+    "tokens",
+    "en"
+   ],
+   "type": "object"
+  },
+  "token": {
+   "additionalProperties": false,
+   "properties": {
+    "dictId": {
+     "type": "string"
+    },
+    "gloss": {
+     "type": "string"
+    },
+    "pinyin": {
+     "type": "string"
+    },
+    "sandhiNote": {
+     "description": "English note explaining the tone change for beginners.",
+     "type": "string"
+    },
+    "spokenPinyin": {
+     "description": "Actual spoken pinyin after tone sandhi, e.g. ni2 hao3 for 你好. Audio is generated with natural sandhi.",
+     "type": "string"
+    },
+    "t": {
+     "minLength": 1,
+     "type": "string"
+    },
+    "tone": {
+     "items": {
+      "maximum": 4,
+      "minimum": 0,
+      "type": "integer"
+     },
+     "type": "array"
+    }
+   },
+   "required": [
+    "t",
+    "tone"
+   ],
+   "type": "object"
+  }
+ },
+ "$id": "panda-chinese/lesson.schema.json",
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "additionalProperties": false,
+ "properties": {
+  "blocks": {
+   "items": {
+    "$ref": "#/$defs/block"
+   },
+   "minItems": 1,
+   "type": "array"
+  },
+  "canDoEn": {
+   "type": "string"
+  },
+  "checkpoint": {
+   "$ref": "#/$defs/block"
+  },
+  "contentVersion": {
+   "type": "string"
+  },
+  "grammarPointIds": {
+   "items": {
+    "type": "string"
+   },
+   "type": "array"
+  },
+  "lessonId": {
+   "pattern": "^(stage0|hsk1|sample)-[0-9]{2}$",
+   "type": "string"
+  },
+  "newCharIds": {
+   "items": {
+    "type": "string"
+   },
+   "type": "array",
+   "uniqueItems": true
+  },
+  "newWordIds": {
+   "items": {
+    "type": "string"
+   },
+   "type": "array",
+   "uniqueItems": true
+  },
+  "order": {
+   "minimum": 0,
+   "type": "integer"
+  },
+  "schemaVersion": {
+   "const": 1
+  },
+  "stage": {
+   "enum": [
+    "stage0",
+    "hsk1",
+    "sample"
+   ]
+  },
+  "titleEn": {
+   "type": "string"
+  },
+  "titleZh": {
+   "type": "string"
+  }
+ },
+ "required": [
+  "schemaVersion",
+  "contentVersion",
+  "lessonId",
+  "stage",
+  "order",
+  "titleEn",
+  "canDoEn",
+  "newWordIds",
+  "newCharIds",
+  "blocks"
+ ],
+ "title": "PandaChinese Lesson",
+ "type": "object"
+}

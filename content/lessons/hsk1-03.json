@@ -1,0 +1,1613 @@
+{
+ "schemaVersion": 1,
+ "contentVersion": "2026-12-29-m1.3",
+ "lessonId": "hsk1-03",
+ "stage": "hsk1",
+ "order": 103,
+ "titleEn": "Talking about family",
+ "titleZh": "我的家人",
+ "canDoEn": "Say how many people are in your family and who they are.",
+ "newWordIds": [
+  "w-jia",
+  "w-jiaren",
+  "w-baba",
+  "w-mama",
+  "w-gege",
+  "w-jiejie",
+  "w-didi",
+  "w-meimei",
+  "w-de",
+  "w-you",
+  "w-ge-2",
+  "w-ji",
+  "w-kou",
+  "w-ren"
+ ],
+ "newCharIds": [
+  "家",
+  "人",
+  "爸",
+  "妈",
+  "哥",
+  "姐",
+  "弟",
+  "妹",
+  "的",
+  "有",
+  "个",
+  "几",
+  "口"
+ ],
+ "grammarPointIds": [
+  "g-de-you"
+ ],
+ "blocks": [
+  {
+   "id": "hsk1-03-blk-dialogue",
+   "type": "dialogue",
+   "titleEn": "Dialogue: family chat over lunch",
+   "sceneEn": "At lunch, Anna and Li Ming talk about their families — a favourite topic with new friends in China.",
+   "sentences": [
+    {
+     "id": "hsk1-03-dlg-01",
+     "zh": "你家有几口人？",
+     "tokens": [
+      {
+       "t": "你",
+       "dictId": "w-ni",
+       "pinyin": "nǐ",
+       "gloss": "you",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "家",
+       "dictId": "w-jia",
+       "pinyin": "jiā",
+       "gloss": "home",
+       "tone": [
+        1
+       ]
+      },
+      {
+       "t": "有",
+       "dictId": "w-you",
+       "pinyin": "yǒu",
+       "gloss": "to have",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "几",
+       "dictId": "w-ji",
+       "pinyin": "jǐ",
+       "gloss": "how many",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "口",
+       "dictId": "w-kou",
+       "pinyin": "kǒu",
+       "gloss": "measure for family members",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "人",
+       "dictId": "w-ren",
+       "pinyin": "rén",
+       "gloss": "person",
+       "tone": [
+        2
+       ]
+      },
+      {
+       "t": "？",
+       "tone": []
+      }
+     ],
+     "en": "How many people are in your family?",
+     "audioId": "aud-hsk1-03-dlg-01",
+     "speaker": "Anna"
+    },
+    {
+     "id": "hsk1-03-dlg-02",
+     "zh": "我家有四口人：爸爸、妈妈、妹妹和我。",
+     "tokens": [
+      {
+       "t": "我",
+       "dictId": "w-wo",
+       "pinyin": "wǒ",
+       "gloss": "I",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "家",
+       "dictId": "w-jia",
+       "pinyin": "jiā",
+       "gloss": "home",
+       "tone": [
+        1
+       ]
+      },
+      {
+       "t": "有",
+       "dictId": "w-you",
+       "pinyin": "yǒu",
+       "gloss": "to have",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "四",
+       "dictId": "w-si",
+       "pinyin": "sì",
+       "gloss": "four",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "口",
+       "dictId": "w-kou",
+       "pinyin": "kǒu",
+       "gloss": "measure for family members",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "人",
+       "dictId": "w-ren",
+       "pinyin": "rén",
+       "gloss": "person",
+       "tone": [
+        2
+       ]
+      },
+      {
+       "t": "：",
+       "tone": []
+      },
+      {
+       "t": "爸爸",
+       "dictId": "w-baba",
+       "pinyin": "bàba",
+       "gloss": "father",
+       "tone": [
+        4,
+        0
+       ]
+      },
+      {
+       "t": "、",
+       "tone": []
+      },
+      {
+       "t": "妈妈",
+       "dictId": "w-mama",
+       "pinyin": "māma",
+       "gloss": "mother",
+       "tone": [
+        1,
+        0
+       ]
+      },
+      {
+       "t": "、",
+       "tone": []
+      },
+      {
+       "t": "妹妹",
+       "dictId": "w-meimei",
+       "pinyin": "mèimei",
+       "gloss": "younger sister",
+       "tone": [
+        4,
+        0
+       ]
+      },
+      {
+       "t": "和",
+       "dictId": "w-he-2",
+       "pinyin": "hé",
+       "gloss": "and",
+       "tone": [
+        2
+       ]
+      },
+      {
+       "t": "我",
+       "dictId": "w-wo",
+       "pinyin": "wǒ",
+       "gloss": "I",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "。",
+       "tone": []
+      }
+     ],
+     "en": "Four: my dad, my mum, my younger sister and me.",
+     "audioId": "aud-hsk1-03-dlg-02",
+     "speaker": "李明"
+    },
+    {
+     "id": "hsk1-03-dlg-03",
+     "zh": "你妹妹多少岁？",
+     "tokens": [
+      {
+       "t": "你",
+       "dictId": "w-ni",
+       "pinyin": "nǐ",
+       "gloss": "you",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "妹妹",
+       "dictId": "w-meimei",
+       "pinyin": "mèimei",
+       "gloss": "younger sister",
+       "tone": [
+        4,
+        0
+       ]
+      },
+      {
+       "t": "多少",
+       "dictId": "w-duoshao",
+       "pinyin": "duōshao",
+       "gloss": "how many",
+       "tone": [
+        1,
+        0
+       ]
+      },
+      {
+       "t": "岁",
+       "dictId": "w-sui",
+       "pinyin": "suì",
+       "gloss": "year (of age)",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "？",
+       "tone": []
+      }
+     ],
+     "en": "How old is your sister?",
+     "audioId": "aud-hsk1-03-dlg-03",
+     "speaker": "Anna"
+    },
+    {
+     "id": "hsk1-03-dlg-04",
+     "zh": "她十五岁。你家呢？",
+     "tokens": [
+      {
+       "t": "她",
+       "dictId": "w-ta-3",
+       "pinyin": "tā",
+       "gloss": "she",
+       "tone": [
+        1
+       ]
+      },
+      {
+       "t": "十",
+       "dictId": "w-shi",
+       "pinyin": "shí",
+       "gloss": "ten",
+       "tone": [
+        2
+       ]
+      },
+      {
+       "t": "五",
+       "dictId": "w-wu",
+       "pinyin": "wǔ",
+       "gloss": "five",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "岁",
+       "dictId": "w-sui",
+       "pinyin": "suì",
+       "gloss": "year (of age)",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "。",
+       "tone": []
+      },
+      {
+       "t": "你",
+       "dictId": "w-ni",
+       "pinyin": "nǐ",
+       "gloss": "you",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "家",
+       "dictId": "w-jia",
+       "pinyin": "jiā",
+       "gloss": "home",
+       "tone": [
+        1
+       ]
+      },
+      {
+       "t": "呢",
+       "dictId": "w-ne",
+       "pinyin": "ne",
+       "gloss": "particle for elliptical questions or ongoing action",
+       "tone": [
+        0
+       ]
+      },
+      {
+       "t": "？",
+       "tone": []
+      }
+     ],
+     "en": "She is fifteen. What about your family?",
+     "audioId": "aud-hsk1-03-dlg-04",
+     "speaker": "李明"
+    },
+    {
+     "id": "hsk1-03-dlg-05",
+     "zh": "我家有三口人。我有一个哥哥。",
+     "tokens": [
+      {
+       "t": "我",
+       "dictId": "w-wo",
+       "pinyin": "wǒ",
+       "gloss": "I",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "家",
+       "dictId": "w-jia",
+       "pinyin": "jiā",
+       "gloss": "home",
+       "tone": [
+        1
+       ]
+      },
+      {
+       "t": "有",
+       "dictId": "w-you",
+       "pinyin": "yǒu",
+       "gloss": "to have",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "三",
+       "dictId": "w-san",
+       "pinyin": "sān",
+       "gloss": "three",
+       "tone": [
+        1
+       ]
+      },
+      {
+       "t": "口",
+       "dictId": "w-kou",
+       "pinyin": "kǒu",
+       "gloss": "measure for family members",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "人",
+       "dictId": "w-ren",
+       "pinyin": "rén",
+       "gloss": "person",
+       "tone": [
+        2
+       ]
+      },
+      {
+       "t": "。",
+       "tone": []
+      },
+      {
+       "t": "我",
+       "dictId": "w-wo",
+       "pinyin": "wǒ",
+       "gloss": "I",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "有",
+       "dictId": "w-you",
+       "pinyin": "yǒu",
+       "gloss": "to have",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "一",
+       "dictId": "w-yi",
+       "pinyin": "yī",
+       "gloss": "one",
+       "tone": [
+        1
+       ]
+      },
+      {
+       "t": "个",
+       "dictId": "w-ge-2",
+       "pinyin": "gè",
+       "gloss": "general measure word",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "哥哥",
+       "dictId": "w-gege",
+       "pinyin": "gēge",
+       "gloss": "older brother",
+       "tone": [
+        1,
+        0
+       ]
+      },
+      {
+       "t": "。",
+       "tone": []
+      }
+     ],
+     "en": "There are three of us. I have an older brother.",
+     "audioId": "aud-hsk1-03-dlg-05",
+     "speaker": "Anna"
+    },
+    {
+     "id": "hsk1-03-dlg-06",
+     "zh": "你哥哥有孩子吗？",
+     "tokens": [
+      {
+       "t": "你",
+       "dictId": "w-ni",
+       "pinyin": "nǐ",
+       "gloss": "you",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "哥哥",
+       "dictId": "w-gege",
+       "pinyin": "gēge",
+       "gloss": "older brother",
+       "tone": [
+        1,
+        0
+       ]
+      },
+      {
+       "t": "有",
+       "dictId": "w-you",
+       "pinyin": "yǒu",
+       "gloss": "to have",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "孩子",
+       "dictId": "w-haizi",
+       "pinyin": "háizi",
+       "gloss": "child",
+       "tone": [
+        2,
+        0
+       ]
+      },
+      {
+       "t": "吗",
+       "dictId": "w-ma",
+       "pinyin": "ma",
+       "gloss": "question particle",
+       "tone": [
+        0
+       ]
+      },
+      {
+       "t": "？",
+       "tone": []
+      }
+     ],
+     "en": "Does your brother have children?",
+     "audioId": "aud-hsk1-03-dlg-06",
+     "speaker": "李明"
+    },
+    {
+     "id": "hsk1-03-dlg-07",
+     "zh": "有，他有一个女儿。",
+     "tokens": [
+      {
+       "t": "有",
+       "dictId": "w-you",
+       "pinyin": "yǒu",
+       "gloss": "to have",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "，",
+       "tone": []
+      },
+      {
+       "t": "他",
+       "dictId": "w-ta",
+       "pinyin": "tā",
+       "gloss": "he",
+       "tone": [
+        1
+       ]
+      },
+      {
+       "t": "有",
+       "dictId": "w-you",
+       "pinyin": "yǒu",
+       "gloss": "to have",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "一",
+       "dictId": "w-yi",
+       "pinyin": "yī",
+       "gloss": "one",
+       "tone": [
+        1
+       ]
+      },
+      {
+       "t": "个",
+       "dictId": "w-ge-2",
+       "pinyin": "gè",
+       "gloss": "general measure word",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "女儿",
+       "dictId": "w-nver",
+       "pinyin": "nǚ’ér",
+       "gloss": "daughter",
+       "tone": [
+        3,
+        2
+       ]
+      },
+      {
+       "t": "。",
+       "tone": []
+      }
+     ],
+     "en": "Yes, he has a daughter.",
+     "audioId": "aud-hsk1-03-dlg-07",
+     "speaker": "Anna"
+    }
+   ]
+  },
+  {
+   "id": "hsk1-03-blk-vocab",
+   "type": "vocab",
+   "titleEn": "New words: family",
+   "wordIds": [
+    "w-jia",
+    "w-jiaren",
+    "w-baba",
+    "w-mama",
+    "w-gege",
+    "w-jiejie",
+    "w-didi",
+    "w-meimei",
+    "w-de",
+    "w-you",
+    "w-ge-2",
+    "w-ji",
+    "w-kou",
+    "w-ren"
+   ]
+  },
+  {
+   "id": "hsk1-03-blk-grammar",
+   "type": "grammar",
+   "titleEn": "Grammar: 的 (mine/yours) and 有 (have)",
+   "grammarPointId": "g-de-you",
+   "explainEn": "的 de links an owner to a thing: 我的电话 (my phone), 你的名字 (your name), 哥哥的女儿 (my brother's daughter). With family, 的 often drops: 我家 (my family/home), 你妹妹 (your sister) — it sounds warmer. 有 yǒu means \"have\": 我有一个哥哥 (I have an older brother). Counting people in a family uses 口 kǒu: 四口人 = four people in the family. 几 jǐ asks \"how many\" for small numbers you expect to count on fingers: 几口人？",
+   "pattern": "我的 / 你的 + noun · 有 + number + 个/口 + person",
+   "examples": [
+    {
+     "id": "hsk1-03-gr-01",
+     "zh": "我的手机。",
+     "tokens": [
+      {
+       "t": "我",
+       "dictId": "w-wo",
+       "pinyin": "wǒ",
+       "gloss": "I",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "的",
+       "dictId": "w-de",
+       "pinyin": "de",
+       "gloss": "particle marking possession or attributes",
+       "tone": [
+        0
+       ]
+      },
+      {
+       "t": "手机",
+       "dictId": "w-shouji",
+       "pinyin": "shǒujī",
+       "gloss": "mobile phone",
+       "tone": [
+        3,
+        1
+       ]
+      },
+      {
+       "t": "。",
+       "tone": []
+      }
+     ],
+     "en": "My mobile phone.",
+     "audioId": "aud-hsk1-03-gr-01"
+    },
+    {
+     "id": "hsk1-03-gr-02",
+     "zh": "我有两个姐姐。",
+     "tokens": [
+      {
+       "t": "我",
+       "dictId": "w-wo",
+       "pinyin": "wǒ",
+       "gloss": "I",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "有",
+       "dictId": "w-you",
+       "pinyin": "yǒu",
+       "gloss": "to have",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "两",
+       "dictId": "w-liang",
+       "pinyin": "liǎng",
+       "gloss": "two (for quantities)",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "个",
+       "dictId": "w-ge-2",
+       "pinyin": "gè",
+       "gloss": "general measure word",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "姐姐",
+       "dictId": "w-jiejie",
+       "pinyin": "jiějie",
+       "gloss": "older sister",
+       "tone": [
+        3,
+        0
+       ]
+      },
+      {
+       "t": "。",
+       "tone": []
+      }
+     ],
+     "en": "I have two older sisters. (preview: 两 comes in lesson 21 — for quantities, two is 两 liǎng, not 二)",
+     "audioId": "aud-hsk1-03-gr-02"
+    },
+    {
+     "id": "hsk1-03-gr-03",
+     "zh": "你家有几口人？",
+     "tokens": [
+      {
+       "t": "你",
+       "dictId": "w-ni",
+       "pinyin": "nǐ",
+       "gloss": "you",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "家",
+       "dictId": "w-jia",
+       "pinyin": "jiā",
+       "gloss": "home",
+       "tone": [
+        1
+       ]
+      },
+      {
+       "t": "有",
+       "dictId": "w-you",
+       "pinyin": "yǒu",
+       "gloss": "to have",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "几",
+       "dictId": "w-ji",
+       "pinyin": "jǐ",
+       "gloss": "how many",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "口",
+       "dictId": "w-kou",
+       "pinyin": "kǒu",
+       "gloss": "measure for family members",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "人",
+       "dictId": "w-ren",
+       "pinyin": "rén",
+       "gloss": "person",
+       "tone": [
+        2
+       ]
+      },
+      {
+       "t": "？",
+       "tone": []
+      }
+     ],
+     "en": "How many people are in your family?",
+     "audioId": "aud-hsk1-03-gr-03"
+    }
+   ],
+   "items": [
+    {
+     "id": "hsk1-03-gr-d1",
+     "kind": "fill-blank",
+     "promptEn": "我 ___ 一个哥哥。",
+     "options": [
+      "有",
+      "是",
+      "叫"
+     ],
+     "answer": "有",
+     "dictId": "w-you"
+    },
+    {
+     "id": "hsk1-03-gr-d2",
+     "kind": "fill-blank",
+     "promptEn": "你家有几 ___ 人？",
+     "options": [
+      "口",
+      "个",
+      "岁"
+     ],
+     "answer": "口",
+     "dictId": "w-kou",
+     "explainEn": "Family members are counted with 口."
+    }
+   ]
+  },
+  {
+   "id": "hsk1-03-blk-listening",
+   "type": "listening",
+   "titleEn": "Listening",
+   "items": [
+    {
+     "id": "hsk1-03-l1",
+     "kind": "choose-meaning",
+     "promptEn": "How many people in his family?",
+     "options": [
+      "four",
+      "three",
+      "five"
+     ],
+     "answer": "four",
+     "dictId": "w-kou",
+     "sentence": {
+      "id": "hsk1-03-ls-01",
+      "zh": "我家有四口人。",
+      "tokens": [
+       {
+        "t": "我",
+        "dictId": "w-wo",
+        "pinyin": "wǒ",
+        "gloss": "I",
+        "tone": [
+         3
+        ]
+       },
+       {
+        "t": "家",
+        "dictId": "w-jia",
+        "pinyin": "jiā",
+        "gloss": "home",
+        "tone": [
+         1
+        ]
+       },
+       {
+        "t": "有",
+        "dictId": "w-you",
+        "pinyin": "yǒu",
+        "gloss": "to have",
+        "tone": [
+         3
+        ]
+       },
+       {
+        "t": "四",
+        "dictId": "w-si",
+        "pinyin": "sì",
+        "gloss": "four",
+        "tone": [
+         4
+        ]
+       },
+       {
+        "t": "口",
+        "dictId": "w-kou",
+        "pinyin": "kǒu",
+        "gloss": "measure for family members",
+        "tone": [
+         3
+        ]
+       },
+       {
+        "t": "人",
+        "dictId": "w-ren",
+        "pinyin": "rén",
+        "gloss": "person",
+        "tone": [
+         2
+        ]
+       },
+       {
+        "t": "。",
+        "tone": []
+       }
+      ],
+      "en": "Four people in my family.",
+      "audioId": "aud-hsk1-03-ls-01",
+      "speaker": "李明"
+     }
+    },
+    {
+     "id": "hsk1-03-l2",
+     "kind": "choose-meaning",
+     "promptEn": "Who does she have?",
+     "options": [
+      "an older brother",
+      "a younger sister",
+      "a daughter"
+     ],
+     "answer": "an older brother",
+     "dictId": "w-gege",
+     "sentence": {
+      "id": "hsk1-03-ls-02",
+      "zh": "我有一个哥哥。",
+      "tokens": [
+       {
+        "t": "我",
+        "dictId": "w-wo",
+        "pinyin": "wǒ",
+        "gloss": "I",
+        "tone": [
+         3
+        ]
+       },
+       {
+        "t": "有",
+        "dictId": "w-you",
+        "pinyin": "yǒu",
+        "gloss": "to have",
+        "tone": [
+         3
+        ]
+       },
+       {
+        "t": "一",
+        "dictId": "w-yi",
+        "pinyin": "yī",
+        "gloss": "one",
+        "tone": [
+         1
+        ]
+       },
+       {
+        "t": "个",
+        "dictId": "w-ge-2",
+        "pinyin": "gè",
+        "gloss": "general measure word",
+        "tone": [
+         4
+        ]
+       },
+       {
+        "t": "哥哥",
+        "dictId": "w-gege",
+        "pinyin": "gēge",
+        "gloss": "older brother",
+        "tone": [
+         1,
+         0
+        ]
+       },
+       {
+        "t": "。",
+        "tone": []
+       }
+      ],
+      "en": "I have an older brother.",
+      "audioId": "aud-hsk1-03-ls-02",
+      "speaker": "Anna"
+     }
+    },
+    {
+     "id": "hsk1-03-l3",
+     "kind": "choose-word",
+     "promptEn": "Which word means \"younger sister\"?",
+     "options": [
+      "妹妹",
+      "姐姐",
+      "妈妈"
+     ],
+     "answer": "妹妹",
+     "dictId": "w-meimei",
+     "sentence": {
+      "id": "hsk1-03-ls-03",
+      "zh": "妹妹",
+      "tokens": [
+       {
+        "t": "妹妹",
+        "dictId": "w-meimei",
+        "pinyin": "mèimei",
+        "gloss": "younger sister",
+        "tone": [
+         4,
+         0
+        ]
+       }
+      ],
+      "en": "younger sister",
+      "audioId": "aud-hsk1-03-ls-03"
+     }
+    }
+   ]
+  },
+  {
+   "id": "hsk1-03-blk-speaking",
+   "type": "speaking",
+   "titleEn": "Speaking: shadow and compare",
+   "sentenceIds": [
+    "hsk1-03-dlg-01",
+    "hsk1-03-dlg-05"
+   ]
+  },
+  {
+   "id": "hsk1-03-blk-roleplay",
+   "type": "roleplay",
+   "titleEn": "Roleplay: family small talk",
+   "sceneEn": "A colleague asks about your family over lunch. You have three people at home and an older brother.",
+   "startNodeId": "n1",
+   "nodes": [
+    {
+     "id": "n1",
+     "speaker": "npc",
+     "sentence": {
+      "id": "hsk1-03-rp-01",
+      "zh": "你家有几口人？",
+      "tokens": [
+       {
+        "t": "你",
+        "dictId": "w-ni",
+        "pinyin": "nǐ",
+        "gloss": "you",
+        "tone": [
+         3
+        ]
+       },
+       {
+        "t": "家",
+        "dictId": "w-jia",
+        "pinyin": "jiā",
+        "gloss": "home",
+        "tone": [
+         1
+        ]
+       },
+       {
+        "t": "有",
+        "dictId": "w-you",
+        "pinyin": "yǒu",
+        "gloss": "to have",
+        "tone": [
+         3
+        ]
+       },
+       {
+        "t": "几",
+        "dictId": "w-ji",
+        "pinyin": "jǐ",
+        "gloss": "how many",
+        "tone": [
+         3
+        ]
+       },
+       {
+        "t": "口",
+        "dictId": "w-kou",
+        "pinyin": "kǒu",
+        "gloss": "measure for family members",
+        "tone": [
+         3
+        ]
+       },
+       {
+        "t": "人",
+        "dictId": "w-ren",
+        "pinyin": "rén",
+        "gloss": "person",
+        "tone": [
+         2
+        ]
+       },
+       {
+        "t": "？",
+        "tone": []
+       }
+      ],
+      "en": "How many people are in your family?",
+      "audioId": "aud-hsk1-03-rp-01",
+      "speaker": "李明"
+     },
+     "next": "n2"
+    },
+    {
+     "id": "n2",
+     "speaker": "learner",
+     "promptEn": "Say three people, and that you have an older brother.",
+     "speakMode": "choice-then-record",
+     "choices": [
+      {
+       "id": "c1",
+       "correct": true,
+       "feedbackEn": "三口人 with 口, 一个哥哥 with 个. Exactly right.",
+       "next": "n3",
+       "sentence": {
+        "id": "hsk1-03-rp-02",
+        "zh": "我家有三口人。我有一个哥哥。",
+        "tokens": [
+         {
+          "t": "我",
+          "dictId": "w-wo",
+          "pinyin": "wǒ",
+          "gloss": "I",
+          "tone": [
+           3
+          ]
+         },
+         {
+          "t": "家",
+          "dictId": "w-jia",
+          "pinyin": "jiā",
+          "gloss": "home",
+          "tone": [
+           1
+          ]
+         },
+         {
+          "t": "有",
+          "dictId": "w-you",
+          "pinyin": "yǒu",
+          "gloss": "to have",
+          "tone": [
+           3
+          ]
+         },
+         {
+          "t": "三",
+          "dictId": "w-san",
+          "pinyin": "sān",
+          "gloss": "three",
+          "tone": [
+           1
+          ]
+         },
+         {
+          "t": "口",
+          "dictId": "w-kou",
+          "pinyin": "kǒu",
+          "gloss": "measure for family members",
+          "tone": [
+           3
+          ]
+         },
+         {
+          "t": "人",
+          "dictId": "w-ren",
+          "pinyin": "rén",
+          "gloss": "person",
+          "tone": [
+           2
+          ]
+         },
+         {
+          "t": "。",
+          "tone": []
+         },
+         {
+          "t": "我",
+          "dictId": "w-wo",
+          "pinyin": "wǒ",
+          "gloss": "I",
+          "tone": [
+           3
+          ]
+         },
+         {
+          "t": "有",
+          "dictId": "w-you",
+          "pinyin": "yǒu",
+          "gloss": "to have",
+          "tone": [
+           3
+          ]
+         },
+         {
+          "t": "一",
+          "dictId": "w-yi",
+          "pinyin": "yī",
+          "gloss": "one",
+          "tone": [
+           1
+          ]
+         },
+         {
+          "t": "个",
+          "dictId": "w-ge-2",
+          "pinyin": "gè",
+          "gloss": "general measure word",
+          "tone": [
+           4
+          ]
+         },
+         {
+          "t": "哥哥",
+          "dictId": "w-gege",
+          "pinyin": "gēge",
+          "gloss": "older brother",
+          "tone": [
+           1,
+           0
+          ]
+         },
+         {
+          "t": "。",
+          "tone": []
+         }
+        ],
+        "en": "Three of us. I have an older brother.",
+        "audioId": "aud-hsk1-03-rp-02",
+        "speaker": "Anna"
+       }
+      },
+      {
+       "id": "c2",
+       "correct": false,
+       "feedbackEn": "People in a family take 口, not 个: 三口人.",
+       "next": "n2",
+       "sentence": {
+        "id": "hsk1-03-rp-03",
+        "zh": "我家有三个人。",
+        "tokens": [
+         {
+          "t": "我",
+          "dictId": "w-wo",
+          "pinyin": "wǒ",
+          "gloss": "I",
+          "tone": [
+           3
+          ]
+         },
+         {
+          "t": "家",
+          "dictId": "w-jia",
+          "pinyin": "jiā",
+          "gloss": "home",
+          "tone": [
+           1
+          ]
+         },
+         {
+          "t": "有",
+          "dictId": "w-you",
+          "pinyin": "yǒu",
+          "gloss": "to have",
+          "tone": [
+           3
+          ]
+         },
+         {
+          "t": "三",
+          "dictId": "w-san",
+          "pinyin": "sān",
+          "gloss": "three",
+          "tone": [
+           1
+          ]
+         },
+         {
+          "t": "个",
+          "dictId": "w-ge-2",
+          "pinyin": "gè",
+          "gloss": "general measure word",
+          "tone": [
+           4
+          ]
+         },
+         {
+          "t": "人",
+          "dictId": "w-ren",
+          "pinyin": "rén",
+          "gloss": "person",
+          "tone": [
+           2
+          ]
+         },
+         {
+          "t": "。",
+          "tone": []
+         }
+        ],
+        "en": "(wrong measure word for family)",
+        "audioId": "aud-hsk1-03-rp-03",
+        "speaker": "Anna"
+       }
+      }
+     ]
+    },
+    {
+     "id": "n3",
+     "speaker": "npc",
+     "sentence": {
+      "id": "hsk1-03-rp-04",
+      "zh": "你哥哥有孩子吗？",
+      "tokens": [
+       {
+        "t": "你",
+        "dictId": "w-ni",
+        "pinyin": "nǐ",
+        "gloss": "you",
+        "tone": [
+         3
+        ]
+       },
+       {
+        "t": "哥哥",
+        "dictId": "w-gege",
+        "pinyin": "gēge",
+        "gloss": "older brother",
+        "tone": [
+         1,
+         0
+        ]
+       },
+       {
+        "t": "有",
+        "dictId": "w-you",
+        "pinyin": "yǒu",
+        "gloss": "to have",
+        "tone": [
+         3
+        ]
+       },
+       {
+        "t": "孩子",
+        "dictId": "w-haizi",
+        "pinyin": "háizi",
+        "gloss": "child",
+        "tone": [
+         2,
+         0
+        ]
+       },
+       {
+        "t": "吗",
+        "dictId": "w-ma",
+        "pinyin": "ma",
+        "gloss": "question particle",
+        "tone": [
+         0
+        ]
+       },
+       {
+        "t": "？",
+        "tone": []
+       }
+      ],
+      "en": "Does your brother have children?",
+      "audioId": "aud-hsk1-03-rp-04",
+      "speaker": "李明"
+     },
+     "next": "n4"
+    },
+    {
+     "id": "n4",
+     "speaker": "learner",
+     "promptEn": "Say yes, he has a daughter.",
+     "speakMode": "choice-then-record",
+     "choices": [
+      {
+       "id": "c1",
+       "correct": true,
+       "feedbackEn": "有，他有一个女儿. Natural.",
+       "next": "end",
+       "sentence": {
+        "id": "hsk1-03-rp-05",
+        "zh": "有，他有一个女儿。",
+        "tokens": [
+         {
+          "t": "有",
+          "dictId": "w-you",
+          "pinyin": "yǒu",
+          "gloss": "to have",
+          "tone": [
+           3
+          ]
+         },
+         {
+          "t": "，",
+          "tone": []
+         },
+         {
+          "t": "他",
+          "dictId": "w-ta",
+          "pinyin": "tā",
+          "gloss": "he",
+          "tone": [
+           1
+          ]
+         },
+         {
+          "t": "有",
+          "dictId": "w-you",
+          "pinyin": "yǒu",
+          "gloss": "to have",
+          "tone": [
+           3
+          ]
+         },
+         {
+          "t": "一",
+          "dictId": "w-yi",
+          "pinyin": "yī",
+          "gloss": "one",
+          "tone": [
+           1
+          ]
+         },
+         {
+          "t": "个",
+          "dictId": "w-ge-2",
+          "pinyin": "gè",
+          "gloss": "general measure word",
+          "tone": [
+           4
+          ]
+         },
+         {
+          "t": "女儿",
+          "dictId": "w-nver",
+          "pinyin": "nǚ’ér",
+          "gloss": "daughter",
+          "tone": [
+           3,
+           2
+          ]
+         },
+         {
+          "t": "。",
+          "tone": []
+         }
+        ],
+        "en": "Yes, he has a daughter.",
+        "audioId": "aud-hsk1-03-rp-05",
+        "speaker": "Anna"
+       }
+      },
+      {
+       "id": "c2",
+       "correct": false,
+       "feedbackEn": "Word order: subject first — 他有一个女儿.",
+       "next": "n4",
+       "sentence": {
+        "id": "hsk1-03-rp-06",
+        "zh": "有女儿他。",
+        "tokens": [
+         {
+          "t": "有",
+          "dictId": "w-you",
+          "pinyin": "yǒu",
+          "gloss": "to have",
+          "tone": [
+           3
+          ]
+         },
+         {
+          "t": "女儿",
+          "dictId": "w-nver",
+          "pinyin": "nǚ’ér",
+          "gloss": "daughter",
+          "tone": [
+           3,
+           2
+          ]
+         },
+         {
+          "t": "他",
+          "dictId": "w-ta",
+          "pinyin": "tā",
+          "gloss": "he",
+          "tone": [
+           1
+          ]
+         },
+         {
+          "t": "。",
+          "tone": []
+         }
+        ],
+        "en": "(word order error)",
+        "audioId": "aud-hsk1-03-rp-06",
+        "speaker": "Anna"
+       }
+      }
+     ]
+    },
+    {
+     "id": "end",
+     "speaker": "system",
+     "summaryEn": "You held a family conversation — the classic Chinese small-talk topic."
+    }
+   ]
+  },
+  {
+   "id": "hsk1-03-blk-writing",
+   "type": "writing",
+   "titleEn": "Writing: stroke order (optional)",
+   "charIds": [
+    "人",
+    "口",
+    "个",
+    "有"
+   ],
+   "mode": "trace"
+  },
+  {
+   "id": "hsk1-03-blk-quiz",
+   "type": "quiz",
+   "titleEn": "Lesson check",
+   "items": [
+    {
+     "id": "hsk1-03-q1",
+     "kind": "choose-meaning",
+     "promptEn": "家人 means…",
+     "options": [
+      "family members",
+      "homework",
+      "everyone"
+     ],
+     "answer": "family members",
+     "dictId": "w-jiaren"
+    },
+    {
+     "id": "hsk1-03-q2",
+     "kind": "choose-pinyin",
+     "promptEn": "妈妈 is pronounced…",
+     "options": [
+      "māma",
+      "mámā",
+      "mǎma"
+     ],
+     "answer": "māma",
+     "dictId": "w-mama"
+    },
+    {
+     "id": "hsk1-03-q3",
+     "kind": "fill-blank",
+     "promptEn": "我 ___ 电话是138…",
+     "options": [
+      "的",
+      "有",
+      "个"
+     ],
+     "answer": "的",
+     "dictId": "w-de"
+    },
+    {
+     "id": "hsk1-03-q4",
+     "kind": "choose-meaning",
+     "promptEn": "弟弟 means…",
+     "options": [
+      "younger brother",
+      "older brother",
+      "son"
+     ],
+     "answer": "younger brother",
+     "dictId": "w-didi"
+    },
+    {
+     "id": "hsk1-03-q5",
+     "kind": "sentence-order",
+     "promptEn": "Put in order: 人 / 几 / 你家 / 有 / 口",
+     "options": [
+      "你家有几口人",
+      "几口人你家有",
+      "你家几口人有"
+     ],
+     "answer": "你家有几口人",
+     "dictId": "w-ji"
+    }
+   ]
+  }
+ ]
+}

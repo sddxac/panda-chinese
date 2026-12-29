@@ -1,0 +1,289 @@
+{
+ "schemaVersion": 1,
+ "contentVersion": "2026-12-29-m1.3",
+ "lessonId": "stage0-04",
+ "stage": "stage0",
+ "order": 4,
+ "titleEn": "Minimal pairs: hear the difference",
+ "titleZh": "听辨",
+ "canDoEn": "Tell apart the word pairs that change meaning with one tone or sound.",
+ "newWordIds": [],
+ "newCharIds": [],
+ "grammarPointIds": [],
+ "blocks": [
+  {
+   "id": "stage0-04-blk-pairs",
+   "type": "grammar",
+   "titleEn": "Pairs that matter in real life",
+   "grammarPointId": "g-minimal-pairs",
+   "explainEn": "These pairs cause real misunderstandings. Say each pair out loud, exaggerating the tone, then listen and pick. Bonus word: 吻 wěn (kiss) is not in your 300-word list — it is here only because 问 wèn (ask) vs 吻 wěn (kiss) is the classic mix-up.",
+   "pattern": "mǎi/mài · wèn/wěn · shuǐ/shuì · shí/shì",
+   "rows": [
+    {
+     "label": "Tone pairs",
+     "cells": [
+      "买 mǎi buy / 卖 mài sell",
+      "水 shuǐ water / 睡 shuì sleep",
+      "十 shí ten / 是 shì to be",
+      "找 zhǎo look for / 早 zǎo early"
+     ]
+    },
+    {
+     "label": "Sound pairs",
+     "cells": [
+      "问 wèn ask / 吻 wěn kiss (bonus)",
+      "喝 hē drink / 和 hé and",
+      "四 sì four / 十 shí ten"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "id": "stage0-04-ex-01",
+     "zh": "请问，水多少钱？",
+     "tokens": [
+      {
+       "t": "请问",
+       "dictId": "w-qingwen",
+       "pinyin": "qǐngwèn",
+       "gloss": "excuse me, may I ask",
+       "tone": [
+        3,
+        4
+       ]
+      },
+      {
+       "t": "，",
+       "tone": []
+      },
+      {
+       "t": "水",
+       "dictId": "w-shui",
+       "pinyin": "shuǐ",
+       "gloss": "water",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "多少",
+       "dictId": "w-duoshao",
+       "pinyin": "duōshao",
+       "gloss": "how many",
+       "tone": [
+        1,
+        0
+       ]
+      },
+      {
+       "t": "钱",
+       "dictId": "w-qian-3",
+       "pinyin": "qián",
+       "gloss": "money",
+       "tone": [
+        2
+       ]
+      },
+      {
+       "t": "？",
+       "tone": []
+      }
+     ],
+     "en": "Excuse me, how much is the water?",
+     "audioId": "aud-stage0-04-ex-01"
+    },
+    {
+     "id": "stage0-04-ex-02",
+     "zh": "我想睡觉。",
+     "tokens": [
+      {
+       "t": "我",
+       "dictId": "w-wo",
+       "pinyin": "wǒ",
+       "gloss": "I",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "想",
+       "dictId": "w-xiang",
+       "pinyin": "xiǎng",
+       "gloss": "to want",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "睡觉",
+       "dictId": "w-shuijiao",
+       "pinyin": "shuìjiào",
+       "gloss": "to sleep",
+       "tone": [
+        4,
+        4
+       ]
+      },
+      {
+       "t": "。",
+       "tone": []
+      }
+     ],
+     "en": "I want to sleep.",
+     "audioId": "aud-stage0-04-ex-02"
+    }
+   ]
+  },
+  {
+   "id": "stage0-04-blk-listen",
+   "type": "listening",
+   "titleEn": "Which word did you hear?",
+   "items": [
+    {
+     "id": "stage0-04-l1",
+     "kind": "choose-meaning",
+     "promptEn": "You hear shuǐ. It means…",
+     "options": [
+      "water",
+      "sleep"
+     ],
+     "answer": "water",
+     "dictId": "w-shui",
+     "sentence": {
+      "id": "stage0-04-ls-01",
+      "zh": "水",
+      "tokens": [
+       {
+        "t": "水",
+        "dictId": "w-shui",
+        "pinyin": "shuǐ",
+        "gloss": "water",
+        "tone": [
+         3
+        ]
+       }
+      ],
+      "en": "water",
+      "audioId": "aud-stage0-04-ls-01"
+     }
+    },
+    {
+     "id": "stage0-04-l2",
+     "kind": "choose-meaning",
+     "promptEn": "You hear shuì. It means…",
+     "options": [
+      "water",
+      "sleep"
+     ],
+     "answer": "sleep",
+     "dictId": "w-shui-2",
+     "sentence": {
+      "id": "stage0-04-ls-02",
+      "zh": "睡",
+      "tokens": [
+       {
+        "t": "睡",
+        "dictId": "w-shui-2",
+        "pinyin": "shuì",
+        "gloss": "to sleep",
+        "tone": [
+         4
+        ]
+       }
+      ],
+      "en": "sleep",
+      "audioId": "aud-stage0-04-ls-02"
+     }
+    },
+    {
+     "id": "stage0-04-l3",
+     "kind": "choose-meaning",
+     "promptEn": "You hear shí. It means…",
+     "options": [
+      "ten",
+      "to be"
+     ],
+     "answer": "ten",
+     "dictId": "w-shi",
+     "sentence": {
+      "id": "stage0-04-ls-03",
+      "zh": "十",
+      "tokens": [
+       {
+        "t": "十",
+        "dictId": "w-shi",
+        "pinyin": "shí",
+        "gloss": "ten",
+        "tone": [
+         2
+        ]
+       }
+      ],
+      "en": "ten",
+      "audioId": "aud-stage0-04-ls-03"
+     }
+    },
+    {
+     "id": "stage0-04-l4",
+     "kind": "choose-meaning",
+     "promptEn": "You hear wèn. It means…",
+     "options": [
+      "ask",
+      "kiss"
+     ],
+     "answer": "ask",
+     "dictId": "w-wen",
+     "sentence": {
+      "id": "stage0-04-ls-04",
+      "zh": "问",
+      "tokens": [
+       {
+        "t": "问",
+        "dictId": "w-wen",
+        "pinyin": "wèn",
+        "gloss": "to ask",
+        "tone": [
+         4
+        ]
+       }
+      ],
+      "en": "ask",
+      "audioId": "aud-stage0-04-ls-04"
+     },
+     "explainEn": "问 wèn (4th tone) = ask. 吻 wěn (3rd) = kiss. Tone saves you."
+    }
+   ]
+  },
+  {
+   "id": "stage0-04-blk-quiz",
+   "type": "quiz",
+   "titleEn": "Quick check",
+   "items": [
+    {
+     "id": "stage0-04-q1",
+     "kind": "choose-pinyin",
+     "promptEn": "\"I want to sleep\" — 睡觉 is…",
+     "options": [
+      "shuǐjiào",
+      "shuìjiào",
+      "suìjiào"
+     ],
+     "answer": "shuìjiào",
+     "dictId": "w-shuijiao"
+    },
+    {
+     "id": "stage0-04-q2",
+     "kind": "choose-meaning",
+     "promptEn": "四 sì and 十 shí differ by…",
+     "options": [
+      "initial (s vs sh) and tone",
+      "only the tone",
+      "nothing, same word"
+     ],
+     "answer": "initial (s vs sh) and tone",
+     "dictId": "w-si"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,6386 @@
+{
+ "schemaVersion": 1,
+ "contentVersion": "2026-12-29",
+ "source": {
+  "dataset": "hsk3-vocabulary by Yujay",
+  "url": "github.com/itsyujay/hsk3-vocabulary",
+  "dataVersion": "2026.11.7",
+  "license": "CC BY 4.0",
+  "credit": "HSK 3.0 word data: hsk3-vocabulary by Yujay (hanzidrill.com/open-data), CC BY 4.0.",
+  "syllabus": "HSK 3.0 exam syllabus (2025), Center for Language Education and Cooperation"
+ },
+ "entries": [
+  {
+   "dictId": "w-ai",
+   "syllabusNo": 1,
+   "hanzi": "爱",
+   "pinyin": "ài",
+   "pinyinPlain": "ai",
+   "pos": "verb",
+   "senses": [
+    "to love",
+    "to be fond of"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "爱"
+   ],
+   "exampleZh": "我爱我的家人。",
+   "exampleEn": "I love my family.",
+   "audioId": "aud-w-ai",
+   "introducedIn": "hsk1-13"
+  },
+  {
+   "dictId": "w-ba",
+   "syllabusNo": 2,
+   "hanzi": "八",
+   "pinyin": "bā",
+   "pinyinPlain": "ba",
+   "pos": "numeral",
+   "senses": [
+    "eight"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "八"
+   ],
+   "exampleZh": "我们八号去电影院。",
+   "exampleEn": "We go to the cinema on the 8th.",
+   "audioId": "aud-w-ba",
+   "introducedIn": "hsk1-02"
+  },
+  {
+   "dictId": "w-baba",
+   "syllabusNo": 3,
+   "hanzi": "爸爸",
+   "pinyin": "bàba",
+   "pinyinPlain": "baba",
+   "pos": "noun",
+   "senses": [
+    "father",
+    "dad"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "爸"
+   ],
+   "exampleZh": "我爸爸在医院工作。",
+   "exampleEn": "My dad works in a hospital.",
+   "audioId": "aud-w-baba",
+   "introducedIn": "hsk1-03"
+  },
+  {
+   "dictId": "w-ba-2",
+   "syllabusNo": 4,
+   "hanzi": "吧",
+   "pinyin": "ba",
+   "pinyinPlain": "ba",
+   "pos": "particle",
+   "senses": [
+    "particle marking a suggestion or soft question"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "吧"
+   ],
+   "exampleZh": "我们去超市买东西吧。",
+   "exampleEn": "Let's go shopping at the supermarket.",
+   "audioId": "aud-w-ba-2",
+   "introducedIn": "hsk1-17"
+  },
+  {
+   "dictId": "w-baitian",
+   "syllabusNo": 5,
+   "hanzi": "白天",
+   "pinyin": "báitiān",
+   "pinyinPlain": "baitian",
+   "pos": "noun",
+   "senses": [
+    "daytime"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "白",
+    "天"
+   ],
+   "exampleZh": "白天很热，晚上很冷。",
+   "exampleEn": "It is hot in the daytime and cold at night.",
+   "audioId": "aud-w-baitian",
+   "introducedIn": "hsk1-29"
+  },
+  {
+   "dictId": "w-bai",
+   "syllabusNo": 6,
+   "hanzi": "百",
+   "pinyin": "bǎi",
+   "pinyinPlain": "bai",
+   "pos": "numeral",
+   "senses": [
+    "hundred"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "百"
+   ],
+   "exampleZh": "一百个学生在这里上课。",
+   "exampleEn": "One hundred students have class here.",
+   "audioId": "aud-w-bai",
+   "introducedIn": "hsk1-21"
+  },
+  {
+   "dictId": "w-ban",
+   "syllabusNo": 7,
+   "hanzi": "半",
+   "pinyin": "bàn",
+   "pinyinPlain": "ban",
+   "pos": "numeral",
+   "senses": [
+    "half",
+    "half past (the hour)"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "半"
+   ],
+   "exampleZh": "现在十二点半。",
+   "exampleEn": "It is half past twelve now.",
+   "audioId": "aud-w-ban",
+   "introducedIn": "hsk1-29"
+  },
+  {
+   "dictId": "w-baozi",
+   "syllabusNo": 8,
+   "hanzi": "包子",
+   "pinyin": "bāozi",
+   "pinyinPlain": "baozi",
+   "pos": "noun",
+   "senses": [
+    "steamed stuffed bun"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "包",
+    "子"
+   ],
+   "exampleZh": "我早上吃了三个包子。",
+   "exampleEn": "I ate three steamed buns in the morning.",
+   "audioId": "aud-w-baozi",
+   "introducedIn": "hsk1-07"
+  },
+  {
+   "dictId": "w-beizi",
+   "syllabusNo": 9,
+   "hanzi": "杯子",
+   "pinyin": "bēizi",
+   "pinyinPlain": "beizi",
+   "pos": "noun",
+   "senses": [
+    "cup",
+    "glass"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "杯",
+    "子"
+   ],
+   "exampleZh": "桌子上有一个杯子。",
+   "exampleEn": "There is a cup on the table.",
+   "audioId": "aud-w-beizi",
+   "introducedIn": "hsk1-10"
+  },
+  {
+   "dictId": "w-ben",
+   "syllabusNo": 10,
+   "hanzi": "本",
+   "pinyin": "běn",
+   "pinyinPlain": "ben",
+   "pos": "classifier",
+   "senses": [
+    "measure word for books and notebooks"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "本"
+   ],
+   "exampleZh": "我买了两本书。",
+   "exampleEn": "I bought two books.",
+   "audioId": "aud-w-ben",
+   "introducedIn": "hsk1-21"
+  },
+  {
+   "dictId": "w-bian",
+   "syllabusNo": 11,
+   "hanzi": "边",
+   "pinyin": "biān",
+   "pinyinPlain": "bian",
+   "pos": "noun, suffix",
+   "senses": [
+    "side",
+    "edge",
+    "suffix -side (上边 'on top')"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "边"
+   ],
+   "exampleZh": "杯子在桌子上边。",
+   "exampleEn": "The cup is on top of the table.",
+   "audioId": "aud-w-bian",
+   "introducedIn": "hsk1-22"
+  },
+  {
+   "dictId": "w-bing",
+   "syllabusNo": 12,
+   "hanzi": "病",
+   "pinyin": "bìng",
+   "pinyinPlain": "bing",
+   "pos": "noun, verb",
+   "senses": [
+    "illness",
+    "to fall ill",
+    "to be ill"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "病"
+   ],
+   "exampleZh": "他生病了，不能来上课。",
+   "exampleEn": "He is ill and cannot come to class.",
+   "audioId": "aud-w-bing",
+   "introducedIn": "hsk1-14"
+  },
+  {
+   "dictId": "w-bu",
+   "syllabusNo": 13,
+   "hanzi": "不",
+   "pinyin": "bù",
+   "pinyinPlain": "bu",
+   "pos": "adverb",
+   "senses": [
+    "not (negation)"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "不"
+   ],
+   "exampleZh": "我不是学生，我是老师。",
+   "exampleEn": "I am not a student, I am a teacher.",
+   "audioId": "aud-w-bu",
+   "introducedIn": "hsk1-17"
+  },
+  {
+   "dictId": "w-bukeqi",
+   "syllabusNo": 14,
+   "hanzi": "不客气",
+   "pinyin": "bú kèqi",
+   "pinyinPlain": "bukeqi",
+   "pos": "",
+   "senses": [
+    "you're welcome",
+    "not polite"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "不",
+    "客",
+    "气"
+   ],
+   "exampleZh": "不客气，你多吃一点儿。",
+   "exampleEn": "You're welcome, please eat a little more.",
+   "audioId": "aud-w-bukeqi",
+   "introducedIn": "hsk1-19"
+  },
+  {
+   "dictId": "w-buyao",
+   "syllabusNo": 15,
+   "hanzi": "不要",
+   "pinyin": "búyào",
+   "pinyinPlain": "buyao",
+   "pos": "adverb",
+   "senses": [
+    "do not (ask somebody to not do something)"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "不",
+    "要"
+   ],
+   "exampleZh": "上课的时候不要打电话。",
+   "exampleEn": "Do not make phone calls during class.",
+   "audioId": "aud-w-buyao",
+   "introducedIn": "hsk1-13"
+  },
+  {
+   "dictId": "w-cai",
+   "syllabusNo": 16,
+   "hanzi": "菜",
+   "pinyin": "cài",
+   "pinyinPlain": "cai",
+   "pos": "noun",
+   "senses": [
+    "dish",
+    "vegetable"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "菜"
+   ],
+   "exampleZh": "这个菜很好吃。",
+   "exampleEn": "This dish is very tasty.",
+   "audioId": "aud-w-cai",
+   "introducedIn": "hsk1-08"
+  },
+  {
+   "dictId": "w-cha",
+   "syllabusNo": 17,
+   "hanzi": "茶",
+   "pinyin": "chá",
+   "pinyinPlain": "cha",
+   "pos": "noun",
+   "senses": [
+    "tea"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "茶"
+   ],
+   "exampleZh": "你喜欢喝茶吗？",
+   "exampleEn": "Do you like drinking tea?",
+   "audioId": "aud-w-cha",
+   "introducedIn": "hsk1-07"
+  },
+  {
+   "dictId": "w-chang",
+   "syllabusNo": 18,
+   "hanzi": "唱",
+   "pinyin": "chàng",
+   "pinyinPlain": "chang",
+   "pos": "verb",
+   "senses": [
+    "to sing"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "唱"
+   ],
+   "exampleZh": "他喜欢唱中国歌。",
+   "exampleEn": "He likes to sing Chinese songs.",
+   "audioId": "aud-w-chang",
+   "introducedIn": "hsk1-20"
+  },
+  {
+   "dictId": "w-chaoshi",
+   "syllabusNo": 19,
+   "hanzi": "超市",
+   "pinyin": "chāoshì",
+   "pinyinPlain": "chaoshi",
+   "pos": "noun",
+   "senses": [
+    "supermarket"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "超",
+    "市"
+   ],
+   "exampleZh": "超市里的东西很便宜。",
+   "exampleEn": "Things in the supermarket are very cheap.",
+   "audioId": "aud-w-chaoshi",
+   "introducedIn": "hsk1-26"
+  },
+  {
+   "dictId": "w-che",
+   "syllabusNo": 20,
+   "hanzi": "车",
+   "pinyin": "chē",
+   "pinyinPlain": "che",
+   "pos": "noun",
+   "senses": [
+    "vehicle",
+    "car"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "车"
+   ],
+   "exampleZh": "我星期六坐车去上学。",
+   "exampleEn": "I take a vehicle to school on Saturdays.",
+   "audioId": "aud-w-che",
+   "introducedIn": "hsk1-09"
+  },
+  {
+   "dictId": "w-chi",
+   "syllabusNo": 21,
+   "hanzi": "吃",
+   "pinyin": "chī",
+   "pinyinPlain": "chi",
+   "pos": "verb",
+   "senses": [
+    "to eat"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "吃"
+   ],
+   "exampleZh": "我们都爱吃中国菜。",
+   "exampleEn": "We all love to eat Chinese food.",
+   "audioId": "aud-w-chi",
+   "introducedIn": "hsk1-07"
+  },
+  {
+   "dictId": "w-chuzuche",
+   "syllabusNo": 22,
+   "hanzi": "出租车",
+   "pinyin": "chūzūchē",
+   "pinyinPlain": "chuzuche",
+   "pos": "noun",
+   "senses": [
+    "taxi"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "出",
+    "租",
+    "车"
+   ],
+   "exampleZh": "我们坐出租车去电影院。",
+   "exampleEn": "We take a taxi to the cinema.",
+   "audioId": "aud-w-chuzuche",
+   "introducedIn": "hsk1-09"
+  },
+  {
+   "dictId": "w-chuan",
+   "syllabusNo": 23,
+   "hanzi": "穿",
+   "pinyin": "chuān",
+   "pinyinPlain": "chuan",
+   "pos": "verb",
+   "senses": [
+    "to wear",
+    "to put on"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "穿"
+   ],
+   "exampleZh": "今天很冷，我穿了三件衣服。",
+   "exampleEn": "It is cold today, so I put on three pieces of clothing.",
+   "audioId": "aud-w-chuan",
+   "introducedIn": "hsk1-15"
+  },
+  {
+   "dictId": "w-dadianhua",
+   "syllabusNo": 24,
+   "hanzi": "打电话",
+   "pinyin": "dǎ diànhuà",
+   "pinyinPlain": "dadianhua",
+   "pos": "",
+   "senses": [
+    "to make a phone call"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "打",
+    "电",
+    "话"
+   ],
+   "exampleZh": "我给妈妈打电话。",
+   "exampleEn": "I am making a phone call to Mom.",
+   "audioId": "aud-w-dadianhua",
+   "introducedIn": "hsk1-19"
+  },
+  {
+   "dictId": "w-da",
+   "syllabusNo": 25,
+   "hanzi": "大",
+   "pinyin": "dà",
+   "pinyinPlain": "da",
+   "pos": "adjective",
+   "senses": [
+    "big",
+    "large",
+    "old (in age)"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "大"
+   ],
+   "exampleZh": "这个学校很大。",
+   "exampleEn": "This school is very big.",
+   "audioId": "aud-w-da",
+   "introducedIn": "hsk1-18"
+  },
+  {
+   "dictId": "w-dajia",
+   "syllabusNo": 26,
+   "hanzi": "大家",
+   "pinyin": "dàjiā",
+   "pinyinPlain": "dajia",
+   "pos": "pronoun",
+   "senses": [
+    "everybody"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "大",
+    "家"
+   ],
+   "exampleZh": "大家好，我是新学生。",
+   "exampleEn": "Hello everyone, I am a new student.",
+   "audioId": "aud-w-dajia",
+   "introducedIn": "hsk1-11"
+  },
+  {
+   "dictId": "w-daxue",
+   "syllabusNo": 27,
+   "hanzi": "大学",
+   "pinyin": "dàxué",
+   "pinyinPlain": "daxue",
+   "pos": "noun",
+   "senses": [
+    "university"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "大",
+    "学"
+   ],
+   "exampleZh": "我在大学学习汉语。",
+   "exampleEn": "I study Chinese at a university.",
+   "audioId": "aud-w-daxue",
+   "introducedIn": "hsk1-10"
+  },
+  {
+   "dictId": "w-daxuesheng",
+   "syllabusNo": 28,
+   "hanzi": "大学生",
+   "pinyin": "dàxuéshēng",
+   "pinyinPlain": "daxuesheng",
+   "pos": "noun",
+   "senses": [
+    "university student"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "大",
+    "学",
+    "生"
+   ],
+   "exampleZh": "我儿子是大学生。",
+   "exampleEn": "My son is a university student.",
+   "audioId": "aud-w-daxuesheng",
+   "introducedIn": "hsk1-24"
+  },
+  {
+   "dictId": "w-dao",
+   "syllabusNo": 29,
+   "hanzi": "到",
+   "pinyin": "dào",
+   "pinyinPlain": "dao",
+   "pos": "verb",
+   "senses": [
+    "to arrive",
+    "to reach"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "到"
+   ],
+   "exampleZh": "他几点到学校？",
+   "exampleEn": "What time does he get to school?",
+   "audioId": "aud-w-dao",
+   "introducedIn": "hsk1-09"
+  },
+  {
+   "dictId": "w-de",
+   "syllabusNo": 30,
+   "hanzi": "的",
+   "pinyin": "de",
+   "pinyinPlain": "de",
+   "pos": "particle",
+   "senses": [
+    "particle marking possession or attributes"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "的"
+   ],
+   "exampleZh": "这个杯子是我的。",
+   "exampleEn": "This cup is mine.",
+   "audioId": "aud-w-de",
+   "introducedIn": "hsk1-03"
+  },
+  {
+   "dictId": "w-didi",
+   "syllabusNo": 31,
+   "hanzi": "弟弟",
+   "pinyin": "dìdi",
+   "pinyinPlain": "didi",
+   "pos": "noun",
+   "senses": [
+    "younger brother"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "弟"
+   ],
+   "exampleZh": "我弟弟今年八岁。",
+   "exampleEn": "My younger brother is eight years old this year.",
+   "audioId": "aud-w-didi",
+   "introducedIn": "hsk1-03"
+  },
+  {
+   "dictId": "w-di",
+   "syllabusNo": 32,
+   "hanzi": "第",
+   "pinyin": "dì",
+   "pinyinPlain": "di",
+   "pos": "prefix",
+   "senses": [
+    "prefix forming ordinal numbers (第一 'first')"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "第"
+   ],
+   "exampleZh": "我是第一个到学校的。",
+   "exampleEn": "I was the first one to get to school.",
+   "audioId": "aud-w-di",
+   "introducedIn": "hsk1-29"
+  },
+  {
+   "dictId": "w-dian",
+   "syllabusNo": 33,
+   "hanzi": "点",
+   "pinyin": "diǎn",
+   "pinyinPlain": "dian",
+   "pos": "classifier",
+   "senses": [
+    "o'clock (hour)",
+    "measure for time"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "点"
+   ],
+   "exampleZh": "现在五点了，我们回家吧。",
+   "exampleEn": "It is five o'clock now; let's go home.",
+   "audioId": "aud-w-dian",
+   "introducedIn": "hsk1-06"
+  },
+  {
+   "dictId": "w-dianhua",
+   "syllabusNo": 34,
+   "hanzi": "电话",
+   "pinyin": "diànhuà",
+   "pinyinPlain": "dianhua",
+   "pos": "noun",
+   "senses": [
+    "telephone",
+    "phone call"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "电",
+    "话"
+   ],
+   "exampleZh": "妈妈的电话在桌子上。",
+   "exampleEn": "Mom's phone is on the table.",
+   "audioId": "aud-w-dianhua",
+   "introducedIn": "hsk1-02"
+  },
+  {
+   "dictId": "w-diannao",
+   "syllabusNo": 35,
+   "hanzi": "电脑",
+   "pinyin": "diànnǎo",
+   "pinyinPlain": "diannao",
+   "pos": "noun",
+   "senses": [
+    "computer"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "电",
+    "脑"
+   ],
+   "exampleZh": "我的电脑很新。",
+   "exampleEn": "My computer is very new.",
+   "audioId": "aud-w-diannao",
+   "introducedIn": "hsk1-20"
+  },
+  {
+   "dictId": "w-dianshi",
+   "syllabusNo": 36,
+   "hanzi": "电视",
+   "pinyin": "diànshì",
+   "pinyinPlain": "dianshi",
+   "pos": "noun",
+   "senses": [
+    "television",
+    "TV"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "电",
+    "视"
+   ],
+   "exampleZh": "他晚上在家看电视。",
+   "exampleEn": "He watches TV at home in the evening.",
+   "audioId": "aud-w-dianshi",
+   "introducedIn": "hsk1-20"
+  },
+  {
+   "dictId": "w-dianying",
+   "syllabusNo": 37,
+   "hanzi": "电影",
+   "pinyin": "diànyǐng",
+   "pinyinPlain": "dianying",
+   "pos": "noun",
+   "senses": [
+    "movie",
+    "film"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "电",
+    "影"
+   ],
+   "exampleZh": "我喜欢看中国电影。",
+   "exampleEn": "I like watching Chinese movies.",
+   "audioId": "aud-w-dianying",
+   "introducedIn": "hsk1-20"
+  },
+  {
+   "dictId": "w-dianyingyuan",
+   "syllabusNo": 38,
+   "hanzi": "电影院",
+   "pinyin": "diànyǐngyuàn",
+   "pinyinPlain": "dianyingyuan",
+   "pos": "noun",
+   "senses": [
+    "cinema"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "电",
+    "影",
+    "院"
+   ],
+   "exampleZh": "电影院里有很多人。",
+   "exampleEn": "There are many people in the cinema.",
+   "audioId": "aud-w-dianyingyuan",
+   "introducedIn": "hsk1-20"
+  },
+  {
+   "dictId": "w-dian-2",
+   "syllabusNo": 39,
+   "hanzi": "店",
+   "pinyin": "diàn",
+   "pinyinPlain": "dian",
+   "pos": "noun",
+   "senses": [
+    "shop",
+    "store"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "店"
+   ],
+   "exampleZh": "这家店卖的衣服很贵。",
+   "exampleEn": "The clothes sold in this shop are very expensive.",
+   "audioId": "aud-w-dian-2",
+   "introducedIn": "hsk1-26"
+  },
+  {
+   "dictId": "w-dongxi",
+   "syllabusNo": 40,
+   "hanzi": "东西",
+   "pinyin": "dōngxi",
+   "pinyinPlain": "dongxi",
+   "pos": "noun",
+   "senses": [
+    "thing",
+    "stuff"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "东",
+    "西"
+   ],
+   "exampleZh": "超市的东西很便宜。",
+   "exampleEn": "Things in the supermarket are cheap.",
+   "audioId": "aud-w-dongxi",
+   "introducedIn": "hsk1-08"
+  },
+  {
+   "dictId": "w-dou",
+   "syllabusNo": 41,
+   "hanzi": "都",
+   "pinyin": "dōu",
+   "pinyinPlain": "dou",
+   "pos": "adverb",
+   "senses": [
+    "all",
+    "both"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "都"
+   ],
+   "exampleZh": "我们都是他的学生。",
+   "exampleEn": "We are all his students.",
+   "audioId": "aud-w-dou",
+   "introducedIn": "hsk1-27"
+  },
+  {
+   "dictId": "w-du",
+   "syllabusNo": 42,
+   "hanzi": "读",
+   "pinyin": "dú",
+   "pinyinPlain": "du",
+   "pos": "verb",
+   "senses": [
+    "to read",
+    "to study (at school)"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "读"
+   ],
+   "exampleZh": "我会读一点儿汉字。",
+   "exampleEn": "I can read a little Chinese.",
+   "audioId": "aud-w-du",
+   "introducedIn": "hsk1-24"
+  },
+  {
+   "dictId": "w-dushu",
+   "syllabusNo": 43,
+   "hanzi": "读书",
+   "pinyin": "dúshū",
+   "pinyinPlain": "dushu",
+   "pos": "verb",
+   "senses": [
+    "to read (a book)",
+    "to attend school"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "读",
+    "书"
+   ],
+   "exampleZh": "我女儿天天在家读书。",
+   "exampleEn": "My daughter reads at home every day.",
+   "audioId": "aud-w-dushu",
+   "introducedIn": "hsk1-24"
+  },
+  {
+   "dictId": "w-dui",
+   "syllabusNo": 44,
+   "hanzi": "对",
+   "pinyin": "duì",
+   "pinyinPlain": "dui",
+   "pos": "adjective, preposition",
+   "senses": [
+    "right",
+    "correct",
+    "toward"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "对"
+   ],
+   "exampleZh": "对，他是我哥哥。",
+   "exampleEn": "Right, he is my older brother.",
+   "audioId": "aud-w-dui",
+   "introducedIn": "hsk1-27"
+  },
+  {
+   "dictId": "w-duibuqi",
+   "syllabusNo": 45,
+   "hanzi": "对不起",
+   "pinyin": "duìbuqǐ",
+   "pinyinPlain": "duibuqi",
+   "pos": "verb",
+   "senses": [
+    "sorry",
+    "excuse me"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "对",
+    "不",
+    "起"
+   ],
+   "exampleZh": "对不起，我来晚了。",
+   "exampleEn": "Sorry, I came late.",
+   "audioId": "aud-w-duibuqi",
+   "introducedIn": "hsk1-19"
+  },
+  {
+   "dictId": "w-duo",
+   "syllabusNo": 46,
+   "hanzi": "多",
+   "pinyin": "duō",
+   "pinyinPlain": "duo",
+   "pos": "adjective, verb, pronoun",
+   "senses": [
+    "many",
+    "much",
+    "more"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "多"
+   ],
+   "exampleZh": "学校里的人很多。",
+   "exampleEn": "There are many people in the school.",
+   "audioId": "aud-w-duo",
+   "introducedIn": "hsk1-18"
+  },
+  {
+   "dictId": "w-duoshao",
+   "syllabusNo": 47,
+   "hanzi": "多少",
+   "pinyin": "duōshao",
+   "pinyinPlain": "duoshao",
+   "pos": "pronoun",
+   "senses": [
+    "how many",
+    "how much"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "多",
+    "少"
+   ],
+   "exampleZh": "这件衣服多少钱？",
+   "exampleEn": "How much is this piece of clothing?",
+   "audioId": "aud-w-duoshao",
+   "introducedIn": "hsk1-02"
+  },
+  {
+   "dictId": "w-erzi",
+   "syllabusNo": 48,
+   "hanzi": "儿子",
+   "pinyin": "érzi",
+   "pinyinPlain": "erzi",
+   "pos": "noun",
+   "senses": [
+    "son"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "儿",
+    "子"
+   ],
+   "exampleZh": "我儿子会开车。",
+   "exampleEn": "My son can drive.",
+   "audioId": "aud-w-erzi",
+   "introducedIn": "hsk1-15"
+  },
+  {
+   "dictId": "w-er",
+   "syllabusNo": 49,
+   "hanzi": "二",
+   "pinyin": "èr",
+   "pinyinPlain": "er",
+   "pos": "numeral",
+   "senses": [
+    "two"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "二"
+   ],
+   "exampleZh": "今年二月我来中国。",
+   "exampleEn": "This February I am coming to China.",
+   "audioId": "aud-w-er",
+   "introducedIn": "hsk1-02"
+  },
+  {
+   "dictId": "w-fan",
+   "syllabusNo": 50,
+   "hanzi": "饭",
+   "pinyin": "fàn",
+   "pinyinPlain": "fan",
+   "pos": "noun",
+   "senses": [
+    "cooked rice",
+    "meal"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "饭"
+   ],
+   "exampleZh": "我们中午十二点吃午饭。",
+   "exampleEn": "We eat lunch at twelve o'clock at noon.",
+   "audioId": "aud-w-fan",
+   "introducedIn": "hsk1-07"
+  },
+  {
+   "dictId": "w-fandian",
+   "syllabusNo": 51,
+   "hanzi": "饭店",
+   "pinyin": "fàndiàn",
+   "pinyinPlain": "fandian",
+   "pos": "noun",
+   "senses": [
+    "restaurant",
+    "hotel"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "饭",
+    "店"
+   ],
+   "exampleZh": "饭店的菜很好吃。",
+   "exampleEn": "The food in the restaurant is very tasty.",
+   "audioId": "aud-w-fandian",
+   "introducedIn": "hsk1-08"
+  },
+  {
+   "dictId": "w-fangjian",
+   "syllabusNo": 52,
+   "hanzi": "房间",
+   "pinyin": "fángjiān",
+   "pinyinPlain": "fangjian",
+   "pos": "noun",
+   "senses": [
+    "room"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "房",
+    "间"
+   ],
+   "exampleZh": "我的房间很小，桌子很大。",
+   "exampleEn": "My room is very small, but the table is very big.",
+   "audioId": "aud-w-fangjian",
+   "introducedIn": "hsk1-10"
+  },
+  {
+   "dictId": "w-feiji",
+   "syllabusNo": 53,
+   "hanzi": "飞机",
+   "pinyin": "fēijī",
+   "pinyinPlain": "feiji",
+   "pos": "noun",
+   "senses": [
+    "airplane"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "飞",
+    "机"
+   ],
+   "exampleZh": "我坐飞机去看我妈妈。",
+   "exampleEn": "I take a plane to see my mom.",
+   "audioId": "aud-w-feiji",
+   "introducedIn": "hsk1-09"
+  },
+  {
+   "dictId": "w-feichang",
+   "syllabusNo": 54,
+   "hanzi": "非常",
+   "pinyin": "fēicháng",
+   "pinyinPlain": "feichang",
+   "pos": "adverb",
+   "senses": [
+    "very",
+    "extremely"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "非",
+    "常"
+   ],
+   "exampleZh": "今天的天气非常好。",
+   "exampleEn": "The weather today is extremely good.",
+   "audioId": "aud-w-feichang",
+   "introducedIn": "hsk1-17"
+  },
+  {
+   "dictId": "w-fen",
+   "syllabusNo": 55,
+   "hanzi": "分",
+   "pinyin": "fēn",
+   "pinyinPlain": "fen",
+   "pos": "classifier",
+   "senses": [
+    "minute (of the hour)",
+    "to divide",
+    "mark"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "分"
+   ],
+   "exampleZh": "现在八点十分。",
+   "exampleEn": "It is ten past eight now.",
+   "audioId": "aud-w-fen",
+   "introducedIn": "hsk1-06"
+  },
+  {
+   "dictId": "w-fenzhong",
+   "syllabusNo": 56,
+   "hanzi": "分钟",
+   "pinyin": "fēnzhōng",
+   "pinyinPlain": "fenzhong",
+   "pos": "classifier",
+   "senses": [
+    "minute (unit of time)"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "分",
+    "钟"
+   ],
+   "exampleZh": "上课四十分钟。",
+   "exampleEn": "The class lasts forty minutes.",
+   "audioId": "aud-w-fenzhong",
+   "introducedIn": "hsk1-06"
+  },
+  {
+   "dictId": "w-gaoxing",
+   "syllabusNo": 57,
+   "hanzi": "高兴",
+   "pinyin": "gāoxìng",
+   "pinyinPlain": "gaoxing",
+   "pos": "adjective",
+   "senses": [
+    "happy",
+    "glad"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "高",
+    "兴"
+   ],
+   "exampleZh": "我非常高兴见到你。",
+   "exampleEn": "I am very happy to meet you.",
+   "audioId": "aud-w-gaoxing",
+   "introducedIn": "hsk1-01"
+  },
+  {
+   "dictId": "w-gege",
+   "syllabusNo": 58,
+   "hanzi": "哥哥",
+   "pinyin": "gēge",
+   "pinyinPlain": "gege",
+   "pos": "noun",
+   "senses": [
+    "older brother"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "哥"
+   ],
+   "exampleZh": "我哥哥在超市工作。",
+   "exampleEn": "My older brother works in a supermarket.",
+   "audioId": "aud-w-gege",
+   "introducedIn": "hsk1-03"
+  },
+  {
+   "dictId": "w-ge",
+   "syllabusNo": 59,
+   "hanzi": "歌",
+   "pinyin": "gē",
+   "pinyinPlain": "ge",
+   "pos": "noun",
+   "senses": [
+    "song"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "歌"
+   ],
+   "exampleZh": "我喜欢唱中国歌。",
+   "exampleEn": "I like to sing Chinese songs.",
+   "audioId": "aud-w-ge",
+   "introducedIn": "hsk1-20"
+  },
+  {
+   "dictId": "w-ge-2",
+   "syllabusNo": 60,
+   "hanzi": "个",
+   "pinyin": "gè",
+   "pinyinPlain": "ge",
+   "pos": "classifier",
+   "senses": [
+    "general measure word"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "个"
+   ],
+   "exampleZh": "我买了个大苹果。",
+   "exampleEn": "I bought a big apple.",
+   "audioId": "aud-w-ge-2",
+   "introducedIn": "hsk1-03"
+  },
+  {
+   "dictId": "w-gei",
+   "syllabusNo": 61,
+   "hanzi": "给",
+   "pinyin": "gěi",
+   "pinyinPlain": "gei",
+   "pos": "verb",
+   "senses": [
+    "to give",
+    "to",
+    "for"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "给"
+   ],
+   "exampleZh": "妈妈给我买了一本书。",
+   "exampleEn": "Mom bought a book for me.",
+   "audioId": "aud-w-gei",
+   "introducedIn": "hsk1-27"
+  },
+  {
+   "dictId": "w-gongzuo",
+   "syllabusNo": 62,
+   "hanzi": "工作",
+   "pinyin": "gōngzuò",
+   "pinyinPlain": "gongzuo",
+   "pos": "verb, noun",
+   "senses": [
+    "work",
+    "job",
+    "to work"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "工",
+    "作"
+   ],
+   "exampleZh": "我爸爸的工作很忙。",
+   "exampleEn": "My dad's work is very busy.",
+   "audioId": "aud-w-gongzuo",
+   "introducedIn": "hsk1-12"
+  },
+  {
+   "dictId": "w-gongsi",
+   "syllabusNo": 63,
+   "hanzi": "公司",
+   "pinyin": "gōngsī",
+   "pinyinPlain": "gongsi",
+   "pos": "noun",
+   "senses": [
+    "company",
+    "firm"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "公",
+    "司"
+   ],
+   "exampleZh": "我爸爸在一家公司上班。",
+   "exampleEn": "My dad works at a company.",
+   "audioId": "aud-w-gongsi",
+   "introducedIn": "hsk1-12"
+  },
+  {
+   "dictId": "w-gou",
+   "syllabusNo": 64,
+   "hanzi": "狗",
+   "pinyin": "gǒu",
+   "pinyinPlain": "gou",
+   "pos": "noun",
+   "senses": [
+    "dog"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "狗"
+   ],
+   "exampleZh": "这只狗是我家的。",
+   "exampleEn": "This dog is from my family.",
+   "audioId": "aud-w-gou",
+   "introducedIn": "hsk1-15"
+  },
+  {
+   "dictId": "w-gui",
+   "syllabusNo": 65,
+   "hanzi": "贵",
+   "pinyin": "guì",
+   "pinyinPlain": "gui",
+   "pos": "adjective",
+   "senses": [
+    "expensive",
+    "noble"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "贵"
+   ],
+   "exampleZh": "这个杯子太贵了。",
+   "exampleEn": "This cup is too expensive.",
+   "audioId": "aud-w-gui",
+   "introducedIn": "hsk1-08"
+  },
+  {
+   "dictId": "w-guo",
+   "syllabusNo": 66,
+   "hanzi": "国",
+   "pinyin": "guó",
+   "pinyinPlain": "guo",
+   "pos": "noun",
+   "senses": [
+    "country",
+    "nation"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "国"
+   ],
+   "exampleZh": "我们国家很大。",
+   "exampleEn": "Our country is very big.",
+   "audioId": "aud-w-guo",
+   "introducedIn": "hsk1-04"
+  },
+  {
+   "dictId": "w-hai",
+   "syllabusNo": 67,
+   "hanzi": "还",
+   "pinyin": "hái",
+   "pinyinPlain": "hai",
+   "pos": "adverb",
+   "senses": [
+    "still",
+    "also",
+    "yet"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "还"
+   ],
+   "exampleZh": "他还在学校学习。",
+   "exampleEn": "He is still studying at school.",
+   "audioId": "aud-w-hai",
+   "introducedIn": "hsk1-27"
+  },
+  {
+   "dictId": "w-haizi",
+   "syllabusNo": 68,
+   "hanzi": "孩子",
+   "pinyin": "háizi",
+   "pinyinPlain": "haizi",
+   "pos": "noun",
+   "senses": [
+    "child",
+    "children"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "孩",
+    "子"
+   ],
+   "exampleZh": "我的孩子在学校上学。",
+   "exampleEn": "My child goes to school.",
+   "audioId": "aud-w-haizi",
+   "introducedIn": "hsk1-15"
+  },
+  {
+   "dictId": "w-hanyu",
+   "syllabusNo": 69,
+   "hanzi": "汉语",
+   "pinyin": "Hànyǔ",
+   "pinyinPlain": "hanyu",
+   "pos": "noun",
+   "senses": [
+    "Chinese (the language)"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "汉",
+    "语"
+   ],
+   "exampleZh": "他的汉语很好。",
+   "exampleEn": "His Chinese is very good.",
+   "audioId": "aud-w-hanyu",
+   "introducedIn": "hsk1-04"
+  },
+  {
+   "dictId": "w-hanzi",
+   "syllabusNo": 70,
+   "hanzi": "汉字",
+   "pinyin": "Hànzì",
+   "pinyinPlain": "hanzi",
+   "pos": "noun",
+   "senses": [
+    "Chinese character"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "汉",
+    "字"
+   ],
+   "exampleZh": "我会写一百个汉字。",
+   "exampleEn": "I can write one hundred Chinese characters.",
+   "audioId": "aud-w-hanzi",
+   "introducedIn": "hsk1-24"
+  },
+  {
+   "dictId": "w-hao",
+   "syllabusNo": 71,
+   "hanzi": "好",
+   "pinyin": "hǎo",
+   "pinyinPlain": "hao",
+   "pos": "adjective",
+   "senses": [
+    "good",
+    "fine",
+    "okay"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "好"
+   ],
+   "exampleZh": "他写的字很好。",
+   "exampleEn": "The characters he writes are very good.",
+   "audioId": "aud-w-hao",
+   "introducedIn": "hsk1-18"
+  },
+  {
+   "dictId": "w-haochi",
+   "syllabusNo": 72,
+   "hanzi": "好吃",
+   "pinyin": "hǎochī",
+   "pinyinPlain": "haochi",
+   "pos": "adjective",
+   "senses": [
+    "tasty",
+    "delicious"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "好",
+    "吃"
+   ],
+   "exampleZh": "妈妈做的饭真好吃。",
+   "exampleEn": "The food Mom makes is really tasty.",
+   "audioId": "aud-w-haochi",
+   "introducedIn": "hsk1-08"
+  },
+  {
+   "dictId": "w-haokan",
+   "syllabusNo": 73,
+   "hanzi": "好看",
+   "pinyin": "hǎokàn",
+   "pinyinPlain": "haokan",
+   "pos": "adjective",
+   "senses": [
+    "good-looking",
+    "attractive"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "好",
+    "看"
+   ],
+   "exampleZh": "这件衣服很好看。",
+   "exampleEn": "This piece of clothing looks very nice.",
+   "audioId": "aud-w-haokan",
+   "introducedIn": "hsk1-20"
+  },
+  {
+   "dictId": "w-haoting",
+   "syllabusNo": 74,
+   "hanzi": "好听",
+   "pinyin": "hǎotīng",
+   "pinyinPlain": "haoting",
+   "pos": "adjective",
+   "senses": [
+    "pleasant to hear",
+    "nice-sounding"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "好",
+    "听"
+   ],
+   "exampleZh": "她唱的歌很好听。",
+   "exampleEn": "The songs she sings sound very nice.",
+   "audioId": "aud-w-haoting",
+   "introducedIn": "hsk1-20"
+  },
+  {
+   "dictId": "w-haowanr",
+   "syllabusNo": 75,
+   "hanzi": "好玩儿",
+   "pinyin": "hǎowánr",
+   "pinyinPlain": "haowanr",
+   "pos": "adjective",
+   "senses": [
+    "fun",
+    "amusing"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "好",
+    "玩",
+    "儿"
+   ],
+   "exampleZh": "小猫很好玩儿。",
+   "exampleEn": "The little cat is great fun.",
+   "audioId": "aud-w-haowanr",
+   "introducedIn": "hsk1-18"
+  },
+  {
+   "dictId": "w-hao-2",
+   "syllabusNo": 76,
+   "hanzi": "号",
+   "pinyin": "hào",
+   "pinyinPlain": "hao",
+   "pos": "noun, classifier",
+   "senses": [
+    "date (day of month)",
+    "number",
+    "size"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "号"
+   ],
+   "exampleZh": "明天是八月八号。",
+   "exampleEn": "Tomorrow is August 8th.",
+   "audioId": "aud-w-hao-2",
+   "introducedIn": "hsk1-05"
+  },
+  {
+   "dictId": "w-he",
+   "syllabusNo": 77,
+   "hanzi": "喝",
+   "pinyin": "hē",
+   "pinyinPlain": "he",
+   "pos": "verb",
+   "senses": [
+    "to drink"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "喝"
+   ],
+   "exampleZh": "他喝了很多水。",
+   "exampleEn": "He drank a lot of water.",
+   "audioId": "aud-w-he",
+   "introducedIn": "hsk1-07"
+  },
+  {
+   "dictId": "w-he-2",
+   "syllabusNo": 78,
+   "hanzi": "和",
+   "pinyin": "hé",
+   "pinyinPlain": "he",
+   "pos": "preposition, conjunction",
+   "senses": [
+    "and",
+    "with"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "和"
+   ],
+   "exampleZh": "我和爸爸在家看电视。",
+   "exampleEn": "Dad and I are watching TV at home.",
+   "audioId": "aud-w-he-2",
+   "introducedIn": "hsk1-27"
+  },
+  {
+   "dictId": "w-hen",
+   "syllabusNo": 79,
+   "hanzi": "很",
+   "pinyin": "hěn",
+   "pinyinPlain": "hen",
+   "pos": "adverb",
+   "senses": [
+    "very",
+    "quite"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "很"
+   ],
+   "exampleZh": "他妹妹很高兴。",
+   "exampleEn": "His younger sister is very happy.",
+   "audioId": "aud-w-hen",
+   "introducedIn": "hsk1-01"
+  },
+  {
+   "dictId": "w-hou",
+   "syllabusNo": 80,
+   "hanzi": "后",
+   "pinyin": "hòu",
+   "pinyinPlain": "hou",
+   "pos": "noun",
+   "senses": [
+    "after",
+    "behind",
+    "back"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "后"
+   ],
+   "exampleZh": "晚饭后我们去超市。",
+   "exampleEn": "After dinner we go to the supermarket.",
+   "audioId": "aud-w-hou",
+   "introducedIn": "hsk1-22"
+  },
+  {
+   "dictId": "w-hui",
+   "syllabusNo": 81,
+   "hanzi": "回",
+   "pinyin": "huí",
+   "pinyinPlain": "hui",
+   "pos": "verb",
+   "senses": [
+    "to return",
+    "to go back",
+    "measure for times"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "回"
+   ],
+   "exampleZh": "我十月回家看妈妈。",
+   "exampleEn": "I go home in October to see my mom.",
+   "audioId": "aud-w-hui",
+   "introducedIn": "hsk1-09"
+  },
+  {
+   "dictId": "w-hui-2",
+   "syllabusNo": 82,
+   "hanzi": "会",
+   "pinyin": "huì",
+   "pinyinPlain": "hui",
+   "pos": "verb",
+   "senses": [
+    "can",
+    "to know how to",
+    "to be likely to"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "会"
+   ],
+   "exampleZh": "他会说一点儿汉语。",
+   "exampleEn": "He can speak a little Chinese.",
+   "audioId": "aud-w-hui-2",
+   "introducedIn": "hsk1-13"
+  },
+  {
+   "dictId": "w-huoche",
+   "syllabusNo": 83,
+   "hanzi": "火车",
+   "pinyin": "huǒchē",
+   "pinyinPlain": "huoche",
+   "pos": "noun",
+   "senses": [
+    "train"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "火",
+    "车"
+   ],
+   "exampleZh": "我坐火车去学校。",
+   "exampleEn": "I go to school by train.",
+   "audioId": "aud-w-huoche",
+   "introducedIn": "hsk1-09"
+  },
+  {
+   "dictId": "w-jidan",
+   "syllabusNo": 84,
+   "hanzi": "鸡蛋",
+   "pinyin": "jīdàn",
+   "pinyinPlain": "jidan",
+   "pos": "noun",
+   "senses": [
+    "egg"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "鸡",
+    "蛋"
+   ],
+   "exampleZh": "我早上吃了一个鸡蛋。",
+   "exampleEn": "I ate an egg in the morning.",
+   "audioId": "aud-w-jidan",
+   "introducedIn": "hsk1-26"
+  },
+  {
+   "dictId": "w-ji",
+   "syllabusNo": 85,
+   "hanzi": "几",
+   "pinyin": "jǐ",
+   "pinyinPlain": "ji",
+   "pos": "pronoun, numeral",
+   "senses": [
+    "how many",
+    "a few"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "几"
+   ],
+   "exampleZh": "你家有几口人？",
+   "exampleEn": "How many people are in your family?",
+   "audioId": "aud-w-ji",
+   "introducedIn": "hsk1-03"
+  },
+  {
+   "dictId": "w-jia",
+   "syllabusNo": 86,
+   "hanzi": "家",
+   "pinyin": "jiā",
+   "pinyinPlain": "jia",
+   "pos": "noun, classifier",
+   "senses": [
+    "home",
+    "family",
+    "measure for businesses"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "家"
+   ],
+   "exampleZh": "我下午四点回家。",
+   "exampleEn": "I go home at four in the afternoon.",
+   "audioId": "aud-w-jia",
+   "introducedIn": "hsk1-03"
+  },
+  {
+   "dictId": "w-jiaren",
+   "syllabusNo": 87,
+   "hanzi": "家人",
+   "pinyin": "jiārén",
+   "pinyinPlain": "jiaren",
+   "pos": "noun",
+   "senses": [
+    "family members"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "家",
+    "人"
+   ],
+   "exampleZh": "我和家人在饭店吃饭。",
+   "exampleEn": "I eat at the restaurant with my family.",
+   "audioId": "aud-w-jiaren",
+   "introducedIn": "hsk1-03"
+  },
+  {
+   "dictId": "w-jian",
+   "syllabusNo": 88,
+   "hanzi": "见",
+   "pinyin": "jiàn",
+   "pinyinPlain": "jian",
+   "pos": "verb",
+   "senses": [
+    "to see",
+    "to meet"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "见"
+   ],
+   "exampleZh": "很高兴见到你。",
+   "exampleEn": "I am very happy to meet you.",
+   "audioId": "aud-w-jian",
+   "introducedIn": "hsk1-27"
+  },
+  {
+   "dictId": "w-jian-2",
+   "syllabusNo": 89,
+   "hanzi": "件",
+   "pinyin": "jiàn",
+   "pinyinPlain": "jian",
+   "pos": "classifier",
+   "senses": [
+    "measure for clothes and matters"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "件"
+   ],
+   "exampleZh": "他买了两件新衣服。",
+   "exampleEn": "He bought two new pieces of clothing.",
+   "audioId": "aud-w-jian-2",
+   "introducedIn": "hsk1-21"
+  },
+  {
+   "dictId": "w-jiaozi",
+   "syllabusNo": 90,
+   "hanzi": "饺子",
+   "pinyin": "jiǎozi",
+   "pinyinPlain": "jiaozi",
+   "pos": "noun",
+   "senses": [
+    "dumpling (jiǎozi)"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "饺",
+    "子"
+   ],
+   "exampleZh": "我们晚上吃饺子。",
+   "exampleEn": "We eat dumplings in the evening.",
+   "audioId": "aud-w-jiaozi",
+   "introducedIn": "hsk1-07"
+  },
+  {
+   "dictId": "w-jiao",
+   "syllabusNo": 91,
+   "hanzi": "叫",
+   "pinyin": "jiào",
+   "pinyinPlain": "jiao",
+   "pos": "verb",
+   "senses": [
+    "to be called",
+    "to call",
+    "to order"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "叫"
+   ],
+   "exampleZh": "我打电话叫出租车。",
+   "exampleEn": "I phone for a taxi.",
+   "audioId": "aud-w-jiao",
+   "introducedIn": "hsk1-01"
+  },
+  {
+   "dictId": "w-jiejie",
+   "syllabusNo": 92,
+   "hanzi": "姐姐",
+   "pinyin": "jiějie",
+   "pinyinPlain": "jiejie",
+   "pos": "noun",
+   "senses": [
+    "older sister"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "姐"
+   ],
+   "exampleZh": "我姐姐今年二十岁。",
+   "exampleEn": "My older sister is twenty years old this year.",
+   "audioId": "aud-w-jiejie",
+   "introducedIn": "hsk1-03"
+  },
+  {
+   "dictId": "w-jinnian",
+   "syllabusNo": 93,
+   "hanzi": "今年",
+   "pinyin": "jīnnián",
+   "pinyinPlain": "jinnian",
+   "pos": "noun",
+   "senses": [
+    "this year"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "今",
+    "年"
+   ],
+   "exampleZh": "今年他二十岁了。",
+   "exampleEn": "He is twenty years old this year.",
+   "audioId": "aud-w-jinnian",
+   "introducedIn": "hsk1-05"
+  },
+  {
+   "dictId": "w-jintian",
+   "syllabusNo": 94,
+   "hanzi": "今天",
+   "pinyin": "jīntiān",
+   "pinyinPlain": "jintian",
+   "pos": "noun",
+   "senses": [
+    "today"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "今",
+    "天"
+   ],
+   "exampleZh": "今天是星期日。",
+   "exampleEn": "Today is Sunday.",
+   "audioId": "aud-w-jintian",
+   "introducedIn": "hsk1-05"
+  },
+  {
+   "dictId": "w-jiu",
+   "syllabusNo": 95,
+   "hanzi": "九",
+   "pinyin": "jiǔ",
+   "pinyinPlain": "jiu",
+   "pos": "numeral",
+   "senses": [
+    "nine"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "九"
+   ],
+   "exampleZh": "现在九点多了。",
+   "exampleEn": "It is now a bit past nine.",
+   "audioId": "aud-w-jiu",
+   "introducedIn": "hsk1-02"
+  },
+  {
+   "dictId": "w-juede",
+   "syllabusNo": 96,
+   "hanzi": "觉得",
+   "pinyin": "juéde",
+   "pinyinPlain": "juede",
+   "pos": "verb",
+   "senses": [
+    "to think",
+    "to feel"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "觉",
+    "得"
+   ],
+   "exampleZh": "我觉得这个菜很好吃。",
+   "exampleEn": "I think this dish is very tasty.",
+   "audioId": "aud-w-juede",
+   "introducedIn": "hsk1-13"
+  },
+  {
+   "dictId": "w-kai",
+   "syllabusNo": 97,
+   "hanzi": "开",
+   "pinyin": "kāi",
+   "pinyinPlain": "kai",
+   "pos": "verb",
+   "senses": [
+    "to open",
+    "to drive",
+    "to hold (a meeting)"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "开"
+   ],
+   "exampleZh": "我爸爸会开出租车。",
+   "exampleEn": "My dad can drive a taxi.",
+   "audioId": "aud-w-kai",
+   "introducedIn": "hsk1-26"
+  },
+  {
+   "dictId": "w-kaiche",
+   "syllabusNo": 98,
+   "hanzi": "开车",
+   "pinyin": "kāichē",
+   "pinyinPlain": "kaiche",
+   "pos": "verb",
+   "senses": [
+    "to drive a car"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "开",
+    "车"
+   ],
+   "exampleZh": "我爸爸开车去上班。",
+   "exampleEn": "My dad drives to work.",
+   "audioId": "aud-w-kaiche",
+   "introducedIn": "hsk1-09"
+  },
+  {
+   "dictId": "w-kan",
+   "syllabusNo": 99,
+   "hanzi": "看",
+   "pinyin": "kàn",
+   "pinyinPlain": "kan",
+   "pos": "verb",
+   "senses": [
+    "to look at",
+    "to watch",
+    "to read"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "看"
+   ],
+   "exampleZh": "我喜欢在晚上看书。",
+   "exampleEn": "I like reading in the evening.",
+   "audioId": "aud-w-kan",
+   "introducedIn": "hsk1-26"
+  },
+  {
+   "dictId": "w-kanbing",
+   "syllabusNo": 100,
+   "hanzi": "看病",
+   "pinyin": "kànbìng",
+   "pinyinPlain": "kanbing",
+   "pos": "verb",
+   "senses": [
+    "to see a doctor"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "看",
+    "病"
+   ],
+   "exampleZh": "他病了，要去医院看病。",
+   "exampleEn": "He is ill and has to go to the hospital to see a doctor.",
+   "audioId": "aud-w-kanbing",
+   "introducedIn": "hsk1-14"
+  },
+  {
+   "dictId": "w-kanjian",
+   "syllabusNo": 101,
+   "hanzi": "看见",
+   "pinyin": "kànjiàn",
+   "pinyinPlain": "kanjian",
+   "pos": "verb",
+   "senses": [
+    "to see",
+    "to catch sight of"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "看",
+    "见"
+   ],
+   "exampleZh": "我看见了一只小猫。",
+   "exampleEn": "I saw a little cat.",
+   "audioId": "aud-w-kanjian",
+   "introducedIn": "hsk1-26"
+  },
+  {
+   "dictId": "w-keyi",
+   "syllabusNo": 102,
+   "hanzi": "可以",
+   "pinyin": "kěyǐ",
+   "pinyinPlain": "keyi",
+   "pos": "verb, adjective",
+   "senses": [
+    "can",
+    "may",
+    "okay",
+    "passable"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "可",
+    "以"
+   ],
+   "exampleZh": "我可以坐在这儿吗？",
+   "exampleEn": "May I sit here?",
+   "audioId": "aud-w-keyi",
+   "introducedIn": "hsk1-13"
+  },
+  {
+   "dictId": "w-ke",
+   "syllabusNo": 103,
+   "hanzi": "课",
+   "pinyin": "kè",
+   "pinyinPlain": "ke",
+   "pos": "noun",
+   "senses": [
+    "class",
+    "lesson"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "课"
+   ],
+   "exampleZh": "今天下午没有课。",
+   "exampleEn": "There are no classes this afternoon.",
+   "audioId": "aud-w-ke",
+   "introducedIn": "hsk1-12"
+  },
+  {
+   "dictId": "w-kou",
+   "syllabusNo": 104,
+   "hanzi": "口",
+   "pinyin": "kǒu",
+   "pinyinPlain": "kou",
+   "pos": "noun, classifier",
+   "senses": [
+    "measure for family members",
+    "mouth"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "口"
+   ],
+   "exampleZh": "我们家有三口人。",
+   "exampleEn": "There are three people in my family.",
+   "audioId": "aud-w-kou",
+   "introducedIn": "hsk1-03"
+  },
+  {
+   "dictId": "w-kuai",
+   "syllabusNo": 105,
+   "hanzi": "块",
+   "pinyin": "kuài",
+   "pinyinPlain": "kuai",
+   "pos": "classifier",
+   "senses": [
+    "yuan (colloquial money unit)",
+    "lump",
+    "piece"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "块"
+   ],
+   "exampleZh": "这个包子三块钱。",
+   "exampleEn": "This steamed bun costs three yuan.",
+   "audioId": "aud-w-kuai",
+   "introducedIn": "hsk1-08"
+  },
+  {
+   "dictId": "w-lai",
+   "syllabusNo": 106,
+   "hanzi": "来",
+   "pinyin": "lái",
+   "pinyinPlain": "lai",
+   "pos": "verb",
+   "senses": [
+    "to come",
+    "to arrive"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "来"
+   ],
+   "exampleZh": "你来我家吃饭吧。",
+   "exampleEn": "Come to my home and eat.",
+   "audioId": "aud-w-lai",
+   "introducedIn": "hsk1-09"
+  },
+  {
+   "dictId": "w-laoshi",
+   "syllabusNo": 107,
+   "hanzi": "老师",
+   "pinyin": "lǎoshī",
+   "pinyinPlain": "laoshi",
+   "pos": "noun",
+   "senses": [
+    "teacher"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "老",
+    "师"
+   ],
+   "exampleZh": "我的老师会说汉语。",
+   "exampleEn": "My teacher can speak Chinese.",
+   "audioId": "aud-w-laoshi",
+   "introducedIn": "hsk1-11"
+  },
+  {
+   "dictId": "w-le",
+   "syllabusNo": 108,
+   "hanzi": "了",
+   "pinyin": "le",
+   "pinyinPlain": "le",
+   "pos": "particle",
+   "senses": [
+    "particle marking completion or a new situation"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "了"
+   ],
+   "exampleZh": "妈妈的病好了。",
+   "exampleEn": "Mom's illness is better now.",
+   "audioId": "aud-w-le",
+   "introducedIn": "hsk1-17"
+  },
+  {
+   "dictId": "w-leng",
+   "syllabusNo": 109,
+   "hanzi": "冷",
+   "pinyin": "lěng",
+   "pinyinPlain": "leng",
+   "pos": "adjective",
+   "senses": [
+    "cold"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "冷"
+   ],
+   "exampleZh": "今天真冷，要多穿衣服。",
+   "exampleEn": "It is really cold today; wear more clothes.",
+   "audioId": "aud-w-leng",
+   "introducedIn": "hsk1-14"
+  },
+  {
+   "dictId": "w-li",
+   "syllabusNo": 110,
+   "hanzi": "里",
+   "pinyin": "lǐ",
+   "pinyinPlain": "li",
+   "pos": "noun",
+   "senses": [
+    "in",
+    "inside"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "里"
+   ],
+   "exampleZh": "学校里有三百个学生。",
+   "exampleEn": "There are three hundred students in the school.",
+   "audioId": "aud-w-li",
+   "introducedIn": "hsk1-22"
+  },
+  {
+   "dictId": "w-liang",
+   "syllabusNo": 111,
+   "hanzi": "两",
+   "pinyin": "liǎng",
+   "pinyinPlain": "liang",
+   "pos": "numeral",
+   "senses": [
+    "two (for quantities)"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "两"
+   ],
+   "exampleZh": "我有两个孩子。",
+   "exampleEn": "I have two children.",
+   "audioId": "aud-w-liang",
+   "introducedIn": "hsk1-21"
+  },
+  {
+   "dictId": "w-ling",
+   "syllabusNo": 112,
+   "hanzi": "零",
+   "pinyin": "líng",
+   "pinyinPlain": "ling",
+   "pos": "numeral",
+   "senses": [
+    "zero"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "零"
+   ],
+   "exampleZh": "现在十二点零五分。",
+   "exampleEn": "It is now five past twelve.",
+   "audioId": "aud-w-ling",
+   "introducedIn": "hsk1-02"
+  },
+  {
+   "dictId": "w-liu",
+   "syllabusNo": 113,
+   "hanzi": "六",
+   "pinyin": "liù",
+   "pinyinPlain": "liu",
+   "pos": "numeral",
+   "senses": [
+    "six"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "六"
+   ],
+   "exampleZh": "我早上六点起床。",
+   "exampleEn": "I get up at six in the morning.",
+   "audioId": "aud-w-liu",
+   "introducedIn": "hsk1-02"
+  },
+  {
+   "dictId": "w-mama",
+   "syllabusNo": 114,
+   "hanzi": "妈妈",
+   "pinyin": "māma",
+   "pinyinPlain": "mama",
+   "pos": "noun",
+   "senses": [
+    "mother",
+    "mom"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "妈"
+   ],
+   "exampleZh": "我妈妈做的饭很好吃。",
+   "exampleEn": "The food my mom makes is very tasty.",
+   "audioId": "aud-w-mama",
+   "introducedIn": "hsk1-03"
+  },
+  {
+   "dictId": "w-ma",
+   "syllabusNo": 115,
+   "hanzi": "吗",
+   "pinyin": "ma",
+   "pinyinPlain": "ma",
+   "pos": "particle",
+   "senses": [
+    "question particle"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "吗"
+   ],
+   "exampleZh": "他是你的同学吗？",
+   "exampleEn": "Is he your classmate?",
+   "audioId": "aud-w-ma",
+   "introducedIn": "hsk1-17"
+  },
+  {
+   "dictId": "w-mai",
+   "syllabusNo": 116,
+   "hanzi": "买",
+   "pinyin": "mǎi",
+   "pinyinPlain": "mai",
+   "pos": "verb",
+   "senses": [
+    "to buy"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "买"
+   ],
+   "exampleZh": "妈妈去买水果。",
+   "exampleEn": "Mom goes to buy fruit.",
+   "audioId": "aud-w-mai",
+   "introducedIn": "hsk1-08"
+  },
+  {
+   "dictId": "w-mai-2",
+   "syllabusNo": 117,
+   "hanzi": "卖",
+   "pinyin": "mài",
+   "pinyinPlain": "mai",
+   "pos": "verb",
+   "senses": [
+    "to sell"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "卖"
+   ],
+   "exampleZh": "超市卖水果和牛奶。",
+   "exampleEn": "The supermarket sells fruit and milk.",
+   "audioId": "aud-w-mai-2",
+   "introducedIn": "hsk1-08"
+  },
+  {
+   "dictId": "w-mang",
+   "syllabusNo": 118,
+   "hanzi": "忙",
+   "pinyin": "máng",
+   "pinyinPlain": "mang",
+   "pos": "adjective, verb",
+   "senses": [
+    "busy"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "忙"
+   ],
+   "exampleZh": "这星期我很忙。",
+   "exampleEn": "I am very busy this week.",
+   "audioId": "aud-w-mang",
+   "introducedIn": "hsk1-18"
+  },
+  {
+   "dictId": "w-mao",
+   "syllabusNo": 119,
+   "hanzi": "猫",
+   "pinyin": "māo",
+   "pinyinPlain": "mao",
+   "pos": "noun",
+   "senses": [
+    "cat"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "猫"
+   ],
+   "exampleZh": "小猫在椅子上睡觉。",
+   "exampleEn": "The little cat is sleeping on the chair.",
+   "audioId": "aud-w-mao",
+   "introducedIn": "hsk1-15"
+  },
+  {
+   "dictId": "w-meiguanxi",
+   "syllabusNo": 120,
+   "hanzi": "没关系",
+   "pinyin": "méi guānxi",
+   "pinyinPlain": "meiguanxi",
+   "pos": "",
+   "senses": [
+    "it doesn't matter",
+    "never mind"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "没",
+    "关",
+    "系"
+   ],
+   "exampleZh": "没关系，明天再说。",
+   "exampleEn": "It doesn't matter; let's talk about it tomorrow.",
+   "audioId": "aud-w-meiguanxi",
+   "introducedIn": "hsk1-19"
+  },
+  {
+   "dictId": "w-meishi",
+   "syllabusNo": 121,
+   "hanzi": "没事",
+   "pinyin": "méishì",
+   "pinyinPlain": "meishi",
+   "pos": "verb",
+   "senses": [
+    "it's nothing",
+    "to have nothing to do"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "没",
+    "事"
+   ],
+   "exampleZh": "没事，我的手机还在。",
+   "exampleEn": "It's fine; my phone is still here.",
+   "audioId": "aud-w-meishi",
+   "introducedIn": "hsk1-19"
+  },
+  {
+   "dictId": "w-meiyou",
+   "syllabusNo": 122,
+   "hanzi": "没有",
+   "pinyin": "méiyǒu",
+   "pinyinPlain": "meiyou",
+   "pos": "verb, adverb",
+   "senses": [
+    "to not have",
+    "did not",
+    "not"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "没",
+    "有"
+   ],
+   "exampleZh": "学校里没有书店。",
+   "exampleEn": "There is no bookstore in the school.",
+   "audioId": "aud-w-meiyou",
+   "introducedIn": "hsk1-17"
+  },
+  {
+   "dictId": "w-meimei",
+   "syllabusNo": 123,
+   "hanzi": "妹妹",
+   "pinyin": "mèimei",
+   "pinyinPlain": "meimei",
+   "pos": "noun",
+   "senses": [
+    "younger sister"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "妹"
+   ],
+   "exampleZh": "我妹妹今年五岁了。",
+   "exampleEn": "My younger sister is five years old this year.",
+   "audioId": "aud-w-meimei",
+   "introducedIn": "hsk1-03"
+  },
+  {
+   "dictId": "w-men",
+   "syllabusNo": 124,
+   "hanzi": "们",
+   "pinyin": "men",
+   "pinyinPlain": "men",
+   "pos": "suffix",
+   "senses": [
+    "plural suffix for people"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "们"
+   ],
+   "exampleZh": "孩子们都很好。",
+   "exampleEn": "The children are all well.",
+   "audioId": "aud-w-men",
+   "introducedIn": "hsk1-25"
+  },
+  {
+   "dictId": "w-mifan",
+   "syllabusNo": 125,
+   "hanzi": "米饭",
+   "pinyin": "mǐfàn",
+   "pinyinPlain": "mifan",
+   "pos": "noun",
+   "senses": [
+    "cooked rice"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "米",
+    "饭"
+   ],
+   "exampleZh": "米饭和面包都很好吃。",
+   "exampleEn": "Both rice and bread are very tasty.",
+   "audioId": "aud-w-mifan",
+   "introducedIn": "hsk1-07"
+  },
+  {
+   "dictId": "w-mianbao",
+   "syllabusNo": 126,
+   "hanzi": "面包",
+   "pinyin": "miànbāo",
+   "pinyinPlain": "mianbao",
+   "pos": "noun",
+   "senses": [
+    "bread"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "面",
+    "包"
+   ],
+   "exampleZh": "早饭我吃面包和鸡蛋。",
+   "exampleEn": "For breakfast I eat bread and eggs.",
+   "audioId": "aud-w-mianbao",
+   "introducedIn": "hsk1-07"
+  },
+  {
+   "dictId": "w-miantiaor",
+   "syllabusNo": 127,
+   "hanzi": "面条儿",
+   "pinyin": "miàntiáor",
+   "pinyinPlain": "miantiaor",
+   "pos": "noun",
+   "senses": [
+    "noodles"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "面",
+    "条",
+    "儿"
+   ],
+   "exampleZh": "我喜欢吃面条儿。",
+   "exampleEn": "I like eating noodles.",
+   "audioId": "aud-w-miantiaor",
+   "introducedIn": "hsk1-07"
+  },
+  {
+   "dictId": "w-mingzi",
+   "syllabusNo": 128,
+   "hanzi": "名字",
+   "pinyin": "míngzi",
+   "pinyinPlain": "mingzi",
+   "pos": "noun",
+   "senses": [
+    "name"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "名",
+    "字"
+   ],
+   "exampleZh": "我妹妹的名字很好听。",
+   "exampleEn": "My younger sister's name sounds very nice.",
+   "audioId": "aud-w-mingzi",
+   "introducedIn": "hsk1-01"
+  },
+  {
+   "dictId": "w-mingnian",
+   "syllabusNo": 129,
+   "hanzi": "明年",
+   "pinyin": "míngnián",
+   "pinyinPlain": "mingnian",
+   "pos": "noun",
+   "senses": [
+    "next year"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "明",
+    "年"
+   ],
+   "exampleZh": "明年我要去中国学习。",
+   "exampleEn": "Next year I am going to China to study.",
+   "audioId": "aud-w-mingnian",
+   "introducedIn": "hsk1-05"
+  },
+  {
+   "dictId": "w-mingtian",
+   "syllabusNo": 130,
+   "hanzi": "明天",
+   "pinyin": "míngtiān",
+   "pinyinPlain": "mingtian",
+   "pos": "noun",
+   "senses": [
+    "tomorrow"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "明",
+    "天"
+   ],
+   "exampleZh": "明天我要去书店。",
+   "exampleEn": "Tomorrow I am going to the bookstore.",
+   "audioId": "aud-w-mingtian",
+   "introducedIn": "hsk1-05"
+  },
+  {
+   "dictId": "w-na",
+   "syllabusNo": 131,
+   "hanzi": "哪",
+   "pinyin": "nǎ",
+   "pinyinPlain": "na",
+   "pos": "pronoun",
+   "senses": [
+    "which",
+    "what"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "哪"
+   ],
+   "exampleZh": "你要买哪个杯子？",
+   "exampleEn": "Which cup do you want to buy?",
+   "audioId": "aud-w-na",
+   "introducedIn": "hsk1-04"
+  },
+  {
+   "dictId": "w-nage",
+   "syllabusNo": 132,
+   "hanzi": "哪个",
+   "pinyin": "nǎge",
+   "pinyinPlain": "nage",
+   "pos": "pronoun",
+   "senses": [
+    "which one"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "哪",
+    "个"
+   ],
+   "exampleZh": "哪个杯子是你的？",
+   "exampleEn": "Which cup is yours?",
+   "audioId": "aud-w-nage",
+   "introducedIn": "hsk1-16"
+  },
+  {
+   "dictId": "w-nali",
+   "syllabusNo": 133,
+   "hanzi": "哪里",
+   "pinyin": "nǎlǐ",
+   "pinyinPlain": "nali",
+   "pos": "pronoun",
+   "senses": [
+    "where (formal)",
+    "you're too kind"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "哪",
+    "里"
+   ],
+   "exampleZh": "你要去哪里吃饭？",
+   "exampleEn": "Where are you going to eat?",
+   "audioId": "aud-w-nali",
+   "introducedIn": "hsk1-04"
+  },
+  {
+   "dictId": "w-nar",
+   "syllabusNo": 134,
+   "hanzi": "哪儿",
+   "pinyin": "nǎr",
+   "pinyinPlain": "nar",
+   "pos": "pronoun",
+   "senses": [
+    "where (colloquial)"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "哪",
+    "儿"
+   ],
+   "exampleZh": "你的手机在哪儿？",
+   "exampleEn": "Where is your mobile phone?",
+   "audioId": "aud-w-nar",
+   "introducedIn": "hsk1-30"
+  },
+  {
+   "dictId": "w-naxie",
+   "syllabusNo": 135,
+   "hanzi": "哪些",
+   "pinyin": "nǎxiē",
+   "pinyinPlain": "naxie",
+   "pos": "pronoun",
+   "senses": [
+    "which ones"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "哪",
+    "些"
+   ],
+   "exampleZh": "哪些书是你的？",
+   "exampleEn": "Which books are yours?",
+   "audioId": "aud-w-naxie",
+   "introducedIn": "hsk1-16"
+  },
+  {
+   "dictId": "w-na-2",
+   "syllabusNo": 136,
+   "hanzi": "那",
+   "pinyin": "nà",
+   "pinyinPlain": "na",
+   "pos": "pronoun",
+   "senses": [
+    "that",
+    "then"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "那"
+   ],
+   "exampleZh": "那本书是我弟弟的。",
+   "exampleEn": "That book belongs to my younger brother.",
+   "audioId": "aud-w-na-2",
+   "introducedIn": "hsk1-04"
+  },
+  {
+   "dictId": "w-nabian",
+   "syllabusNo": 137,
+   "hanzi": "那边",
+   "pinyin": "nàbiān",
+   "pinyinPlain": "nabian",
+   "pos": "pronoun",
+   "senses": [
+    "over there"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "那",
+    "边"
+   ],
+   "exampleZh": "我的学校在那边。",
+   "exampleEn": "My school is over there.",
+   "audioId": "aud-w-nabian",
+   "introducedIn": "hsk1-30"
+  },
+  {
+   "dictId": "w-nage-2",
+   "syllabusNo": 138,
+   "hanzi": "那个",
+   "pinyin": "nàge",
+   "pinyinPlain": "nage",
+   "pos": "pronoun",
+   "senses": [
+    "that one"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "那",
+    "个"
+   ],
+   "exampleZh": "那个苹果是我的。",
+   "exampleEn": "That apple is mine.",
+   "audioId": "aud-w-nage-2",
+   "introducedIn": "hsk1-21"
+  },
+  {
+   "dictId": "w-nali-2",
+   "syllabusNo": 139,
+   "hanzi": "那里",
+   "pinyin": "nàlǐ",
+   "pinyinPlain": "nali",
+   "pos": "pronoun",
+   "senses": [
+    "there (formal)"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "那",
+    "里"
+   ],
+   "exampleZh": "那里有很多人。",
+   "exampleEn": "There are many people there.",
+   "audioId": "aud-w-nali-2",
+   "introducedIn": "hsk1-30"
+  },
+  {
+   "dictId": "w-nar-2",
+   "syllabusNo": 140,
+   "hanzi": "那儿",
+   "pinyin": "nàr",
+   "pinyinPlain": "nar",
+   "pos": "pronoun",
+   "senses": [
+    "there (colloquial)"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "那",
+    "儿"
+   ],
+   "exampleZh": "你的电脑在那儿。",
+   "exampleEn": "Your computer is over there.",
+   "audioId": "aud-w-nar-2",
+   "introducedIn": "hsk1-30"
+  },
+  {
+   "dictId": "w-naxie-2",
+   "syllabusNo": 141,
+   "hanzi": "那些",
+   "pinyin": "nàxiē",
+   "pinyinPlain": "naxie",
+   "pos": "pronoun",
+   "senses": [
+    "those"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "那",
+    "些"
+   ],
+   "exampleZh": "那些孩子是我的学生。",
+   "exampleEn": "Those children are my students.",
+   "audioId": "aud-w-naxie-2",
+   "introducedIn": "hsk1-21"
+  },
+  {
+   "dictId": "w-nan",
+   "syllabusNo": 142,
+   "hanzi": "男",
+   "pinyin": "nán",
+   "pinyinPlain": "nan",
+   "pos": "adjective",
+   "senses": [
+    "male",
+    "man"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "男"
+   ],
+   "exampleZh": "这个男学生是我的弟弟。",
+   "exampleEn": "This male student is my younger brother.",
+   "audioId": "aud-w-nan",
+   "introducedIn": "hsk1-25"
+  },
+  {
+   "dictId": "w-nanpengyou",
+   "syllabusNo": 143,
+   "hanzi": "男朋友",
+   "pinyin": "nánpéngyou",
+   "pinyinPlain": "nanpengyou",
+   "pos": "noun",
+   "senses": [
+    "boyfriend"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "男",
+    "朋",
+    "友"
+   ],
+   "exampleZh": "她的男朋友会开车。",
+   "exampleEn": "Her boyfriend can drive.",
+   "audioId": "aud-w-nanpengyou",
+   "introducedIn": "hsk1-11"
+  },
+  {
+   "dictId": "w-ne",
+   "syllabusNo": 144,
+   "hanzi": "呢",
+   "pinyin": "ne",
+   "pinyinPlain": "ne",
+   "pos": "particle",
+   "senses": [
+    "particle for elliptical questions or ongoing action"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "呢"
+   ],
+   "exampleZh": "你去超市，妈妈呢？",
+   "exampleEn": "You are going to the supermarket; what about Mom?",
+   "audioId": "aud-w-ne",
+   "introducedIn": "hsk1-17"
+  },
+  {
+   "dictId": "w-neng",
+   "syllabusNo": 145,
+   "hanzi": "能",
+   "pinyin": "néng",
+   "pinyinPlain": "neng",
+   "pos": "verb",
+   "senses": [
+    "can",
+    "to be able to"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "能"
+   ],
+   "exampleZh": "今天我不能来上课。",
+   "exampleEn": "I cannot come to class today.",
+   "audioId": "aud-w-neng",
+   "introducedIn": "hsk1-13"
+  },
+  {
+   "dictId": "w-ni",
+   "syllabusNo": 146,
+   "hanzi": "你",
+   "pinyin": "nǐ",
+   "pinyinPlain": "ni",
+   "pos": "pronoun",
+   "senses": [
+    "you"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "你"
+   ],
+   "exampleZh": "你好，我们去看电影。",
+   "exampleEn": "Hello, let's go to the movies.",
+   "audioId": "aud-w-ni",
+   "introducedIn": "hsk1-01"
+  },
+  {
+   "dictId": "w-nihao",
+   "syllabusNo": 147,
+   "hanzi": "你好",
+   "pinyin": "nǐ hǎo",
+   "pinyinPlain": "nihao",
+   "pos": "",
+   "senses": [
+    "hello"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "你",
+    "好"
+   ],
+   "exampleZh": "你好！很高兴认识你。",
+   "exampleEn": "Hello! I am very glad to meet you.",
+   "audioId": "aud-w-nihao",
+   "introducedIn": "hsk1-01"
+  },
+  {
+   "dictId": "w-nimen",
+   "syllabusNo": 148,
+   "hanzi": "你们",
+   "pinyin": "nǐmen",
+   "pinyinPlain": "nimen",
+   "pos": "pronoun",
+   "senses": [
+    "you (plural)"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "你",
+    "们"
+   ],
+   "exampleZh": "你们明天几点来？",
+   "exampleEn": "What time are you all coming tomorrow?",
+   "audioId": "aud-w-nimen",
+   "introducedIn": "hsk1-11"
+  },
+  {
+   "dictId": "w-nian",
+   "syllabusNo": 149,
+   "hanzi": "年",
+   "pinyin": "nián",
+   "pinyinPlain": "nian",
+   "pos": "noun, classifier",
+   "senses": [
+    "year",
+    "measure for age"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "年"
+   ],
+   "exampleZh": "我学汉语学了三年。",
+   "exampleEn": "I have studied Chinese for three years.",
+   "audioId": "aud-w-nian",
+   "introducedIn": "hsk1-05"
+  },
+  {
+   "dictId": "w-nin",
+   "syllabusNo": 150,
+   "hanzi": "您",
+   "pinyin": "nín",
+   "pinyinPlain": "nin",
+   "pos": "pronoun",
+   "senses": [
+    "you (polite)"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "您"
+   ],
+   "exampleZh": "请问，您要买什么？",
+   "exampleEn": "Excuse me, what would you like to buy?",
+   "audioId": "aud-w-nin",
+   "introducedIn": "hsk1-11"
+  },
+  {
+   "dictId": "w-niunai",
+   "syllabusNo": 151,
+   "hanzi": "牛奶",
+   "pinyin": "niúnǎi",
+   "pinyinPlain": "niunai",
+   "pos": "noun",
+   "senses": [
+    "milk"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "牛",
+    "奶"
+   ],
+   "exampleZh": "我早上喝牛奶，晚上喝茶。",
+   "exampleEn": "I drink milk in the morning and tea in the evening.",
+   "audioId": "aud-w-niunai",
+   "introducedIn": "hsk1-26"
+  },
+  {
+   "dictId": "w-nv",
+   "syllabusNo": 152,
+   "hanzi": "女",
+   "pinyin": "nǚ",
+   "pinyinPlain": "nv",
+   "pos": "adjective",
+   "senses": [
+    "female",
+    "woman"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "女"
+   ],
+   "exampleZh": "这个女学生是我的妹妹。",
+   "exampleEn": "This female student is my younger sister.",
+   "audioId": "aud-w-nv",
+   "introducedIn": "hsk1-25"
+  },
+  {
+   "dictId": "w-nver",
+   "syllabusNo": 153,
+   "hanzi": "女儿",
+   "pinyin": "nǚ’ér",
+   "pinyinPlain": "nver",
+   "pos": "noun",
+   "senses": [
+    "daughter"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "女",
+    "儿"
+   ],
+   "exampleZh": "我的女儿很喜欢唱歌。",
+   "exampleEn": "My daughter loves singing.",
+   "audioId": "aud-w-nver",
+   "introducedIn": "hsk1-15"
+  },
+  {
+   "dictId": "w-nvpengyou",
+   "syllabusNo": 154,
+   "hanzi": "女朋友",
+   "pinyin": "nǚpéngyou",
+   "pinyinPlain": "nvpengyou",
+   "pos": "noun",
+   "senses": [
+    "girlfriend"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "女",
+    "朋",
+    "友"
+   ],
+   "exampleZh": "他的女朋友会做饭。",
+   "exampleEn": "His girlfriend can cook.",
+   "audioId": "aud-w-nvpengyou",
+   "introducedIn": "hsk1-11"
+  },
+  {
+   "dictId": "w-nvshi",
+   "syllabusNo": 155,
+   "hanzi": "女士",
+   "pinyin": "nǚshì",
+   "pinyinPlain": "nvshi",
+   "pos": "noun",
+   "senses": [
+    "lady",
+    "madam"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "女",
+    "士"
+   ],
+   "exampleZh": "女士，请问您要买什么？",
+   "exampleEn": "Madam, may I ask what you would like to buy?",
+   "audioId": "aud-w-nvshi",
+   "introducedIn": "hsk1-11"
+  },
+  {
+   "dictId": "w-pengyou",
+   "syllabusNo": 156,
+   "hanzi": "朋友",
+   "pinyin": "péngyou",
+   "pinyinPlain": "pengyou",
+   "pos": "noun",
+   "senses": [
+    "friend"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "朋",
+    "友"
+   ],
+   "exampleZh": "他是我在中国认识的朋友。",
+   "exampleEn": "He is a friend I made in China.",
+   "audioId": "aud-w-pengyou",
+   "introducedIn": "hsk1-11"
+  },
+  {
+   "dictId": "w-pianyi",
+   "syllabusNo": 157,
+   "hanzi": "便宜",
+   "pinyin": "piányi",
+   "pinyinPlain": "pianyi",
+   "pos": "adjective",
+   "senses": [
+    "cheap",
+    "inexpensive"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "便",
+    "宜"
+   ],
+   "exampleZh": "这里的苹果很便宜。",
+   "exampleEn": "The apples here are very cheap.",
+   "audioId": "aud-w-pianyi",
+   "introducedIn": "hsk1-08"
+  },
+  {
+   "dictId": "w-piaoliang",
+   "syllabusNo": 158,
+   "hanzi": "漂亮",
+   "pinyin": "piàoliang",
+   "pinyinPlain": "piaoliang",
+   "pos": "adjective",
+   "senses": [
+    "pretty",
+    "beautiful"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "漂",
+    "亮"
+   ],
+   "exampleZh": "她穿的这件衣服真漂亮。",
+   "exampleEn": "The clothes she is wearing are really pretty.",
+   "audioId": "aud-w-piaoliang",
+   "introducedIn": "hsk1-18"
+  },
+  {
+   "dictId": "w-pingguo",
+   "syllabusNo": 159,
+   "hanzi": "苹果",
+   "pinyin": "píngguǒ",
+   "pinyinPlain": "pingguo",
+   "pos": "noun",
+   "senses": [
+    "apple"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "苹",
+    "果"
+   ],
+   "exampleZh": "我买了五个苹果。",
+   "exampleEn": "I bought five apples.",
+   "audioId": "aud-w-pingguo",
+   "introducedIn": "hsk1-26"
+  },
+  {
+   "dictId": "w-qi",
+   "syllabusNo": 160,
+   "hanzi": "七",
+   "pinyin": "qī",
+   "pinyinPlain": "qi",
+   "pos": "numeral",
+   "senses": [
+    "seven"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "七"
+   ],
+   "exampleZh": "他的儿子今年七岁了。",
+   "exampleEn": "His son is seven years old this year.",
+   "audioId": "aud-w-qi",
+   "introducedIn": "hsk1-02"
+  },
+  {
+   "dictId": "w-qichuang",
+   "syllabusNo": 161,
+   "hanzi": "起床",
+   "pinyin": "qǐchuáng",
+   "pinyinPlain": "qichuang",
+   "pos": "verb",
+   "senses": [
+    "to get up",
+    "to get out of bed"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "起",
+    "床"
+   ],
+   "exampleZh": "我明天六点要起床。",
+   "exampleEn": "I have to get up at six tomorrow.",
+   "audioId": "aud-w-qichuang",
+   "introducedIn": "hsk1-23"
+  },
+  {
+   "dictId": "w-qian",
+   "syllabusNo": 162,
+   "hanzi": "千",
+   "pinyin": "qiān",
+   "pinyinPlain": "qian",
+   "pos": "numeral",
+   "senses": [
+    "thousand"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "千"
+   ],
+   "exampleZh": "这本书有两千个汉字。",
+   "exampleEn": "This book has two thousand Chinese characters.",
+   "audioId": "aud-w-qian",
+   "introducedIn": "hsk1-26"
+  },
+  {
+   "dictId": "w-qian-2",
+   "syllabusNo": 163,
+   "hanzi": "前",
+   "pinyin": "qián",
+   "pinyinPlain": "qian",
+   "pos": "noun",
+   "senses": [
+    "before",
+    "in front",
+    "ago"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "前"
+   ],
+   "exampleZh": "椅子在桌子前。",
+   "exampleEn": "The chair is in front of the table.",
+   "audioId": "aud-w-qian-2",
+   "introducedIn": "hsk1-22"
+  },
+  {
+   "dictId": "w-qian-3",
+   "syllabusNo": 164,
+   "hanzi": "钱",
+   "pinyin": "qián",
+   "pinyinPlain": "qian",
+   "pos": "noun",
+   "senses": [
+    "money"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "钱"
+   ],
+   "exampleZh": "买这本书要多少钱？",
+   "exampleEn": "How much does this book cost?",
+   "audioId": "aud-w-qian-3",
+   "introducedIn": "hsk1-08"
+  },
+  {
+   "dictId": "w-qing",
+   "syllabusNo": 165,
+   "hanzi": "请",
+   "pinyin": "qǐng",
+   "pinyinPlain": "qing",
+   "pos": "verb",
+   "senses": [
+    "please",
+    "to invite",
+    "to request"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "请"
+   ],
+   "exampleZh": "请他来我家吃饭。",
+   "exampleEn": "Invite him to my home for dinner.",
+   "audioId": "aud-w-qing",
+   "introducedIn": "hsk1-19"
+  },
+  {
+   "dictId": "w-qingwen",
+   "syllabusNo": 166,
+   "hanzi": "请问",
+   "pinyin": "qǐngwèn",
+   "pinyinPlain": "qingwen",
+   "pos": "verb",
+   "senses": [
+    "excuse me, may I ask"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "请",
+    "问"
+   ],
+   "exampleZh": "请问，学校在哪里？",
+   "exampleEn": "Excuse me, where is the school?",
+   "audioId": "aud-w-qingwen",
+   "introducedIn": "hsk1-16"
+  },
+  {
+   "dictId": "w-qu",
+   "syllabusNo": 167,
+   "hanzi": "去",
+   "pinyin": "qù",
+   "pinyinPlain": "qu",
+   "pos": "verb",
+   "senses": [
+    "to go"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "去"
+   ],
+   "exampleZh": "我下午去书店买书。",
+   "exampleEn": "In the afternoon I go to the bookstore to buy books.",
+   "audioId": "aud-w-qu",
+   "introducedIn": "hsk1-09"
+  },
+  {
+   "dictId": "w-qunian",
+   "syllabusNo": 168,
+   "hanzi": "去年",
+   "pinyin": "qùnián",
+   "pinyinPlain": "qunian",
+   "pos": "noun",
+   "senses": [
+    "last year"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "去",
+    "年"
+   ],
+   "exampleZh": "去年我来中国学习汉语。",
+   "exampleEn": "Last year I came to China to study Chinese.",
+   "audioId": "aud-w-qunian",
+   "introducedIn": "hsk1-05"
+  },
+  {
+   "dictId": "w-re",
+   "syllabusNo": 169,
+   "hanzi": "热",
+   "pinyin": "rè",
+   "pinyinPlain": "re",
+   "pos": "adjective",
+   "senses": [
+    "hot",
+    "warm"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "热"
+   ],
+   "exampleZh": "茶很热，我很喜欢。",
+   "exampleEn": "The tea is very hot; I like it a lot.",
+   "audioId": "aud-w-re",
+   "introducedIn": "hsk1-14"
+  },
+  {
+   "dictId": "w-ren",
+   "syllabusNo": 170,
+   "hanzi": "人",
+   "pinyin": "rén",
+   "pinyinPlain": "ren",
+   "pos": "noun",
+   "senses": [
+    "person",
+    "people"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "人"
+   ],
+   "exampleZh": "超市里有很多人。",
+   "exampleEn": "There are many people in the supermarket.",
+   "audioId": "aud-w-ren",
+   "introducedIn": "hsk1-03"
+  },
+  {
+   "dictId": "w-renshi",
+   "syllabusNo": 171,
+   "hanzi": "认识",
+   "pinyin": "rènshi",
+   "pinyinPlain": "renshi",
+   "pos": "verb",
+   "senses": [
+    "to know (a person)",
+    "to recognize"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "认",
+    "识"
+   ],
+   "exampleZh": "你认识我的老师吗？",
+   "exampleEn": "Do you know my teacher?",
+   "audioId": "aud-w-renshi",
+   "introducedIn": "hsk1-01"
+  },
+  {
+   "dictId": "w-ri",
+   "syllabusNo": 172,
+   "hanzi": "日",
+   "pinyin": "rì",
+   "pinyinPlain": "ri",
+   "pos": "classifier",
+   "senses": [
+    "day",
+    "Japan"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "日"
+   ],
+   "exampleZh": "今天是十月一日。",
+   "exampleEn": "Today is October 1st.",
+   "audioId": "aud-w-ri",
+   "introducedIn": "hsk1-29"
+  },
+  {
+   "dictId": "w-san",
+   "syllabusNo": 173,
+   "hanzi": "三",
+   "pinyin": "sān",
+   "pinyinPlain": "san",
+   "pos": "numeral",
+   "senses": [
+    "three"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "三"
+   ],
+   "exampleZh": "我有三个好朋友。",
+   "exampleEn": "I have three good friends.",
+   "audioId": "aud-w-san",
+   "introducedIn": "hsk1-02"
+  },
+  {
+   "dictId": "w-shangdian",
+   "syllabusNo": 174,
+   "hanzi": "商店",
+   "pinyin": "shāngdiàn",
+   "pinyinPlain": "shangdian",
+   "pos": "noun",
+   "senses": [
+    "shop",
+    "store"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "商",
+    "店"
+   ],
+   "exampleZh": "我去商店买牛奶。",
+   "exampleEn": "I go to the shop to buy milk.",
+   "audioId": "aud-w-shangdian",
+   "introducedIn": "hsk1-08"
+  },
+  {
+   "dictId": "w-shang",
+   "syllabusNo": 175,
+   "hanzi": "上",
+   "pinyin": "shàng",
+   "pinyinPlain": "shang",
+   "pos": "noun, verb",
+   "senses": [
+    "on",
+    "up",
+    "previous",
+    "to go to"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "上"
+   ],
+   "exampleZh": "我的杯子在桌子上。",
+   "exampleEn": "My cup is on the table.",
+   "audioId": "aud-w-shang",
+   "introducedIn": "hsk1-22"
+  },
+  {
+   "dictId": "w-shangban",
+   "syllabusNo": 176,
+   "hanzi": "上班",
+   "pinyin": "shàngbān",
+   "pinyinPlain": "shangban",
+   "pos": "verb",
+   "senses": [
+    "to go to work",
+    "to be on duty"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "上",
+    "班"
+   ],
+   "exampleZh": "他八点开车去上班。",
+   "exampleEn": "He drives to work at eight.",
+   "audioId": "aud-w-shangban",
+   "introducedIn": "hsk1-12"
+  },
+  {
+   "dictId": "w-shangke",
+   "syllabusNo": 177,
+   "hanzi": "上课",
+   "pinyin": "shàngkè",
+   "pinyinPlain": "shangke",
+   "pos": "verb",
+   "senses": [
+    "to have class",
+    "to attend class"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "上",
+    "课"
+   ],
+   "exampleZh": "我们八点半上课。",
+   "exampleEn": "We start class at half past eight.",
+   "audioId": "aud-w-shangke",
+   "introducedIn": "hsk1-12"
+  },
+  {
+   "dictId": "w-shangwu",
+   "syllabusNo": 178,
+   "hanzi": "上午",
+   "pinyin": "shàngwǔ",
+   "pinyinPlain": "shangwu",
+   "pos": "noun",
+   "senses": [
+    "morning (before noon)"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "上",
+    "午"
+   ],
+   "exampleZh": "上午我在家看书。",
+   "exampleEn": "In the morning I read at home.",
+   "audioId": "aud-w-shangwu",
+   "introducedIn": "hsk1-06"
+  },
+  {
+   "dictId": "w-shangxue",
+   "syllabusNo": 179,
+   "hanzi": "上学",
+   "pinyin": "shàngxué",
+   "pinyinPlain": "shangxue",
+   "pos": "verb",
+   "senses": [
+    "to go to school",
+    "to attend school"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "上",
+    "学"
+   ],
+   "exampleZh": "孩子们早上八点上学。",
+   "exampleEn": "The children go to school at eight in the morning.",
+   "audioId": "aud-w-shangxue",
+   "introducedIn": "hsk1-12"
+  },
+  {
+   "dictId": "w-shao",
+   "syllabusNo": 180,
+   "hanzi": "少",
+   "pinyin": "shǎo",
+   "pinyinPlain": "shao",
+   "pos": "adjective, verb",
+   "senses": [
+    "few",
+    "little",
+    "to lack"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "少"
+   ],
+   "exampleZh": "今天来上课的人很少。",
+   "exampleEn": "Few people came to class today.",
+   "audioId": "aud-w-shao",
+   "introducedIn": "hsk1-18"
+  },
+  {
+   "dictId": "w-sheishu",
+   "syllabusNo": 181,
+   "hanzi": "谁",
+   "pinyin": "shéi/shuí",
+   "pinyinPlain": "sheishu",
+   "pos": "pronoun",
+   "senses": [
+    "who",
+    "whom"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "谁"
+   ],
+   "exampleZh": "谁的杯子在桌子上？",
+   "exampleEn": "Whose cup is on the table?",
+   "audioId": "aud-w-sheishu",
+   "introducedIn": "hsk1-16"
+  },
+  {
+   "dictId": "w-shenme",
+   "syllabusNo": 182,
+   "hanzi": "什么",
+   "pinyin": "shénme",
+   "pinyinPlain": "shenme",
+   "pos": "pronoun",
+   "senses": [
+    "what"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "什",
+    "么"
+   ],
+   "exampleZh": "你晚饭想吃什么？",
+   "exampleEn": "What do you want to eat for dinner?",
+   "audioId": "aud-w-shenme",
+   "introducedIn": "hsk1-01"
+  },
+  {
+   "dictId": "w-shengbing",
+   "syllabusNo": 183,
+   "hanzi": "生病",
+   "pinyin": "shēngbìng",
+   "pinyinPlain": "shengbing",
+   "pos": "verb",
+   "senses": [
+    "to fall ill",
+    "to be ill"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "生",
+    "病"
+   ],
+   "exampleZh": "他生病了，今天不能上课。",
+   "exampleEn": "He is ill and cannot have class today.",
+   "audioId": "aud-w-shengbing",
+   "introducedIn": "hsk1-14"
+  },
+  {
+   "dictId": "w-shi",
+   "syllabusNo": 184,
+   "hanzi": "十",
+   "pinyin": "shí",
+   "pinyinPlain": "shi",
+   "pos": "numeral",
+   "senses": [
+    "ten"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "十"
+   ],
+   "exampleZh": "我买了十件衣服。",
+   "exampleEn": "I bought ten pieces of clothing.",
+   "audioId": "aud-w-shi",
+   "introducedIn": "hsk1-02"
+  },
+  {
+   "dictId": "w-shihou",
+   "syllabusNo": 185,
+   "hanzi": "时候",
+   "pinyin": "shíhou",
+   "pinyinPlain": "shihou",
+   "pos": "noun",
+   "senses": [
+    "time",
+    "moment",
+    "when"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "时",
+    "候"
+   ],
+   "exampleZh": "上课的时候不能吃东西。",
+   "exampleEn": "You cannot eat during class.",
+   "audioId": "aud-w-shihou",
+   "introducedIn": "hsk1-29"
+  },
+  {
+   "dictId": "w-shijian",
+   "syllabusNo": 186,
+   "hanzi": "时间",
+   "pinyin": "shíjiān",
+   "pinyinPlain": "shijian",
+   "pos": "noun",
+   "senses": [
+    "time",
+    "period"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "时",
+    "间"
+   ],
+   "exampleZh": "我没有时间看电视。",
+   "exampleEn": "I have no time to watch TV.",
+   "audioId": "aud-w-shijian",
+   "introducedIn": "hsk1-06"
+  },
+  {
+   "dictId": "w-shi-2",
+   "syllabusNo": 187,
+   "hanzi": "事",
+   "pinyin": "shì",
+   "pinyinPlain": "shi",
+   "pos": "noun",
+   "senses": [
+    "matter",
+    "affair",
+    "thing"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "事"
+   ],
+   "exampleZh": "我有事，不能来。",
+   "exampleEn": "I have something on and cannot come.",
+   "audioId": "aud-w-shi-2",
+   "introducedIn": "hsk1-27"
+  },
+  {
+   "dictId": "w-shi-3",
+   "syllabusNo": 188,
+   "hanzi": "是",
+   "pinyin": "shì",
+   "pinyinPlain": "shi",
+   "pos": "verb",
+   "senses": [
+    "to be",
+    "yes"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "是"
+   ],
+   "exampleZh": "我的老师是中国人。",
+   "exampleEn": "My teacher is Chinese.",
+   "audioId": "aud-w-shi-3",
+   "introducedIn": "hsk1-04"
+  },
+  {
+   "dictId": "w-shouji",
+   "syllabusNo": 189,
+   "hanzi": "手机",
+   "pinyin": "shǒujī",
+   "pinyinPlain": "shouji",
+   "pos": "noun",
+   "senses": [
+    "mobile phone"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "手",
+    "机"
+   ],
+   "exampleZh": "我的手机不见了。",
+   "exampleEn": "My mobile phone is missing.",
+   "audioId": "aud-w-shouji",
+   "introducedIn": "hsk1-02"
+  },
+  {
+   "dictId": "w-shu",
+   "syllabusNo": 190,
+   "hanzi": "书",
+   "pinyin": "shū",
+   "pinyinPlain": "shu",
+   "pos": "noun",
+   "senses": [
+    "book"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "书"
+   ],
+   "exampleZh": "我想买这本汉语书。",
+   "exampleEn": "I want to buy this Chinese textbook.",
+   "audioId": "aud-w-shu",
+   "introducedIn": "hsk1-24"
+  },
+  {
+   "dictId": "w-shudian",
+   "syllabusNo": 191,
+   "hanzi": "书店",
+   "pinyin": "shūdiàn",
+   "pinyinPlain": "shudian",
+   "pos": "noun",
+   "senses": [
+    "bookstore"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "书",
+    "店"
+   ],
+   "exampleZh": "我想去书店买汉语书。",
+   "exampleEn": "I want to go to the bookstore to buy a Chinese book.",
+   "audioId": "aud-w-shudian",
+   "introducedIn": "hsk1-10"
+  },
+  {
+   "dictId": "w-shui",
+   "syllabusNo": 192,
+   "hanzi": "水",
+   "pinyin": "shuǐ",
+   "pinyinPlain": "shui",
+   "pos": "noun",
+   "senses": [
+    "water"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "水"
+   ],
+   "exampleZh": "没有水，我们不能做饭。",
+   "exampleEn": "Without water we cannot cook.",
+   "audioId": "aud-w-shui",
+   "introducedIn": "hsk1-07"
+  },
+  {
+   "dictId": "w-shuiguo",
+   "syllabusNo": 193,
+   "hanzi": "水果",
+   "pinyin": "shuǐguǒ",
+   "pinyinPlain": "shuiguo",
+   "pos": "noun",
+   "senses": [
+    "fruit"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "水",
+    "果"
+   ],
+   "exampleZh": "妈妈买了很多水果。",
+   "exampleEn": "Mom bought a lot of fruit.",
+   "audioId": "aud-w-shuiguo",
+   "introducedIn": "hsk1-26"
+  },
+  {
+   "dictId": "w-shui-2",
+   "syllabusNo": 194,
+   "hanzi": "睡",
+   "pinyin": "shuì",
+   "pinyinPlain": "shui",
+   "pos": "verb",
+   "senses": [
+    "to sleep"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "睡"
+   ],
+   "exampleZh": "孩子睡了八个小时。",
+   "exampleEn": "The child slept for eight hours.",
+   "audioId": "aud-w-shui-2",
+   "introducedIn": "hsk1-23"
+  },
+  {
+   "dictId": "w-shuijiao",
+   "syllabusNo": 195,
+   "hanzi": "睡觉",
+   "pinyin": "shuìjiào",
+   "pinyinPlain": "shuijiao",
+   "pos": "verb",
+   "senses": [
+    "to sleep",
+    "to go to bed"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "睡",
+    "觉"
+   ],
+   "exampleZh": "我晚上十点睡觉。",
+   "exampleEn": "I go to bed at ten in the evening.",
+   "audioId": "aud-w-shuijiao",
+   "introducedIn": "hsk1-23"
+  },
+  {
+   "dictId": "w-shuo",
+   "syllabusNo": 196,
+   "hanzi": "说",
+   "pinyin": "shuō",
+   "pinyinPlain": "shuo",
+   "pos": "verb",
+   "senses": [
+    "to say",
+    "to speak"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "说"
+   ],
+   "exampleZh": "他说的汉语很好听。",
+   "exampleEn": "The Chinese he speaks sounds very nice.",
+   "audioId": "aud-w-shuo",
+   "introducedIn": "hsk1-20"
+  },
+  {
+   "dictId": "w-shuohua",
+   "syllabusNo": 197,
+   "hanzi": "说话",
+   "pinyin": "shuōhuà",
+   "pinyinPlain": "shuohua",
+   "pos": "verb",
+   "senses": [
+    "to speak",
+    "to talk"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "说",
+    "话"
+   ],
+   "exampleZh": "上课的时候不要说话。",
+   "exampleEn": "Do not talk during class.",
+   "audioId": "aud-w-shuohua",
+   "introducedIn": "hsk1-20"
+  },
+  {
+   "dictId": "w-si",
+   "syllabusNo": 198,
+   "hanzi": "四",
+   "pinyin": "sì",
+   "pinyinPlain": "si",
+   "pos": "numeral",
+   "senses": [
+    "four"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "四"
+   ],
+   "exampleZh": "桌子上有四个苹果。",
+   "exampleEn": "There are four apples on the table.",
+   "audioId": "aud-w-si",
+   "introducedIn": "hsk1-02"
+  },
+  {
+   "dictId": "w-sui",
+   "syllabusNo": 199,
+   "hanzi": "岁",
+   "pinyin": "suì",
+   "pinyinPlain": "sui",
+   "pos": "classifier",
+   "senses": [
+    "year (of age)"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "岁"
+   ],
+   "exampleZh": "我今年二十岁了。",
+   "exampleEn": "I am twenty years old this year.",
+   "audioId": "aud-w-sui",
+   "introducedIn": "hsk1-02"
+  },
+  {
+   "dictId": "w-ta",
+   "syllabusNo": 200,
+   "hanzi": "他",
+   "pinyin": "tā",
+   "pinyinPlain": "ta",
+   "pos": "pronoun",
+   "senses": [
+    "he",
+    "him"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "他"
+   ],
+   "exampleZh": "他是我的汉语老师。",
+   "exampleEn": "He is my Chinese teacher.",
+   "audioId": "aud-w-ta",
+   "introducedIn": "hsk1-25"
+  },
+  {
+   "dictId": "w-tamen",
+   "syllabusNo": 201,
+   "hanzi": "他们",
+   "pinyin": "tāmen",
+   "pinyinPlain": "tamen",
+   "pos": "pronoun",
+   "senses": [
+    "they",
+    "them"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "他",
+    "们"
+   ],
+   "exampleZh": "他们都是我的同学。",
+   "exampleEn": "They are all my classmates.",
+   "audioId": "aud-w-tamen",
+   "introducedIn": "hsk1-25"
+  },
+  {
+   "dictId": "w-ta-2",
+   "syllabusNo": 202,
+   "hanzi": "它",
+   "pinyin": "tā",
+   "pinyinPlain": "ta",
+   "pos": "pronoun",
+   "senses": [
+    "it (for things and animals)"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "它"
+   ],
+   "exampleZh": "那只狗是我的，它很小。",
+   "exampleEn": "That dog is mine; it is very small.",
+   "audioId": "aud-w-ta-2",
+   "introducedIn": "hsk1-25"
+  },
+  {
+   "dictId": "w-tamen-2",
+   "syllabusNo": 203,
+   "hanzi": "它们",
+   "pinyin": "tāmen",
+   "pinyinPlain": "tamen",
+   "pos": "pronoun",
+   "senses": [
+    "they (for things and animals)"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "它",
+    "们"
+   ],
+   "exampleZh": "这些苹果很大，它们很便宜。",
+   "exampleEn": "These apples are big; they are very cheap.",
+   "audioId": "aud-w-tamen-2",
+   "introducedIn": "hsk1-25"
+  },
+  {
+   "dictId": "w-ta-3",
+   "syllabusNo": 204,
+   "hanzi": "她",
+   "pinyin": "tā",
+   "pinyinPlain": "ta",
+   "pos": "pronoun",
+   "senses": [
+    "she",
+    "her"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "她"
+   ],
+   "exampleZh": "她是我的妹妹。",
+   "exampleEn": "She is my younger sister.",
+   "audioId": "aud-w-ta-3",
+   "introducedIn": "hsk1-25"
+  },
+  {
+   "dictId": "w-tamen-3",
+   "syllabusNo": 205,
+   "hanzi": "她们",
+   "pinyin": "tāmen",
+   "pinyinPlain": "tamen",
+   "pos": "pronoun",
+   "senses": [
+    "they (for women)"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "她",
+    "们"
+   ],
+   "exampleZh": "她们是我的姐姐和妹妹。",
+   "exampleEn": "They are my older sister and younger sister.",
+   "audioId": "aud-w-tamen-3",
+   "introducedIn": "hsk1-25"
+  },
+  {
+   "dictId": "w-tai",
+   "syllabusNo": 206,
+   "hanzi": "太",
+   "pinyin": "tài",
+   "pinyinPlain": "tai",
+   "pos": "adverb",
+   "senses": [
+    "too",
+    "excessively",
+    "extremely"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "太"
+   ],
+   "exampleZh": "这个苹果太贵了。",
+   "exampleEn": "This apple is too expensive.",
+   "audioId": "aud-w-tai",
+   "introducedIn": "hsk1-17"
+  },
+  {
+   "dictId": "w-tian",
+   "syllabusNo": 207,
+   "hanzi": "天",
+   "pinyin": "tiān",
+   "pinyinPlain": "tian",
+   "pos": "noun, classifier",
+   "senses": [
+    "day",
+    "sky",
+    "heaven"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "天"
+   ],
+   "exampleZh": "他在中国住了三天。",
+   "exampleEn": "He stayed in China for three days.",
+   "audioId": "aud-w-tian",
+   "introducedIn": "hsk1-05"
+  },
+  {
+   "dictId": "w-tianqi",
+   "syllabusNo": 208,
+   "hanzi": "天气",
+   "pinyin": "tiānqì",
+   "pinyinPlain": "tianqi",
+   "pos": "noun",
+   "senses": [
+    "weather"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "天",
+    "气"
+   ],
+   "exampleZh": "今天天气不冷不热。",
+   "exampleEn": "The weather today is neither cold nor hot.",
+   "audioId": "aud-w-tianqi",
+   "introducedIn": "hsk1-14"
+  },
+  {
+   "dictId": "w-ting",
+   "syllabusNo": 209,
+   "hanzi": "听",
+   "pinyin": "tīng",
+   "pinyinPlain": "ting",
+   "pos": "verb",
+   "senses": [
+    "to listen",
+    "to hear"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "听"
+   ],
+   "exampleZh": "我喜欢听汉语歌。",
+   "exampleEn": "I like listening to Chinese songs.",
+   "audioId": "aud-w-ting",
+   "introducedIn": "hsk1-20"
+  },
+  {
+   "dictId": "w-tingjian",
+   "syllabusNo": 210,
+   "hanzi": "听见",
+   "pinyin": "tīngjiàn",
+   "pinyinPlain": "tingjian",
+   "pos": "verb",
+   "senses": [
+    "to hear"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "听",
+    "见"
+   ],
+   "exampleZh": "我听见他在唱歌。",
+   "exampleEn": "I heard him singing.",
+   "audioId": "aud-w-tingjian",
+   "introducedIn": "hsk1-20"
+  },
+  {
+   "dictId": "w-tongxue",
+   "syllabusNo": 211,
+   "hanzi": "同学",
+   "pinyin": "tóngxué",
+   "pinyinPlain": "tongxue",
+   "pos": "noun",
+   "senses": [
+    "classmate"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "同",
+    "学"
+   ],
+   "exampleZh": "我的同学都很会唱歌。",
+   "exampleEn": "All my classmates sing very well.",
+   "audioId": "aud-w-tongxue",
+   "introducedIn": "hsk1-11"
+  },
+  {
+   "dictId": "w-wai",
+   "syllabusNo": 212,
+   "hanzi": "外",
+   "pinyin": "wài",
+   "pinyinPlain": "wai",
+   "pos": "noun",
+   "senses": [
+    "outside",
+    "external"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "外"
+   ],
+   "exampleZh": "他们都是外国人。",
+   "exampleEn": "They are all foreigners.",
+   "audioId": "aud-w-wai",
+   "introducedIn": "hsk1-22"
+  },
+  {
+   "dictId": "w-waibian",
+   "syllabusNo": 213,
+   "hanzi": "外边",
+   "pinyin": "wàibian",
+   "pinyinPlain": "waibian",
+   "pos": "noun",
+   "senses": [
+    "outside"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "外",
+    "边"
+   ],
+   "exampleZh": "外边下雪了，很冷。",
+   "exampleEn": "It is snowing outside; it's very cold.",
+   "audioId": "aud-w-waibian",
+   "introducedIn": "hsk1-22"
+  },
+  {
+   "dictId": "w-wan",
+   "syllabusNo": 214,
+   "hanzi": "玩",
+   "pinyin": "wán",
+   "pinyinPlain": "wan",
+   "pos": "verb",
+   "senses": [
+    "to play",
+    "to have fun"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "玩"
+   ],
+   "exampleZh": "孩子们喜欢玩。",
+   "exampleEn": "The children like to play.",
+   "audioId": "aud-w-wan",
+   "introducedIn": "hsk1-13"
+  },
+  {
+   "dictId": "w-wan-2",
+   "syllabusNo": 215,
+   "hanzi": "晚",
+   "pinyin": "wǎn",
+   "pinyinPlain": "wan",
+   "pos": "adjective",
+   "senses": [
+    "late",
+    "evening"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "晚"
+   ],
+   "exampleZh": "他今天来晚了。",
+   "exampleEn": "He came late today.",
+   "audioId": "aud-w-wan-2",
+   "introducedIn": "hsk1-23"
+  },
+  {
+   "dictId": "w-wanfan",
+   "syllabusNo": 216,
+   "hanzi": "晚饭",
+   "pinyin": "wǎnfàn",
+   "pinyinPlain": "wanfan",
+   "pos": "noun",
+   "senses": [
+    "dinner",
+    "supper"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "晚",
+    "饭"
+   ],
+   "exampleZh": "晚饭我们吃米饭和鸡蛋。",
+   "exampleEn": "For dinner we eat rice and eggs.",
+   "audioId": "aud-w-wanfan",
+   "introducedIn": "hsk1-23"
+  },
+  {
+   "dictId": "w-wanshang",
+   "syllabusNo": 217,
+   "hanzi": "晚上",
+   "pinyin": "wǎnshang",
+   "pinyinPlain": "wanshang",
+   "pos": "noun",
+   "senses": [
+    "evening",
+    "night"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "晚",
+    "上"
+   ],
+   "exampleZh": "晚上我和妈妈喝茶。",
+   "exampleEn": "In the evening I drink tea with my mom.",
+   "audioId": "aud-w-wanshang",
+   "introducedIn": "hsk1-06"
+  },
+  {
+   "dictId": "w-wei",
+   "syllabusNo": 218,
+   "hanzi": "喂",
+   "pinyin": "wèi",
+   "pinyinPlain": "wei",
+   "pos": "interjection",
+   "senses": [
+    "hello (on the phone)",
+    "to feed"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "喂"
+   ],
+   "exampleZh": "喂，你妈妈在家吗？",
+   "exampleEn": "Hello, is your mom at home?",
+   "audioId": "aud-w-wei",
+   "introducedIn": "hsk1-19"
+  },
+  {
+   "dictId": "w-wen",
+   "syllabusNo": 219,
+   "hanzi": "问",
+   "pinyin": "wèn",
+   "pinyinPlain": "wen",
+   "pos": "verb",
+   "senses": [
+    "to ask"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "问"
+   ],
+   "exampleZh": "我去问我的老师。",
+   "exampleEn": "I go to ask my teacher.",
+   "audioId": "aud-w-wen",
+   "introducedIn": "hsk1-16"
+  },
+  {
+   "dictId": "w-wenti",
+   "syllabusNo": 220,
+   "hanzi": "问题",
+   "pinyin": "wèntí",
+   "pinyinPlain": "wenti",
+   "pos": "noun",
+   "senses": [
+    "question",
+    "problem"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "问",
+    "题"
+   ],
+   "exampleZh": "这个问题很好。",
+   "exampleEn": "This is a very good question.",
+   "audioId": "aud-w-wenti",
+   "introducedIn": "hsk1-16"
+  },
+  {
+   "dictId": "w-wo",
+   "syllabusNo": 221,
+   "hanzi": "我",
+   "pinyin": "wǒ",
+   "pinyinPlain": "wo",
+   "pos": "pronoun",
+   "senses": [
+    "I",
+    "me"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "我"
+   ],
+   "exampleZh": "我很喜欢学汉语。",
+   "exampleEn": "I really like learning Chinese.",
+   "audioId": "aud-w-wo",
+   "introducedIn": "hsk1-01"
+  },
+  {
+   "dictId": "w-women",
+   "syllabusNo": 222,
+   "hanzi": "我们",
+   "pinyin": "wǒmen",
+   "pinyinPlain": "women",
+   "pos": "pronoun",
+   "senses": [
+    "we",
+    "us"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "我",
+    "们"
+   ],
+   "exampleZh": "我们星期日去看电影。",
+   "exampleEn": "We go to the movies on Sundays.",
+   "audioId": "aud-w-women",
+   "introducedIn": "hsk1-25"
+  },
+  {
+   "dictId": "w-wu",
+   "syllabusNo": 223,
+   "hanzi": "五",
+   "pinyin": "wǔ",
+   "pinyinPlain": "wu",
+   "pos": "numeral",
+   "senses": [
+    "five"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "五"
+   ],
+   "exampleZh": "我有五本汉语书。",
+   "exampleEn": "I have five Chinese books.",
+   "audioId": "aud-w-wu",
+   "introducedIn": "hsk1-02"
+  },
+  {
+   "dictId": "w-wufan",
+   "syllabusNo": 224,
+   "hanzi": "午饭",
+   "pinyin": "wǔfàn",
+   "pinyinPlain": "wufan",
+   "pos": "noun",
+   "senses": [
+    "lunch"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "午",
+    "饭"
+   ],
+   "exampleZh": "中午我和爸爸吃午饭。",
+   "exampleEn": "At noon I have lunch with my dad.",
+   "audioId": "aud-w-wufan",
+   "introducedIn": "hsk1-23"
+  },
+  {
+   "dictId": "w-xihuan",
+   "syllabusNo": 225,
+   "hanzi": "喜欢",
+   "pinyin": "xǐhuan",
+   "pinyinPlain": "xihuan",
+   "pos": "verb",
+   "senses": [
+    "to like",
+    "to be fond of"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "喜",
+    "欢"
+   ],
+   "exampleZh": "孩子们都很喜欢猫。",
+   "exampleEn": "The children all like cats very much.",
+   "audioId": "aud-w-xihuan",
+   "introducedIn": "hsk1-13"
+  },
+  {
+   "dictId": "w-xia",
+   "syllabusNo": 226,
+   "hanzi": "下",
+   "pinyin": "xià",
+   "pinyinPlain": "xia",
+   "pos": "noun, verb, classifier",
+   "senses": [
+    "down",
+    "below",
+    "next",
+    "to fall (rain)"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "下"
+   ],
+   "exampleZh": "桌子下有一只猫。",
+   "exampleEn": "There is a cat under the table.",
+   "audioId": "aud-w-xia",
+   "introducedIn": "hsk1-22"
+  },
+  {
+   "dictId": "w-xiaban",
+   "syllabusNo": 227,
+   "hanzi": "下班",
+   "pinyin": "xiàbān",
+   "pinyinPlain": "xiaban",
+   "pos": "verb",
+   "senses": [
+    "to finish work",
+    "to get off work"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "下",
+    "班"
+   ],
+   "exampleZh": "我爸爸六点下班回家。",
+   "exampleEn": "My dad gets off work and comes home at six.",
+   "audioId": "aud-w-xiaban",
+   "introducedIn": "hsk1-12"
+  },
+  {
+   "dictId": "w-xiake",
+   "syllabusNo": 228,
+   "hanzi": "下课",
+   "pinyin": "xiàkè",
+   "pinyinPlain": "xiake",
+   "pos": "verb",
+   "senses": [
+    "to finish class",
+    "class is over"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "下",
+    "课"
+   ],
+   "exampleZh": "下课了，我们去吃饭吧。",
+   "exampleEn": "Class is over; let's go eat.",
+   "audioId": "aud-w-xiake",
+   "introducedIn": "hsk1-12"
+  },
+  {
+   "dictId": "w-xiawu",
+   "syllabusNo": 229,
+   "hanzi": "下午",
+   "pinyin": "xiàwǔ",
+   "pinyinPlain": "xiawu",
+   "pos": "noun",
+   "senses": [
+    "afternoon"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "下",
+    "午"
+   ],
+   "exampleZh": "下午三点我去超市。",
+   "exampleEn": "I go to the supermarket at three in the afternoon.",
+   "audioId": "aud-w-xiawu",
+   "introducedIn": "hsk1-06"
+  },
+  {
+   "dictId": "w-xiayu",
+   "syllabusNo": 230,
+   "hanzi": "下雨",
+   "pinyin": "xià yǔ",
+   "pinyinPlain": "xiayu",
+   "pos": "",
+   "senses": [
+    "to rain"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "下",
+    "雨"
+   ],
+   "exampleZh": "今天下午会下雨吗？",
+   "exampleEn": "Will it rain this afternoon?",
+   "audioId": "aud-w-xiayu",
+   "introducedIn": "hsk1-14"
+  },
+  {
+   "dictId": "w-xiansheng",
+   "syllabusNo": 231,
+   "hanzi": "先生",
+   "pinyin": "xiānsheng",
+   "pinyinPlain": "xiansheng",
+   "pos": "noun",
+   "senses": [
+    "mister",
+    "sir",
+    "gentleman"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "先",
+    "生"
+   ],
+   "exampleZh": "先生，你要买什么？",
+   "exampleEn": "Sir, what would you like to buy?",
+   "audioId": "aud-w-xiansheng",
+   "introducedIn": "hsk1-11"
+  },
+  {
+   "dictId": "w-xianzai",
+   "syllabusNo": 232,
+   "hanzi": "现在",
+   "pinyin": "xiànzài",
+   "pinyinPlain": "xianzai",
+   "pos": "noun",
+   "senses": [
+    "now",
+    "at present"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "现",
+    "在"
+   ],
+   "exampleZh": "现在是上课时间。",
+   "exampleEn": "It is class time now.",
+   "audioId": "aud-w-xianzai",
+   "introducedIn": "hsk1-06"
+  },
+  {
+   "dictId": "w-xiang",
+   "syllabusNo": 233,
+   "hanzi": "想",
+   "pinyin": "xiǎng",
+   "pinyinPlain": "xiang",
+   "pos": "verb",
+   "senses": [
+    "to want",
+    "to think",
+    "to miss"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "想"
+   ],
+   "exampleZh": "我很想我的家人。",
+   "exampleEn": "I really miss my family.",
+   "audioId": "aud-w-xiang",
+   "introducedIn": "hsk1-13"
+  },
+  {
+   "dictId": "w-xiao",
+   "syllabusNo": 234,
+   "hanzi": "小",
+   "pinyin": "xiǎo",
+   "pinyinPlain": "xiao",
+   "pos": "adjective, prefix",
+   "senses": [
+    "small",
+    "little",
+    "young"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "小"
+   ],
+   "exampleZh": "这个房间太小了。",
+   "exampleEn": "This room is too small.",
+   "audioId": "aud-w-xiao",
+   "introducedIn": "hsk1-18"
+  },
+  {
+   "dictId": "w-xiaopengyou",
+   "syllabusNo": 235,
+   "hanzi": "小朋友",
+   "pinyin": "xiǎopéngyǒu",
+   "pinyinPlain": "xiaopengyou",
+   "pos": "noun",
+   "senses": [
+    "child (form of address)",
+    "little friend"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "小",
+    "朋",
+    "友"
+   ],
+   "exampleZh": "小朋友们在唱歌。",
+   "exampleEn": "The children are singing.",
+   "audioId": "aud-w-xiaopengyou",
+   "introducedIn": "hsk1-15"
+  },
+  {
+   "dictId": "w-xiaoshi",
+   "syllabusNo": 236,
+   "hanzi": "小时",
+   "pinyin": "xiǎoshí",
+   "pinyinPlain": "xiaoshi",
+   "pos": "noun",
+   "senses": [
+    "hour"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "小",
+    "时"
+   ],
+   "exampleZh": "课有两个小时。",
+   "exampleEn": "The class lasts two hours.",
+   "audioId": "aud-w-xiaoshi",
+   "introducedIn": "hsk1-06"
+  },
+  {
+   "dictId": "w-xiaoxue",
+   "syllabusNo": 237,
+   "hanzi": "小学",
+   "pinyin": "xiǎoxué",
+   "pinyinPlain": "xiaoxue",
+   "pos": "noun",
+   "senses": [
+    "primary school",
+    "elementary school"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "小",
+    "学"
+   ],
+   "exampleZh": "我的孩子在小学上学。",
+   "exampleEn": "My child goes to primary school.",
+   "audioId": "aud-w-xiaoxue",
+   "introducedIn": "hsk1-24"
+  },
+  {
+   "dictId": "w-xiaoxuesheng",
+   "syllabusNo": 238,
+   "hanzi": "小学生",
+   "pinyin": "xiǎoxuéshēng",
+   "pinyinPlain": "xiaoxuesheng",
+   "pos": "noun",
+   "senses": [
+    "primary school student"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "小",
+    "学",
+    "生"
+   ],
+   "exampleZh": "小学生们都在学校。",
+   "exampleEn": "The primary school students are all at school.",
+   "audioId": "aud-w-xiaoxuesheng",
+   "introducedIn": "hsk1-24"
+  },
+  {
+   "dictId": "w-xie",
+   "syllabusNo": 239,
+   "hanzi": "些",
+   "pinyin": "xiē",
+   "pinyinPlain": "xie",
+   "pos": "classifier",
+   "senses": [
+    "some",
+    "a few (measure)"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "些"
+   ],
+   "exampleZh": "我想买一些水果。",
+   "exampleEn": "I want to buy some fruit.",
+   "audioId": "aud-w-xie",
+   "introducedIn": "hsk1-21"
+  },
+  {
+   "dictId": "w-xie-2",
+   "syllabusNo": 240,
+   "hanzi": "写",
+   "pinyin": "xiě",
+   "pinyinPlain": "xie",
+   "pos": "verb",
+   "senses": [
+    "to write"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "写"
+   ],
+   "exampleZh": "请写你的名字。",
+   "exampleEn": "Please write your name.",
+   "audioId": "aud-w-xie-2",
+   "introducedIn": "hsk1-12"
+  },
+  {
+   "dictId": "w-xiexie",
+   "syllabusNo": 241,
+   "hanzi": "谢谢",
+   "pinyin": "xièxie",
+   "pinyinPlain": "xiexie",
+   "pos": "verb",
+   "senses": [
+    "thank you",
+    "thanks"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "谢"
+   ],
+   "exampleZh": "谢谢你的苹果。",
+   "exampleEn": "Thank you for the apple.",
+   "audioId": "aud-w-xiexie",
+   "introducedIn": "hsk1-01"
+  },
+  {
+   "dictId": "w-xin",
+   "syllabusNo": 242,
+   "hanzi": "新",
+   "pinyin": "xīn",
+   "pinyinPlain": "xin",
+   "pos": "adjective",
+   "senses": [
+    "new"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "新"
+   ],
+   "exampleZh": "这是一本新汉语书。",
+   "exampleEn": "This is a new Chinese textbook.",
+   "audioId": "aud-w-xin",
+   "introducedIn": "hsk1-18"
+  },
+  {
+   "dictId": "w-xingqi",
+   "syllabusNo": 243,
+   "hanzi": "星期",
+   "pinyin": "xīngqī",
+   "pinyinPlain": "xingqi",
+   "pos": "noun",
+   "senses": [
+    "week"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "星",
+    "期"
+   ],
+   "exampleZh": "这个星期我很忙。",
+   "exampleEn": "I am very busy this week.",
+   "audioId": "aud-w-xingqi",
+   "introducedIn": "hsk1-05"
+  },
+  {
+   "dictId": "w-xingqiri",
+   "syllabusNo": 244,
+   "hanzi": "星期日",
+   "pinyin": "xīngqīrì",
+   "pinyinPlain": "xingqiri",
+   "pos": "noun",
+   "senses": [
+    "Sunday"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "星",
+    "期",
+    "日"
+   ],
+   "exampleZh": "星期日我不去学校。",
+   "exampleEn": "On Sundays I do not go to school.",
+   "audioId": "aud-w-xingqiri",
+   "introducedIn": "hsk1-29"
+  },
+  {
+   "dictId": "w-xingqitian",
+   "syllabusNo": 245,
+   "hanzi": "星期天",
+   "pinyin": "xīngqītiān",
+   "pinyinPlain": "xingqitian",
+   "pos": "noun",
+   "senses": [
+    "Sunday (colloquial)"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "星",
+    "期",
+    "天"
+   ],
+   "exampleZh": "星期天我们不去上班。",
+   "exampleEn": "We do not go to work on Sundays.",
+   "audioId": "aud-w-xingqitian",
+   "introducedIn": "hsk1-29"
+  },
+  {
+   "dictId": "w-xiuxi",
+   "syllabusNo": 246,
+   "hanzi": "休息",
+   "pinyin": "xiūxi",
+   "pinyinPlain": "xiuxi",
+   "pos": "verb",
+   "senses": [
+    "to rest",
+    "to take a break"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "休",
+    "息"
+   ],
+   "exampleZh": "工作两个小时，休息十分钟。",
+   "exampleEn": "Work for two hours, then rest for ten minutes.",
+   "audioId": "aud-w-xiuxi",
+   "introducedIn": "hsk1-23"
+  },
+  {
+   "dictId": "w-xue",
+   "syllabusNo": 247,
+   "hanzi": "学",
+   "pinyin": "xué",
+   "pinyinPlain": "xue",
+   "pos": "verb",
+   "senses": [
+    "to learn",
+    "to study"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "学"
+   ],
+   "exampleZh": "我想学做中国菜。",
+   "exampleEn": "I want to learn to cook Chinese food.",
+   "audioId": "aud-w-xue",
+   "introducedIn": "hsk1-24"
+  },
+  {
+   "dictId": "w-xuesheng",
+   "syllabusNo": 248,
+   "hanzi": "学生",
+   "pinyin": "xuéshēng",
+   "pinyinPlain": "xuesheng",
+   "pos": "noun",
+   "senses": [
+    "student"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "学",
+    "生"
+   ],
+   "exampleZh": "我们学校有五百个学生。",
+   "exampleEn": "Our school has five hundred students.",
+   "audioId": "aud-w-xuesheng",
+   "introducedIn": "hsk1-11"
+  },
+  {
+   "dictId": "w-xuexi",
+   "syllabusNo": 249,
+   "hanzi": "学习",
+   "pinyin": "xuéxí",
+   "pinyinPlain": "xuexi",
+   "pos": "verb",
+   "senses": [
+    "to study",
+    "to learn"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "学",
+    "习"
+   ],
+   "exampleZh": "我们学习汉语。",
+   "exampleEn": "We study Chinese.",
+   "audioId": "aud-w-xuexi",
+   "introducedIn": "hsk1-12"
+  },
+  {
+   "dictId": "w-xuexiao",
+   "syllabusNo": 250,
+   "hanzi": "学校",
+   "pinyin": "xuéxiào",
+   "pinyinPlain": "xuexiao",
+   "pos": "noun",
+   "senses": [
+    "school"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "学",
+    "校"
+   ],
+   "exampleZh": "我们的学校很大很漂亮。",
+   "exampleEn": "Our school is big and beautiful.",
+   "audioId": "aud-w-xuexiao",
+   "introducedIn": "hsk1-10"
+  },
+  {
+   "dictId": "w-xue-2",
+   "syllabusNo": 251,
+   "hanzi": "雪",
+   "pinyin": "xuě",
+   "pinyinPlain": "xue",
+   "pos": "noun",
+   "senses": [
+    "snow"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "雪"
+   ],
+   "exampleZh": "外边的雪很大。",
+   "exampleEn": "The snow outside is very heavy.",
+   "audioId": "aud-w-xue-2",
+   "introducedIn": "hsk1-14"
+  },
+  {
+   "dictId": "w-yao",
+   "syllabusNo": 252,
+   "hanzi": "要",
+   "pinyin": "yào",
+   "pinyinPlain": "yao",
+   "pos": "verb",
+   "senses": [
+    "to want",
+    "to be going to",
+    "need"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "要"
+   ],
+   "exampleZh": "明天我要去买水果。",
+   "exampleEn": "Tomorrow I am going to buy fruit.",
+   "audioId": "aud-w-yao",
+   "introducedIn": "hsk1-13"
+  },
+  {
+   "dictId": "w-ye",
+   "syllabusNo": 253,
+   "hanzi": "也",
+   "pinyin": "yě",
+   "pinyinPlain": "ye",
+   "pos": "adverb",
+   "senses": [
+    "also",
+    "too"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "也"
+   ],
+   "exampleZh": "他也喜欢看中国电影。",
+   "exampleEn": "He also likes watching Chinese movies.",
+   "audioId": "aud-w-ye",
+   "introducedIn": "hsk1-01"
+  },
+  {
+   "dictId": "w-yi",
+   "syllabusNo": 254,
+   "hanzi": "一",
+   "pinyin": "yī",
+   "pinyinPlain": "yi",
+   "pos": "numeral",
+   "senses": [
+    "one"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "一"
+   ],
+   "exampleZh": "他有一个中国朋友。",
+   "exampleEn": "He has a Chinese friend.",
+   "audioId": "aud-w-yi",
+   "introducedIn": "hsk1-02"
+  },
+  {
+   "dictId": "w-yiban",
+   "syllabusNo": 255,
+   "hanzi": "一半",
+   "pinyin": "yíbàn",
+   "pinyinPlain": "yiban",
+   "pos": "numeral",
+   "senses": [
+    "half (of something)"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "一",
+    "半"
+   ],
+   "exampleZh": "我吃了一半米饭。",
+   "exampleEn": "I ate half of the rice.",
+   "audioId": "aud-w-yiban",
+   "introducedIn": "hsk1-28"
+  },
+  {
+   "dictId": "w-yidianr",
+   "syllabusNo": 256,
+   "hanzi": "一点儿",
+   "pinyin": "yìdiǎnr",
+   "pinyinPlain": "yidianr",
+   "pos": "numeral-classifier",
+   "senses": [
+    "a little",
+    "a bit"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "一",
+    "点",
+    "儿"
+   ],
+   "exampleZh": "请再给我一点儿米饭。",
+   "exampleEn": "Please give me a little more rice.",
+   "audioId": "aud-w-yidianr",
+   "introducedIn": "hsk1-28"
+  },
+  {
+   "dictId": "w-yixia",
+   "syllabusNo": 257,
+   "hanzi": "一下",
+   "pinyin": "yíxià",
+   "pinyinPlain": "yixia",
+   "pos": "numeral-classifier",
+   "senses": [
+    "once",
+    "briefly"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "一",
+    "下"
+   ],
+   "exampleZh": "我看一下你的手机。",
+   "exampleEn": "Let me take a quick look at your phone.",
+   "audioId": "aud-w-yixia",
+   "introducedIn": "hsk1-28"
+  },
+  {
+   "dictId": "w-yixie",
+   "syllabusNo": 258,
+   "hanzi": "一些",
+   "pinyin": "yìxiē",
+   "pinyinPlain": "yixie",
+   "pos": "numeral-classifier",
+   "senses": [
+    "some",
+    "a few"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "一",
+    "些"
+   ],
+   "exampleZh": "我想问一些问题。",
+   "exampleEn": "I want to ask some questions.",
+   "audioId": "aud-w-yixie",
+   "introducedIn": "hsk1-28"
+  },
+  {
+   "dictId": "w-yifu",
+   "syllabusNo": 259,
+   "hanzi": "衣服",
+   "pinyin": "yīfu",
+   "pinyinPlain": "yifu",
+   "pos": "noun",
+   "senses": [
+    "clothes",
+    "clothing"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "衣",
+    "服"
+   ],
+   "exampleZh": "天冷了，要多穿衣服。",
+   "exampleEn": "It's getting cold; wear more clothes.",
+   "audioId": "aud-w-yifu",
+   "introducedIn": "hsk1-15"
+  },
+  {
+   "dictId": "w-yisheng",
+   "syllabusNo": 260,
+   "hanzi": "医生",
+   "pinyin": "yīshēng",
+   "pinyinPlain": "yisheng",
+   "pos": "noun",
+   "senses": [
+    "doctor"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "医",
+    "生"
+   ],
+   "exampleZh": "他想去医院看医生。",
+   "exampleEn": "He wants to go to the hospital to see a doctor.",
+   "audioId": "aud-w-yisheng",
+   "introducedIn": "hsk1-14"
+  },
+  {
+   "dictId": "w-yiyuan",
+   "syllabusNo": 261,
+   "hanzi": "医院",
+   "pinyin": "yīyuàn",
+   "pinyinPlain": "yiyuan",
+   "pos": "noun",
+   "senses": [
+    "hospital"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "医",
+    "院"
+   ],
+   "exampleZh": "医院里人很多。",
+   "exampleEn": "There are many people in the hospital.",
+   "audioId": "aud-w-yiyuan",
+   "introducedIn": "hsk1-10"
+  },
+  {
+   "dictId": "w-yizi",
+   "syllabusNo": 262,
+   "hanzi": "椅子",
+   "pinyin": "yǐzi",
+   "pinyinPlain": "yizi",
+   "pos": "noun",
+   "senses": [
+    "chair"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "椅",
+    "子"
+   ],
+   "exampleZh": "椅子上有我的衣服。",
+   "exampleEn": "My clothes are on the chair.",
+   "audioId": "aud-w-yizi",
+   "introducedIn": "hsk1-10"
+  },
+  {
+   "dictId": "w-you",
+   "syllabusNo": 263,
+   "hanzi": "有",
+   "pinyin": "yǒu",
+   "pinyinPlain": "you",
+   "pos": "verb",
+   "senses": [
+    "to have",
+    "there is/are"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "有"
+   ],
+   "exampleZh": "我有一个问题。",
+   "exampleEn": "I have a question.",
+   "audioId": "aud-w-you",
+   "introducedIn": "hsk1-03"
+  },
+  {
+   "dictId": "w-youde",
+   "syllabusNo": 264,
+   "hanzi": "有的",
+   "pinyin": "yǒude",
+   "pinyinPlain": "youde",
+   "pos": "pronoun",
+   "senses": [
+    "some (people or things)"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "有",
+    "的"
+   ],
+   "exampleZh": "有的人喜欢喝茶。",
+   "exampleEn": "Some people like drinking tea.",
+   "audioId": "aud-w-youde",
+   "introducedIn": "hsk1-28"
+  },
+  {
+   "dictId": "w-youdianr",
+   "syllabusNo": 265,
+   "hanzi": "有点儿",
+   "pinyin": "yǒudiǎnr",
+   "pinyinPlain": "youdianr",
+   "pos": "adverb",
+   "senses": [
+    "a bit",
+    "somewhat (usually for negatives)"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "有",
+    "点",
+    "儿"
+   ],
+   "exampleZh": "今天有点儿冷。",
+   "exampleEn": "It is a bit cold today.",
+   "audioId": "aud-w-youdianr",
+   "introducedIn": "hsk1-28"
+  },
+  {
+   "dictId": "w-youxie",
+   "syllabusNo": 266,
+   "hanzi": "有些",
+   "pinyin": "yǒuxiē",
+   "pinyinPlain": "youxie",
+   "pos": "pronoun",
+   "senses": [
+    "some",
+    "somewhat"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "有",
+    "些"
+   ],
+   "exampleZh": "有些人不喜欢下雨天。",
+   "exampleEn": "Some people do not like rainy days.",
+   "audioId": "aud-w-youxie",
+   "introducedIn": "hsk1-28"
+  },
+  {
+   "dictId": "w-yu",
+   "syllabusNo": 267,
+   "hanzi": "雨",
+   "pinyin": "yǔ",
+   "pinyinPlain": "yu",
+   "pos": "noun",
+   "senses": [
+    "rain"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "雨"
+   ],
+   "exampleZh": "下雨了，我不能去学校。",
+   "exampleEn": "It is raining; I cannot go to school.",
+   "audioId": "aud-w-yu",
+   "introducedIn": "hsk1-14"
+  },
+  {
+   "dictId": "w-yuan",
+   "syllabusNo": 268,
+   "hanzi": "元",
+   "pinyin": "yuán",
+   "pinyinPlain": "yuan",
+   "pos": "classifier",
+   "senses": [
+    "yuan (Chinese currency unit)"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "元"
+   ],
+   "exampleZh": "这个杯子二十元。",
+   "exampleEn": "This cup costs twenty yuan.",
+   "audioId": "aud-w-yuan",
+   "introducedIn": "hsk1-26"
+  },
+  {
+   "dictId": "w-yue",
+   "syllabusNo": 269,
+   "hanzi": "月",
+   "pinyin": "yuè",
+   "pinyinPlain": "yue",
+   "pos": "noun",
+   "senses": [
+    "month",
+    "moon"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "月"
+   ],
+   "exampleZh": "十月我去中国学习。",
+   "exampleEn": "In October I go to China to study.",
+   "audioId": "aud-w-yue",
+   "introducedIn": "hsk1-05"
+  },
+  {
+   "dictId": "w-zai",
+   "syllabusNo": 270,
+   "hanzi": "再",
+   "pinyin": "zài",
+   "pinyinPlain": "zai",
+   "pos": "adverb",
+   "senses": [
+    "again",
+    "once more"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "再"
+   ],
+   "exampleZh": "这个问题明天再说。",
+   "exampleEn": "Let's talk about this question tomorrow.",
+   "audioId": "aud-w-zai",
+   "introducedIn": "hsk1-19"
+  },
+  {
+   "dictId": "w-zaijian",
+   "syllabusNo": 271,
+   "hanzi": "再见",
+   "pinyin": "zàijiàn",
+   "pinyinPlain": "zaijian",
+   "pos": "verb",
+   "senses": [
+    "goodbye",
+    "see you again"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "再",
+    "见"
+   ],
+   "exampleZh": "时间不早了，再见！",
+   "exampleEn": "It's getting late; goodbye!",
+   "audioId": "aud-w-zaijian",
+   "introducedIn": "hsk1-19"
+  },
+  {
+   "dictId": "w-zai-2",
+   "syllabusNo": 272,
+   "hanzi": "在",
+   "pinyin": "zài",
+   "pinyinPlain": "zai",
+   "pos": "verb, preposition, adverb",
+   "senses": [
+    "at",
+    "in",
+    "to be at",
+    "in the process of"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "在"
+   ],
+   "exampleZh": "他在医院工作。",
+   "exampleEn": "He works in a hospital.",
+   "audioId": "aud-w-zai-2",
+   "introducedIn": "hsk1-04"
+  },
+  {
+   "dictId": "w-zao",
+   "syllabusNo": 273,
+   "hanzi": "早",
+   "pinyin": "zǎo",
+   "pinyinPlain": "zao",
+   "pos": "adjective",
+   "senses": [
+    "early",
+    "morning"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "早"
+   ],
+   "exampleZh": "今天他很早起床。",
+   "exampleEn": "He gets up very early today.",
+   "audioId": "aud-w-zao",
+   "introducedIn": "hsk1-23"
+  },
+  {
+   "dictId": "w-zaofan",
+   "syllabusNo": 274,
+   "hanzi": "早饭",
+   "pinyin": "zǎofàn",
+   "pinyinPlain": "zaofan",
+   "pos": "noun",
+   "senses": [
+    "breakfast"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "早",
+    "饭"
+   ],
+   "exampleZh": "早饭我吃了两个包子。",
+   "exampleEn": "I ate two steamed buns for breakfast.",
+   "audioId": "aud-w-zaofan",
+   "introducedIn": "hsk1-23"
+  },
+  {
+   "dictId": "w-zaoshang",
+   "syllabusNo": 275,
+   "hanzi": "早上",
+   "pinyin": "zǎoshang",
+   "pinyinPlain": "zaoshang",
+   "pos": "noun",
+   "senses": [
+    "early morning"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "早",
+    "上"
+   ],
+   "exampleZh": "早上我七点起床。",
+   "exampleEn": "I get up at seven in the morning.",
+   "audioId": "aud-w-zaoshang",
+   "introducedIn": "hsk1-06"
+  },
+  {
+   "dictId": "w-zenme",
+   "syllabusNo": 276,
+   "hanzi": "怎么",
+   "pinyin": "zěnme",
+   "pinyinPlain": "zenme",
+   "pos": "pronoun",
+   "senses": [
+    "how",
+    "why"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "怎",
+    "么"
+   ],
+   "exampleZh": "你的名字怎么写？",
+   "exampleEn": "How do you write your name?",
+   "audioId": "aud-w-zenme",
+   "introducedIn": "hsk1-16"
+  },
+  {
+   "dictId": "w-zenmeyang",
+   "syllabusNo": 277,
+   "hanzi": "怎么样",
+   "pinyin": "zěnmeyàng",
+   "pinyinPlain": "zenmeyang",
+   "pos": "pronoun",
+   "senses": [
+    "how is it",
+    "how about"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "怎",
+    "么",
+    "样"
+   ],
+   "exampleZh": "你的汉语怎么样？",
+   "exampleEn": "How is your Chinese?",
+   "audioId": "aud-w-zenmeyang",
+   "introducedIn": "hsk1-16"
+  },
+  {
+   "dictId": "w-zhao",
+   "syllabusNo": 278,
+   "hanzi": "找",
+   "pinyin": "zhǎo",
+   "pinyinPlain": "zhao",
+   "pos": "verb",
+   "senses": [
+    "to look for",
+    "to seek"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "找"
+   ],
+   "exampleZh": "我在找我的手机。",
+   "exampleEn": "I am looking for my mobile phone.",
+   "audioId": "aud-w-zhao",
+   "introducedIn": "hsk1-26"
+  },
+  {
+   "dictId": "w-zhe",
+   "syllabusNo": 279,
+   "hanzi": "这",
+   "pinyin": "zhè",
+   "pinyinPlain": "zhe",
+   "pos": "pronoun",
+   "senses": [
+    "this"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "这"
+   ],
+   "exampleZh": "这是我妈妈的杯子。",
+   "exampleEn": "This is my mom's cup.",
+   "audioId": "aud-w-zhe",
+   "introducedIn": "hsk1-04"
+  },
+  {
+   "dictId": "w-zhebian",
+   "syllabusNo": 280,
+   "hanzi": "这边",
+   "pinyin": "zhèbiān",
+   "pinyinPlain": "zhebian",
+   "pos": "pronoun",
+   "senses": [
+    "here",
+    "this side"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "这",
+    "边"
+   ],
+   "exampleZh": "我的杯子在这边。",
+   "exampleEn": "My cup is over here.",
+   "audioId": "aud-w-zhebian",
+   "introducedIn": "hsk1-30"
+  },
+  {
+   "dictId": "w-zhege",
+   "syllabusNo": 281,
+   "hanzi": "这个",
+   "pinyin": "zhège",
+   "pinyinPlain": "zhege",
+   "pos": "pronoun",
+   "senses": [
+    "this one"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "这",
+    "个"
+   ],
+   "exampleZh": "这个字我不认识。",
+   "exampleEn": "I don't recognize this character.",
+   "audioId": "aud-w-zhege",
+   "introducedIn": "hsk1-21"
+  },
+  {
+   "dictId": "w-zheli",
+   "syllabusNo": 282,
+   "hanzi": "这里",
+   "pinyin": "zhèlǐ",
+   "pinyinPlain": "zheli",
+   "pos": "pronoun",
+   "senses": [
+    "here"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "这",
+    "里"
+   ],
+   "exampleZh": "这里的衣服很便宜。",
+   "exampleEn": "The clothes here are very cheap.",
+   "audioId": "aud-w-zheli",
+   "introducedIn": "hsk1-30"
+  },
+  {
+   "dictId": "w-zher",
+   "syllabusNo": 283,
+   "hanzi": "这儿",
+   "pinyin": "zhèr",
+   "pinyinPlain": "zher",
+   "pos": "pronoun",
+   "senses": [
+    "here (colloquial)"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "这",
+    "儿"
+   ],
+   "exampleZh": "你坐在这儿吧。",
+   "exampleEn": "Please sit here.",
+   "audioId": "aud-w-zher",
+   "introducedIn": "hsk1-30"
+  },
+  {
+   "dictId": "w-zhexie",
+   "syllabusNo": 284,
+   "hanzi": "这些",
+   "pinyin": "zhèxiē",
+   "pinyinPlain": "zhexie",
+   "pos": "pronoun",
+   "senses": [
+    "these"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "这",
+    "些"
+   ],
+   "exampleZh": "这些都是我买的菜。",
+   "exampleEn": "All of these are the vegetables I bought.",
+   "audioId": "aud-w-zhexie",
+   "introducedIn": "hsk1-21"
+  },
+  {
+   "dictId": "w-zhen",
+   "syllabusNo": 285,
+   "hanzi": "真",
+   "pinyin": "zhēn",
+   "pinyinPlain": "zhen",
+   "pos": "adverb",
+   "senses": [
+    "really",
+    "truly"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "真"
+   ],
+   "exampleZh": "这个电影真好看。",
+   "exampleEn": "This movie is really good to watch.",
+   "audioId": "aud-w-zhen",
+   "introducedIn": "hsk1-17"
+  },
+  {
+   "dictId": "w-zhengzai",
+   "syllabusNo": 286,
+   "hanzi": "正在",
+   "pinyin": "zhèngzài",
+   "pinyinPlain": "zhengzai",
+   "pos": "adverb",
+   "senses": [
+    "in the middle of (doing something)"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "正",
+    "在"
+   ],
+   "exampleZh": "他正在打电话。",
+   "exampleEn": "He is making a phone call right now.",
+   "audioId": "aud-w-zhengzai",
+   "introducedIn": "hsk1-29"
+  },
+  {
+   "dictId": "w-zhi",
+   "syllabusNo": 287,
+   "hanzi": "只",
+   "pinyin": "zhī",
+   "pinyinPlain": "zhi",
+   "pos": "classifier",
+   "senses": [
+    "measure for animals and one of a pair"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "只"
+   ],
+   "exampleZh": "我家有一只小猫。",
+   "exampleEn": "There is a little cat at my home.",
+   "audioId": "aud-w-zhi",
+   "introducedIn": "hsk1-21"
+  },
+  {
+   "dictId": "w-zhidao",
+   "syllabusNo": 288,
+   "hanzi": "知道",
+   "pinyin": "zhīdào",
+   "pinyinPlain": "zhidao",
+   "pos": "verb",
+   "senses": [
+    "to know",
+    "to be aware of"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "知",
+    "道"
+   ],
+   "exampleZh": "我知道他在哪里工作。",
+   "exampleEn": "I know where he works.",
+   "audioId": "aud-w-zhidao",
+   "introducedIn": "hsk1-16"
+  },
+  {
+   "dictId": "w-zhongguo",
+   "syllabusNo": 289,
+   "hanzi": "中国",
+   "pinyin": "Zhōngguó",
+   "pinyinPlain": "zhongguo",
+   "pos": "noun",
+   "senses": [
+    "China"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "中",
+    "国"
+   ],
+   "exampleZh": "中国有很多好吃的东西。",
+   "exampleEn": "China has many tasty things.",
+   "audioId": "aud-w-zhongguo",
+   "introducedIn": "hsk1-04"
+  },
+  {
+   "dictId": "w-zhongwen",
+   "syllabusNo": 290,
+   "hanzi": "中文",
+   "pinyin": "Zhōngwén",
+   "pinyinPlain": "zhongwen",
+   "pos": "noun",
+   "senses": [
+    "Chinese (the language, written)"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "中",
+    "文"
+   ],
+   "exampleZh": "我爸爸会说中文。",
+   "exampleEn": "My dad can speak Chinese.",
+   "audioId": "aud-w-zhongwen",
+   "introducedIn": "hsk1-04"
+  },
+  {
+   "dictId": "w-zhongwu",
+   "syllabusNo": 291,
+   "hanzi": "中午",
+   "pinyin": "zhōngwǔ",
+   "pinyinPlain": "zhongwu",
+   "pos": "noun",
+   "senses": [
+    "noon",
+    "midday"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "中",
+    "午"
+   ],
+   "exampleZh": "中午我们吃什么？",
+   "exampleEn": "What shall we eat at noon?",
+   "audioId": "aud-w-zhongwu",
+   "introducedIn": "hsk1-06"
+  },
+  {
+   "dictId": "w-zhongxue",
+   "syllabusNo": 292,
+   "hanzi": "中学",
+   "pinyin": "zhōngxué",
+   "pinyinPlain": "zhongxue",
+   "pos": "noun",
+   "senses": [
+    "middle school",
+    "secondary school"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "中",
+    "学"
+   ],
+   "exampleZh": "我的姐姐在中学上学。",
+   "exampleEn": "My older sister goes to middle school.",
+   "audioId": "aud-w-zhongxue",
+   "introducedIn": "hsk1-24"
+  },
+  {
+   "dictId": "w-zhongxuesheng",
+   "syllabusNo": 293,
+   "hanzi": "中学生",
+   "pinyin": "zhōngxuéshēng",
+   "pinyinPlain": "zhongxuesheng",
+   "pos": "noun",
+   "senses": [
+    "middle school student"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "中",
+    "学",
+    "生"
+   ],
+   "exampleZh": "我的弟弟是中学生。",
+   "exampleEn": "My younger brother is a middle school student.",
+   "audioId": "aud-w-zhongxuesheng",
+   "introducedIn": "hsk1-24"
+  },
+  {
+   "dictId": "w-zhu",
+   "syllabusNo": 294,
+   "hanzi": "住",
+   "pinyin": "zhù",
+   "pinyinPlain": "zhu",
+   "pos": "verb",
+   "senses": [
+    "to live",
+    "to reside",
+    "to stay"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "住"
+   ],
+   "exampleZh": "我们住在学校里。",
+   "exampleEn": "We live on the school campus.",
+   "audioId": "aud-w-zhu",
+   "introducedIn": "hsk1-15"
+  },
+  {
+   "dictId": "w-zhuozi",
+   "syllabusNo": 295,
+   "hanzi": "桌子",
+   "pinyin": "zhuōzi",
+   "pinyinPlain": "zhuozi",
+   "pos": "noun",
+   "senses": [
+    "table",
+    "desk"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "桌",
+    "子"
+   ],
+   "exampleZh": "桌子上有两个苹果。",
+   "exampleEn": "There are two apples on the table.",
+   "audioId": "aud-w-zhuozi",
+   "introducedIn": "hsk1-10"
+  },
+  {
+   "dictId": "w-zi",
+   "syllabusNo": 296,
+   "hanzi": "字",
+   "pinyin": "zì",
+   "pinyinPlain": "zi",
+   "pos": "noun",
+   "senses": [
+    "character",
+    "word"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "字"
+   ],
+   "exampleZh": "这个字很好写。",
+   "exampleEn": "This character is easy to write.",
+   "audioId": "aud-w-zi",
+   "introducedIn": "hsk1-24"
+  },
+  {
+   "dictId": "w-zuotian",
+   "syllabusNo": 297,
+   "hanzi": "昨天",
+   "pinyin": "zuótiān",
+   "pinyinPlain": "zuotian",
+   "pos": "noun",
+   "senses": [
+    "yesterday"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "昨",
+    "天"
+   ],
+   "exampleZh": "昨天我看了中国电影。",
+   "exampleEn": "Yesterday I watched a Chinese movie.",
+   "audioId": "aud-w-zuotian",
+   "introducedIn": "hsk1-05"
+  },
+  {
+   "dictId": "w-zuo",
+   "syllabusNo": 298,
+   "hanzi": "坐",
+   "pinyin": "zuò",
+   "pinyinPlain": "zuo",
+   "pos": "verb",
+   "senses": [
+    "to sit",
+    "to take (a bus)"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "坐"
+   ],
+   "exampleZh": "你坐在这儿喝茶吧。",
+   "exampleEn": "Please sit here and have some tea.",
+   "audioId": "aud-w-zuo",
+   "introducedIn": "hsk1-09"
+  },
+  {
+   "dictId": "w-zuo-2",
+   "syllabusNo": 299,
+   "hanzi": "做",
+   "pinyin": "zuò",
+   "pinyinPlain": "zuo",
+   "pos": "verb",
+   "senses": [
+    "to do",
+    "to make",
+    "to be"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "做"
+   ],
+   "exampleZh": "你昨天在做什么？",
+   "exampleEn": "What were you doing yesterday?",
+   "audioId": "aud-w-zuo-2",
+   "introducedIn": "hsk1-15"
+  },
+  {
+   "dictId": "w-zuofan",
+   "syllabusNo": 300,
+   "hanzi": "做饭",
+   "pinyin": "zuò fàn",
+   "pinyinPlain": "zuofan",
+   "pos": "",
+   "senses": [
+    "to cook",
+    "to prepare a meal"
+   ],
+   "hskLevel": 1,
+   "hskStandard": "HSK3.0-2025",
+   "characters": [
+    "做",
+    "饭"
+   ],
+   "exampleZh": "今天晚上我来做饭。",
+   "exampleEn": "I will cook dinner tonight.",
+   "audioId": "aud-w-zuofan",
+   "introducedIn": "hsk1-07"
+  }
+ ]
+}

@@ -1,0 +1,3305 @@
+{
+ "schemaVersion": 1,
+ "contentVersion": "2026-12-29",
+ "source": {
+  "dataset": "hsk3-vocabulary by Yujay",
+  "url": "github.com/itsyujay/hsk3-vocabulary",
+  "dataVersion": "2026.11.7",
+  "license": "CC BY 4.0",
+  "credit": "HSK 3.0 word data: hsk3-vocabulary by Yujay (hanzidrill.com/open-data), CC BY 4.0.",
+  "syllabus": "HSK 3.0 exam syllabus (2025), Center for Language Education and Cooperation"
+ },
+ "characters": [
+  {
+   "char": "一",
+   "pinyin": [
+    "yī",
+    "yí",
+    "yì"
+   ],
+   "radical": "一",
+   "components": [],
+   "meaningHint": "one",
+   "strokeCount": 1,
+   "strokesRef": "hsk1-strokes.json#u4e00",
+   "isWritingChar": true,
+   "hskLevel": 1
+  },
+  {
+   "char": "七",
+   "pinyin": [
+    "qī"
+   ],
+   "radical": "一",
+   "components": [],
+   "meaningHint": "seven",
+   "strokeCount": 2,
+   "strokesRef": "hsk1-strokes.json#u4e03",
+   "isWritingChar": true,
+   "hskLevel": 1
+  },
+  {
+   "char": "三",
+   "pinyin": [
+    "sān"
+   ],
+   "radical": "一",
+   "components": [],
+   "meaningHint": "three",
+   "strokeCount": 3,
+   "strokesRef": "hsk1-strokes.json#u4e09",
+   "isWritingChar": true,
+   "hskLevel": 1
+  },
+  {
+   "char": "上",
+   "pinyin": [
+    "shàng",
+    "shang"
+   ],
+   "radical": "一",
+   "components": [],
+   "meaningHint": "on",
+   "strokeCount": 3,
+   "strokesRef": "hsk1-strokes.json#u4e0a",
+   "isWritingChar": true,
+   "hskLevel": 1
+  },
+  {
+   "char": "下",
+   "pinyin": [
+    "xià",
+    "xia"
+   ],
+   "radical": "一",
+   "components": [],
+   "meaningHint": "down",
+   "strokeCount": 3,
+   "strokesRef": "hsk1-strokes.json#u4e0b",
+   "isWritingChar": true,
+   "hskLevel": 1
+  },
+  {
+   "char": "不",
+   "pinyin": [
+    "bù",
+    "bú",
+    "bu"
+   ],
+   "radical": "一",
+   "components": [],
+   "meaningHint": "not (negation)",
+   "strokeCount": 4,
+   "strokesRef": "hsk1-strokes.json#u4e0d",
+   "isWritingChar": true,
+   "hskLevel": 1
+  },
+  {
+   "char": "东",
+   "pinyin": [
+    "dōng"
+   ],
+   "radical": "一",
+   "components": [],
+   "meaningHint": null,
+   "strokeCount": 5,
+   "strokesRef": "hsk1-strokes.json#u4e1c",
+   "isWritingChar": false,
+   "hskLevel": 1
+  },
+  {
+   "char": "两",
+   "pinyin": [
+    "liǎng"
+   ],
+   "radical": "一",
+   "components": [],
+   "meaningHint": "two (for quantities)",
+   "strokeCount": 7,
+   "strokesRef": "hsk1-strokes.json#u4e24",
+   "isWritingChar": true,
+   "hskLevel": 1
+  },
+  {
+   "char": "个",
+   "pinyin": [
+    "gè",
+    "ge"
+   ],
+   "radical": "丨",
+   "components": [],
+   "meaningHint": "general measure word",
+   "strokeCount": 3,
+   "strokesRef": "hsk1-strokes.json#u4e2a",
+   "isWritingChar": true,
+   "hskLevel": 1
+  },
+  {
+   "char": "中",
+   "pinyin": [
+    "Zhōng",
+    "zhōng",
+    "zhòng"
+   ],
+   "radical": "丨",
+   "components": [],
+   "meaningHint": null,
+   "strokeCount": 4,
+   "strokesRef": "hsk1-strokes.json#u4e2d",
+   "isWritingChar": true,
+   "hskLevel": 1
+  },
+  {
+   "char": "么",
+   "pinyin": [
+    "me"
+   ],
+   "radical": "丿",
+   "components": [],
+   "meaningHint": null,
+   "strokeCount": 3,
+   "strokesRef": "hsk1-strokes.json#u4e48",
+   "isWritingChar": true,
+   "hskLevel": 1
+  },
+  {
+   "char": "九",
+   "pinyin": [
+    "jiǔ"
+   ],
+   "radical": "乙",
+   "components": [],
+   "meaningHint": "nine",
+   "strokeCount": 2,
+   "strokesRef": "hsk1-strokes.json#u4e5d",
+   "isWritingChar": true,
+   "hskLevel": 1
+  },
+  {
+   "char": "也",
+   "pinyin": [
+    "yě"
+   ],
+   "radical": "乙",
+   "components": [],
+   "meaningHint": "also",
+   "strokeCount": 3,
+   "strokesRef": "hsk1-strokes.json#u4e5f",
+   "isWritingChar": true,
+   "hskLevel": 1
+  },
+  {
+   "char": "习",
+   "pinyin": [
+    "xí"
+   ],
+   "radical": "乙",
+   "components": [],
+   "meaningHint": null,
+   "strokeCount": 3,
+   "strokesRef": "hsk1-strokes.json#u4e60",
+   "isWritingChar": true,
+   "hskLevel": 1
+  },
+  {
+   "char": "书",
+   "pinyin": [
+    "shū"
+   ],
+   "radical": "乙",
+   "components": [],
+   "meaningHint": "book",
+   "strokeCount": 4,
+   "strokesRef": "hsk1-strokes.json#u4e66",
+   "isWritingChar": true,
+   "hskLevel": 1
+  },
+  {
+   "char": "买",
+   "pinyin": [
+    "mǎi"
+   ],
+   "radical": "乙",
+   "components": [],
+   "meaningHint": "to buy",
+   "strokeCount": 6,
+   "strokesRef": "hsk1-strokes.json#u4e70",
+   "isWritingChar": false,
+   "hskLevel": 1
+  },
+  {
+   "char": "了",
+   "pinyin": [
+    "le",
+    "liǎo"
+   ],
+   "radical": "亅",
+   "components": [],
+   "meaningHint": "particle marking completion or a new situation",
+   "strokeCount": 2,
+   "strokesRef": "hsk1-strokes.json#u4e86",
+   "isWritingChar": true,
+   "hskLevel": 1
+  },
+  {
+   "char": "事",
+   "pinyin": [
+    "shì",
+    "shi"
+   ],
+   "radical": "亅",
+   "components": [],
+   "meaningHint": "matter",
+   "strokeCount": 8,
+   "strokesRef": "hsk1-strokes.json#u4e8b",
+   "isWritingChar": false,
+   "hskLevel": 1
+  },
+  {
+   "char": "二",
+   "pinyin": [
+    "èr"
+   ],
+   "radical": "二",
+   "components": [],
+   "meaningHint": "two",
+   "strokeCount": 2,
+   "strokesRef": "hsk1-strokes.json#u4e8c",
+   "isWritingChar": true,
+   "hskLevel": 1
+  },
+  {
+   "char": "五",
+   "pinyin": [
+    "wǔ"
+   ],
+   "radical": "二",
+   "components": [],
+   "meaningHint": "five",
+   "strokeCount": 4,
+   "strokesRef": "hsk1-strokes.json#u4e94",
+   "isWritingChar": true,
+   "hskLevel": 1
+  },
+  {
+   "char": "些",
+   "pinyin": [
+    "xiē"
+   ],
+   "radical": "二",
+   "components": [],
+   "meaningHint": "some",
+   "strokeCount": 8,
+   "strokesRef": "hsk1-strokes.json#u4e9b",
+   "isWritingChar": false,
+   "hskLevel": 1
+  },
+  {
+   "char": "亮",
+   "pinyin": [
+    "liang",
+    "liàng"
+   ],
+   "radical": "亠",
+   "components": [],
+   "meaningHint": null,
+   "strokeCount": 9,
+   "strokesRef": "hsk1-strokes.json#u4eae",
+   "isWritingChar": false,
+   "hskLevel": 1
+  },
+  {
+   "char": "人",
+   "pinyin": [
+    "rén",
+    "ren"
+   ],
+   "radical": "人",
+   "components": [],
+   "meaningHint": "person",
+   "strokeCount": 2,
+   "strokesRef": "hsk1-strokes.json#u4eba",
+   "isWritingChar": true,
+   "hskLevel": 1
+  },
+  {
+   "char": "什",
+   "pinyin": [
+    "shén"
+   ],
+   "radical": "人",
+   "components": [],
+   "meaningHint": null,
+   "strokeCount": 4,
+   "strokesRef": "hsk1-strokes.json#u4ec0",
+   "isWritingChar": true,
+   "hskLevel": 1
+  },
+  {
+   "char": "今",
+   "pinyin": [
+    "jīn"
+   ],
+   "radical": "人",
+   "components": [],
+   "meaningHint": null,
+   "strokeCount": 4,
+   "strokesRef": "hsk1-strokes.json#u4eca",
+   "isWritingChar": true,
+   "hskLevel": 1
+  },
+  {
+   "char": "他",
+   "pinyin": [
+    "tā"
+   ],
+   "radical": "人",
+   "components": [],
+   "meaningHint": "he",
+   "strokeCount": 5,
+   "strokesRef": "hsk1-strokes.json#u4ed6",
+   "isWritingChar": true,
+   "hskLevel": 1
+  },
+  {
+   "char": "以",
+   "pinyin": [
+    "yǐ"
+   ],
+   "radical": "人",
+   "components": [],
+   "meaningHint": null,
+   "strokeCount": 5,
+   "strokesRef": "hsk1-strokes.json#u4ee5",
+   "isWritingChar": true,
+   "hskLevel": 1
+  },
+  {
+   "char": "们",
+   "pinyin": [
+    "men"
+   ],
+   "radical": "人",
+   "components": [],
+   "meaningHint": "plural suffix for people",
+   "strokeCount": 5,
+   "strokesRef": "hsk1-strokes.json#u4eec",
+   "isWritingChar": true,
+   "hskLevel": 1
+  },
+  {
+   "char": "件",
+   "pinyin": [
+    "jiàn"
+   ],
+   "radical": "人",
+   "components": [],
+   "meaningHint": "measure for clothes and matters",
+   "strokeCount": 6,
+   "strokesRef": "hsk1-strokes.json#u4ef6",
+   "isWritingChar": false,
+   "hskLevel": 1
+  },
+  {
+   "char": "休",
+   "pinyin": [
+    "xiū"
+   ],
+   "radical": "人",
+   "components": [],
+   "meaningHint": null,
+   "strokeCount": 6,
+   "strokesRef": "hsk1-strokes.json#u4f11",
+   "isWritingChar": false,
+   "hskLevel": 1
+  },
+  {
+   "char": "会",
+   "pinyin": [
+    "huì",
+    "kuài"
+   ],
+   "radical": "人",
+   "components": [],
+   "meaningHint": "can",
+   "strokeCount": 6,
+   "strokesRef": "hsk1-strokes.json#u4f1a",
+   "isWritingChar": true,
+   "hskLevel": 1
+  },
+  {
+   "char": "住",
+   "pinyin": [
+    "zhù"
+   ],
+   "radical": "人",
+   "components": [],
+   "meaningHint": "to live",
+   "strokeCount": 7,
+   "strokesRef": "hsk1-strokes.json#u4f4f",
+   "isWritingChar": false,
+   "hskLevel": 1
+  },
+  {
+   "char": "作",
+   "pinyin": [
+    "zuò"
+   ],
+   "radical": "人",
+   "components": [],
+   "meaningHint": null,
+   "strokeCount": 7,
+   "strokesRef": "hsk1-strokes.json#u4f5c",
+   "isWritingChar": true,
+   "hskLevel": 1
+  },
+  {
+   "char": "你",
+   "pinyin": [
+    "nǐ"
+   ],
+   "radical": "人",
+   "components": [],
+   "meaningHint": "you",
+   "strokeCount": 7,
+   "strokesRef": "hsk1-strokes.json#u4f60",
+   "isWritingChar": true,
+   "hskLevel": 1
+  },
+  {
+   "char": "便",
+   "pinyin": [
+    "pián",
+    "biàn"
+   ],
+   "radical": "人",
+   "components": [],
+   "meaningHint": null,
+   "strokeCount": 9,
+   "strokesRef": "hsk1-strokes.json#u4fbf",
+   "isWritingChar": false,
+   "hskLevel": 1
+  },
+  {
+   "char": "候",
+   "pinyin": [
+    "hou",
+    "hòu"
+   ],
+   "radical": "人",
+   "components": [],
+   "meaningHint": null,
+   "strokeCount": 10,
+   "strokesRef": "hsk1-strokes.json#u5019",
+   "isWritingChar": false,
+   "hskLevel": 1
+  },
+  {
+   "char": "做",
+   "pinyin": [
+    "zuò"
+   ],
+   "radical": "人",
+   "components": [],
+   "meaningHint": "to do",
+   "strokeCount": 11,
+   "strokesRef": "hsk1-strokes.json#u505a",
+   "isWritingChar": false,
+   "hskLevel": 1
+  },
+  {
+   "char": "儿",
+   "pinyin": [
+    "ér"
+   ],
+   "radical": "儿",
+   "components": [],
+   "meaningHint": null,
+   "strokeCount": 2,
+   "strokesRef": "hsk1-strokes.json#u513f",
+   "isWritingChar": true,
+   "hskLevel": 1
+  },
+  {
+   "char": "元",
+   "pinyin": [
+    "yuán",
+    "Yuán",
+    "yuan"
+   ],
+   "radical": "儿",
+   "components": [],
+   "meaningHint": "yuan (Chinese currency unit)",
+   "strokeCount": 4,
+   "strokesRef": "hsk1-strokes.json#u5143",
+   "isWritingChar": false,
+   "hskLevel": 1
+  },
+  {
+   "char": "先",
+   "pinyin": [
+    "xiān"
+   ],
+   "radical": "儿",
+   "components": [],
+   "meaningHint": null,
+   "strokeCount": 6,
+   "strokesRef": "hsk1-strokes.json#u5148",
+   "isWritingChar": false,
+   "hskLevel": 1
+  },
+  {
+   "char": "八",
+   "pinyin": [
+    "bā"
+   ],
+   "radical": "八",
+   "components": [],
+   "meaningHint": "eight",
+   "strokeCount": 2,
+   "strokesRef": "hsk1-strokes.json#u516b",
+   "isWritingChar": true,
+   "hskLevel": 1
+  },
+  {
+   "char": "公",
+   "pinyin": [
+    "gōng"
+   ],
+   "radical": "八",
+   "components": [],
+   "meaningHint": null,
+   "strokeCount": 4,
+   "strokesRef": "hsk1-strokes.json#u516c",
+   "isWritingChar": false,
+   "hskLevel": 1
+  },
+  {
+   "char": "六",
+   "pinyin": [
+    "liù"
+   ],
+   "radical": "八",
+   "components": [],
+   "meaningHint": "six",
+   "strokeCount": 4,
+   "strokesRef": "hsk1-strokes.json#u516d",
+   "isWritingChar": true,
+   "hskLevel": 1
+  },
+  {
+   "char": "关",
+   "pinyin": [
+    "guān"
+   ],
+   "radical": "八",
+   "components": [],
+   "meaningHint": null,
+   "strokeCount": 6,
+   "strokesRef": "hsk1-strokes.json#u5173",
+   "isWritingChar": false,
+   "hskLevel": 1
+  },
+  {
+   "char": "兴",
+   "pinyin": [
+    "xìng",
+    "xīng"
+   ],
+   "radical": "八",
+   "components": [],
+   "meaningHint": null,
+   "strokeCount": 6,
+   "strokesRef": "hsk1-strokes.json#u5174",
+   "isWritingChar": false,
+   "hskLevel": 1
+  },
+  {
+   "char": "再",
+   "pinyin": [
+    "zài"
+   ],
+   "radical": "冂",
+   "components": [],
+   "meaningHint": "again",
+   "strokeCount": 6,
+   "strokesRef": "hsk1-strokes.json#u518d",
+   "isWritingChar": false,
+   "hskLevel": 1
+  },
+  {
+   "char": "写",
+   "pinyin": [
+    "xiě"
+   ],
+   "radical": "冖",
+   "components": [],
+   "meaningHint": "to write",
+   "strokeCount": 5,
+   "strokesRef": "hsk1-strokes.json#u5199",
+   "isWritingChar": true,
+   "hskLevel": 1
+  },
+  {
+   "char": "冷",
+   "pinyin": [
+    "lěng"
+   ],
+   "radical": "冫",
+   "components": [],
+   "meaningHint": "cold",
+   "strokeCount": 7,
+   "strokesRef": "hsk1-strokes.json#u51b7",
+   "isWritingChar": false,
+   "hskLevel": 1
+  },
+  {
+   "char": "几",
+   "pinyin": [
+    "jǐ",
+    "jī"
+   ],
+   "radical": "几",
+   "components": [],
+   "meaningHint": "how many",
+   "strokeCount": 2,
+   "strokesRef": "hsk1-strokes.json#u51e0",
+   "isWritingChar": true,
+   "hskLevel": 1
+  },
+  {
+   "char": "出",
+   "pinyin": [
+    "chū",
+    "chu"
+   ],
+   "radical": "凵",
+   "components": [],
+   "meaningHint": null,
+   "strokeCount": 5,
+   "strokesRef": "hsk1-strokes.json#u51fa",
+   "isWritingChar": false,
+   "hskLevel": 1
+  },
+  {
+   "char": "分",
+   "pinyin": [
+    "fēn",
+    "fen",
+    "fèn"
+   ],
+   "radical": "刀",
+   "components": [],
+   "meaningHint": "minute (of the hour)",
+   "strokeCount": 4,
+   "strokesRef": "hsk1-strokes.json#u5206",
+   "isWritingChar": true,
+   "hskLevel": 1
+  },
+  {
+   "char": "到",
+   "pinyin": [
+    "dào"
+   ],
+   "radical": "刀",
+   "components": [],
+   "meaningHint": "to arrive",
+   "strokeCount": 8,
+   "strokesRef": "hsk1-strokes.json#u5230",
+   "isWritingChar": false,
+   "hskLevel": 1
+  },
+  {
+   "char": "前",
+   "pinyin": [
+    "qián"
+   ],
+   "radical": "刀",
+   "components": [],
+   "meaningHint": "before",
+   "strokeCount": 9,
+   "strokesRef": "hsk1-strokes.json#u524d",
+   "isWritingChar": false,
+   "hskLevel": 1
+  },
+  {
+   "char": "包",
+   "pinyin": [
+    "bāo"
+   ],
+   "radical": "勹",
+   "components": [],
+   "meaningHint": null,
+   "strokeCount": 5,
+   "strokesRef": "hsk1-strokes.json#u5305",
+   "isWritingChar": false,
+   "hskLevel": 1
+  },
+  {
+   "char": "医",
+   "pinyin": [
+    "yī"
+   ],
+   "radical": "匸",
+   "components": [],
+   "meaningHint": null,
+   "strokeCount": 7,
+   "strokesRef": "hsk1-strokes.json#u533b",
+   "isWritingChar": false,
+   "hskLevel": 1
+  },
+  {
+   "char": "十",
+   "pinyin": [
+    "shí"
+   ],
+   "radical": "十",
+   "components": [],
+   "meaningHint": "ten",
+   "strokeCount": 2,
+   "strokesRef": "hsk1-strokes.json#u5341",
+   "isWritingChar": true,
+   "hskLevel": 1
+  },
+  {
+   "char": "千",
+   "pinyin": [
+    "qiān"
+   ],
+   "radical": "十",
+   "components": [],
+   "meaningHint": "thousand",
+   "strokeCount": 3,
+   "strokesRef": "hsk1-strokes.json#u5343",
+   "isWritingChar": false,
+   "hskLevel": 1
+  },
+  {
+   "char": "午",
+   "pinyin": [
+    "wǔ"
+   ],
+   "radical": "十",
+   "components": [],
+   "meaningHint": null,
+   "strokeCount": 4,
+   "strokesRef": "hsk1-strokes.json#u5348",
+   "isWritingChar": true,
+   "hskLevel": 1
+  },
+  {
+   "char": "半",
+   "pinyin": [
+    "bàn"
+   ],
+   "radical": "十",
+   "components": [],
+   "meaningHint": "half",
+   "strokeCount": 5,
+   "strokesRef": "hsk1-strokes.json#u534a",
+   "isWritingChar": true,
+   "hskLevel": 1
+  },
+  {
+   "char": "卖",
+   "pinyin": [
+    "mài",
+    "mai"
+   ],
+   "radical": "十",
+   "components": [],
+   "meaningHint": "to sell",
+   "strokeCount": 8,
+   "strokesRef": "hsk1-strokes.json#u5356",
+   "isWritingChar": false,
+   "hskLevel": 1
+  },
+  {
+   "char": "去",
+   "pinyin": [
+    "qù",
+    "qu"
+   ],
+   "radical": "厶",
+   "components": [],
+   "meaningHint": "to go",
+   "strokeCount": 5,
+   "strokesRef": "hsk1-strokes.json#u53bb",
+   "isWritingChar": true,
+   "hskLevel": 1
+  },
+  {
+   "char": "友",
+   "pinyin": [
+    "you",
+    "yǒu"
+   ],
+   "radical": "又",
+   "components": [],
+   "meaningHint": null,
+   "strokeCount": 4,
+   "strokesRef": "hsk1-strokes.json#u53cb",
+   "isWritingChar": false,
+   "hskLevel": 1
+  },
+  {
+   "char": "口",
+   "pinyin": [
+    "kǒu"
+   ],
+   "radical": "口",
+   "components": [],
+   "meaningHint": "measure for family members",
+   "strokeCount": 3,
+   "strokesRef": "hsk1-strokes.json#u53e3",
+   "isWritingChar": true,
+   "hskLevel": 1
+  },
+  {
+   "char": "只",
+   "pinyin": [
+    "zhī",
+    "zhǐ"
+   ],
+   "radical": "口",
+   "components": [],
+   "meaningHint": "measure for animals and one of a pair",
+   "strokeCount": 5,
+   "strokesRef": "hsk1-strokes.json#u53ea",
+   "isWritingChar": false,
+   "hskLevel": 1
+  },
+  {
+   "char": "叫",
+   "pinyin": [
+    "jiào"
+   ],
+   "radical": "口",
+   "components": [],
+   "meaningHint": "to be called",
+   "strokeCount": 5,
+   "strokesRef": "hsk1-strokes.json#u53eb",
+   "isWritingChar": true,
+   "hskLevel": 1
+  },
+  {
+   "char": "可",
+   "pinyin": [
+    "kě"
+   ],
+   "radical": "口",
+   "components": [],
+   "meaningHint": null,
+   "strokeCount": 5,
+   "strokesRef": "hsk1-strokes.json#u53ef",
+   "isWritingChar": true,
+   "hskLevel": 1
+  },
+  {
+   "char": "号",
+   "pinyin": [
+    "hào",
+    "hao"
+   ],
+   "radical": "口",
+   "components": [],
+   "meaningHint": "date (day of month)",
+   "strokeCount": 5,
+   "strokesRef": "hsk1-strokes.json#u53f7",
+   "isWritingChar": false,
+   "hskLevel": 1
+  },
+  {
+   "char": "司",
+   "pinyin": [
+    "sī",
+    "si"
+   ],
+   "radical": "口",
+   "components": [],
+   "meaningHint": null,
+   "strokeCount": 5,
+   "strokesRef": "hsk1-strokes.json#u53f8",
+   "isWritingChar": false,
+   "hskLevel": 1
+  },
+  {
+   "char": "吃",
+   "pinyin": [
+    "chī"
+   ],
+   "radical": "口",
+   "components": [],
+   "meaningHint": "to eat",
+   "strokeCount": 6,
+   "strokesRef": "hsk1-strokes.json#u5403",
+   "isWritingChar": false,
+   "hskLevel": 1
+  },
+  {
+   "char": "同",
+   "pinyin": [
+    "tóng",
+    "tòng"
+   ],
+   "radical": "口",
+   "components": [],
+   "meaningHint": null,
+   "strokeCount": 6,
+   "strokesRef": "hsk1-strokes.json#u540c",
+   "isWritingChar": true,
+   "hskLevel": 1
+  },
+  {
+   "char": "名",
+   "pinyin": [
+    "míng"
+   ],
+   "radical": "口",
+   "components": [],
+   "meaningHint": null,
+   "strokeCount": 6,
+   "strokesRef": "hsk1-strokes.json#u540d",
+   "isWritingChar": true,
+   "hskLevel": 1
+  },
+  {
+   "char": "后",
+   "pinyin": [
+    "hòu"
+   ],
+   "radical": "口",
+   "components": [],
+   "meaningHint": "after",
+   "strokeCount": 6,
+   "strokesRef": "hsk1-strokes.json#u540e",
+   "isWritingChar": true,
+   "hskLevel": 1
+  },
+  {
+   "char": "吗",
+   "pinyin": [
+    "ma"
+   ],
+   "radical": "口",
+   "components": [],
+   "meaningHint": "question particle",
+   "strokeCount": 6,
+   "strokesRef": "hsk1-strokes.json#u5417",
+   "isWritingChar": true,
+   "hskLevel": 1
+  },
+  {
+   "char": "吧",
+   "pinyin": [
+    "ba",
+    "bā"
+   ],
+   "radical": "口",
+   "components": [],
+   "meaningHint": "particle marking a suggestion or soft question",
+   "strokeCount": 7,
+   "strokesRef": "hsk1-strokes.json#u5427",
+   "isWritingChar": false,
+   "hskLevel": 1
+  },
+  {
+   "char": "听",
+   "pinyin": [
+    "tīng",
+    "ting"
+   ],
+   "radical": "口",
+   "components": [],
+   "meaningHint": "to listen",
+   "strokeCount": 7,
+   "strokesRef": "hsk1-strokes.json#u542c",
+   "isWritingChar": false,
+   "hskLevel": 1
+  },
+  {
+   "char": "呢",
+   "pinyin": [
+    "ne"
+   ],
+   "radical": "口",
+   "components": [],
+   "meaningHint": "particle for elliptical questions or ongoing action",
+   "strokeCount": 8,
+   "strokesRef": "hsk1-strokes.json#u5462",
+   "isWritingChar": false,
+   "hskLevel": 1
+  },
+  {
+   "char": "和",
+   "pinyin": [
+    "hé",
+    "huo",
+    "hè"
+   ],
+   "radical": "口",
+   "components": [],
+   "meaningHint": "and",
+   "strokeCount": 8,
+   "strokesRef": "hsk1-strokes.json#u548c",
+   "isWritingChar": true,
+   "hskLevel": 1
+  },
+  {
+   "char": "哥",
+   "pinyin": [
+    "gē",
+    "ge"
+   ],
+   "radical": "口",
+   "components": [],
+   "meaningHint": null,
+   "strokeCount": 10,
+   "strokesRef": "hsk1-strokes.json#u54e5",
+   "isWritingChar": true,
+   "hskLevel": 1
+  },
+  {
+   "char": "哪",
+   "pinyin": [
+    "nǎ"
+   ],
+   "radical": "口",
+   "components": [],
+   "meaningHint": "which",
+   "strokeCount": 9,
+   "strokesRef": "hsk1-strokes.json#u54ea",
+   "isWritingChar": false,
+   "hskLevel": 1
+  },
+  {
+   "char": "唱",
+   "pinyin": [
+    "chàng"
+   ],
+   "radical": "口",
+   "components": [],
+   "meaningHint": "to sing",
+   "strokeCount": 11,
+   "strokesRef": "hsk1-strokes.json#u5531",
+   "isWritingChar": false,
+   "hskLevel": 1
+  },
+  {
+   "char": "商",
+   "pinyin": [
+    "shāng"
+   ],
+   "radical": "口",
+   "components": [],
+   "meaningHint": null,
+   "strokeCount": 11,
+   "strokesRef": "hsk1-strokes.json#u5546",
+   "isWritingChar": false,
+   "hskLevel": 1
+  },
+  {
+   "char": "喂",
+   "pinyin": [
+    "wèi"
+   ],
+   "radical": "口",
+   "components": [],
+   "meaningHint": "hello (on the phone)",
+   "strokeCount": 12,
+   "strokesRef": "hsk1-strokes.json#u5582",
+   "isWritingChar": false,
+   "hskLevel": 1
+  },
+  {
+   "char": "喜",
+   "pinyin": [
+    "xǐ"
+   ],
+   "radical": "口",
+   "components": [],
+   "meaningHint": null,
+   "strokeCount": 12,
+   "strokesRef": "hsk1-strokes.json#u559c",
+   "isWritingChar": false,
+   "hskLevel": 1
+  },
+  {
+   "char": "喝",
+   "pinyin": [
+    "hē",
+    "hè"
+   ],
+   "radical": "口",
+   "components": [],
+   "meaningHint": "to drink",
+   "strokeCount": 12,
+   "strokesRef": "hsk1-strokes.json#u559d",
+   "isWritingChar": false,
+   "hskLevel": 1
+  },
+  {
+   "char": "四",
+   "pinyin": [
+    "sì"
+   ],
+   "radical": "囗",
+   "components": [],
+   "meaningHint": "four",
+   "strokeCount": 5,
+   "strokesRef": "hsk1-strokes.json#u56db",
+   "isWritingChar": true,
+   "hskLevel": 1
+  },
+  {
+   "char": "回",
+   "pinyin": [
+    "huí"
+   ],
+   "radical": "囗",
+   "components": [],
+   "meaningHint": "to return",
+   "strokeCount": 6,
+   "strokesRef": "hsk1-strokes.json#u56de",
+   "isWritingChar": false,
+   "hskLevel": 1
+  },
+  {
+   "char": "国",
+   "pinyin": [
+    "guó"
+   ],
+   "radical": "囗",
+   "components": [],
+   "meaningHint": "country",
+   "strokeCount": 8,
+   "strokesRef": "hsk1-strokes.json#u56fd",
+   "isWritingChar": true,
+   "hskLevel": 1
+  },
+  {
+   "char": "在",
+   "pinyin": [
+    "zài",
+    "zai"
+   ],
+   "radical": "土",
+   "components": [],
+   "meaningHint": "at",
+   "strokeCount": 6,
+   "strokesRef": "hsk1-strokes.json#u5728",
+   "isWritingChar": true,
+   "hskLevel": 1
+  },
+  {
+   "char": "坐",
+   "pinyin": [
+    "zuò"
+   ],
+   "radical": "土",
+   "components": [],
+   "meaningHint": "to sit",
+   "strokeCount": 7,
+   "strokesRef": "hsk1-strokes.json#u5750",
+   "isWritingChar": false,
+   "hskLevel": 1
+  },
+  {
+   "char": "块",
+   "pinyin": [
+    "kuài"
+   ],
+   "radical": "土",
+   "components": [],
+   "meaningHint": "yuan (colloquial money unit)",
+   "strokeCount": 7,
+   "strokesRef": "hsk1-strokes.json#u5757",
+   "isWritingChar": false,
+   "hskLevel": 1
+  },
+  {
+   "char": "士",
+   "pinyin": [
+    "shì",
+    "shi"
+   ],
+   "radical": "士",
+   "components": [],
+   "meaningHint": null,
+   "strokeCount": 3,
+   "strokesRef": "hsk1-strokes.json#u58eb",
+   "isWritingChar": false,
+   "hskLevel": 1
+  },
+  {
+   "char": "外",
+   "pinyin": [
+    "wài"
+   ],
+   "radical": "夕",
+   "components": [],
+   "meaningHint": "outside",
+   "strokeCount": 5,
+   "strokesRef": "hsk1-strokes.json#u5916",
+   "isWritingChar": false,
+   "hskLevel": 1
+  },
+  {
+   "char": "多",
+   "pinyin": [
+    "duō"
+   ],
+   "radical": "夕",
+   "components": [],
+   "meaningHint": "many",
+   "strokeCount": 6,
+   "strokesRef": "hsk1-strokes.json#u591a",
+   "isWritingChar": true,
+   "hskLevel": 1
+  },
+  {
+   "char": "大",
+   "pinyin": [
+    "dà",
+    "dài",
+    "Dà",
+    "da"
+   ],
+   "radical": "大",
+   "components": [],
+   "meaningHint": "big",
+   "strokeCount": 3,
+   "strokesRef": "hsk1-strokes.json#u5927",
+   "isWritingChar": true,
+   "hskLevel": 1
+  },
+  {
+   "char": "天",
+   "pinyin": [
+    "tiān"
+   ],
+   "radical": "大",
+   "components": [],
+   "meaningHint": "day",
+   "strokeCount": 4,
+   "strokesRef": "hsk1-strokes.json#u5929",
+   "isWritingChar": true,
+   "hskLevel": 1
+  },
+  {
+   "char": "太",
+   "pinyin": [
+    "tài",
+    "tai"
+   ],
+   "radical": "大",
+   "components": [],
+   "meaningHint": "too",
+   "strokeCount": 4,
+   "strokesRef": "hsk1-strokes.json#u592a",
+   "isWritingChar": false,
+   "hskLevel": 1
+  },
+  {
+   "char": "女",
+   "pinyin": [
+    "nǚ",
+    "nü"
+   ],
+   "radical": "女",
+   "components": [],
+   "meaningHint": "female",
+   "strokeCount": 3,
+   "strokesRef": "hsk1-strokes.json#u5973",
+   "isWritingChar": true,
+   "hskLevel": 1
+  },
+  {
+   "char": "奶",
+   "pinyin": [
+    "nǎi",
+    "nai"
+   ],
+   "radical": "女",
+   "components": [],
+   "meaningHint": null,
+   "strokeCount": 5,
+   "strokesRef": "hsk1-strokes.json#u5976",
+   "isWritingChar": false,
+   "hskLevel": 1
+  },
+  {
+   "char": "她",
+   "pinyin": [
+    "tā"
+   ],
+   "radical": "女",
+   "components": [],
+   "meaningHint": "she",
+   "strokeCount": 6,
+   "strokesRef": "hsk1-strokes.json#u5979",
+   "isWritingChar": true,
+   "hskLevel": 1
+  },
+  {
+   "char": "好",
+   "pinyin": [
+    "hǎo",
+    "hào"
+   ],
+   "radical": "女",
+   "components": [],
+   "meaningHint": "good",
+   "strokeCount": 6,
+   "strokesRef": "hsk1-strokes.json#u597d",
+   "isWritingChar": true,
+   "hskLevel": 1
+  },
+  {
+   "char": "妈",
+   "pinyin": [
+    "mā",
+    "ma"
+   ],
+   "radical": "女",
+   "components": [],
+   "meaningHint": null,
+   "strokeCount": 6,
+   "strokesRef": "hsk1-strokes.json#u5988",
+   "isWritingChar": true,
+   "hskLevel": 1
+  },
+  {
+   "char": "妹",
+   "pinyin": [
+    "mèi",
+    "mei"
+   ],
+   "radical": "女",
+   "components": [],
+   "meaningHint": null,
+   "strokeCount": 8,
+   "strokesRef": "hsk1-strokes.json#u59b9",
+   "isWritingChar": false,
+   "hskLevel": 1
+  },
+  {
+   "char": "姐",
+   "pinyin": [
+    "jiě",
+    "jie"
+   ],
+   "radical": "女",
+   "components": [],
+   "meaningHint": null,
+   "strokeCount": 8,
+   "strokesRef": "hsk1-strokes.json#u59d0",
+   "isWritingChar": true,
+   "hskLevel": 1
+  },
+  {
+   "char": "子",
+   "pinyin": [
+    "zi",
+    "zǐ"
+   ],
+   "radical": "子",
+   "components": [],
+   "meaningHint": null,
+   "strokeCount": 3,
+   "strokesRef": "hsk1-strokes.json#u5b50",
+   "isWritingChar": true,
+   "hskLevel": 1
+  },
+  {
+   "char": "字",
+   "pinyin": [
+    "zì",
+    "zi"
+   ],
+   "radical": "子",
+   "components": [],
+   "meaningHint": "character",
+   "strokeCount": 6,
+   "strokesRef": "hsk1-strokes.json#u5b57",
+   "isWritingChar": true,
+   "hskLevel": 1
+  },
+  {
+   "char": "学",
+   "pinyin": [
+    "xué"
+   ],
+   "radical": "子",
+   "components": [],
+   "meaningHint": "to learn",
+   "strokeCount": 8,
+   "strokesRef": "hsk1-strokes.json#u5b66",
+   "isWritingChar": true,
+   "hskLevel": 1
+  },
+  {
+   "char": "孩",
+   "pinyin": [
+    "hái"
+   ],
+   "radical": "子",
+   "components": [],
+   "meaningHint": null,
+   "strokeCount": 9,
+   "strokesRef": "hsk1-strokes.json#u5b69",
+   "isWritingChar": false,
+   "hskLevel": 1
+  },
+  {
+   "char": "它",
+   "pinyin": [
+    "tā"
+   ],
+   "radical": "宀",
+   "components": [],
+   "meaningHint": "it (for things and animals)",
+   "strokeCount": 5,
+   "strokesRef": "hsk1-strokes.json#u5b83",
+   "isWritingChar": false,
+   "hskLevel": 1
+  },
+  {
+   "char": "宜",
+   "pinyin": [
+    "yi",
+    "yí"
+   ],
+   "radical": "宀",
+   "components": [],
+   "meaningHint": null,
+   "strokeCount": 8,
+   "strokesRef": "hsk1-strokes.json#u5b9c",
+   "isWritingChar": false,
+   "hskLevel": 1
+  },
+  {
+   "char": "客",
+   "pinyin": [
+    "kè"
+   ],
+   "radical": "宀",
+   "components": [],
+   "meaningHint": null,
+   "strokeCount": 9,
+   "strokesRef": "hsk1-strokes.json#u5ba2",
+   "isWritingChar": false,
+   "hskLevel": 1
+  },
+  {
+   "char": "家",
+   "pinyin": [
+    "jiā",
+    "jia"
+   ],
+   "radical": "宀",
+   "components": [],
+   "meaningHint": "home",
+   "strokeCount": 10,
+   "strokesRef": "hsk1-strokes.json#u5bb6",
+   "isWritingChar": true,
+   "hskLevel": 1
+  },
+  {
+   "char": "对",
+   "pinyin": [
+    "duì"
+   ],
+   "radical": "寸",
+   "components": [],
+   "meaningHint": "right",
+   "strokeCount": 5,
+   "strokesRef": "hsk1-strokes.json#u5bf9",
+   "isWritingChar": true,
+   "hskLevel": 1
+  },
+  {
+   "char": "小",
+   "pinyin": [
+    "xiǎo"
+   ],
+   "radical": "小",
+   "components": [],
+   "meaningHint": "small",
+   "strokeCount": 3,
+   "strokesRef": "hsk1-strokes.json#u5c0f",
+   "isWritingChar": true,
+   "hskLevel": 1
+  },
+  {
+   "char": "少",
+   "pinyin": [
+    "shao",
+    "shǎo",
+    "shào"
+   ],
+   "radical": "小",
+   "components": [],
+   "meaningHint": "few",
+   "strokeCount": 4,
+   "strokesRef": "hsk1-strokes.json#u5c11",
+   "isWritingChar": true,
+   "hskLevel": 1
+  },
+  {
+   "char": "岁",
+   "pinyin": [
+    "suì"
+   ],
+   "radical": "山",
+   "components": [],
+   "meaningHint": "year (of age)",
+   "strokeCount": 6,
+   "strokesRef": "hsk1-strokes.json#u5c81",
+   "isWritingChar": true,
+   "hskLevel": 1
+  },
+  {
+   "char": "工",
+   "pinyin": [
+    "gōng"
+   ],
+   "radical": "工",
+   "components": [],
+   "meaningHint": null,
+   "strokeCount": 3,
+   "strokesRef": "hsk1-strokes.json#u5de5",
+   "isWritingChar": true,
+   "hskLevel": 1
+  },
+  {
+   "char": "市",
+   "pinyin": [
+    "shì"
+   ],
+   "radical": "巾",
+   "components": [],
+   "meaningHint": null,
+   "strokeCount": 5,
+   "strokesRef": "hsk1-strokes.json#u5e02",
+   "isWritingChar": false,
+   "hskLevel": 1
+  },
+  {
+   "char": "师",
+   "pinyin": [
+    "shī"
+   ],
+   "radical": "巾",
+   "components": [],
+   "meaningHint": null,
+   "strokeCount": 6,
+   "strokesRef": "hsk1-strokes.json#u5e08",
+   "isWritingChar": false,
+   "hskLevel": 1
+  },
+  {
+   "char": "常",
+   "pinyin": [
+    "cháng"
+   ],
+   "radical": "巾",
+   "components": [],
+   "meaningHint": null,
+   "strokeCount": 11,
+   "strokesRef": "hsk1-strokes.json#u5e38",
+   "isWritingChar": false,
+   "hskLevel": 1
+  },
+  {
+   "char": "年",
+   "pinyin": [
+    "nián"
+   ],
+   "radical": "干",
+   "components": [],
+   "meaningHint": "year",
+   "strokeCount": 6,
+   "strokesRef": "hsk1-strokes.json#u5e74",
+   "isWritingChar": true,
+   "hskLevel": 1
+  },
+  {
+   "char": "床",
+   "pinyin": [
+    "chuáng"
+   ],
+   "radical": "广",
+   "components": [],
+   "meaningHint": null,
+   "strokeCount": 7,
+   "strokesRef": "hsk1-strokes.json#u5e8a",
+   "isWritingChar": false,
+   "hskLevel": 1
+  },
+  {
+   "char": "开",
+   "pinyin": [
+    "kāi"
+   ],
+   "radical": "廾",
+   "components": [],
+   "meaningHint": "to open",
+   "strokeCount": 4,
+   "strokesRef": "hsk1-strokes.json#u5f00",
+   "isWritingChar": false,
+   "hskLevel": 1
+  },
+  {
+   "char": "弟",
+   "pinyin": [
+    "dì",
+    "di"
+   ],
+   "radical": "弓",
+   "components": [],
+   "meaningHint": null,
+   "strokeCount": 7,
+   "strokesRef": "hsk1-strokes.json#u5f1f",
+   "isWritingChar": false,
+   "hskLevel": 1
+  },
+  {
+   "char": "影",
+   "pinyin": [
+    "yǐng"
+   ],
+   "radical": "彡",
+   "components": [],
+   "meaningHint": null,
+   "strokeCount": 15,
+   "strokesRef": "hsk1-strokes.json#u5f71",
+   "isWritingChar": false,
+   "hskLevel": 1
+  },
+  {
+   "char": "很",
+   "pinyin": [
+    "hěn"
+   ],
+   "radical": "彳",
+   "components": [],
+   "meaningHint": "very",
+   "strokeCount": 9,
+   "strokesRef": "hsk1-strokes.json#u5f88",
+   "isWritingChar": true,
+   "hskLevel": 1
+  },
+  {
+   "char": "得",
+   "pinyin": [
+    "de",
+    "dé",
+    "děi"
+   ],
+   "radical": "彳",
+   "components": [],
+   "meaningHint": null,
+   "strokeCount": 11,
+   "strokesRef": "hsk1-strokes.json#u5f97",
+   "isWritingChar": false,
+   "hskLevel": 1
+  },
+  {
+   "char": "忙",
+   "pinyin": [
+    "máng"
+   ],
+   "radical": "心",
+   "components": [],
+   "meaningHint": "busy",
+   "strokeCount": 6,
+   "strokesRef": "hsk1-strokes.json#u5fd9",
+   "isWritingChar": false,
+   "hskLevel": 1
+  },
+  {
+   "char": "怎",
+   "pinyin": [
+    "zěn"
+   ],
+   "radical": "心",
+   "components": [],
+   "meaningHint": null,
+   "strokeCount": 9,
+   "strokesRef": "hsk1-strokes.json#u600e",
+   "isWritingChar": false,
+   "hskLevel": 1
+  },
+  {
+   "char": "息",
+   "pinyin": [
+    "xi",
+    "xī"
+   ],
+   "radical": "心",
+   "components": [],
+   "meaningHint": null,
+   "strokeCount": 10,
+   "strokesRef": "hsk1-strokes.json#u606f",
+   "isWritingChar": false,
+   "hskLevel": 1
+  },
+  {
+   "char": "您",
+   "pinyin": [
+    "nín"
+   ],
+   "radical": "心",
+   "components": [],
+   "meaningHint": "you (polite)",
+   "strokeCount": 11,
+   "strokesRef": "hsk1-strokes.json#u60a8",
+   "isWritingChar": false,
+   "hskLevel": 1
+  },
+  {
+   "char": "想",
+   "pinyin": [
+    "xiǎng"
+   ],
+   "radical": "心",
+   "components": [],
+   "meaningHint": "to want",
+   "strokeCount": 13,
+   "strokesRef": "hsk1-strokes.json#u60f3",
+   "isWritingChar": false,
+   "hskLevel": 1
+  },
+  {
+   "char": "我",
+   "pinyin": [
+    "wǒ"
+   ],
+   "radical": "戈",
+   "components": [],
+   "meaningHint": "I",
+   "strokeCount": 7,
+   "strokesRef": "hsk1-strokes.json#u6211",
+   "isWritingChar": true,
+   "hskLevel": 1
+  },
+  {
+   "char": "房",
+   "pinyin": [
+    "fáng"
+   ],
+   "radical": "戶",
+   "components": [],
+   "meaningHint": null,
+   "strokeCount": 8,
+   "strokesRef": "hsk1-strokes.json#u623f",
+   "isWritingChar": false,
+   "hskLevel": 1
+  },
+  {
+   "char": "手",
+   "pinyin": [
+    "shǒu",
+    "shou"
+   ],
+   "radical": "手",
+   "components": [],
+   "meaningHint": null,
+   "strokeCount": 4,
+   "strokesRef": "hsk1-strokes.json#u624b",
+   "isWritingChar": false,
+   "hskLevel": 1
+  },
+  {
+   "char": "打",
+   "pinyin": [
+    "dǎ"
+   ],
+   "radical": "手",
+   "components": [],
+   "meaningHint": null,
+   "strokeCount": 5,
+   "strokesRef": "hsk1-strokes.json#u6253",
+   "isWritingChar": true,
+   "hskLevel": 1
+  },
+  {
+   "char": "找",
+   "pinyin": [
+    "zhǎo"
+   ],
+   "radical": "手",
+   "components": [],
+   "meaningHint": "to look for",
+   "strokeCount": 7,
+   "strokesRef": "hsk1-strokes.json#u627e",
+   "isWritingChar": false,
+   "hskLevel": 1
+  },
+  {
+   "char": "文",
+   "pinyin": [
+    "wén"
+   ],
+   "radical": "文",
+   "components": [],
+   "meaningHint": null,
+   "strokeCount": 4,
+   "strokesRef": "hsk1-strokes.json#u6587",
+   "isWritingChar": true,
+   "hskLevel": 1
+  },
+  {
+   "char": "新",
+   "pinyin": [
+    "xīn"
+   ],
+   "radical": "斤",
+   "components": [],
+   "meaningHint": "new",
+   "strokeCount": 13,
+   "strokesRef": "hsk1-strokes.json#u65b0",
+   "isWritingChar": false,
+   "hskLevel": 1
+  },
+  {
+   "char": "日",
+   "pinyin": [
+    "rì"
+   ],
+   "radical": "日",
+   "components": [],
+   "meaningHint": "day",
+   "strokeCount": 4,
+   "strokesRef": "hsk1-strokes.json#u65e5",
+   "isWritingChar": true,
+   "hskLevel": 1
+  },
+  {
+   "char": "早",
+   "pinyin": [
+    "zǎo"
+   ],
+   "radical": "日",
+   "components": [],
+   "meaningHint": "early",
+   "strokeCount": 6,
+   "strokesRef": "hsk1-strokes.json#u65e9",
+   "isWritingChar": false,
+   "hskLevel": 1
+  },
+  {
+   "char": "时",
+   "pinyin": [
+    "shí"
+   ],
+   "radical": "日",
+   "components": [],
+   "meaningHint": null,
+   "strokeCount": 7,
+   "strokesRef": "hsk1-strokes.json#u65f6",
+   "isWritingChar": true,
+   "hskLevel": 1
+  },
+  {
+   "char": "明",
+   "pinyin": [
+    "míng"
+   ],
+   "radical": "日",
+   "components": [],
+   "meaningHint": null,
+   "strokeCount": 8,
+   "strokesRef": "hsk1-strokes.json#u660e",
+   "isWritingChar": false,
+   "hskLevel": 1
+  },
+  {
+   "char": "星",
+   "pinyin": [
+    "xīng",
+    "xing"
+   ],
+   "radical": "日",
+   "components": [],
+   "meaningHint": null,
+   "strokeCount": 9,
+   "strokesRef": "hsk1-strokes.json#u661f",
+   "isWritingChar": false,
+   "hskLevel": 1
+  },
+  {
+   "char": "昨",
+   "pinyin": [
+    "zuó"
+   ],
+   "radical": "日",
+   "components": [],
+   "meaningHint": null,
+   "strokeCount": 9,
+   "strokesRef": "hsk1-strokes.json#u6628",
+   "isWritingChar": false,
+   "hskLevel": 1
+  },
+  {
+   "char": "是",
+   "pinyin": [
+    "shì",
+    "shi"
+   ],
+   "radical": "日",
+   "components": [],
+   "meaningHint": "to be",
+   "strokeCount": 9,
+   "strokesRef": "hsk1-strokes.json#u662f",
+   "isWritingChar": true,
+   "hskLevel": 1
+  },
+  {
+   "char": "晚",
+   "pinyin": [
+    "wǎn"
+   ],
+   "radical": "日",
+   "components": [],
+   "meaningHint": "late",
+   "strokeCount": 11,
+   "strokesRef": "hsk1-strokes.json#u665a",
+   "isWritingChar": false,
+   "hskLevel": 1
+  },
+  {
+   "char": "月",
+   "pinyin": [
+    "yuè"
+   ],
+   "radical": "月",
+   "components": [],
+   "meaningHint": "month",
+   "strokeCount": 4,
+   "strokesRef": "hsk1-strokes.json#u6708",
+   "isWritingChar": true,
+   "hskLevel": 1
+  },
+  {
+   "char": "有",
+   "pinyin": [
+    "yǒu"
+   ],
+   "radical": "月",
+   "components": [],
+   "meaningHint": "to have",
+   "strokeCount": 6,
+   "strokesRef": "hsk1-strokes.json#u6709",
+   "isWritingChar": true,
+   "hskLevel": 1
+  },
+  {
+   "char": "朋",
+   "pinyin": [
+    "péng"
+   ],
+   "radical": "月",
+   "components": [],
+   "meaningHint": null,
+   "strokeCount": 8,
+   "strokesRef": "hsk1-strokes.json#u670b",
+   "isWritingChar": false,
+   "hskLevel": 1
+  },
+  {
+   "char": "服",
+   "pinyin": [
+    "fu",
+    "fú"
+   ],
+   "radical": "月",
+   "components": [],
+   "meaningHint": null,
+   "strokeCount": 8,
+   "strokesRef": "hsk1-strokes.json#u670d",
+   "isWritingChar": false,
+   "hskLevel": 1
+  },
+  {
+   "char": "期",
+   "pinyin": [
+    "qī"
+   ],
+   "radical": "月",
+   "components": [],
+   "meaningHint": null,
+   "strokeCount": 12,
+   "strokesRef": "hsk1-strokes.json#u671f",
+   "isWritingChar": false,
+   "hskLevel": 1
+  },
+  {
+   "char": "本",
+   "pinyin": [
+    "běn"
+   ],
+   "radical": "木",
+   "components": [],
+   "meaningHint": "measure word for books and notebooks",
+   "strokeCount": 5,
+   "strokesRef": "hsk1-strokes.json#u672c",
+   "isWritingChar": false,
+   "hskLevel": 1
+  },
+  {
+   "char": "机",
+   "pinyin": [
+    "jī"
+   ],
+   "radical": "木",
+   "components": [],
+   "meaningHint": null,
+   "strokeCount": 6,
+   "strokesRef": "hsk1-strokes.json#u673a",
+   "isWritingChar": false,
+   "hskLevel": 1
+  },
+  {
+   "char": "条",
+   "pinyin": [
+    "tiáo",
+    "tiao"
+   ],
+   "radical": "木",
+   "components": [],
+   "meaningHint": null,
+   "strokeCount": 7,
+   "strokesRef": "hsk1-strokes.json#u6761",
+   "isWritingChar": false,
+   "hskLevel": 1
+  },
+  {
+   "char": "来",
+   "pinyin": [
+    "lái"
+   ],
+   "radical": "木",
+   "components": [],
+   "meaningHint": "to come",
+   "strokeCount": 7,
+   "strokesRef": "hsk1-strokes.json#u6765",
+   "isWritingChar": true,
+   "hskLevel": 1
+  },
+  {
+   "char": "杯",
+   "pinyin": [
+    "bēi"
+   ],
+   "radical": "木",
+   "components": [],
+   "meaningHint": null,
+   "strokeCount": 8,
+   "strokesRef": "hsk1-strokes.json#u676f",
+   "isWritingChar": false,
+   "hskLevel": 1
+  },
+  {
+   "char": "果",
+   "pinyin": [
+    "guǒ"
+   ],
+   "radical": "木",
+   "components": [],
+   "meaningHint": null,
+   "strokeCount": 8,
+   "strokesRef": "hsk1-strokes.json#u679c",
+   "isWritingChar": false,
+   "hskLevel": 1
+  },
+  {
+   "char": "校",
+   "pinyin": [
+    "xiào"
+   ],
+   "radical": "木",
+   "components": [],
+   "meaningHint": null,
+   "strokeCount": 10,
+   "strokesRef": "hsk1-strokes.json#u6821",
+   "isWritingChar": false,
+   "hskLevel": 1
+  },
+  {
+   "char": "样",
+   "pinyin": [
+    "yàng"
+   ],
+   "radical": "木",
+   "components": [],
+   "meaningHint": null,
+   "strokeCount": 10,
+   "strokesRef": "hsk1-strokes.json#u6837",
+   "isWritingChar": false,
+   "hskLevel": 1
+  },
+  {
+   "char": "桌",
+   "pinyin": [
+    "zhuō"
+   ],
+   "radical": "木",
+   "components": [],
+   "meaningHint": null,
+   "strokeCount": 10,
+   "strokesRef": "hsk1-strokes.json#u684c",
+   "isWritingChar": false,
+   "hskLevel": 1
+  },
+  {
+   "char": "椅",
+   "pinyin": [
+    "yǐ"
+   ],
+   "radical": "木",
+   "components": [],
+   "meaningHint": null,
+   "strokeCount": 12,
+   "strokesRef": "hsk1-strokes.json#u6905",
+   "isWritingChar": false,
+   "hskLevel": 1
+  },
+  {
+   "char": "欢",
+   "pinyin": [
+    "huan",
+    "huān"
+   ],
+   "radical": "欠",
+   "components": [],
+   "meaningHint": null,
+   "strokeCount": 6,
+   "strokesRef": "hsk1-strokes.json#u6b22",
+   "isWritingChar": false,
+   "hskLevel": 1
+  },
+  {
+   "char": "歌",
+   "pinyin": [
+    "gē",
+    "ge"
+   ],
+   "radical": "欠",
+   "components": [],
+   "meaningHint": "song",
+   "strokeCount": 14,
+   "strokesRef": "hsk1-strokes.json#u6b4c",
+   "isWritingChar": false,
+   "hskLevel": 1
+  },
+  {
+   "char": "正",
+   "pinyin": [
+    "zhèng",
+    "zhēng"
+   ],
+   "radical": "止",
+   "components": [],
+   "meaningHint": null,
+   "strokeCount": 5,
+   "strokesRef": "hsk1-strokes.json#u6b63",
+   "isWritingChar": false,
+   "hskLevel": 1
+  },
+  {
+   "char": "气",
+   "pinyin": [
+    "qi",
+    "qì"
+   ],
+   "radical": "气",
+   "components": [],
+   "meaningHint": null,
+   "strokeCount": 4,
+   "strokesRef": "hsk1-strokes.json#u6c14",
+   "isWritingChar": false,
+   "hskLevel": 1
+  },
+  {
+   "char": "水",
+   "pinyin": [
+    "shuǐ",
+    "shui"
+   ],
+   "radical": "水",
+   "components": [],
+   "meaningHint": "water",
+   "strokeCount": 4,
+   "strokesRef": "hsk1-strokes.json#u6c34",
+   "isWritingChar": false,
+   "hskLevel": 1
+  },
+  {
+   "char": "汉",
+   "pinyin": [
+    "Hàn"
+   ],
+   "radical": "水",
+   "components": [],
+   "meaningHint": null,
+   "strokeCount": 5,
+   "strokesRef": "hsk1-strokes.json#u6c49",
+   "isWritingChar": true,
+   "hskLevel": 1
+  },
+  {
+   "char": "没",
+   "pinyin": [
+    "méi",
+    "mò"
+   ],
+   "radical": "水",
+   "components": [],
+   "meaningHint": null,
+   "strokeCount": 7,
+   "strokesRef": "hsk1-strokes.json#u6ca1",
+   "isWritingChar": true,
+   "hskLevel": 1
+  },
+  {
+   "char": "漂",
+   "pinyin": [
+    "piào",
+    "piāo"
+   ],
+   "radical": "水",
+   "components": [],
+   "meaningHint": null,
+   "strokeCount": 14,
+   "strokesRef": "hsk1-strokes.json#u6f02",
+   "isWritingChar": false,
+   "hskLevel": 1
+  },
+  {
+   "char": "火",
+   "pinyin": [
+    "huǒ",
+    "huo"
+   ],
+   "radical": "火",
+   "components": [],
+   "meaningHint": null,
+   "strokeCount": 4,
+   "strokesRef": "hsk1-strokes.json#u706b",
+   "isWritingChar": false,
+   "hskLevel": 1
+  },
+  {
+   "char": "点",
+   "pinyin": [
+    "diǎn"
+   ],
+   "radical": "火",
+   "components": [],
+   "meaningHint": "o'clock (hour)",
+   "strokeCount": 9,
+   "strokesRef": "hsk1-strokes.json#u70b9",
+   "isWritingChar": true,
+   "hskLevel": 1
+  },
+  {
+   "char": "热",
+   "pinyin": [
+    "rè"
+   ],
+   "radical": "火",
+   "components": [],
+   "meaningHint": "hot",
+   "strokeCount": 10,
+   "strokesRef": "hsk1-strokes.json#u70ed",
+   "isWritingChar": false,
+   "hskLevel": 1
+  },
+  {
+   "char": "爱",
+   "pinyin": [
+    "ài"
+   ],
+   "radical": "爪",
+   "components": [],
+   "meaningHint": "to love",
+   "strokeCount": 10,
+   "strokesRef": "hsk1-strokes.json#u7231",
+   "isWritingChar": true,
+   "hskLevel": 1
+  },
+  {
+   "char": "爸",
+   "pinyin": [
+    "bà",
+    "ba"
+   ],
+   "radical": "父",
+   "components": [],
+   "meaningHint": null,
+   "strokeCount": 8,
+   "strokesRef": "hsk1-strokes.json#u7238",
+   "isWritingChar": true,
+   "hskLevel": 1
+  },
+  {
+   "char": "牛",
+   "pinyin": [
+    "niú"
+   ],
+   "radical": "牛",
+   "components": [],
+   "meaningHint": null,
+   "strokeCount": 4,
+   "strokesRef": "hsk1-strokes.json#u725b",
+   "isWritingChar": false,
+   "hskLevel": 1
+  },
+  {
+   "char": "狗",
+   "pinyin": [
+    "gǒu"
+   ],
+   "radical": "犬",
+   "components": [],
+   "meaningHint": "dog",
+   "strokeCount": 8,
+   "strokesRef": "hsk1-strokes.json#u72d7",
+   "isWritingChar": false,
+   "hskLevel": 1
+  },
+  {
+   "char": "猫",
+   "pinyin": [
+    "māo"
+   ],
+   "radical": "犬",
+   "components": [],
+   "meaningHint": "cat",
+   "strokeCount": 12,
+   "strokesRef": "hsk1-strokes.json#u732b",
+   "isWritingChar": false,
+   "hskLevel": 1
+  },
+  {
+   "char": "玩",
+   "pinyin": [
+    "wán"
+   ],
+   "radical": "玉",
+   "components": [],
+   "meaningHint": "to play",
+   "strokeCount": 8,
+   "strokesRef": "hsk1-strokes.json#u73a9",
+   "isWritingChar": false,
+   "hskLevel": 1
+  },
+  {
+   "char": "现",
+   "pinyin": [
+    "xiàn"
+   ],
+   "radical": "玉",
+   "components": [],
+   "meaningHint": null,
+   "strokeCount": 8,
+   "strokesRef": "hsk1-strokes.json#u73b0",
+   "isWritingChar": true,
+   "hskLevel": 1
+  },
+  {
+   "char": "班",
+   "pinyin": [
+    "bān"
+   ],
+   "radical": "玉",
+   "components": [],
+   "meaningHint": null,
+   "strokeCount": 10,
+   "strokesRef": "hsk1-strokes.json#u73ed",
+   "isWritingChar": false,
+   "hskLevel": 1
+  },
+  {
+   "char": "生",
+   "pinyin": [
+    "shēng",
+    "sheng"
+   ],
+   "radical": "生",
+   "components": [],
+   "meaningHint": null,
+   "strokeCount": 5,
+   "strokesRef": "hsk1-strokes.json#u751f",
+   "isWritingChar": true,
+   "hskLevel": 1
+  },
+  {
+   "char": "电",
+   "pinyin": [
+    "diàn"
+   ],
+   "radical": "田",
+   "components": [],
+   "meaningHint": null,
+   "strokeCount": 5,
+   "strokesRef": "hsk1-strokes.json#u7535",
+   "isWritingChar": false,
+   "hskLevel": 1
+  },
+  {
+   "char": "男",
+   "pinyin": [
+    "nán"
+   ],
+   "radical": "田",
+   "components": [],
+   "meaningHint": "male",
+   "strokeCount": 7,
+   "strokesRef": "hsk1-strokes.json#u7537",
+   "isWritingChar": true,
+   "hskLevel": 1
+  },
+  {
+   "char": "病",
+   "pinyin": [
+    "bìng"
+   ],
+   "radical": "疒",
+   "components": [],
+   "meaningHint": "illness",
+   "strokeCount": 10,
+   "strokesRef": "hsk1-strokes.json#u75c5",
+   "isWritingChar": false,
+   "hskLevel": 1
+  },
+  {
+   "char": "白",
+   "pinyin": [
+    "bái",
+    "bai"
+   ],
+   "radical": "白",
+   "components": [],
+   "meaningHint": null,
+   "strokeCount": 5,
+   "strokesRef": "hsk1-strokes.json#u767d",
+   "isWritingChar": false,
+   "hskLevel": 1
+  },
+  {
+   "char": "百",
+   "pinyin": [
+    "bǎi"
+   ],
+   "radical": "白",
+   "components": [],
+   "meaningHint": "hundred",
+   "strokeCount": 6,
+   "strokesRef": "hsk1-strokes.json#u767e",
+   "isWritingChar": true,
+   "hskLevel": 1
+  },
+  {
+   "char": "的",
+   "pinyin": [
+    "de",
+    "dì",
+    "dí"
+   ],
+   "radical": "白",
+   "components": [],
+   "meaningHint": "particle marking possession or attributes",
+   "strokeCount": 8,
+   "strokesRef": "hsk1-strokes.json#u7684",
+   "isWritingChar": true,
+   "hskLevel": 1
+  },
+  {
+   "char": "看",
+   "pinyin": [
+    "kàn",
+    "kān"
+   ],
+   "radical": "目",
+   "components": [],
+   "meaningHint": "to look at",
+   "strokeCount": 9,
+   "strokesRef": "hsk1-strokes.json#u770b",
+   "isWritingChar": false,
+   "hskLevel": 1
+  },
+  {
+   "char": "真",
+   "pinyin": [
+    "zhēn"
+   ],
+   "radical": "目",
+   "components": [],
+   "meaningHint": "really",
+   "strokeCount": 10,
+   "strokesRef": "hsk1-strokes.json#u771f",
+   "isWritingChar": false,
+   "hskLevel": 1
+  },
+  {
+   "char": "睡",
+   "pinyin": [
+    "shuì"
+   ],
+   "radical": "目",
+   "components": [],
+   "meaningHint": "to sleep",
+   "strokeCount": 13,
+   "strokesRef": "hsk1-strokes.json#u7761",
+   "isWritingChar": false,
+   "hskLevel": 1
+  },
+  {
+   "char": "知",
+   "pinyin": [
+    "zhī"
+   ],
+   "radical": "矢",
+   "components": [],
+   "meaningHint": null,
+   "strokeCount": 8,
+   "strokesRef": "hsk1-strokes.json#u77e5",
+   "isWritingChar": false,
+   "hskLevel": 1
+  },
+  {
+   "char": "租",
+   "pinyin": [
+    "zū"
+   ],
+   "radical": "禾",
+   "components": [],
+   "meaningHint": null,
+   "strokeCount": 10,
+   "strokesRef": "hsk1-strokes.json#u79df",
+   "isWritingChar": false,
+   "hskLevel": 1
+  },
+  {
+   "char": "穿",
+   "pinyin": [
+    "chuān"
+   ],
+   "radical": "穴",
+   "components": [],
+   "meaningHint": "to wear",
+   "strokeCount": 9,
+   "strokesRef": "hsk1-strokes.json#u7a7f",
+   "isWritingChar": false,
+   "hskLevel": 1
+  },
+  {
+   "char": "第",
+   "pinyin": [
+    "dì"
+   ],
+   "radical": "竹",
+   "components": [],
+   "meaningHint": "prefix forming ordinal numbers (第一 'first')",
+   "strokeCount": 11,
+   "strokesRef": "hsk1-strokes.json#u7b2c",
+   "isWritingChar": false,
+   "hskLevel": 1
+  },
+  {
+   "char": "米",
+   "pinyin": [
+    "mǐ"
+   ],
+   "radical": "米",
+   "components": [],
+   "meaningHint": null,
+   "strokeCount": 6,
+   "strokesRef": "hsk1-strokes.json#u7c73",
+   "isWritingChar": false,
+   "hskLevel": 1
+  },
+  {
+   "char": "系",
+   "pinyin": [
+    "xi",
+    "xì",
+    "jì"
+   ],
+   "radical": "糸",
+   "components": [],
+   "meaningHint": null,
+   "strokeCount": 7,
+   "strokesRef": "hsk1-strokes.json#u7cfb",
+   "isWritingChar": false,
+   "hskLevel": 1
+  },
+  {
+   "char": "给",
+   "pinyin": [
+    "gěi",
+    "jǐ"
+   ],
+   "radical": "糸",
+   "components": [],
+   "meaningHint": "to give",
+   "strokeCount": 9,
+   "strokesRef": "hsk1-strokes.json#u7ed9",
+   "isWritingChar": false,
+   "hskLevel": 1
+  },
+  {
+   "char": "老",
+   "pinyin": [
+    "lǎo"
+   ],
+   "radical": "老",
+   "components": [],
+   "meaningHint": null,
+   "strokeCount": 6,
+   "strokesRef": "hsk1-strokes.json#u8001",
+   "isWritingChar": false,
+   "hskLevel": 1
+  },
+  {
+   "char": "能",
+   "pinyin": [
+    "néng"
+   ],
+   "radical": "肉",
+   "components": [],
+   "meaningHint": "can",
+   "strokeCount": 10,
+   "strokesRef": "hsk1-strokes.json#u80fd",
+   "isWritingChar": false,
+   "hskLevel": 1
+  },
+  {
+   "char": "脑",
+   "pinyin": [
+    "nǎo"
+   ],
+   "radical": "肉",
+   "components": [],
+   "meaningHint": null,
+   "strokeCount": 10,
+   "strokesRef": "hsk1-strokes.json#u8111",
+   "isWritingChar": false,
+   "hskLevel": 1
+  },
+  {
+   "char": "苹",
+   "pinyin": [
+    "píng"
+   ],
+   "radical": "䒑",
+   "components": [],
+   "meaningHint": null,
+   "strokeCount": 9,
+   "strokesRef": "hsk1-strokes.json#u82f9",
+   "isWritingChar": false,
+   "hskLevel": 1
+  },
+  {
+   "char": "茶",
+   "pinyin": [
+    "chá"
+   ],
+   "radical": "䒑",
+   "components": [],
+   "meaningHint": "tea",
+   "strokeCount": 10,
+   "strokesRef": "hsk1-strokes.json#u8336",
+   "isWritingChar": true,
+   "hskLevel": 1
+  },
+  {
+   "char": "菜",
+   "pinyin": [
+    "cài"
+   ],
+   "radical": "䒑",
+   "components": [],
+   "meaningHint": "dish",
+   "strokeCount": 12,
+   "strokesRef": "hsk1-strokes.json#u83dc",
+   "isWritingChar": false,
+   "hskLevel": 1
+  },
+  {
+   "char": "蛋",
+   "pinyin": [
+    "dàn"
+   ],
+   "radical": "虫",
+   "components": [],
+   "meaningHint": null,
+   "strokeCount": 11,
+   "strokesRef": "hsk1-strokes.json#u86cb",
+   "isWritingChar": false,
+   "hskLevel": 1
+  },
+  {
+   "char": "衣",
+   "pinyin": [
+    "yī"
+   ],
+   "radical": "衣",
+   "components": [],
+   "meaningHint": null,
+   "strokeCount": 6,
+   "strokesRef": "hsk1-strokes.json#u8863",
+   "isWritingChar": false,
+   "hskLevel": 1
+  },
+  {
+   "char": "西",
+   "pinyin": [
+    "xi",
+    "xī"
+   ],
+   "radical": "襾",
+   "components": [],
+   "meaningHint": null,
+   "strokeCount": 6,
+   "strokesRef": "hsk1-strokes.json#u897f",
+   "isWritingChar": false,
+   "hskLevel": 1
+  },
+  {
+   "char": "要",
+   "pinyin": [
+    "yào",
+    "yāo"
+   ],
+   "radical": "襾",
+   "components": [],
+   "meaningHint": "to want",
+   "strokeCount": 9,
+   "strokesRef": "hsk1-strokes.json#u8981",
+   "isWritingChar": true,
+   "hskLevel": 1
+  },
+  {
+   "char": "见",
+   "pinyin": [
+    "jiàn"
+   ],
+   "radical": "見",
+   "components": [],
+   "meaningHint": "to see",
+   "strokeCount": 4,
+   "strokesRef": "hsk1-strokes.json#u89c1",
+   "isWritingChar": false,
+   "hskLevel": 1
+  },
+  {
+   "char": "视",
+   "pinyin": [
+    "shì"
+   ],
+   "radical": "示",
+   "components": [],
+   "meaningHint": null,
+   "strokeCount": 8,
+   "strokesRef": "hsk1-strokes.json#u89c6",
+   "isWritingChar": false,
+   "hskLevel": 1
+  },
+  {
+   "char": "觉",
+   "pinyin": [
+    "jué",
+    "jiào"
+   ],
+   "radical": "見",
+   "components": [],
+   "meaningHint": null,
+   "strokeCount": 9,
+   "strokesRef": "hsk1-strokes.json#u89c9",
+   "isWritingChar": false,
+   "hskLevel": 1
+  },
+  {
+   "char": "认",
+   "pinyin": [
+    "rèn"
+   ],
+   "radical": "言",
+   "components": [],
+   "meaningHint": null,
+   "strokeCount": 4,
+   "strokesRef": "hsk1-strokes.json#u8ba4",
+   "isWritingChar": false,
+   "hskLevel": 1
+  },
+  {
+   "char": "识",
+   "pinyin": [
+    "shi",
+    "shí"
+   ],
+   "radical": "言",
+   "components": [],
+   "meaningHint": null,
+   "strokeCount": 7,
+   "strokesRef": "hsk1-strokes.json#u8bc6",
+   "isWritingChar": false,
+   "hskLevel": 1
+  },
+  {
+   "char": "话",
+   "pinyin": [
+    "huà",
+    "hua"
+   ],
+   "radical": "言",
+   "components": [],
+   "meaningHint": null,
+   "strokeCount": 8,
+   "strokesRef": "hsk1-strokes.json#u8bdd",
+   "isWritingChar": false,
+   "hskLevel": 1
+  },
+  {
+   "char": "语",
+   "pinyin": [
+    "yǔ"
+   ],
+   "radical": "言",
+   "components": [],
+   "meaningHint": null,
+   "strokeCount": 9,
+   "strokesRef": "hsk1-strokes.json#u8bed",
+   "isWritingChar": true,
+   "hskLevel": 1
+  },
+  {
+   "char": "说",
+   "pinyin": [
+    "shuō"
+   ],
+   "radical": "言",
+   "components": [],
+   "meaningHint": "to say",
+   "strokeCount": 9,
+   "strokesRef": "hsk1-strokes.json#u8bf4",
+   "isWritingChar": true,
+   "hskLevel": 1
+  },
+  {
+   "char": "请",
+   "pinyin": [
+    "qǐng"
+   ],
+   "radical": "言",
+   "components": [],
+   "meaningHint": "please",
+   "strokeCount": 10,
+   "strokesRef": "hsk1-strokes.json#u8bf7",
+   "isWritingChar": false,
+   "hskLevel": 1
+  },
+  {
+   "char": "读",
+   "pinyin": [
+    "dú"
+   ],
+   "radical": "言",
+   "components": [],
+   "meaningHint": "to read",
+   "strokeCount": 10,
+   "strokesRef": "hsk1-strokes.json#u8bfb",
+   "isWritingChar": false,
+   "hskLevel": 1
+  },
+  {
+   "char": "课",
+   "pinyin": [
+    "kè"
+   ],
+   "radical": "言",
+   "components": [],
+   "meaningHint": "class",
+   "strokeCount": 10,
+   "strokesRef": "hsk1-strokes.json#u8bfe",
+   "isWritingChar": false,
+   "hskLevel": 1
+  },
+  {
+   "char": "谁",
+   "pinyin": [
+    "shéi"
+   ],
+   "radical": "言",
+   "components": [],
+   "meaningHint": "who",
+   "strokeCount": 10,
+   "strokesRef": "hsk1-strokes.json#u8c01",
+   "isWritingChar": false,
+   "hskLevel": 1
+  },
+  {
+   "char": "谢",
+   "pinyin": [
+    "xiè",
+    "xie"
+   ],
+   "radical": "言",
+   "components": [],
+   "meaningHint": null,
+   "strokeCount": 12,
+   "strokesRef": "hsk1-strokes.json#u8c22",
+   "isWritingChar": false,
+   "hskLevel": 1
+  },
+  {
+   "char": "贵",
+   "pinyin": [
+    "guì"
+   ],
+   "radical": "貝",
+   "components": [],
+   "meaningHint": "expensive",
+   "strokeCount": 9,
+   "strokesRef": "hsk1-strokes.json#u8d35",
+   "isWritingChar": false,
+   "hskLevel": 1
+  },
+  {
+   "char": "起",
+   "pinyin": [
+    "qǐ"
+   ],
+   "radical": "走",
+   "components": [],
+   "meaningHint": null,
+   "strokeCount": 10,
+   "strokesRef": "hsk1-strokes.json#u8d77",
+   "isWritingChar": false,
+   "hskLevel": 1
+  },
+  {
+   "char": "超",
+   "pinyin": [
+    "chāo"
+   ],
+   "radical": "走",
+   "components": [],
+   "meaningHint": null,
+   "strokeCount": 12,
+   "strokesRef": "hsk1-strokes.json#u8d85",
+   "isWritingChar": false,
+   "hskLevel": 1
+  },
+  {
+   "char": "车",
+   "pinyin": [
+    "chē"
+   ],
+   "radical": "車",
+   "components": [],
+   "meaningHint": "vehicle",
+   "strokeCount": 4,
+   "strokesRef": "hsk1-strokes.json#u8f66",
+   "isWritingChar": false,
+   "hskLevel": 1
+  },
+  {
+   "char": "边",
+   "pinyin": [
+    "biān",
+    "bian"
+   ],
+   "radical": "辵",
+   "components": [],
+   "meaningHint": "side",
+   "strokeCount": 6,
+   "strokesRef": "hsk1-strokes.json#u8fb9",
+   "isWritingChar": true,
+   "hskLevel": 1
+  },
+  {
+   "char": "还",
+   "pinyin": [
+    "hái",
+    "huán"
+   ],
+   "radical": "辵",
+   "components": [],
+   "meaningHint": "still",
+   "strokeCount": 8,
+   "strokesRef": "hsk1-strokes.json#u8fd8",
+   "isWritingChar": true,
+   "hskLevel": 1
+  },
+  {
+   "char": "这",
+   "pinyin": [
+    "zhè"
+   ],
+   "radical": "辵",
+   "components": [],
+   "meaningHint": "this",
+   "strokeCount": 8,
+   "strokesRef": "hsk1-strokes.json#u8fd9",
+   "isWritingChar": true,
+   "hskLevel": 1
+  },
+  {
+   "char": "道",
+   "pinyin": [
+    "dào",
+    "dao"
+   ],
+   "radical": "辵",
+   "components": [],
+   "meaningHint": null,
+   "strokeCount": 13,
+   "strokesRef": "hsk1-strokes.json#u9053",
+   "isWritingChar": false,
+   "hskLevel": 1
+  },
+  {
+   "char": "那",
+   "pinyin": [
+    "nà"
+   ],
+   "radical": "邑",
+   "components": [],
+   "meaningHint": "that",
+   "strokeCount": 7,
+   "strokesRef": "hsk1-strokes.json#u90a3",
+   "isWritingChar": true,
+   "hskLevel": 1
+  },
+  {
+   "char": "都",
+   "pinyin": [
+    "dōu",
+    "dū"
+   ],
+   "radical": "邑",
+   "components": [],
+   "meaningHint": "all",
+   "strokeCount": 12,
+   "strokesRef": "hsk1-strokes.json#u90fd",
+   "isWritingChar": false,
+   "hskLevel": 1
+  },
+  {
+   "char": "里",
+   "pinyin": [
+    "lǐ"
+   ],
+   "radical": "里",
+   "components": [],
+   "meaningHint": "in",
+   "strokeCount": 7,
+   "strokesRef": "hsk1-strokes.json#u91cc",
+   "isWritingChar": false,
+   "hskLevel": 1
+  },
+  {
+   "char": "钟",
+   "pinyin": [
+    "zhōng"
+   ],
+   "radical": "金",
+   "components": [],
+   "meaningHint": null,
+   "strokeCount": 9,
+   "strokesRef": "hsk1-strokes.json#u949f",
+   "isWritingChar": false,
+   "hskLevel": 1
+  },
+  {
+   "char": "钱",
+   "pinyin": [
+    "qián"
+   ],
+   "radical": "金",
+   "components": [],
+   "meaningHint": "money",
+   "strokeCount": 10,
+   "strokesRef": "hsk1-strokes.json#u94b1",
+   "isWritingChar": false,
+   "hskLevel": 1
+  },
+  {
+   "char": "问",
+   "pinyin": [
+    "wèn",
+    "wen"
+   ],
+   "radical": "門",
+   "components": [],
+   "meaningHint": "to ask",
+   "strokeCount": 6,
+   "strokesRef": "hsk1-strokes.json#u95ee",
+   "isWritingChar": false,
+   "hskLevel": 1
+  },
+  {
+   "char": "间",
+   "pinyin": [
+    "jiān",
+    "jiàn"
+   ],
+   "radical": "門",
+   "components": [],
+   "meaningHint": null,
+   "strokeCount": 7,
+   "strokesRef": "hsk1-strokes.json#u95f4",
+   "isWritingChar": true,
+   "hskLevel": 1
+  },
+  {
+   "char": "院",
+   "pinyin": [
+    "yuàn"
+   ],
+   "radical": "阜",
+   "components": [],
+   "meaningHint": null,
+   "strokeCount": 9,
+   "strokesRef": "hsk1-strokes.json#u9662",
+   "isWritingChar": false,
+   "hskLevel": 1
+  },
+  {
+   "char": "雨",
+   "pinyin": [
+    "yǔ"
+   ],
+   "radical": "雨",
+   "components": [],
+   "meaningHint": "rain",
+   "strokeCount": 8,
+   "strokesRef": "hsk1-strokes.json#u96e8",
+   "isWritingChar": false,
+   "hskLevel": 1
+  },
+  {
+   "char": "雪",
+   "pinyin": [
+    "xuě"
+   ],
+   "radical": "雨",
+   "components": [],
+   "meaningHint": "snow",
+   "strokeCount": 11,
+   "strokesRef": "hsk1-strokes.json#u96ea",
+   "isWritingChar": false,
+   "hskLevel": 1
+  },
+  {
+   "char": "零",
+   "pinyin": [
+    "líng"
+   ],
+   "radical": "雨",
+   "components": [],
+   "meaningHint": "zero",
+   "strokeCount": 13,
+   "strokesRef": "hsk1-strokes.json#u96f6",
+   "isWritingChar": false,
+   "hskLevel": 1
+  },
+  {
+   "char": "非",
+   "pinyin": [
+    "fēi",
+    "Fēi"
+   ],
+   "radical": "非",
+   "components": [],
+   "meaningHint": null,
+   "strokeCount": 8,
+   "strokesRef": "hsk1-strokes.json#u975e",
+   "isWritingChar": false,
+   "hskLevel": 1
+  },
+  {
+   "char": "面",
+   "pinyin": [
+    "miàn"
+   ],
+   "radical": "面",
+   "components": [],
+   "meaningHint": null,
+   "strokeCount": 9,
+   "strokesRef": "hsk1-strokes.json#u9762",
+   "isWritingChar": false,
+   "hskLevel": 1
+  },
+  {
+   "char": "题",
+   "pinyin": [
+    "tí"
+   ],
+   "radical": "頁",
+   "components": [],
+   "meaningHint": null,
+   "strokeCount": 15,
+   "strokesRef": "hsk1-strokes.json#u9898",
+   "isWritingChar": false,
+   "hskLevel": 1
+  },
+  {
+   "char": "飞",
+   "pinyin": [
+    "fēi"
+   ],
+   "radical": "飛",
+   "components": [],
+   "meaningHint": null,
+   "strokeCount": 3,
+   "strokesRef": "hsk1-strokes.json#u98de",
+   "isWritingChar": false,
+   "hskLevel": 1
+  },
+  {
+   "char": "饭",
+   "pinyin": [
+    "fàn"
+   ],
+   "radical": "食",
+   "components": [],
+   "meaningHint": "cooked rice",
+   "strokeCount": 7,
+   "strokesRef": "hsk1-strokes.json#u996d",
+   "isWritingChar": false,
+   "hskLevel": 1
+  },
+  {
+   "char": "高",
+   "pinyin": [
+    "gāo"
+   ],
+   "radical": "高",
+   "components": [],
+   "meaningHint": null,
+   "strokeCount": 10,
+   "strokesRef": "hsk1-strokes.json#u9ad8",
+   "isWritingChar": false,
+   "hskLevel": 1
+  },
+  {
+   "char": "鸡",
+   "pinyin": [
+    "jī"
+   ],
+   "radical": "鳥",
+   "components": [],
+   "meaningHint": null,
+   "strokeCount": 7,
+   "strokesRef": "hsk1-strokes.json#u9e21",
+   "isWritingChar": false,
+   "hskLevel": 1
+  }
+ ]
+}

@@ -1,0 +1,1421 @@
+{
+ "schemaVersion": 1,
+ "contentVersion": "2026-12-29-m1.3",
+ "lessonId": "hsk1-01",
+ "stage": "hsk1",
+ "order": 101,
+ "titleEn": "Hello, nice to meet you",
+ "titleZh": "你好，认识你很高兴",
+ "canDoEn": "Introduce yourself to a new colleague and order a coffee together.",
+ "newWordIds": [
+  "w-nihao",
+  "w-wo",
+  "w-ni",
+  "w-jiao",
+  "w-mingzi",
+  "w-shenme",
+  "w-renshi",
+  "w-gaoxing",
+  "w-hen",
+  "w-ye",
+  "w-xiexie"
+ ],
+ "newCharIds": [
+  "你",
+  "好",
+  "我",
+  "叫",
+  "名",
+  "字",
+  "什",
+  "么",
+  "认",
+  "识",
+  "高",
+  "兴",
+  "很",
+  "也",
+  "谢"
+ ],
+ "grammarPointIds": [
+  "g-jiao-name"
+ ],
+ "blocks": [
+  {
+   "id": "hsk1-01-blk-dialogue",
+   "type": "dialogue",
+   "titleEn": "Dialogue: coffee with a new colleague",
+   "sceneEn": "Anna just joined a company in Beijing. She meets her new colleague Li Ming at the coffee machine. Bonus word: 咖啡 kāfēi = coffee (not in your 300 list yet — tap it anyway).",
+   "sentences": [
+    {
+     "id": "hsk1-01-dlg-01",
+     "zh": "你好！我叫Anna。你叫什么名字？",
+     "tokens": [
+      {
+       "t": "你好",
+       "dictId": "w-nihao",
+       "pinyin": "nǐ hǎo",
+       "gloss": "hello",
+       "tone": [
+        3,
+        3
+       ],
+       "spokenPinyin": "ní hǎo",
+       "sandhiNote": "Two 3rd tones in a row: the first is spoken as a 2nd tone. You will hear ní hǎo."
+      },
+      {
+       "t": "！",
+       "tone": []
+      },
+      {
+       "t": "我",
+       "dictId": "w-wo",
+       "pinyin": "wǒ",
+       "gloss": "I",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "叫",
+       "dictId": "w-jiao",
+       "pinyin": "jiào",
+       "gloss": "to be called",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "Anna",
+       "pinyin": "Anna",
+       "gloss": "Anna (name)",
+       "tone": [
+        0,
+        0,
+        0,
+        0
+       ]
+      },
+      {
+       "t": "。",
+       "tone": []
+      },
+      {
+       "t": "你",
+       "dictId": "w-ni",
+       "pinyin": "nǐ",
+       "gloss": "you",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "叫",
+       "dictId": "w-jiao",
+       "pinyin": "jiào",
+       "gloss": "to be called",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "什么",
+       "dictId": "w-shenme",
+       "pinyin": "shénme",
+       "gloss": "what",
+       "tone": [
+        2,
+        0
+       ]
+      },
+      {
+       "t": "名字",
+       "dictId": "w-mingzi",
+       "pinyin": "míngzi",
+       "gloss": "name",
+       "tone": [
+        2,
+        0
+       ]
+      },
+      {
+       "t": "？",
+       "tone": []
+      }
+     ],
+     "en": "Hello! My name is Anna. What is your name?",
+     "audioId": "aud-hsk1-01-dlg-01",
+     "speaker": "Anna"
+    },
+    {
+     "id": "hsk1-01-dlg-02",
+     "zh": "你好，我叫李明。认识你很高兴。",
+     "tokens": [
+      {
+       "t": "你好",
+       "dictId": "w-nihao",
+       "pinyin": "nǐ hǎo",
+       "gloss": "hello",
+       "tone": [
+        3,
+        3
+       ],
+       "spokenPinyin": "ní hǎo",
+       "sandhiNote": "Two 3rd tones in a row: the first is spoken as a 2nd tone. You will hear ní hǎo."
+      },
+      {
+       "t": "，",
+       "tone": []
+      },
+      {
+       "t": "我",
+       "dictId": "w-wo",
+       "pinyin": "wǒ",
+       "gloss": "I",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "叫",
+       "dictId": "w-jiao",
+       "pinyin": "jiào",
+       "gloss": "to be called",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "李明",
+       "pinyin": "Lǐ Míng",
+       "gloss": "Li Ming (name)",
+       "tone": [
+        3,
+        2
+       ]
+      },
+      {
+       "t": "。",
+       "tone": []
+      },
+      {
+       "t": "认识",
+       "dictId": "w-renshi",
+       "pinyin": "rènshi",
+       "gloss": "to know (a person)",
+       "tone": [
+        4,
+        0
+       ]
+      },
+      {
+       "t": "你",
+       "dictId": "w-ni",
+       "pinyin": "nǐ",
+       "gloss": "you",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "很",
+       "dictId": "w-hen",
+       "pinyin": "hěn",
+       "gloss": "very",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "高兴",
+       "dictId": "w-gaoxing",
+       "pinyin": "gāoxìng",
+       "gloss": "happy",
+       "tone": [
+        1,
+        4
+       ]
+      },
+      {
+       "t": "。",
+       "tone": []
+      }
+     ],
+     "en": "Hello, I am Li Ming. Nice to meet you.",
+     "audioId": "aud-hsk1-01-dlg-02",
+     "speaker": "李明"
+    },
+    {
+     "id": "hsk1-01-dlg-03",
+     "zh": "我也很高兴。你喝咖啡吗？",
+     "tokens": [
+      {
+       "t": "我",
+       "dictId": "w-wo",
+       "pinyin": "wǒ",
+       "gloss": "I",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "也",
+       "dictId": "w-ye",
+       "pinyin": "yě",
+       "gloss": "also",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "很",
+       "dictId": "w-hen",
+       "pinyin": "hěn",
+       "gloss": "very",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "高兴",
+       "dictId": "w-gaoxing",
+       "pinyin": "gāoxìng",
+       "gloss": "happy",
+       "tone": [
+        1,
+        4
+       ]
+      },
+      {
+       "t": "。",
+       "tone": []
+      },
+      {
+       "t": "你",
+       "dictId": "w-ni",
+       "pinyin": "nǐ",
+       "gloss": "you",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "喝",
+       "dictId": "w-he",
+       "pinyin": "hē",
+       "gloss": "to drink",
+       "tone": [
+        1
+       ]
+      },
+      {
+       "t": "咖啡",
+       "pinyin": "kāfēi",
+       "gloss": "coffee (bonus word)",
+       "tone": [
+        1,
+        1
+       ]
+      },
+      {
+       "t": "吗",
+       "dictId": "w-ma",
+       "pinyin": "ma",
+       "gloss": "question particle",
+       "tone": [
+        0
+       ]
+      },
+      {
+       "t": "？",
+       "tone": []
+      }
+     ],
+     "en": "Nice to meet you too. Would you like a coffee? (lit. Do you drink coffee?)",
+     "audioId": "aud-hsk1-01-dlg-03",
+     "speaker": "Anna"
+    },
+    {
+     "id": "hsk1-01-dlg-04",
+     "zh": "好，谢谢。你呢？",
+     "tokens": [
+      {
+       "t": "好",
+       "dictId": "w-hao",
+       "pinyin": "hǎo",
+       "gloss": "good",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "，",
+       "tone": []
+      },
+      {
+       "t": "谢谢",
+       "dictId": "w-xiexie",
+       "pinyin": "xièxie",
+       "gloss": "thank you",
+       "tone": [
+        4,
+        0
+       ]
+      },
+      {
+       "t": "。",
+       "tone": []
+      },
+      {
+       "t": "你",
+       "dictId": "w-ni",
+       "pinyin": "nǐ",
+       "gloss": "you",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "呢",
+       "dictId": "w-ne",
+       "pinyin": "ne",
+       "gloss": "particle for elliptical questions or ongoing action",
+       "tone": [
+        0
+       ]
+      },
+      {
+       "t": "？",
+       "tone": []
+      }
+     ],
+     "en": "Sure, thanks. And you?",
+     "audioId": "aud-hsk1-01-dlg-04",
+     "speaker": "李明"
+    },
+    {
+     "id": "hsk1-01-dlg-05",
+     "zh": "我也喝咖啡。",
+     "tokens": [
+      {
+       "t": "我",
+       "dictId": "w-wo",
+       "pinyin": "wǒ",
+       "gloss": "I",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "也",
+       "dictId": "w-ye",
+       "pinyin": "yě",
+       "gloss": "also",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "喝",
+       "dictId": "w-he",
+       "pinyin": "hē",
+       "gloss": "to drink",
+       "tone": [
+        1
+       ]
+      },
+      {
+       "t": "咖啡",
+       "pinyin": "kāfēi",
+       "gloss": "coffee (bonus word)",
+       "tone": [
+        1,
+        1
+       ]
+      },
+      {
+       "t": "。",
+       "tone": []
+      }
+     ],
+     "en": "I will have a coffee too.",
+     "audioId": "aud-hsk1-01-dlg-05",
+     "speaker": "Anna"
+    }
+   ]
+  },
+  {
+   "id": "hsk1-01-blk-vocab",
+   "type": "vocab",
+   "titleEn": "New words",
+   "wordIds": [
+    "w-nihao",
+    "w-wo",
+    "w-ni",
+    "w-jiao",
+    "w-mingzi",
+    "w-shenme",
+    "w-renshi",
+    "w-gaoxing",
+    "w-hen",
+    "w-ye",
+    "w-xiexie"
+   ]
+  },
+  {
+   "id": "hsk1-01-blk-grammar",
+   "type": "grammar",
+   "titleEn": "Grammar: saying your name",
+   "grammarPointId": "g-jiao-name",
+   "explainEn": "叫 jiào means \"to be called\". 我叫 Anna = \"I am called Anna\" — that is how you say your name. To ask: 你叫什么名字？ literally \"You are called what name?\" Two useful chunks: 认识你很高兴 (nice to meet you — say it as one block), and 也 yě (also/too) which goes before the verb: 我也很高兴 = me too. 很 hěn (very) sits before adjectives like 高兴. Note 你好 is written nǐ hǎo but spoken ní hǎo — two 3rd tones, the first rises.",
+   "pattern": "我叫 + name · 你叫什么名字？ · 认识你很高兴",
+   "examples": [
+    {
+     "id": "hsk1-01-gr-01",
+     "zh": "我叫大卫。",
+     "tokens": [
+      {
+       "t": "我",
+       "dictId": "w-wo",
+       "pinyin": "wǒ",
+       "gloss": "I",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "叫",
+       "dictId": "w-jiao",
+       "pinyin": "jiào",
+       "gloss": "to be called",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "大卫",
+       "pinyin": "Dàwèi",
+       "gloss": "David (name)",
+       "tone": [
+        4,
+        4
+       ]
+      },
+      {
+       "t": "。",
+       "tone": []
+      }
+     ],
+     "en": "My name is David.",
+     "audioId": "aud-hsk1-01-gr-01"
+    },
+    {
+     "id": "hsk1-01-gr-02",
+     "zh": "你叫什么名字？",
+     "tokens": [
+      {
+       "t": "你",
+       "dictId": "w-ni",
+       "pinyin": "nǐ",
+       "gloss": "you",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "叫",
+       "dictId": "w-jiao",
+       "pinyin": "jiào",
+       "gloss": "to be called",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "什么",
+       "dictId": "w-shenme",
+       "pinyin": "shénme",
+       "gloss": "what",
+       "tone": [
+        2,
+        0
+       ]
+      },
+      {
+       "t": "名字",
+       "dictId": "w-mingzi",
+       "pinyin": "míngzi",
+       "gloss": "name",
+       "tone": [
+        2,
+        0
+       ]
+      },
+      {
+       "t": "？",
+       "tone": []
+      }
+     ],
+     "en": "What is your name?",
+     "audioId": "aud-hsk1-01-gr-02"
+    },
+    {
+     "id": "hsk1-01-gr-03",
+     "zh": "认识你我也很高兴。",
+     "tokens": [
+      {
+       "t": "认识",
+       "dictId": "w-renshi",
+       "pinyin": "rènshi",
+       "gloss": "to know (a person)",
+       "tone": [
+        4,
+        0
+       ]
+      },
+      {
+       "t": "你",
+       "dictId": "w-ni",
+       "pinyin": "nǐ",
+       "gloss": "you",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "我",
+       "dictId": "w-wo",
+       "pinyin": "wǒ",
+       "gloss": "I",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "也",
+       "dictId": "w-ye",
+       "pinyin": "yě",
+       "gloss": "also",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "很",
+       "dictId": "w-hen",
+       "pinyin": "hěn",
+       "gloss": "very",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "高兴",
+       "dictId": "w-gaoxing",
+       "pinyin": "gāoxìng",
+       "gloss": "happy",
+       "tone": [
+        1,
+        4
+       ]
+      },
+      {
+       "t": "。",
+       "tone": []
+      }
+     ],
+     "en": "Nice to meet you too.",
+     "audioId": "aud-hsk1-01-gr-03"
+    }
+   ],
+   "items": [
+    {
+     "id": "hsk1-01-gr-d1",
+     "kind": "fill-blank",
+     "promptEn": "我 ___ Anna。(My name is Anna.)",
+     "options": [
+      "叫",
+      "认识",
+      "什么"
+     ],
+     "answer": "叫",
+     "dictId": "w-jiao"
+    },
+    {
+     "id": "hsk1-01-gr-d2",
+     "kind": "sentence-order",
+     "promptEn": "Put in order: 名字 / 什么 / 你 / 叫",
+     "options": [
+      "你叫什么名字",
+      "名字你叫什么",
+      "什么你叫名字"
+     ],
+     "answer": "你叫什么名字",
+     "dictId": "w-mingzi"
+    }
+   ]
+  },
+  {
+   "id": "hsk1-01-blk-listening",
+   "type": "listening",
+   "titleEn": "Listening",
+   "items": [
+    {
+     "id": "hsk1-01-l1",
+     "kind": "choose-meaning",
+     "promptEn": "What did she say?",
+     "options": [
+      "Hello! My name is Anna.",
+      "Thank you very much.",
+      "What is your name?"
+     ],
+     "answer": "Hello! My name is Anna.",
+     "dictId": "w-nihao",
+     "sentence": {
+      "id": "hsk1-01-ls-01",
+      "zh": "你好！我叫Anna。",
+      "tokens": [
+       {
+        "t": "你好",
+        "dictId": "w-nihao",
+        "pinyin": "nǐ hǎo",
+        "gloss": "hello",
+        "tone": [
+         3,
+         3
+        ],
+        "spokenPinyin": "ní hǎo",
+        "sandhiNote": "Two 3rd tones in a row: the first is spoken as a 2nd tone. You will hear ní hǎo."
+       },
+       {
+        "t": "！",
+        "tone": []
+       },
+       {
+        "t": "我",
+        "dictId": "w-wo",
+        "pinyin": "wǒ",
+        "gloss": "I",
+        "tone": [
+         3
+        ]
+       },
+       {
+        "t": "叫",
+        "dictId": "w-jiao",
+        "pinyin": "jiào",
+        "gloss": "to be called",
+        "tone": [
+         4
+        ]
+       },
+       {
+        "t": "Anna",
+        "pinyin": "Anna",
+        "gloss": "Anna (name)",
+        "tone": [
+         0,
+         0,
+         0,
+         0
+        ]
+       },
+       {
+        "t": "。",
+        "tone": []
+       }
+      ],
+      "en": "Hello! My name is Anna.",
+      "audioId": "aud-hsk1-01-ls-01",
+      "speaker": "Anna"
+     }
+    },
+    {
+     "id": "hsk1-01-l2",
+     "kind": "choose-meaning",
+     "promptEn": "What did he say?",
+     "options": [
+      "Nice to meet you.",
+      "I drink coffee.",
+      "My name is Li Ming."
+     ],
+     "answer": "Nice to meet you.",
+     "dictId": "w-renshi",
+     "sentence": {
+      "id": "hsk1-01-ls-02",
+      "zh": "认识你很高兴。",
+      "tokens": [
+       {
+        "t": "认识",
+        "dictId": "w-renshi",
+        "pinyin": "rènshi",
+        "gloss": "to know (a person)",
+        "tone": [
+         4,
+         0
+        ]
+       },
+       {
+        "t": "你",
+        "dictId": "w-ni",
+        "pinyin": "nǐ",
+        "gloss": "you",
+        "tone": [
+         3
+        ]
+       },
+       {
+        "t": "很",
+        "dictId": "w-hen",
+        "pinyin": "hěn",
+        "gloss": "very",
+        "tone": [
+         3
+        ]
+       },
+       {
+        "t": "高兴",
+        "dictId": "w-gaoxing",
+        "pinyin": "gāoxìng",
+        "gloss": "happy",
+        "tone": [
+         1,
+         4
+        ]
+       },
+       {
+        "t": "。",
+        "tone": []
+       }
+      ],
+      "en": "Nice to meet you.",
+      "audioId": "aud-hsk1-01-ls-02",
+      "speaker": "李明"
+     }
+    },
+    {
+     "id": "hsk1-01-l3",
+     "kind": "choose-word",
+     "promptEn": "Which word means \"also / too\"?",
+     "options": [
+      "也",
+      "很",
+      "叫"
+     ],
+     "answer": "也",
+     "dictId": "w-ye",
+     "sentence": {
+      "id": "hsk1-01-ls-03",
+      "zh": "我也很高兴。",
+      "tokens": [
+       {
+        "t": "我",
+        "dictId": "w-wo",
+        "pinyin": "wǒ",
+        "gloss": "I",
+        "tone": [
+         3
+        ]
+       },
+       {
+        "t": "也",
+        "dictId": "w-ye",
+        "pinyin": "yě",
+        "gloss": "also",
+        "tone": [
+         3
+        ]
+       },
+       {
+        "t": "很",
+        "dictId": "w-hen",
+        "pinyin": "hěn",
+        "gloss": "very",
+        "tone": [
+         3
+        ]
+       },
+       {
+        "t": "高兴",
+        "dictId": "w-gaoxing",
+        "pinyin": "gāoxìng",
+        "gloss": "happy",
+        "tone": [
+         1,
+         4
+        ]
+       },
+       {
+        "t": "。",
+        "tone": []
+       }
+      ],
+      "en": "Me too.",
+      "audioId": "aud-hsk1-01-ls-03"
+     }
+    }
+   ]
+  },
+  {
+   "id": "hsk1-01-blk-speaking",
+   "type": "speaking",
+   "titleEn": "Speaking: shadow and compare",
+   "sentenceIds": [
+    "hsk1-01-dlg-01",
+    "hsk1-01-dlg-02"
+   ]
+  },
+  {
+   "id": "hsk1-01-blk-roleplay",
+   "type": "roleplay",
+   "titleEn": "Roleplay: meet a colleague",
+   "sceneEn": "You are Anna. A new colleague greets you at the coffee machine.",
+   "startNodeId": "n1",
+   "nodes": [
+    {
+     "id": "n1",
+     "speaker": "npc",
+     "sentence": {
+      "id": "hsk1-01-rp-01",
+      "zh": "你好！我叫李明。你叫什么名字？",
+      "tokens": [
+       {
+        "t": "你好",
+        "dictId": "w-nihao",
+        "pinyin": "nǐ hǎo",
+        "gloss": "hello",
+        "tone": [
+         3,
+         3
+        ],
+        "spokenPinyin": "ní hǎo",
+        "sandhiNote": "Two 3rd tones in a row: the first is spoken as a 2nd tone. You will hear ní hǎo."
+       },
+       {
+        "t": "！",
+        "tone": []
+       },
+       {
+        "t": "我",
+        "dictId": "w-wo",
+        "pinyin": "wǒ",
+        "gloss": "I",
+        "tone": [
+         3
+        ]
+       },
+       {
+        "t": "叫",
+        "dictId": "w-jiao",
+        "pinyin": "jiào",
+        "gloss": "to be called",
+        "tone": [
+         4
+        ]
+       },
+       {
+        "t": "李明",
+        "pinyin": "Lǐ Míng",
+        "gloss": "Li Ming (name)",
+        "tone": [
+         3,
+         2
+        ]
+       },
+       {
+        "t": "。",
+        "tone": []
+       },
+       {
+        "t": "你",
+        "dictId": "w-ni",
+        "pinyin": "nǐ",
+        "gloss": "you",
+        "tone": [
+         3
+        ]
+       },
+       {
+        "t": "叫",
+        "dictId": "w-jiao",
+        "pinyin": "jiào",
+        "gloss": "to be called",
+        "tone": [
+         4
+        ]
+       },
+       {
+        "t": "什么",
+        "dictId": "w-shenme",
+        "pinyin": "shénme",
+        "gloss": "what",
+        "tone": [
+         2,
+         0
+        ]
+       },
+       {
+        "t": "名字",
+        "dictId": "w-mingzi",
+        "pinyin": "míngzi",
+        "gloss": "name",
+        "tone": [
+         2,
+         0
+        ]
+       },
+       {
+        "t": "？",
+        "tone": []
+       }
+      ],
+      "en": "Hello! I am Li Ming. What is your name?",
+      "audioId": "aud-hsk1-01-rp-01",
+      "speaker": "李明"
+     },
+     "next": "n2"
+    },
+    {
+     "id": "n2",
+     "speaker": "learner",
+     "promptEn": "Introduce yourself and say it is nice to meet him.",
+     "speakMode": "choice-then-record",
+     "choices": [
+      {
+       "id": "c1",
+       "correct": true,
+       "feedbackEn": "Natural and friendly.",
+       "next": "n3",
+       "sentence": {
+        "id": "hsk1-01-rp-02",
+        "zh": "你好，我叫Anna。认识你很高兴。",
+        "tokens": [
+         {
+          "t": "你好",
+          "dictId": "w-nihao",
+          "pinyin": "nǐ hǎo",
+          "gloss": "hello",
+          "tone": [
+           3,
+           3
+          ],
+          "spokenPinyin": "ní hǎo",
+          "sandhiNote": "Two 3rd tones in a row: the first is spoken as a 2nd tone. You will hear ní hǎo."
+         },
+         {
+          "t": "，",
+          "tone": []
+         },
+         {
+          "t": "我",
+          "dictId": "w-wo",
+          "pinyin": "wǒ",
+          "gloss": "I",
+          "tone": [
+           3
+          ]
+         },
+         {
+          "t": "叫",
+          "dictId": "w-jiao",
+          "pinyin": "jiào",
+          "gloss": "to be called",
+          "tone": [
+           4
+          ]
+         },
+         {
+          "t": "Anna",
+          "pinyin": "Anna",
+          "gloss": "Anna (name)",
+          "tone": [
+           0,
+           0,
+           0,
+           0
+          ]
+         },
+         {
+          "t": "。",
+          "tone": []
+         },
+         {
+          "t": "认识",
+          "dictId": "w-renshi",
+          "pinyin": "rènshi",
+          "gloss": "to know (a person)",
+          "tone": [
+           4,
+           0
+          ]
+         },
+         {
+          "t": "你",
+          "dictId": "w-ni",
+          "pinyin": "nǐ",
+          "gloss": "you",
+          "tone": [
+           3
+          ]
+         },
+         {
+          "t": "很",
+          "dictId": "w-hen",
+          "pinyin": "hěn",
+          "gloss": "very",
+          "tone": [
+           3
+          ]
+         },
+         {
+          "t": "高兴",
+          "dictId": "w-gaoxing",
+          "pinyin": "gāoxìng",
+          "gloss": "happy",
+          "tone": [
+           1,
+           4
+          ]
+         },
+         {
+          "t": "。",
+          "tone": []
+         }
+        ],
+        "en": "Hello, I am Anna. Nice to meet you.",
+        "audioId": "aud-hsk1-01-rp-02",
+        "speaker": "Anna"
+       }
+      },
+      {
+       "id": "c2",
+       "correct": false,
+       "feedbackEn": "名字我叫 is scrambled. The order is 我叫 + name.",
+       "next": "n2",
+       "sentence": {
+        "id": "hsk1-01-rp-03",
+        "zh": "名字我叫Anna。",
+        "tokens": [
+         {
+          "t": "名字",
+          "dictId": "w-mingzi",
+          "pinyin": "míngzi",
+          "gloss": "name",
+          "tone": [
+           2,
+           0
+          ]
+         },
+         {
+          "t": "我",
+          "dictId": "w-wo",
+          "pinyin": "wǒ",
+          "gloss": "I",
+          "tone": [
+           3
+          ]
+         },
+         {
+          "t": "叫",
+          "dictId": "w-jiao",
+          "pinyin": "jiào",
+          "gloss": "to be called",
+          "tone": [
+           4
+          ]
+         },
+         {
+          "t": "Anna",
+          "pinyin": "Anna",
+          "gloss": "Anna (name)",
+          "tone": [
+           0,
+           0,
+           0,
+           0
+          ]
+         },
+         {
+          "t": "。",
+          "tone": []
+         }
+        ],
+        "en": "(word order error)",
+        "audioId": "aud-hsk1-01-rp-03",
+        "speaker": "Anna"
+       }
+      }
+     ]
+    },
+    {
+     "id": "n3",
+     "speaker": "npc",
+     "sentence": {
+      "id": "hsk1-01-rp-04",
+      "zh": "我也很高兴。你喝咖啡吗？",
+      "tokens": [
+       {
+        "t": "我",
+        "dictId": "w-wo",
+        "pinyin": "wǒ",
+        "gloss": "I",
+        "tone": [
+         3
+        ]
+       },
+       {
+        "t": "也",
+        "dictId": "w-ye",
+        "pinyin": "yě",
+        "gloss": "also",
+        "tone": [
+         3
+        ]
+       },
+       {
+        "t": "很",
+        "dictId": "w-hen",
+        "pinyin": "hěn",
+        "gloss": "very",
+        "tone": [
+         3
+        ]
+       },
+       {
+        "t": "高兴",
+        "dictId": "w-gaoxing",
+        "pinyin": "gāoxìng",
+        "gloss": "happy",
+        "tone": [
+         1,
+         4
+        ]
+       },
+       {
+        "t": "。",
+        "tone": []
+       },
+       {
+        "t": "你",
+        "dictId": "w-ni",
+        "pinyin": "nǐ",
+        "gloss": "you",
+        "tone": [
+         3
+        ]
+       },
+       {
+        "t": "喝",
+        "dictId": "w-he",
+        "pinyin": "hē",
+        "gloss": "to drink",
+        "tone": [
+         1
+        ]
+       },
+       {
+        "t": "咖啡",
+        "pinyin": "kāfēi",
+        "gloss": "coffee (bonus word)",
+        "tone": [
+         1,
+         1
+        ]
+       },
+       {
+        "t": "吗",
+        "dictId": "w-ma",
+        "pinyin": "ma",
+        "gloss": "question particle",
+        "tone": [
+         0
+        ]
+       },
+       {
+        "t": "？",
+        "tone": []
+       }
+      ],
+      "en": "Nice to meet you too. Coffee?",
+      "audioId": "aud-hsk1-01-rp-04",
+      "speaker": "李明"
+     },
+     "next": "n4"
+    },
+    {
+     "id": "n4",
+     "speaker": "learner",
+     "promptEn": "Say yes please, and thank him.",
+     "speakMode": "choice-then-record",
+     "choices": [
+      {
+       "id": "c1",
+       "correct": true,
+       "feedbackEn": "好，谢谢 — short and polite, exactly how people say it.",
+       "next": "end",
+       "sentence": {
+        "id": "hsk1-01-rp-05",
+        "zh": "好，谢谢。",
+        "tokens": [
+         {
+          "t": "好",
+          "dictId": "w-hao",
+          "pinyin": "hǎo",
+          "gloss": "good",
+          "tone": [
+           3
+          ]
+         },
+         {
+          "t": "，",
+          "tone": []
+         },
+         {
+          "t": "谢谢",
+          "dictId": "w-xiexie",
+          "pinyin": "xièxie",
+          "gloss": "thank you",
+          "tone": [
+           4,
+           0
+          ]
+         },
+         {
+          "t": "。",
+          "tone": []
+         }
+        ],
+        "en": "Sure, thanks.",
+        "audioId": "aud-hsk1-01-rp-05",
+        "speaker": "Anna"
+       }
+      },
+      {
+       "id": "c2",
+       "correct": false,
+       "feedbackEn": "什么咖啡 sounds like \"what coffee?\" — a question, not a yes.",
+       "next": "n4",
+       "sentence": {
+        "id": "hsk1-01-rp-06",
+        "zh": "什么咖啡？",
+        "tokens": [
+         {
+          "t": "什么",
+          "dictId": "w-shenme",
+          "pinyin": "shénme",
+          "gloss": "what",
+          "tone": [
+           2,
+           0
+          ]
+         },
+         {
+          "t": "咖啡",
+          "pinyin": "kāfēi",
+          "gloss": "coffee (bonus word)",
+          "tone": [
+           1,
+           1
+          ]
+         },
+         {
+          "t": "？",
+          "tone": []
+         }
+        ],
+        "en": "What coffee?",
+        "audioId": "aud-hsk1-01-rp-06",
+        "speaker": "Anna"
+       }
+      }
+     ]
+    },
+    {
+     "id": "end",
+     "speaker": "system",
+     "summaryEn": "You introduced yourself to a new colleague and accepted a coffee — in Chinese."
+    }
+   ]
+  },
+  {
+   "id": "hsk1-01-blk-writing",
+   "type": "writing",
+   "titleEn": "Writing: stroke order (optional)",
+   "charIds": [
+    "你",
+    "好",
+    "我",
+    "也"
+   ],
+   "mode": "trace"
+  },
+  {
+   "id": "hsk1-01-blk-quiz",
+   "type": "quiz",
+   "titleEn": "Lesson check",
+   "items": [
+    {
+     "id": "hsk1-01-q1",
+     "kind": "choose-meaning",
+     "promptEn": "认识你很高兴 means…",
+     "options": [
+      "Nice to meet you",
+      "What is your name?",
+      "Thank you"
+     ],
+     "answer": "Nice to meet you",
+     "dictId": "w-renshi"
+    },
+    {
+     "id": "hsk1-01-q2",
+     "kind": "choose-pinyin",
+     "promptEn": "谢谢 is pronounced…",
+     "options": [
+      "xièxie",
+      "xīexie",
+      "shèshie"
+     ],
+     "answer": "xièxie",
+     "dictId": "w-xiexie"
+    },
+    {
+     "id": "hsk1-01-q3",
+     "kind": "fill-blank",
+     "promptEn": "你叫 ___ 名字？",
+     "options": [
+      "什么",
+      "也",
+      "很"
+     ],
+     "answer": "什么",
+     "dictId": "w-shenme"
+    },
+    {
+     "id": "hsk1-01-q4",
+     "kind": "tone-choice",
+     "promptEn": "你好 written nǐ hǎo is spoken…",
+     "options": [
+      "ní hǎo",
+      "nǐ hǎo (both dip)",
+      "nì hào"
+     ],
+     "answer": "ní hǎo",
+     "dictId": "w-nihao",
+     "explainEn": "3rd + 3rd tone: the first becomes 2nd tone when spoken."
+    },
+    {
+     "id": "hsk1-01-q5",
+     "kind": "choose-meaning",
+     "promptEn": "我也很高兴 means…",
+     "options": [
+      "Me too / I am happy too",
+      "I am very tall",
+      "I know you"
+     ],
+     "answer": "Me too / I am happy too",
+     "dictId": "w-ye"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,291 @@
+{
+ "schemaVersion": 1,
+ "contentVersion": "2026-12-29-m1.3",
+ "lessonId": "stage0-02",
+ "stage": "stage0",
+ "order": 2,
+ "titleEn": "Tricky initials: j/q/x, zh/ch/sh, z/c/s",
+ "titleZh": "声母",
+ "canDoEn": "Pronounce the initials English speakers mix up, using words you will actually say.",
+ "newWordIds": [],
+ "newCharIds": [],
+ "grammarPointIds": [],
+ "blocks": [
+  {
+   "id": "stage0-02-blk-initials",
+   "type": "grammar",
+   "titleEn": "Three families English does not have",
+   "grammarPointId": "g-initials",
+   "explainEn": "Pinyin letters do not sound like English. The three families that trip up English speakers: (1) j/q/x — tongue tip down behind your lower teeth, smile wide. j ≈ \"j\" in \"jeep\" but softer; q ≈ \"ch\" in \"cheese\" with a puff of air; x ≈ \"sh\" in \"sheep\" but hissier, tongue low. (2) zh/ch/sh — curl your tongue tip back. zh ≈ \"j\" in \"jump\" (tongue curled); ch ≈ \"ch\" in \"church\" curled + puff; sh ≈ \"sh\" in \"shirt\" curled. (3) z/c/s — tongue tip at your teeth, buzzing. z ≈ \"ds\" in \"kids\"; c ≈ \"ts\" in \"cats\" + puff; s ≈ \"s\" in \"sun\". The puff of air is the only difference between j/zh/z (no puff) and q/ch/c (puff) — hold a hand in front of your mouth to feel it.",
+   "pattern": "j q x · zh ch sh · z c s",
+   "rows": [
+    {
+     "label": "j / q / x (smile, tongue down)",
+     "cells": [
+      "叫 jiào (be called)",
+      "请 qǐng (please)",
+      "谢谢 xièxie (thanks)"
+     ]
+    },
+    {
+     "label": "zh / ch / sh (tongue curled back)",
+     "cells": [
+      "中国 Zhōngguó (China)",
+      "吃 chī (eat)",
+      "是 shì (to be)"
+     ]
+    },
+    {
+     "label": "z / c / s (buzz at teeth)",
+     "cells": [
+      "怎么 zěnme (how)",
+      "菜 cài (dish)",
+      "三 sān (three)"
+     ]
+    },
+    {
+     "label": "Watch out",
+     "cells": [
+      "c is NOT English c",
+      "x is NOT English x",
+      "q has no \"kw\" sound"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "id": "stage0-02-ex-01",
+     "zh": "请问，你叫什么名字？",
+     "tokens": [
+      {
+       "t": "请问",
+       "dictId": "w-qingwen",
+       "pinyin": "qǐngwèn",
+       "gloss": "excuse me, may I ask",
+       "tone": [
+        3,
+        4
+       ]
+      },
+      {
+       "t": "，",
+       "tone": []
+      },
+      {
+       "t": "你",
+       "dictId": "w-ni",
+       "pinyin": "nǐ",
+       "gloss": "you",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "叫",
+       "dictId": "w-jiao",
+       "pinyin": "jiào",
+       "gloss": "to be called",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "什么",
+       "dictId": "w-shenme",
+       "pinyin": "shénme",
+       "gloss": "what",
+       "tone": [
+        2,
+        0
+       ]
+      },
+      {
+       "t": "名字",
+       "dictId": "w-mingzi",
+       "pinyin": "míngzi",
+       "gloss": "name",
+       "tone": [
+        2,
+        0
+       ]
+      },
+      {
+       "t": "？",
+       "tone": []
+      }
+     ],
+     "en": "Excuse me, what is your name?",
+     "audioId": "aud-stage0-02-ex-01"
+    },
+    {
+     "id": "stage0-02-ex-02",
+     "zh": "我吃菜。",
+     "tokens": [
+      {
+       "t": "我",
+       "dictId": "w-wo",
+       "pinyin": "wǒ",
+       "gloss": "I",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "吃",
+       "dictId": "w-chi",
+       "pinyin": "chī",
+       "gloss": "to eat",
+       "tone": [
+        1
+       ]
+      },
+      {
+       "t": "菜",
+       "dictId": "w-cai",
+       "pinyin": "cài",
+       "gloss": "dish",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "。",
+       "tone": []
+      }
+     ],
+     "en": "I eat vegetables / a dish.",
+     "audioId": "aud-stage0-02-ex-02"
+    }
+   ]
+  },
+  {
+   "id": "stage0-02-blk-listen",
+   "type": "listening",
+   "titleEn": "Listen and pick the pinyin",
+   "items": [
+    {
+     "id": "stage0-02-l1",
+     "kind": "choose-pinyin",
+     "promptEn": "You hear the word for \"please\". Which is it?",
+     "options": [
+      "jǐng",
+      "qǐng",
+      "xǐng"
+     ],
+     "answer": "qǐng",
+     "dictId": "w-qing",
+     "sentence": {
+      "id": "stage0-02-ls-01",
+      "zh": "请",
+      "tokens": [
+       {
+        "t": "请",
+        "dictId": "w-qing",
+        "pinyin": "qǐng",
+        "gloss": "please",
+        "tone": [
+         3
+        ]
+       }
+      ],
+      "en": "please",
+      "audioId": "aud-stage0-02-ls-01"
+     },
+     "explainEn": "q = ch-like sound with a puff of air."
+    },
+    {
+     "id": "stage0-02-l2",
+     "kind": "choose-pinyin",
+     "promptEn": "You hear the word for \"China\". Which is it?",
+     "options": [
+      "Zōngguó",
+      "Zhōngguó",
+      "Jōngguó"
+     ],
+     "answer": "Zhōngguó",
+     "dictId": "w-zhongguo",
+     "sentence": {
+      "id": "stage0-02-ls-02",
+      "zh": "中国",
+      "tokens": [
+       {
+        "t": "中国",
+        "dictId": "w-zhongguo",
+        "pinyin": "Zhōngguó",
+        "gloss": "China",
+        "tone": [
+         1,
+         2
+        ]
+       }
+      ],
+      "en": "China",
+      "audioId": "aud-stage0-02-ls-02"
+     },
+     "explainEn": "zh = tongue curled back."
+    },
+    {
+     "id": "stage0-02-l3",
+     "kind": "choose-pinyin",
+     "promptEn": "You hear the word for \"dish/vegetable\". Which is it?",
+     "options": [
+      "zài",
+      "cài",
+      "sài"
+     ],
+     "answer": "cài",
+     "dictId": "w-cai",
+     "sentence": {
+      "id": "stage0-02-ls-03",
+      "zh": "菜",
+      "tokens": [
+       {
+        "t": "菜",
+        "dictId": "w-cai",
+        "pinyin": "cài",
+        "gloss": "dish",
+        "tone": [
+         4
+        ]
+       }
+      ],
+      "en": "dish",
+      "audioId": "aud-stage0-02-ls-03"
+     },
+     "explainEn": "c = \"ts\" with a puff, never English c."
+    }
+   ]
+  },
+  {
+   "id": "stage0-02-blk-quiz",
+   "type": "quiz",
+   "titleEn": "Quick check",
+   "items": [
+    {
+     "id": "stage0-02-q1",
+     "kind": "choose-pinyin",
+     "promptEn": "谢谢 (thank you) starts with…",
+     "options": [
+      "x",
+      "sh",
+      "s"
+     ],
+     "answer": "x",
+     "dictId": "w-xiexie"
+    },
+    {
+     "id": "stage0-02-q2",
+     "kind": "choose-meaning",
+     "promptEn": "The puff of air distinguishes…",
+     "options": [
+      "j from q",
+      "a from o",
+      "1st from 2nd tone"
+     ],
+     "answer": "j from q",
+     "explainEn": "j/q, zh/ch, z/c pairs differ only by the puff of air."
+    }
+   ]
+  }
+ ]
+}

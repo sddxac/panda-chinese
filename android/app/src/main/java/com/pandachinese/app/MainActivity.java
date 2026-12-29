@@ -1,0 +1,524 @@
+package com.pandachinese.app;
+
+import android.app.Activity;
+import android.content.Intent;
+import android.content.pm.PackageManager;
+import android.content.res.AssetFileDescriptor;
+import android.graphics.Color;
+import android.media.MediaPlayer;
+import android.media.MediaRecorder;
+import android.net.Uri;
+import android.os.Bundle;
+import android.os.Handler;
+import android.os.Looper;
+import android.os.Build;
+import android.view.KeyEvent;
+import android.view.WindowInsets;
+import android.view.WindowManager;
+import android.window.OnBackInvokedCallback;
+import android.webkit.JavascriptInterface;
+import android.webkit.PermissionRequest;
+import android.webkit.WebChromeClient;
+import android.webkit.WebResourceRequest;
+import android.webkit.WebResourceResponse;
+import android.webkit.WebSettings;
+import android.webkit.WebView;
+import android.webkit.WebViewClient;
+
+import org.json.JSONObject;
+
+import java.io.ByteArrayInputStream;
+import java.io.ByteArrayOutputStream;
+import java.io.File;
+import java.io.FileOutputStream;
+import java.io.InputStream;
+import java.nio.charset.StandardCharsets;
+import java.util.Arrays;
+import java.util.HashSet;
+import java.util.Set;
+import java.util.concurrent.ExecutorService;
+import java.util.concurrent.Executors;
+import java.net.HttpURLConnection;
+import java.net.URL;
+
+/**
+ * PandaChinese Android shell (M1.4).
+ *
+ * A thin WebView wrapper around the bundled frontend (assets/www,
+ * served under the virtual https://pandachinese.local origin so
+ * IndexedDB / fetch / hash routing behave exactly like the Web PWA).
+ * No remote JS is ever loaded: any non-local request is refused, and
+ * external links go through the allowlisted openUrl bridge.
+ *
+ * Bridge contract: src/platform/bridge.ts. Every async callback
+ * carries the caller's requestId so stale callbacks can be ignored.
+ * The bridge never accepts arbitrary paths or URLs: playClip only
+ * serves audio/<name>.mp3 from bundled assets, openUrl only opens
+ * allowlisted https hosts, backup share/pick only move JSON text.
+ *
+ * Deliberately NOT carried over from the Little Panda shell:
+ * PdfBox, ML Kit OCR, picture-book import.
+ */
+public class MainActivity extends Activity {
+    private static final String LOCAL_HOST = "pandachinese.local";
+    private static final int REQ_MIC = 42;
+    private static final int REQ_PICK_BACKUP = 43;
+    private static final long MAX_BACKUP_BYTES = 10L * 1024 * 1024;
+
+    /** Hosts openUrl may hand to the system browser (credits links). */
+    private static final Set<String> OPEN_URL_HOSTS = new HashSet<>(Arrays.asList(
+            "github.com", "gitee.com", "www.mdbg.net",
+            "www.microsoft.com", "learn.microsoft.com"));
+
+    /**
+     * Dual-source update check endpoints (GitHub + Gitee raw version.json,
+     * same shape as the project-root version.json). Both empty until the
+     * release repositories exist: checkUpdate then honestly reports
+     * "not-configured" instead of pointing at fabricated links. When the
+     * repos are created, fill these in and rebuild; no JS change needed.
+     */
+    private static final String UPDATE_URL_GITHUB = "";
+    private static final String UPDATE_URL_GITEE = "";
+    private static final Set<String> UPDATE_HOSTS = new HashSet<>(Arrays.asList(
+            "raw.githubusercontent.com", "github.com", "gitee.com"));
+
+    private WebView webView;
+    private final Handler ui = new Handler(Looper.getMainLooper());
+    private final ExecutorService io = Executors.newSingleThreadExecutor();
+    private MediaPlayer player;
+    private MediaRecorder recorder;
+    private volatile boolean recording = false;
+    private volatile long recStartedAt = 0;
+    private volatile int audioGen = 0;
+    private volatile String pendingPickRequestId = null;
+
+    @Override protected void onCreate(Bundle b) {
+        super.onCreate(b);
+        getWindow().addFlags(WindowManager.LayoutParams.FLAG_KEEP_SCREEN_ON);
+        webView = new WebView(this);
+        webView.setBackgroundColor(Color.rgb(247, 245, 240));
+        WebSettings s = webView.getSettings();
+        s.setJavaScriptEnabled(true);
+        s.setDomStorageEnabled(true); // IndexedDB lives here
+        s.setMediaPlaybackRequiresUserGesture(false);
+        s.setTextZoom(100);
+        s.setAllowFileAccess(false);
+        s.setAllowContentAccess(false);
+        webView.setWebChromeClient(new WebChromeClient() {
+            @Override public void onPermissionRequest(PermissionRequest req) {
+                // Recording goes through the native bridge, never getUserMedia.
+                req.deny();
+            }
+        });
+        webView.setWebViewClient(new WebViewClient() {
+            @Override public WebResourceResponse shouldInterceptRequest(
+                    WebView v, WebResourceRequest req) {
+                Uri u = req.getUrl();
+                if (u != null && LOCAL_HOST.equals(u.getHost())) {
+                    String path = u.getPath();
+                    if (path == null || "/".equals(path)) path = "/index.html";
+                    // No service worker inside the APK (see src/main.tsx):
+                    // a cached shell could pin stale UI across updates.
+                    if ("/sw.js".equals(path)) return notFound();
+                    try {
+                        return new WebResourceResponse(mime(path), "utf-8",
+                                getAssets().open("www" + path));
+                    } catch (Exception e) {
+                        return notFound();
+                    }
+                }
+                // Offline-first: nothing remote is ever loaded into the app.
+                return new WebResourceResponse("text/plain", "utf-8", 403, "Forbidden",
+                        null, new ByteArrayInputStream(new byte[0]));
+            }
+
+            @Override public boolean shouldOverrideUrlLoading(
+                    WebView v, WebResourceRequest req) {
+                Uri u = req.getUrl();
+                if (u != null && LOCAL_HOST.equals(u.getHost())) return false;
+                if (u != null) openExternal(u.toString());
+                return true; // never navigate the WebView away from local assets
+            }
+        });
+        webView.addJavascriptInterface(new Bridge(), "AndroidBridge");
+        // targetSdk 35+ (play channel, API 36) enforces edge-to-edge:
+        // content would draw under the status/navigation bars. Pad the
+        // WebView by the system-bar insets so the header and tab bar stay
+        // clear. Gated on targetSdk so the direct (34) build, where the
+        // decor already fits system windows, is not double-padded.
+        if (getApplicationInfo().targetSdkVersion >= 35) {
+            webView.setOnApplyWindowInsetsListener((v, insets) -> {
+                v.setPadding(0, insets.getSystemWindowInsetTop(), 0,
+                        insets.getSystemWindowInsetBottom());
+                return insets;
+            });
+        }
+        // Predictive back (default on targetSdk 36): KEYCODE_BACK /
+        // onBackPressed are no longer the delivery path, so register an
+        // OnBackInvokedCallback (API 33+) that drives the same JS __back
+        // logic. When registered, the key event is not also delivered.
+        if (Build.VERSION.SDK_INT >= 33) {
+            getOnBackInvokedDispatcher().registerOnBackInvokedCallback(
+                    android.window.OnBackInvokedDispatcher.PRIORITY_DEFAULT,
+                    (OnBackInvokedCallback) () ->
+                            webView.evaluateJavascript(
+                                    "window.__back && window.__back()", null));
+        }
+        setContentView(webView);
+        webView.loadUrl("https://" + LOCAL_HOST + "/index.html");
+    }
+
+    private WebResourceResponse notFound() {
+        return new WebResourceResponse("text/plain", "utf-8", 404, "Not found",
+                null, new ByteArrayInputStream(new byte[0]));
+    }
+
+    private String mime(String p) {
+        if (p.endsWith(".html")) return "text/html";
+        if (p.endsWith(".js")) return "text/javascript";
+        if (p.endsWith(".css")) return "text/css";
+        if (p.endsWith(".mp3")) return "audio/mpeg";
+        if (p.endsWith(".svg")) return "image/svg+xml";
+        if (p.endsWith(".png")) return "image/png";
+        if (p.endsWith(".json")) return "application/json";
+        if (p.endsWith(".webmanifest")) return "application/manifest+json";
+        if (p.endsWith(".txt") || p.endsWith(".TXT")) return "text/plain";
+        return "application/octet-stream";
+    }
+
+    @Override public boolean onKeyDown(int code, KeyEvent e) {
+        if (code == KeyEvent.KEYCODE_BACK) {
+            // JS decides: lesson -> list, tab -> Today, Today -> exitApp.
+            webView.evaluateJavascript("window.__back && window.__back()", null);
+            return true;
+        }
+        return super.onKeyDown(code, e);
+    }
+
+    @Override protected void onDestroy() {
+        stopPlayer();
+        stopRecorderQuietly();
+        super.onDestroy();
+    }
+
+    private void js(final String script) {
+        ui.post(() -> { if (webView != null) webView.evaluateJavascript(script, null); });
+    }
+    private static String q(String s) { return JSONObject.quote(s == null ? "" : s); }
+
+    private synchronized void stopPlayer() {
+        audioGen++;
+        if (player != null) {
+            try { player.stop(); } catch (Exception ignored) {}
+            try { player.release(); } catch (Exception ignored) {}
+            player = null;
+        }
+    }
+
+    /** Play a prepared MediaPlayer at rate (pitch preserved), report via __clipDone. */
+    private void startPlayer(final float rate, final String requestId) {
+        final int gen = audioGen;
+        player.setOnPreparedListener(mp -> {
+            try {
+                if (rate != 1f) mp.setPlaybackParams(mp.getPlaybackParams().setSpeed(rate));
+            } catch (Exception ignored) {}
+            mp.start();
+        });
+        player.setOnCompletionListener(mp -> {
+            if (gen == audioGen) js("window.__clipDone && window.__clipDone(true," + q(requestId) + ")");
+        });
+        player.setOnErrorListener((mp, w, x) -> {
+            if (gen == audioGen) js("window.__clipDone && window.__clipDone(false," + q(requestId) + ")");
+            return true;
+        });
+        player.prepareAsync();
+    }
+
+    private void playAssetClip(final String path, final float rate, final String requestId) {
+        stopPlayer();
+        try {
+            player = new MediaPlayer();
+            try {
+                AssetFileDescriptor afd = getAssets().openFd("www/" + path);
+                player.setDataSource(afd.getFileDescriptor(), afd.getStartOffset(), afd.getLength());
+            } catch (Exception compressed) {
+                // Asset stored compressed (openFd refuses): copy to cache once.
+                File f = new File(getCacheDir(), "clip-" + path.replace('/', '_'));
+                if (!f.isFile() || f.length() == 0) {
+                    try (InputStream in = getAssets().open("www/" + path);
+                         FileOutputStream out = new FileOutputStream(f)) {
+                        byte[] buf = new byte[8192]; int n;
+                        while ((n = in.read(buf)) > 0) out.write(buf, 0, n);
+                    }
+                }
+                player.setDataSource(f.getAbsolutePath());
+            }
+            startPlayer(rate, requestId);
+        } catch (Exception e) {
+            js("window.__clipDone && window.__clipDone(false," + q(requestId) + ")");
+        }
+    }
+
+    private void playFile(File f, float rate, String requestId) {
+        stopPlayer();
+        try {
+            player = new MediaPlayer();
+            player.setDataSource(f.getAbsolutePath());
+            startPlayer(rate, requestId);
+        } catch (Exception e) {
+            js("window.__clipDone && window.__clipDone(false," + q(requestId) + ")");
+        }
+    }
+
+    private void stopRecorderQuietly() {
+        if (recorder != null) {
+            try { recorder.stop(); } catch (Exception ignored) {}
+            try { recorder.release(); } catch (Exception ignored) {}
+            recorder = null;
+        }
+        recording = false;
+    }
+
+    private boolean openExternal(String url) {
+        try {
+            Uri u = Uri.parse(url);
+            if (!"https".equals(u.getScheme()) || !OPEN_URL_HOSTS.contains(u.getHost())) {
+                return false;
+            }
+            startActivity(new Intent(Intent.ACTION_VIEW, u));
+            return true;
+        } catch (Exception e) {
+            return false;
+        }
+    }
+
+    @Override protected void onActivityResult(int requestCode, int resultCode, Intent data) {
+        super.onActivityResult(requestCode, resultCode, data);
+        if (requestCode != REQ_PICK_BACKUP) return;
+        final String requestId = pendingPickRequestId;
+        pendingPickRequestId = null;
+        if (requestId == null) return;
+        if (resultCode != RESULT_OK || data == null || data.getData() == null) {
+            js("window.__backupPicked && window.__backupPicked(false," + q(requestId) + ",'cancelled')");
+            return;
+        }
+        final Uri uri = data.getData();
+        io.execute(() -> {
+            try (InputStream in = getContentResolver().openInputStream(uri)) {
+                if (in == null) throw new Exception("unreadable");
+                ByteArrayOutputStream bos = new ByteArrayOutputStream();
+                byte[] buf = new byte[8192]; int n; long total = 0;
+                while ((n = in.read(buf)) > 0) {
+                    total += n;
+                    if (total > MAX_BACKUP_BYTES) throw new Exception("too-large");
+                    bos.write(buf, 0, n);
+                }
+                String text = new String(bos.toByteArray(), StandardCharsets.UTF_8);
+                js("window.__backupPicked && window.__backupPicked(true," + q(requestId) + "," + q(text) + ")");
+            } catch (Exception e) {
+                js("window.__backupPicked && window.__backupPicked(false," + q(requestId) + ","
+                        + q(String.valueOf(e.getMessage())) + ")");
+            }
+        });
+    }
+
+    public class Bridge {
+        @JavascriptInterface public boolean isNative() { return true; }
+
+        @JavascriptInterface public String version() {
+            try {
+                return getPackageManager().getPackageInfo(getPackageName(), 0).versionName;
+            } catch (Exception e) { return ""; }
+        }
+
+        @JavascriptInterface public String getCapabilities() {
+            boolean play = "play".equals(BuildConfig.CHANNEL);
+            return "{\"asr\":false,\"recorder\":true,\"nativeAudio\":true,"
+                    + "\"filePicker\":true,\"share\":true,"
+                    + "\"updateCheck\":" + (!play) + ","
+                    + "\"channel\":\"" + BuildConfig.CHANNEL + "\","
+                    + "\"platform\":\"android\"}";
+        }
+
+        /** Bundled clip only: audio/<ascii-name>.mp3 under assets/www. */
+        @JavascriptInterface public void playClip(String path, float rate, String requestId) {
+            if (path == null || !path.matches("audio/[A-Za-z0-9._-]+\\.mp3")
+                    || path.contains("..")) {
+                js("window.__clipDone && window.__clipDone(false," + q(requestId) + ")");
+                return;
+            }
+            final float r = Math.min(1.5f, Math.max(0.5f, rate));
+            ui.post(() -> playAssetClip(path, r, requestId));
+        }
+
+        @JavascriptInterface public void stopAudio() { ui.post(MainActivity.this::stopPlayer); }
+
+        @JavascriptInterface public void startRecord(final String requestId) {
+            if (checkSelfPermission(android.Manifest.permission.RECORD_AUDIO)
+                    != PackageManager.PERMISSION_GRANTED) {
+                requestPermissions(
+                        new String[]{android.Manifest.permission.RECORD_AUDIO}, REQ_MIC);
+                js("window.__recError && window.__recError(" + q(requestId) + ",'permission-denied')");
+                return;
+            }
+            ui.post(() -> {
+                try {
+                    stopPlayer();
+                    stopRecorderQuietly();
+                    File f = new File(getFilesDir(), "recording.m4a");
+                    recorder = new MediaRecorder();
+                    recorder.setAudioSource(MediaRecorder.AudioSource.MIC);
+                    recorder.setOutputFormat(MediaRecorder.OutputFormat.MPEG_4);
+                    recorder.setAudioEncoder(MediaRecorder.AudioEncoder.AAC);
+                    recorder.setAudioSamplingRate(44100);
+                    recorder.setAudioEncodingBitRate(96000);
+                    recorder.setOutputFile(f.getAbsolutePath());
+                    recorder.prepare();
+                    recorder.start();
+                    recording = true;
+                    recStartedAt = System.currentTimeMillis();
+                } catch (Exception e) {
+                    stopRecorderQuietly();
+                    js("window.__recError && window.__recError(" + q(requestId) + ",'start-failed')");
+                }
+            });
+        }
+
+        @JavascriptInterface public void stopRecord(final String requestId) {
+            ui.post(() -> {
+                long duration = recording ? System.currentTimeMillis() - recStartedAt : 0;
+                stopRecorderQuietly();
+                js("window.__recDone && window.__recDone(true," + q(requestId) + "," + duration + ")");
+            });
+        }
+
+        @JavascriptInterface public void playRecording(float rate, String requestId) {
+            File f = new File(getFilesDir(), "recording.m4a");
+            final float r = Math.min(1.5f, Math.max(0.5f, rate));
+            if (f.isFile()) ui.post(() -> playFile(f, r, requestId));
+            else js("window.__clipDone && window.__clipDone(false," + q(requestId) + ")");
+        }
+
+        /** Reserved ASR: V1 has no recognizer; UI degrades to self-rating. */
+        @JavascriptInterface public void recognizeSpeech(String requestId, String lang, int timeoutMs) {
+            js("window.__asrError && window.__asrError(" + q(requestId) + ",'unavailable')");
+        }
+
+        @JavascriptInterface public void openUrl(String url) {
+            ui.post(() -> openExternal(url));
+        }
+
+        @JavascriptInterface public void exitApp() { ui.post(MainActivity.this::finish); }
+
+        /** Write backup JSON to cache and open the system share sheet. */
+        @JavascriptInterface public void shareBackup(final String json, final String filename) {
+            io.execute(() -> {
+                try {
+                    String safe = (filename == null ? "panda-chinese-backup.json" : filename)
+                            .replaceAll("[^A-Za-z0-9._-]", "_");
+                    if (!safe.endsWith(".json")) safe += ".json";
+                    File dir = new File(getCacheDir(), "backups");
+                    //noinspection ResultOfMethodCallIgnored
+                    dir.mkdirs();
+                    File f = new File(dir, safe);
+                    try (FileOutputStream out = new FileOutputStream(f)) {
+                        out.write(json.getBytes(StandardCharsets.UTF_8));
+                    }
+                    Uri uri = new Uri.Builder()
+                            .scheme("content")
+                            .authority(BackupProvider.AUTHORITY)
+                            .appendPath(safe)
+                            .build();
+                    Intent send = new Intent(Intent.ACTION_SEND);
+                    send.setType("application/json");
+                    send.putExtra(Intent.EXTRA_STREAM, uri);
+                    send.putExtra(Intent.EXTRA_SUBJECT, "PandaChinese backup");
+                    send.addFlags(Intent.FLAG_GRANT_READ_URI_PERMISSION);
+                    ui.post(() -> startActivity(Intent.createChooser(send, "Save backup")));
+                } catch (Exception ignored) {
+                    // Share sheet unavailable: JS already told the user a
+                    // backup was prepared; nothing else can be done here.
+                }
+            });
+        }
+
+        @JavascriptInterface public void pickBackupFile(final String requestId) {
+            pendingPickRequestId = requestId;
+            Intent i = new Intent(Intent.ACTION_OPEN_DOCUMENT);
+            i.addCategory(Intent.CATEGORY_OPENABLE);
+            i.setType("application/json");
+            i.putExtra(Intent.EXTRA_MIME_TYPES,
+                    new String[]{"application/json", "text/plain", "*/*"});
+            try {
+                startActivityForResult(i, REQ_PICK_BACKUP);
+            } catch (Exception e) {
+                pendingPickRequestId = null;
+                js("window.__backupPicked && window.__backupPicked(false," + q(requestId) + ",'no-picker')");
+            }
+        }
+
+        /**
+         * Dual-source update check: fetch version.json from GitHub, fall
+         * back to Gitee, compare versionCode. Dormant (not-configured)
+         * until the release repositories exist.
+         */
+        @JavascriptInterface public void checkUpdate(final String requestId) {
+            // Play channel: no in-app self-update at all (Play policy);
+            // updates are delivered by the Play Store. The frontend also
+            // hides the entry point, this is defence in depth.
+            if ("play".equals(BuildConfig.CHANNEL)) {
+                js("window.__updateResult && window.__updateResult(" + q(requestId)
+                        + ",'{\"status\":\"play-store\"}')");
+                return;
+            }
+            if (UPDATE_URL_GITHUB.isEmpty() && UPDATE_URL_GITEE.isEmpty()) {
+                js("window.__updateResult && window.__updateResult(" + q(requestId)
+                        + ",'{\"status\":\"not-configured\"}')");
+                return;
+            }
+            io.execute(() -> {
+                String[] urls = {UPDATE_URL_GITHUB, UPDATE_URL_GITEE};
+                for (String url : urls) {
+                    if (url == null || url.isEmpty()) continue;
+                    try {
+                        JSONObject remote = fetchVersionJson(url);
+                        int remoteCode = remote.optInt("versionCode", -1);
+                        int localCode = getPackageManager()
+                                .getPackageInfo(getPackageName(), 0).versionCode;
+                        JSONObject result = new JSONObject();
+                        result.put("status", remoteCode > localCode
+                                ? "update-available" : "up-to-date");
+                        result.put("versionName", remote.optString("versionName", ""));
+                        result.put("versionCode", remoteCode);
+                        js("window.__updateResult && window.__updateResult(" + q(requestId)
+                                + "," + q(result.toString()) + ")");
+                        return;
+                    } catch (Exception ignored) {
+                        // try the next source
+                    }
+                }
+                js("window.__updateResult && window.__updateResult(" + q(requestId)
+                        + ",'{\"status\":\"error\",\"message\":\"unreachable\"}')");
+            });
+        }
+
+        private JSONObject fetchVersionJson(String url) throws Exception {
+            Uri u = Uri.parse(url);
+            if (!"https".equals(u.getScheme()) || !UPDATE_HOSTS.contains(u.getHost())) {
+                throw new Exception("host not allowlisted");
+            }
+            HttpURLConnection c = (HttpURLConnection) new URL(url).openConnection();
+            c.setConnectTimeout(8000);
+            c.setReadTimeout(8000);
+            c.setInstanceFollowRedirects(false); // redirects re-checked manually if ever needed
+            try (InputStream in = c.getInputStream()) {
+                ByteArrayOutputStream bos = new ByteArrayOutputStream();
+                byte[] buf = new byte[4096]; int n;
+                while ((n = in.read(buf)) > 0) bos.write(buf, 0, n);
+                return new JSONObject(new String(bos.toByteArray(), StandardCharsets.UTF_8));
+            } finally {
+                c.disconnect();
+            }
+        }
+    }
+}

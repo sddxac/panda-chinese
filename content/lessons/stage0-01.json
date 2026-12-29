@@ -1,0 +1,272 @@
+{
+ "schemaVersion": 1,
+ "contentVersion": "2026-12-29-m1.3",
+ "lessonId": "stage0-01",
+ "stage": "stage0",
+ "order": 1,
+ "titleEn": "The four tones (they change the word)",
+ "titleZh": "四声",
+ "canDoEn": "Hear and tell apart the four tones in real words like mǎi (buy) vs mài (sell).",
+ "newWordIds": [],
+ "newCharIds": [],
+ "grammarPointIds": [],
+ "blocks": [
+  {
+   "id": "stage0-01-blk-tones",
+   "type": "grammar",
+   "titleEn": "Tone is part of the word",
+   "grammarPointId": "g-tones",
+   "explainEn": "Chinese has four main tones plus a light neutral tone. Same syllable, different tone = a different word. Think of tone as spelling: mǎi and mài are as different as \"buy\" and \"by\" spelled differently. 1st tone: high and flat, like a held musical note (mā). 2nd: rising, like asking \"what?\" (má). 3rd: dip down then up, like a thoughtful \"well…\" (mǎ). 4th: sharp fall, like a firm \"no!\" (mà). Neutral: short and light (ma).",
+   "pattern": "mā má mǎ mà ma",
+   "rows": [
+    {
+     "label": "1st — high flat",
+     "cells": [
+      "妈 mā (mother)",
+      "八 bā (eight)",
+      "三 sān (three)"
+     ]
+    },
+    {
+     "label": "2nd — rising",
+     "cells": [
+      "麻 má (hemp)",
+      "人 rén (person)",
+      "来 lái (come)"
+     ]
+    },
+    {
+     "label": "3rd — dip",
+     "cells": [
+      "马 mǎ (horse)",
+      "买 mǎi (buy)",
+      "好 hǎo (good)"
+     ]
+    },
+    {
+     "label": "4th — falling",
+     "cells": [
+      "骂 mà (scold)",
+      "卖 mài (sell)",
+      "去 qù (go)"
+     ]
+    },
+    {
+     "label": "Neutral — light",
+     "cells": [
+      "吗 ma (question)",
+      "妈妈 māma",
+      "谢谢 xièxie"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "id": "stage0-01-ex-01",
+     "zh": "我买水。",
+     "tokens": [
+      {
+       "t": "我",
+       "dictId": "w-wo",
+       "pinyin": "wǒ",
+       "gloss": "I",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "买",
+       "dictId": "w-mai",
+       "pinyin": "mǎi",
+       "gloss": "to buy",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "水",
+       "dictId": "w-shui",
+       "pinyin": "shuǐ",
+       "gloss": "water",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "。",
+       "tone": []
+      }
+     ],
+     "en": "I buy water. (mǎi, 3rd tone = buy)",
+     "audioId": "aud-stage0-01-ex-01"
+    },
+    {
+     "id": "stage0-01-ex-02",
+     "zh": "他卖水。",
+     "tokens": [
+      {
+       "t": "他",
+       "dictId": "w-ta",
+       "pinyin": "tā",
+       "gloss": "he",
+       "tone": [
+        1
+       ]
+      },
+      {
+       "t": "卖",
+       "dictId": "w-mai-2",
+       "pinyin": "mài",
+       "gloss": "to sell",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "水",
+       "dictId": "w-shui",
+       "pinyin": "shuǐ",
+       "gloss": "water",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "。",
+       "tone": []
+      }
+     ],
+     "en": "He sells water. (mài, 4th tone = sell)",
+     "audioId": "aud-stage0-01-ex-02"
+    }
+   ]
+  },
+  {
+   "id": "stage0-01-blk-listen",
+   "type": "listening",
+   "titleEn": "Listen: buy or sell?",
+   "items": [
+    {
+     "id": "stage0-01-l1",
+     "kind": "tone-choice",
+     "promptEn": "You hear mǎi. What does it mean?",
+     "options": [
+      "buy",
+      "sell"
+     ],
+     "answer": "buy",
+     "dictId": "w-mai",
+     "sentence": {
+      "id": "stage0-01-ls-01",
+      "zh": "买",
+      "tokens": [
+       {
+        "t": "买",
+        "dictId": "w-mai",
+        "pinyin": "mǎi",
+        "gloss": "to buy",
+        "tone": [
+         3
+        ]
+       }
+      ],
+      "en": "buy",
+      "audioId": "aud-stage0-01-ls-01"
+     },
+     "explainEn": "3rd tone (dip) = buy. 4th tone mài = sell."
+    },
+    {
+     "id": "stage0-01-l2",
+     "kind": "tone-choice",
+     "promptEn": "You hear mài. What does it mean?",
+     "options": [
+      "buy",
+      "sell"
+     ],
+     "answer": "sell",
+     "dictId": "w-mai-2",
+     "sentence": {
+      "id": "stage0-01-ls-02",
+      "zh": "卖",
+      "tokens": [
+       {
+        "t": "卖",
+        "dictId": "w-mai-2",
+        "pinyin": "mài",
+        "gloss": "to sell",
+        "tone": [
+         4
+        ]
+       }
+      ],
+      "en": "sell",
+      "audioId": "aud-stage0-01-ls-02"
+     },
+     "explainEn": "4th tone (sharp fall) = sell."
+    },
+    {
+     "id": "stage0-01-l3",
+     "kind": "tone-choice",
+     "promptEn": "Which tone is in 好 hǎo?",
+     "options": [
+      "1st (flat)",
+      "2nd (rising)",
+      "3rd (dip)",
+      "4th (falling)"
+     ],
+     "answer": "3rd (dip)",
+     "dictId": "w-hao",
+     "sentence": {
+      "id": "stage0-01-ls-03",
+      "zh": "好",
+      "tokens": [
+       {
+        "t": "好",
+        "dictId": "w-hao",
+        "pinyin": "hǎo",
+        "gloss": "good",
+        "tone": [
+         3
+        ]
+       }
+      ],
+      "en": "good",
+      "audioId": "aud-stage0-01-ls-03"
+     }
+    }
+   ]
+  },
+  {
+   "id": "stage0-01-blk-quiz",
+   "type": "quiz",
+   "titleEn": "Quick check",
+   "items": [
+    {
+     "id": "stage0-01-q1",
+     "kind": "choose-pinyin",
+     "promptEn": "Which pinyin means \"sell\"?",
+     "options": [
+      "mǎi",
+      "mài",
+      "māi"
+     ],
+     "answer": "mài",
+     "dictId": "w-mai-2"
+    },
+    {
+     "id": "stage0-01-q2",
+     "kind": "tone-choice",
+     "promptEn": "谢谢 xièxie: the second syllable is…",
+     "options": [
+      "4th tone",
+      "neutral (light)",
+      "1st tone"
+     ],
+     "answer": "neutral (light)",
+     "dictId": "w-xiexie",
+     "explainEn": "Many second syllables go neutral: short, light, no tone mark."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1552 @@
+{
+ "schemaVersion": 1,
+ "contentVersion": "2026-12-29-m1.3",
+ "lessonId": "hsk1-02",
+ "stage": "hsk1",
+ "order": 102,
+ "titleEn": "Numbers, age & exchanging contacts",
+ "titleZh": "电话和年龄",
+ "canDoEn": "Say numbers, give your phone number digit by digit, and talk about age.",
+ "newWordIds": [
+  "w-ling",
+  "w-yi",
+  "w-er",
+  "w-san",
+  "w-si",
+  "w-wu",
+  "w-liu",
+  "w-qi",
+  "w-ba",
+  "w-jiu",
+  "w-shi",
+  "w-sui",
+  "w-duoshao",
+  "w-dianhua",
+  "w-shouji"
+ ],
+ "newCharIds": [
+  "零",
+  "一",
+  "二",
+  "三",
+  "四",
+  "五",
+  "六",
+  "七",
+  "八",
+  "九",
+  "十",
+  "岁",
+  "多",
+  "少",
+  "电",
+  "话",
+  "手",
+  "机"
+ ],
+ "grammarPointIds": [
+  "g-duoshao"
+ ],
+ "blocks": [
+  {
+   "id": "hsk1-02-blk-dialogue",
+   "type": "dialogue",
+   "titleEn": "Dialogue: let us stay in touch",
+   "sceneEn": "After coffee, Anna and Li Ming swap contact details. Bonus word: 微信 Wēixìn = WeChat (not in your 300 list — in China, this is the number that matters).",
+   "sentences": [
+    {
+     "id": "hsk1-02-dlg-01",
+     "zh": "你的电话是多少？",
+     "tokens": [
+      {
+       "t": "你",
+       "dictId": "w-ni",
+       "pinyin": "nǐ",
+       "gloss": "you",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "的",
+       "dictId": "w-de",
+       "pinyin": "de",
+       "gloss": "particle marking possession or attributes",
+       "tone": [
+        0
+       ]
+      },
+      {
+       "t": "电话",
+       "dictId": "w-dianhua",
+       "pinyin": "diànhuà",
+       "gloss": "telephone",
+       "tone": [
+        4,
+        4
+       ]
+      },
+      {
+       "t": "是",
+       "dictId": "w-shi-3",
+       "pinyin": "shì",
+       "gloss": "to be",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "多少",
+       "dictId": "w-duoshao",
+       "pinyin": "duōshao",
+       "gloss": "how many",
+       "tone": [
+        1,
+        0
+       ]
+      },
+      {
+       "t": "？",
+       "tone": []
+      }
+     ],
+     "en": "What is your phone number?",
+     "audioId": "aud-hsk1-02-dlg-01",
+     "speaker": "李明"
+    },
+    {
+     "id": "hsk1-02-dlg-02",
+     "zh": "我的电话是一三八二零七七四五六一。",
+     "tokens": [
+      {
+       "t": "我",
+       "dictId": "w-wo",
+       "pinyin": "wǒ",
+       "gloss": "I",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "的",
+       "dictId": "w-de",
+       "pinyin": "de",
+       "gloss": "particle marking possession or attributes",
+       "tone": [
+        0
+       ]
+      },
+      {
+       "t": "电话",
+       "dictId": "w-dianhua",
+       "pinyin": "diànhuà",
+       "gloss": "telephone",
+       "tone": [
+        4,
+        4
+       ]
+      },
+      {
+       "t": "是",
+       "dictId": "w-shi-3",
+       "pinyin": "shì",
+       "gloss": "to be",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "一",
+       "dictId": "w-yi",
+       "pinyin": "yī",
+       "gloss": "one",
+       "tone": [
+        1
+       ],
+       "spokenPinyin": "yāo",
+       "sandhiNote": "In phone numbers, 一 is read yāo so it is not confused with 七 qī."
+      },
+      {
+       "t": "三",
+       "dictId": "w-san",
+       "pinyin": "sān",
+       "gloss": "three",
+       "tone": [
+        1
+       ]
+      },
+      {
+       "t": "八",
+       "dictId": "w-ba",
+       "pinyin": "bā",
+       "gloss": "eight",
+       "tone": [
+        1
+       ]
+      },
+      {
+       "t": "二",
+       "dictId": "w-er",
+       "pinyin": "èr",
+       "gloss": "two",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "零",
+       "dictId": "w-ling",
+       "pinyin": "líng",
+       "gloss": "zero",
+       "tone": [
+        2
+       ]
+      },
+      {
+       "t": "七",
+       "dictId": "w-qi",
+       "pinyin": "qī",
+       "gloss": "seven",
+       "tone": [
+        1
+       ]
+      },
+      {
+       "t": "七",
+       "dictId": "w-qi",
+       "pinyin": "qī",
+       "gloss": "seven",
+       "tone": [
+        1
+       ]
+      },
+      {
+       "t": "四",
+       "dictId": "w-si",
+       "pinyin": "sì",
+       "gloss": "four",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "五",
+       "dictId": "w-wu",
+       "pinyin": "wǔ",
+       "gloss": "five",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "六",
+       "dictId": "w-liu",
+       "pinyin": "liù",
+       "gloss": "six",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "一",
+       "dictId": "w-yi",
+       "pinyin": "yī",
+       "gloss": "one",
+       "tone": [
+        1
+       ],
+       "spokenPinyin": "yāo",
+       "sandhiNote": "In phone numbers, 一 is read yāo so it is not confused with 七 qī."
+      },
+      {
+       "t": "。",
+       "tone": []
+      }
+     ],
+     "en": "My number is 138 2077 4561.",
+     "audioId": "aud-hsk1-02-dlg-02",
+     "speaker": "Anna"
+    },
+    {
+     "id": "hsk1-02-dlg-03",
+     "zh": "你有微信吗？",
+     "tokens": [
+      {
+       "t": "你",
+       "dictId": "w-ni",
+       "pinyin": "nǐ",
+       "gloss": "you",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "有",
+       "dictId": "w-you",
+       "pinyin": "yǒu",
+       "gloss": "to have",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "微信",
+       "pinyin": "Wēixìn",
+       "gloss": "WeChat (bonus word)",
+       "tone": [
+        1,
+        4
+       ]
+      },
+      {
+       "t": "吗",
+       "dictId": "w-ma",
+       "pinyin": "ma",
+       "gloss": "question particle",
+       "tone": [
+        0
+       ]
+      },
+      {
+       "t": "？",
+       "tone": []
+      }
+     ],
+     "en": "Do you have WeChat?",
+     "audioId": "aud-hsk1-02-dlg-03",
+     "speaker": "李明"
+    },
+    {
+     "id": "hsk1-02-dlg-04",
+     "zh": "有。我的微信也是这个电话。",
+     "tokens": [
+      {
+       "t": "有",
+       "dictId": "w-you",
+       "pinyin": "yǒu",
+       "gloss": "to have",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "。",
+       "tone": []
+      },
+      {
+       "t": "我",
+       "dictId": "w-wo",
+       "pinyin": "wǒ",
+       "gloss": "I",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "的",
+       "dictId": "w-de",
+       "pinyin": "de",
+       "gloss": "particle marking possession or attributes",
+       "tone": [
+        0
+       ]
+      },
+      {
+       "t": "微信",
+       "pinyin": "Wēixìn",
+       "gloss": "WeChat (bonus word)",
+       "tone": [
+        1,
+        4
+       ]
+      },
+      {
+       "t": "也",
+       "dictId": "w-ye",
+       "pinyin": "yě",
+       "gloss": "also",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "是",
+       "dictId": "w-shi-3",
+       "pinyin": "shì",
+       "gloss": "to be",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "这个",
+       "dictId": "w-zhege",
+       "pinyin": "zhège",
+       "gloss": "this one",
+       "tone": [
+        4,
+        0
+       ]
+      },
+      {
+       "t": "电话",
+       "dictId": "w-dianhua",
+       "pinyin": "diànhuà",
+       "gloss": "telephone",
+       "tone": [
+        4,
+        4
+       ]
+      },
+      {
+       "t": "。",
+       "tone": []
+      }
+     ],
+     "en": "Yes — my WeChat is this same number.",
+     "audioId": "aud-hsk1-02-dlg-04",
+     "speaker": "Anna"
+    },
+    {
+     "id": "hsk1-02-dlg-05",
+     "zh": "好，谢谢。你今年多少岁？",
+     "tokens": [
+      {
+       "t": "好",
+       "dictId": "w-hao",
+       "pinyin": "hǎo",
+       "gloss": "good",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "，",
+       "tone": []
+      },
+      {
+       "t": "谢谢",
+       "dictId": "w-xiexie",
+       "pinyin": "xièxie",
+       "gloss": "thank you",
+       "tone": [
+        4,
+        0
+       ]
+      },
+      {
+       "t": "。",
+       "tone": []
+      },
+      {
+       "t": "你",
+       "dictId": "w-ni",
+       "pinyin": "nǐ",
+       "gloss": "you",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "今年",
+       "dictId": "w-jinnian",
+       "pinyin": "jīnnián",
+       "gloss": "this year",
+       "tone": [
+        1,
+        2
+       ]
+      },
+      {
+       "t": "多少",
+       "dictId": "w-duoshao",
+       "pinyin": "duōshao",
+       "gloss": "how many",
+       "tone": [
+        1,
+        0
+       ]
+      },
+      {
+       "t": "岁",
+       "dictId": "w-sui",
+       "pinyin": "suì",
+       "gloss": "year (of age)",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "？",
+       "tone": []
+      }
+     ],
+     "en": "Great, thanks. How old are you this year?",
+     "audioId": "aud-hsk1-02-dlg-05",
+     "speaker": "李明"
+    },
+    {
+     "id": "hsk1-02-dlg-06",
+     "zh": "我三十岁。你呢？",
+     "tokens": [
+      {
+       "t": "我",
+       "dictId": "w-wo",
+       "pinyin": "wǒ",
+       "gloss": "I",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "三",
+       "dictId": "w-san",
+       "pinyin": "sān",
+       "gloss": "three",
+       "tone": [
+        1
+       ]
+      },
+      {
+       "t": "十",
+       "dictId": "w-shi",
+       "pinyin": "shí",
+       "gloss": "ten",
+       "tone": [
+        2
+       ]
+      },
+      {
+       "t": "岁",
+       "dictId": "w-sui",
+       "pinyin": "suì",
+       "gloss": "year (of age)",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "。",
+       "tone": []
+      },
+      {
+       "t": "你",
+       "dictId": "w-ni",
+       "pinyin": "nǐ",
+       "gloss": "you",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "呢",
+       "dictId": "w-ne",
+       "pinyin": "ne",
+       "gloss": "particle for elliptical questions or ongoing action",
+       "tone": [
+        0
+       ]
+      },
+      {
+       "t": "？",
+       "tone": []
+      }
+     ],
+     "en": "I am thirty. And you?",
+     "audioId": "aud-hsk1-02-dlg-06",
+     "speaker": "Anna"
+    },
+    {
+     "id": "hsk1-02-dlg-07",
+     "zh": "我也三十岁。",
+     "tokens": [
+      {
+       "t": "我",
+       "dictId": "w-wo",
+       "pinyin": "wǒ",
+       "gloss": "I",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "也",
+       "dictId": "w-ye",
+       "pinyin": "yě",
+       "gloss": "also",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "三",
+       "dictId": "w-san",
+       "pinyin": "sān",
+       "gloss": "three",
+       "tone": [
+        1
+       ]
+      },
+      {
+       "t": "十",
+       "dictId": "w-shi",
+       "pinyin": "shí",
+       "gloss": "ten",
+       "tone": [
+        2
+       ]
+      },
+      {
+       "t": "岁",
+       "dictId": "w-sui",
+       "pinyin": "suì",
+       "gloss": "year (of age)",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "。",
+       "tone": []
+      }
+     ],
+     "en": "I am thirty too.",
+     "audioId": "aud-hsk1-02-dlg-07",
+     "speaker": "李明"
+    }
+   ]
+  },
+  {
+   "id": "hsk1-02-blk-vocab",
+   "type": "vocab",
+   "titleEn": "New words: numbers first",
+   "wordIds": [
+    "w-ling",
+    "w-yi",
+    "w-er",
+    "w-san",
+    "w-si",
+    "w-wu",
+    "w-liu",
+    "w-qi",
+    "w-ba",
+    "w-jiu",
+    "w-shi",
+    "w-sui",
+    "w-duoshao",
+    "w-dianhua",
+    "w-shouji"
+   ]
+  },
+  {
+   "id": "hsk1-02-blk-grammar",
+   "type": "grammar",
+   "titleEn": "Grammar: 多少 asks \"how much / what number\"",
+   "grammarPointId": "g-duoshao",
+   "explainEn": "多少 duōshao asks for a number: 你的电话是多少？ (what is your number), 你多少岁？ (how old). Age is number + 岁: 三十岁 = thirty years old — no verb \"am\" needed, 我三十岁 is a complete sentence. Phone numbers are read digit by digit, and 一 is read yāo (not yī) so nobody hears 七 qī. Big numbers: 十 shí = 10, 二十 = 20, 一百 yìbǎi = 100 (一 becomes yì before a 3rd/4th tone — you will hear it, do not stress about producing it yet).",
+   "pattern": "多少 + noun · number + 岁 · digits one by one",
+   "examples": [
+    {
+     "id": "hsk1-02-gr-01",
+     "zh": "你多少岁？",
+     "tokens": [
+      {
+       "t": "你",
+       "dictId": "w-ni",
+       "pinyin": "nǐ",
+       "gloss": "you",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "多少",
+       "dictId": "w-duoshao",
+       "pinyin": "duōshao",
+       "gloss": "how many",
+       "tone": [
+        1,
+        0
+       ]
+      },
+      {
+       "t": "岁",
+       "dictId": "w-sui",
+       "pinyin": "suì",
+       "gloss": "year (of age)",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "？",
+       "tone": []
+      }
+     ],
+     "en": "How old are you?",
+     "audioId": "aud-hsk1-02-gr-01"
+    },
+    {
+     "id": "hsk1-02-gr-02",
+     "zh": "我二十五岁。",
+     "tokens": [
+      {
+       "t": "我",
+       "dictId": "w-wo",
+       "pinyin": "wǒ",
+       "gloss": "I",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "二",
+       "dictId": "w-er",
+       "pinyin": "èr",
+       "gloss": "two",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "十",
+       "dictId": "w-shi",
+       "pinyin": "shí",
+       "gloss": "ten",
+       "tone": [
+        2
+       ]
+      },
+      {
+       "t": "五",
+       "dictId": "w-wu",
+       "pinyin": "wǔ",
+       "gloss": "five",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "岁",
+       "dictId": "w-sui",
+       "pinyin": "suì",
+       "gloss": "year (of age)",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "。",
+       "tone": []
+      }
+     ],
+     "en": "I am twenty-five.",
+     "audioId": "aud-hsk1-02-gr-02"
+    },
+    {
+     "id": "hsk1-02-gr-03",
+     "zh": "一百块钱。",
+     "tokens": [
+      {
+       "t": "一",
+       "dictId": "w-yi",
+       "pinyin": "yī",
+       "gloss": "one",
+       "tone": [
+        1
+       ]
+      },
+      {
+       "t": "百",
+       "dictId": "w-bai",
+       "pinyin": "bǎi",
+       "gloss": "hundred",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "块",
+       "dictId": "w-kuai",
+       "pinyin": "kuài",
+       "gloss": "yuan (colloquial money unit)",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "钱",
+       "dictId": "w-qian-3",
+       "pinyin": "qián",
+       "gloss": "money",
+       "tone": [
+        2
+       ]
+      },
+      {
+       "t": "。",
+       "tone": []
+      }
+     ],
+     "en": "One hundred yuan. (preview: 块/钱 come in lesson 8)",
+     "audioId": "aud-hsk1-02-gr-03"
+    }
+   ],
+   "items": [
+    {
+     "id": "hsk1-02-gr-d1",
+     "kind": "fill-blank",
+     "promptEn": "你的电话是 ___？",
+     "options": [
+      "多少",
+      "什么",
+      "几岁"
+     ],
+     "answer": "多少",
+     "dictId": "w-duoshao"
+    },
+    {
+     "id": "hsk1-02-gr-d2",
+     "kind": "choose-meaning",
+     "promptEn": "我三十岁 means…",
+     "options": [
+      "I am thirty years old",
+      "I have thirty phones",
+      "I am number thirty"
+     ],
+     "answer": "I am thirty years old",
+     "dictId": "w-sui"
+    }
+   ]
+  },
+  {
+   "id": "hsk1-02-blk-listening",
+   "type": "listening",
+   "titleEn": "Listening: catch the digits",
+   "items": [
+    {
+     "id": "hsk1-02-l1",
+     "kind": "dictation",
+     "promptEn": "Which number did you hear?",
+     "options": [
+      "138",
+      "183",
+      "318"
+     ],
+     "answer": "138",
+     "dictId": "w-san",
+     "sentence": {
+      "id": "hsk1-02-ls-01",
+      "zh": "一三八",
+      "tokens": [
+       {
+        "t": "一",
+        "dictId": "w-yi",
+        "pinyin": "yī",
+        "gloss": "one",
+        "tone": [
+         1
+        ],
+        "spokenPinyin": "yāo",
+        "sandhiNote": "In phone numbers, 一 is read yāo so it is not confused with 七 qī."
+       },
+       {
+        "t": "三",
+        "dictId": "w-san",
+        "pinyin": "sān",
+        "gloss": "three",
+        "tone": [
+         1
+        ]
+       },
+       {
+        "t": "八",
+        "dictId": "w-ba",
+        "pinyin": "bā",
+        "gloss": "eight",
+        "tone": [
+         1
+        ]
+       }
+      ],
+      "en": "138",
+      "audioId": "aud-hsk1-02-ls-01"
+     }
+    },
+    {
+     "id": "hsk1-02-l2",
+     "kind": "choose-meaning",
+     "promptEn": "How old is she?",
+     "options": [
+      "25",
+      "52",
+      "20"
+     ],
+     "answer": "25",
+     "dictId": "w-sui",
+     "sentence": {
+      "id": "hsk1-02-ls-02",
+      "zh": "我二十五岁。",
+      "tokens": [
+       {
+        "t": "我",
+        "dictId": "w-wo",
+        "pinyin": "wǒ",
+        "gloss": "I",
+        "tone": [
+         3
+        ]
+       },
+       {
+        "t": "二",
+        "dictId": "w-er",
+        "pinyin": "èr",
+        "gloss": "two",
+        "tone": [
+         4
+        ]
+       },
+       {
+        "t": "十",
+        "dictId": "w-shi",
+        "pinyin": "shí",
+        "gloss": "ten",
+        "tone": [
+         2
+        ]
+       },
+       {
+        "t": "五",
+        "dictId": "w-wu",
+        "pinyin": "wǔ",
+        "gloss": "five",
+        "tone": [
+         3
+        ]
+       },
+       {
+        "t": "岁",
+        "dictId": "w-sui",
+        "pinyin": "suì",
+        "gloss": "year (of age)",
+        "tone": [
+         4
+        ]
+       },
+       {
+        "t": "。",
+        "tone": []
+       }
+      ],
+      "en": "I am twenty-five.",
+      "audioId": "aud-hsk1-02-ls-02",
+      "speaker": "Anna"
+     }
+    },
+    {
+     "id": "hsk1-02-l3",
+     "kind": "choose-meaning",
+     "promptEn": "What is he asking?",
+     "options": [
+      "What is your phone number?",
+      "How old are you?",
+      "Do you have WeChat?"
+     ],
+     "answer": "What is your phone number?",
+     "dictId": "w-dianhua",
+     "sentence": {
+      "id": "hsk1-02-ls-03",
+      "zh": "你的电话是多少？",
+      "tokens": [
+       {
+        "t": "你",
+        "dictId": "w-ni",
+        "pinyin": "nǐ",
+        "gloss": "you",
+        "tone": [
+         3
+        ]
+       },
+       {
+        "t": "的",
+        "dictId": "w-de",
+        "pinyin": "de",
+        "gloss": "particle marking possession or attributes",
+        "tone": [
+         0
+        ]
+       },
+       {
+        "t": "电话",
+        "dictId": "w-dianhua",
+        "pinyin": "diànhuà",
+        "gloss": "telephone",
+        "tone": [
+         4,
+         4
+        ]
+       },
+       {
+        "t": "是",
+        "dictId": "w-shi-3",
+        "pinyin": "shì",
+        "gloss": "to be",
+        "tone": [
+         4
+        ]
+       },
+       {
+        "t": "多少",
+        "dictId": "w-duoshao",
+        "pinyin": "duōshao",
+        "gloss": "how many",
+        "tone": [
+         1,
+         0
+        ]
+       },
+       {
+        "t": "？",
+        "tone": []
+       }
+      ],
+      "en": "What is your phone number?",
+      "audioId": "aud-hsk1-02-ls-03",
+      "speaker": "李明"
+     }
+    }
+   ]
+  },
+  {
+   "id": "hsk1-02-blk-speaking",
+   "type": "speaking",
+   "titleEn": "Speaking: shadow and compare",
+   "sentenceIds": [
+    "hsk1-02-dlg-02",
+    "hsk1-02-dlg-06"
+   ]
+  },
+  {
+   "id": "hsk1-02-blk-roleplay",
+   "type": "roleplay",
+   "titleEn": "Roleplay: swap contacts",
+   "sceneEn": "Li Ming asks for your number so he can add you on WeChat.",
+   "startNodeId": "n1",
+   "nodes": [
+    {
+     "id": "n1",
+     "speaker": "npc",
+     "sentence": {
+      "id": "hsk1-02-rp-01",
+      "zh": "你有微信吗？你的电话是多少？",
+      "tokens": [
+       {
+        "t": "你",
+        "dictId": "w-ni",
+        "pinyin": "nǐ",
+        "gloss": "you",
+        "tone": [
+         3
+        ]
+       },
+       {
+        "t": "有",
+        "dictId": "w-you",
+        "pinyin": "yǒu",
+        "gloss": "to have",
+        "tone": [
+         3
+        ]
+       },
+       {
+        "t": "微信",
+        "pinyin": "Wēixìn",
+        "gloss": "WeChat (bonus word)",
+        "tone": [
+         1,
+         4
+        ]
+       },
+       {
+        "t": "吗",
+        "dictId": "w-ma",
+        "pinyin": "ma",
+        "gloss": "question particle",
+        "tone": [
+         0
+        ]
+       },
+       {
+        "t": "？",
+        "tone": []
+       },
+       {
+        "t": "你",
+        "dictId": "w-ni",
+        "pinyin": "nǐ",
+        "gloss": "you",
+        "tone": [
+         3
+        ]
+       },
+       {
+        "t": "的",
+        "dictId": "w-de",
+        "pinyin": "de",
+        "gloss": "particle marking possession or attributes",
+        "tone": [
+         0
+        ]
+       },
+       {
+        "t": "电话",
+        "dictId": "w-dianhua",
+        "pinyin": "diànhuà",
+        "gloss": "telephone",
+        "tone": [
+         4,
+         4
+        ]
+       },
+       {
+        "t": "是",
+        "dictId": "w-shi-3",
+        "pinyin": "shì",
+        "gloss": "to be",
+        "tone": [
+         4
+        ]
+       },
+       {
+        "t": "多少",
+        "dictId": "w-duoshao",
+        "pinyin": "duōshao",
+        "gloss": "how many",
+        "tone": [
+         1,
+         0
+        ]
+       },
+       {
+        "t": "？",
+        "tone": []
+       }
+      ],
+      "en": "Do you have WeChat? What is your number?",
+      "audioId": "aud-hsk1-02-rp-01",
+      "speaker": "李明"
+     },
+     "next": "n2"
+    },
+    {
+     "id": "n2",
+     "speaker": "learner",
+     "promptEn": "Say yes, and give your number: 138 2077 4561.",
+     "speakMode": "choice-then-record",
+     "choices": [
+      {
+       "id": "c1",
+       "correct": true,
+       "feedbackEn": "Digits one by one, 一 read as yāo. Perfect.",
+       "next": "n3",
+       "sentence": {
+        "id": "hsk1-02-rp-02",
+        "zh": "有。我的电话是一三八二零七七四五六一。",
+        "tokens": [
+         {
+          "t": "有",
+          "dictId": "w-you",
+          "pinyin": "yǒu",
+          "gloss": "to have",
+          "tone": [
+           3
+          ]
+         },
+         {
+          "t": "。",
+          "tone": []
+         },
+         {
+          "t": "我",
+          "dictId": "w-wo",
+          "pinyin": "wǒ",
+          "gloss": "I",
+          "tone": [
+           3
+          ]
+         },
+         {
+          "t": "的",
+          "dictId": "w-de",
+          "pinyin": "de",
+          "gloss": "particle marking possession or attributes",
+          "tone": [
+           0
+          ]
+         },
+         {
+          "t": "电话",
+          "dictId": "w-dianhua",
+          "pinyin": "diànhuà",
+          "gloss": "telephone",
+          "tone": [
+           4,
+           4
+          ]
+         },
+         {
+          "t": "是",
+          "dictId": "w-shi-3",
+          "pinyin": "shì",
+          "gloss": "to be",
+          "tone": [
+           4
+          ]
+         },
+         {
+          "t": "一",
+          "dictId": "w-yi",
+          "pinyin": "yī",
+          "gloss": "one",
+          "tone": [
+           1
+          ],
+          "spokenPinyin": "yāo",
+          "sandhiNote": "In phone numbers, 一 is read yāo so it is not confused with 七 qī."
+         },
+         {
+          "t": "三",
+          "dictId": "w-san",
+          "pinyin": "sān",
+          "gloss": "three",
+          "tone": [
+           1
+          ]
+         },
+         {
+          "t": "八",
+          "dictId": "w-ba",
+          "pinyin": "bā",
+          "gloss": "eight",
+          "tone": [
+           1
+          ]
+         },
+         {
+          "t": "二",
+          "dictId": "w-er",
+          "pinyin": "èr",
+          "gloss": "two",
+          "tone": [
+           4
+          ]
+         },
+         {
+          "t": "零",
+          "dictId": "w-ling",
+          "pinyin": "líng",
+          "gloss": "zero",
+          "tone": [
+           2
+          ]
+         },
+         {
+          "t": "七",
+          "dictId": "w-qi",
+          "pinyin": "qī",
+          "gloss": "seven",
+          "tone": [
+           1
+          ]
+         },
+         {
+          "t": "七",
+          "dictId": "w-qi",
+          "pinyin": "qī",
+          "gloss": "seven",
+          "tone": [
+           1
+          ]
+         },
+         {
+          "t": "四",
+          "dictId": "w-si",
+          "pinyin": "sì",
+          "gloss": "four",
+          "tone": [
+           4
+          ]
+         },
+         {
+          "t": "五",
+          "dictId": "w-wu",
+          "pinyin": "wǔ",
+          "gloss": "five",
+          "tone": [
+           3
+          ]
+         },
+         {
+          "t": "六",
+          "dictId": "w-liu",
+          "pinyin": "liù",
+          "gloss": "six",
+          "tone": [
+           4
+          ]
+         },
+         {
+          "t": "一",
+          "dictId": "w-yi",
+          "pinyin": "yī",
+          "gloss": "one",
+          "tone": [
+           1
+          ],
+          "spokenPinyin": "yāo",
+          "sandhiNote": "In phone numbers, 一 is read yāo so it is not confused with 七 qī."
+         },
+         {
+          "t": "。",
+          "tone": []
+         }
+        ],
+        "en": "Yes. My number is 138 2077 4561.",
+        "audioId": "aud-hsk1-02-rp-02",
+        "speaker": "Anna"
+       }
+      },
+      {
+       "id": "c2",
+       "correct": false,
+       "feedbackEn": "That reads the number as one huge quantity. Phone numbers go digit by digit.",
+       "next": "n2",
+       "sentence": {
+        "id": "hsk1-02-rp-03",
+        "zh": "我的电话是一百三十八。",
+        "tokens": [
+         {
+          "t": "我",
+          "dictId": "w-wo",
+          "pinyin": "wǒ",
+          "gloss": "I",
+          "tone": [
+           3
+          ]
+         },
+         {
+          "t": "的",
+          "dictId": "w-de",
+          "pinyin": "de",
+          "gloss": "particle marking possession or attributes",
+          "tone": [
+           0
+          ]
+         },
+         {
+          "t": "电话",
+          "dictId": "w-dianhua",
+          "pinyin": "diànhuà",
+          "gloss": "telephone",
+          "tone": [
+           4,
+           4
+          ]
+         },
+         {
+          "t": "是",
+          "dictId": "w-shi-3",
+          "pinyin": "shì",
+          "gloss": "to be",
+          "tone": [
+           4
+          ]
+         },
+         {
+          "t": "一",
+          "dictId": "w-yi",
+          "pinyin": "yī",
+          "gloss": "one",
+          "tone": [
+           1
+          ]
+         },
+         {
+          "t": "百",
+          "dictId": "w-bai",
+          "pinyin": "bǎi",
+          "gloss": "hundred",
+          "tone": [
+           3
+          ]
+         },
+         {
+          "t": "三",
+          "dictId": "w-san",
+          "pinyin": "sān",
+          "gloss": "three",
+          "tone": [
+           1
+          ]
+         },
+         {
+          "t": "十",
+          "dictId": "w-shi",
+          "pinyin": "shí",
+          "gloss": "ten",
+          "tone": [
+           2
+          ]
+         },
+         {
+          "t": "八",
+          "dictId": "w-ba",
+          "pinyin": "bā",
+          "gloss": "eight",
+          "tone": [
+           1
+          ]
+         },
+         {
+          "t": "。",
+          "tone": []
+         }
+        ],
+        "en": "(reads 138 as one hundred thirty-eight)",
+        "audioId": "aud-hsk1-02-rp-03",
+        "speaker": "Anna"
+       }
+      }
+     ]
+    },
+    {
+     "id": "n3",
+     "speaker": "npc",
+     "sentence": {
+      "id": "hsk1-02-rp-04",
+      "zh": "好，谢谢！",
+      "tokens": [
+       {
+        "t": "好",
+        "dictId": "w-hao",
+        "pinyin": "hǎo",
+        "gloss": "good",
+        "tone": [
+         3
+        ]
+       },
+       {
+        "t": "，",
+        "tone": []
+       },
+       {
+        "t": "谢谢",
+        "dictId": "w-xiexie",
+        "pinyin": "xièxie",
+        "gloss": "thank you",
+        "tone": [
+         4,
+         0
+        ]
+       },
+       {
+        "t": "！",
+        "tone": []
+       }
+      ],
+      "en": "Great, thanks!",
+      "audioId": "aud-hsk1-02-rp-04",
+      "speaker": "李明"
+     },
+     "next": "end"
+    },
+    {
+     "id": "end",
+     "speaker": "system",
+     "summaryEn": "You exchanged contact details — the most useful survival skill in China."
+    }
+   ]
+  },
+  {
+   "id": "hsk1-02-blk-writing",
+   "type": "writing",
+   "titleEn": "Writing: stroke order (optional)",
+   "charIds": [
+    "一",
+    "二",
+    "三",
+    "五",
+    "六"
+   ],
+   "mode": "trace"
+  },
+  {
+   "id": "hsk1-02-blk-quiz",
+   "type": "quiz",
+   "titleEn": "Lesson check",
+   "items": [
+    {
+     "id": "hsk1-02-q1",
+     "kind": "choose-meaning",
+     "promptEn": "七 means…",
+     "options": [
+      "seven",
+      "one",
+      "ten"
+     ],
+     "answer": "seven",
+     "dictId": "w-qi"
+    },
+    {
+     "id": "hsk1-02-q2",
+     "kind": "choose-pinyin",
+     "promptEn": "手机 (mobile phone) is…",
+     "options": [
+      "shǒujī",
+      "shōujī",
+      "sǒujī"
+     ],
+     "answer": "shǒujī",
+     "dictId": "w-shouji"
+    },
+    {
+     "id": "hsk1-02-q3",
+     "kind": "fill-blank",
+     "promptEn": "你今年多少 ___？",
+     "options": [
+      "岁",
+      "电话",
+      "十"
+     ],
+     "answer": "岁",
+     "dictId": "w-sui"
+    },
+    {
+     "id": "hsk1-02-q4",
+     "kind": "tone-choice",
+     "promptEn": "In a phone number, 一 is read…",
+     "options": [
+      "yāo",
+      "yī",
+      "yì"
+     ],
+     "answer": "yāo",
+     "dictId": "w-yi",
+     "explainEn": "yāo avoids confusion with 七 qī on a bad line."
+    },
+    {
+     "id": "hsk1-02-q5",
+     "kind": "choose-meaning",
+     "promptEn": "零 means…",
+     "options": [
+      "zero",
+      "six",
+      "nine"
+     ],
+     "answer": "zero",
+     "dictId": "w-ling"
+    }
+   ]
+  }
+ ]
+}

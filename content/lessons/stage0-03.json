@@ -1,0 +1,314 @@
+{
+ "schemaVersion": 1,
+ "contentVersion": "2026-12-29-m1.3",
+ "lessonId": "stage0-03",
+ "stage": "stage0",
+ "order": 3,
+ "titleEn": "Finals & putting syllables together",
+ "titleZh": "韵母",
+ "canDoEn": "Read any pinyin syllable by blending initial + final + tone.",
+ "newWordIds": [],
+ "newCharIds": [],
+ "grammarPointIds": [],
+ "blocks": [
+  {
+   "id": "stage0-03-blk-finals",
+   "type": "grammar",
+   "titleEn": "Finals: the vowel part",
+   "grammarPointId": "g-finals",
+   "explainEn": "Every syllable = initial (optional) + final + tone. Learn the finals in groups and you can read any pinyin you meet. Two spelling traps: ü is written u after j/q/x (去 qù is really qǜ), and -i after zh/ch/sh/z/c/s is a buzz, not English \"ee\" (是 shì, 吃 chī). Also: e ≈ \"uh\" (什么 shénme), ou ≈ \"oh\" (朋友 péngyou), ui = \"way\" (水 shuǐ), iu = \"yo\" (六 liù).",
+   "pattern": "initial + final + tone → syllable",
+   "rows": [
+    {
+     "label": "Simple",
+     "cells": [
+      "a",
+      "o",
+      "e (uh)",
+      "i (ee)",
+      "u (oo)",
+      "ü (say ee, round lips)"
+     ]
+    },
+    {
+     "label": "Diphthongs",
+     "cells": [
+      "ai (eye)",
+      "ei (ay)",
+      "ao (ow)",
+      "ou (oh)",
+      "ia",
+      "ie",
+      "iao",
+      "iu (yo)"
+     ]
+    },
+    {
+     "label": "With -n / -ng",
+     "cells": [
+      "an",
+      "en",
+      "ang",
+      "eng",
+      "ong",
+      "ian",
+      "in",
+      "iang",
+      "ing",
+      "iong"
+     ]
+    },
+    {
+     "label": "u- and ü- groups",
+     "cells": [
+      "ua",
+      "uo",
+      "uai",
+      "ui (way)",
+      "uan",
+      "un",
+      "uang",
+      "üe",
+      "üan",
+      "ün"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "id": "stage0-03-ex-01",
+     "zh": "你好！",
+     "tokens": [
+      {
+       "t": "你好",
+       "dictId": "w-nihao",
+       "pinyin": "nǐ hǎo",
+       "gloss": "hello",
+       "tone": [
+        3,
+        3
+       ],
+       "spokenPinyin": "ní hǎo",
+       "sandhiNote": "Two 3rd tones in a row: the first is spoken as a 2nd tone. You will hear ní hǎo."
+      },
+      {
+       "t": "！",
+       "tone": []
+      }
+     ],
+     "en": "Hello! (nǐ + hǎo)",
+     "audioId": "aud-stage0-03-ex-01"
+    },
+    {
+     "id": "stage0-03-ex-02",
+     "zh": "我学习中文。",
+     "tokens": [
+      {
+       "t": "我",
+       "dictId": "w-wo",
+       "pinyin": "wǒ",
+       "gloss": "I",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "学习",
+       "dictId": "w-xuexi",
+       "pinyin": "xuéxí",
+       "gloss": "to study",
+       "tone": [
+        2,
+        2
+       ]
+      },
+      {
+       "t": "中文",
+       "dictId": "w-zhongwen",
+       "pinyin": "Zhōngwén",
+       "gloss": "Chinese (the language, written)",
+       "tone": [
+        1,
+        2
+       ]
+      },
+      {
+       "t": "。",
+       "tone": []
+      }
+     ],
+     "en": "I study Chinese.",
+     "audioId": "aud-stage0-03-ex-02"
+    },
+    {
+     "id": "stage0-03-ex-03",
+     "zh": "我去中国。",
+     "tokens": [
+      {
+       "t": "我",
+       "dictId": "w-wo",
+       "pinyin": "wǒ",
+       "gloss": "I",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "去",
+       "dictId": "w-qu",
+       "pinyin": "qù",
+       "gloss": "to go",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "中国",
+       "dictId": "w-zhongguo",
+       "pinyin": "Zhōngguó",
+       "gloss": "China",
+       "tone": [
+        1,
+        2
+       ]
+      },
+      {
+       "t": "。",
+       "tone": []
+      }
+     ],
+     "en": "I am going to China. (qù = q + ü, written u)",
+     "audioId": "aud-stage0-03-ex-03"
+    }
+   ]
+  },
+  {
+   "id": "stage0-03-blk-listen",
+   "type": "listening",
+   "titleEn": "Blend it",
+   "items": [
+    {
+     "id": "stage0-03-l1",
+     "kind": "choose-pinyin",
+     "promptEn": "x + iè = ?",
+     "options": [
+      "xiè (thanks, in 谢谢)",
+      "xīe",
+      "shè"
+     ],
+     "answer": "xiè (thanks, in 谢谢)",
+     "dictId": "w-xiexie",
+     "sentence": {
+      "id": "stage0-03-ls-01",
+      "zh": "谢谢",
+      "tokens": [
+       {
+        "t": "谢谢",
+        "dictId": "w-xiexie",
+        "pinyin": "xièxie",
+        "gloss": "thank you",
+        "tone": [
+         4,
+         0
+        ]
+       }
+      ],
+      "en": "thank you",
+      "audioId": "aud-stage0-03-ls-01"
+     }
+    },
+    {
+     "id": "stage0-03-l2",
+     "kind": "choose-pinyin",
+     "promptEn": "sh + uǐ = ?",
+     "options": [
+      "shuǐ (water)",
+      "shī",
+      "suǐ"
+     ],
+     "answer": "shuǐ (water)",
+     "dictId": "w-shui",
+     "sentence": {
+      "id": "stage0-03-ls-02",
+      "zh": "水",
+      "tokens": [
+       {
+        "t": "水",
+        "dictId": "w-shui",
+        "pinyin": "shuǐ",
+        "gloss": "water",
+        "tone": [
+         3
+        ]
+       }
+      ],
+      "en": "water",
+      "audioId": "aud-stage0-03-ls-02"
+     },
+     "explainEn": "ui sounds like \"way\": sh-way."
+    },
+    {
+     "id": "stage0-03-l3",
+     "kind": "choose-pinyin",
+     "promptEn": "l + iù = ?",
+     "options": [
+      "liù (six)",
+      "lù",
+      "niù"
+     ],
+     "answer": "liù (six)",
+     "dictId": "w-liu",
+     "sentence": {
+      "id": "stage0-03-ls-03",
+      "zh": "六",
+      "tokens": [
+       {
+        "t": "六",
+        "dictId": "w-liu",
+        "pinyin": "liù",
+        "gloss": "six",
+        "tone": [
+         4
+        ]
+       }
+      ],
+      "en": "six",
+      "audioId": "aud-stage0-03-ls-03"
+     },
+     "explainEn": "iu sounds like \"yo\": l-yo."
+    }
+   ]
+  },
+  {
+   "id": "stage0-03-blk-quiz",
+   "type": "quiz",
+   "titleEn": "Quick check",
+   "items": [
+    {
+     "id": "stage0-03-q1",
+     "kind": "choose-pinyin",
+     "promptEn": "In 去 qù, the u is really…",
+     "options": [
+      "ü",
+      "English \"oo\"",
+      "silent"
+     ],
+     "answer": "ü",
+     "dictId": "w-qu"
+    },
+    {
+     "id": "stage0-03-q2",
+     "kind": "choose-pinyin",
+     "promptEn": "是 shì: the -i sounds like…",
+     "options": [
+      "English \"ee\"",
+      "a buzz after sh",
+      "silent"
+     ],
+     "answer": "a buzz after sh",
+     "dictId": "w-shi-3"
+    }
+   ]
+  }
+ ]
+}

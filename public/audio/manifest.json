@@ -1,0 +1,1505 @@
+{
+ "schemaVersion": 1,
+ "entries": {
+  "aud-stage0-01-ex-01": {
+   "file": "audio/aud-stage0-01-ex-01.mp3",
+   "durationSec": 1.89
+  },
+  "aud-stage0-01-ex-02": {
+   "file": "audio/aud-stage0-01-ex-02.mp3",
+   "durationSec": 1.89
+  },
+  "aud-stage0-01-ls-01": {
+   "file": "audio/aud-stage0-01-ls-01.mp3",
+   "durationSec": 1.89
+  },
+  "aud-stage0-01-ls-02": {
+   "file": "audio/aud-stage0-01-ls-02.mp3",
+   "durationSec": 1.89
+  },
+  "aud-stage0-01-ls-03": {
+   "file": "audio/aud-stage0-01-ls-03.mp3",
+   "durationSec": 1.89
+  },
+  "aud-stage0-02-ex-01": {
+   "file": "audio/aud-stage0-02-ex-01.mp3",
+   "durationSec": 2.47
+  },
+  "aud-stage0-02-ex-02": {
+   "file": "audio/aud-stage0-02-ex-02.mp3",
+   "durationSec": 1.89
+  },
+  "aud-stage0-02-ls-01": {
+   "file": "audio/aud-stage0-02-ls-01.mp3",
+   "durationSec": 1.89
+  },
+  "aud-stage0-02-ls-02": {
+   "file": "audio/aud-stage0-02-ls-02.mp3",
+   "durationSec": 1.89
+  },
+  "aud-stage0-02-ls-03": {
+   "file": "audio/aud-stage0-02-ls-03.mp3",
+   "durationSec": 1.89
+  },
+  "aud-stage0-03-ex-01": {
+   "file": "audio/aud-stage0-03-ex-01.mp3",
+   "durationSec": 1.89
+  },
+  "aud-stage0-03-ex-02": {
+   "file": "audio/aud-stage0-03-ex-02.mp3",
+   "durationSec": 1.89
+  },
+  "aud-stage0-03-ex-03": {
+   "file": "audio/aud-stage0-03-ex-03.mp3",
+   "durationSec": 1.89
+  },
+  "aud-stage0-03-ls-01": {
+   "file": "audio/aud-stage0-03-ls-01.mp3",
+   "durationSec": 1.89
+  },
+  "aud-stage0-03-ls-02": {
+   "file": "audio/aud-stage0-03-ls-02.mp3",
+   "durationSec": 1.89
+  },
+  "aud-stage0-03-ls-03": {
+   "file": "audio/aud-stage0-03-ls-03.mp3",
+   "durationSec": 1.89
+  },
+  "aud-stage0-04-ex-01": {
+   "file": "audio/aud-stage0-04-ex-01.mp3",
+   "durationSec": 2.37
+  },
+  "aud-stage0-04-ex-02": {
+   "file": "audio/aud-stage0-04-ex-02.mp3",
+   "durationSec": 1.89
+  },
+  "aud-stage0-04-ls-01": {
+   "file": "audio/aud-stage0-04-ls-01.mp3",
+   "durationSec": 1.89
+  },
+  "aud-stage0-04-ls-02": {
+   "file": "audio/aud-stage0-04-ls-02.mp3",
+   "durationSec": 1.89
+  },
+  "aud-stage0-04-ls-03": {
+   "file": "audio/aud-stage0-04-ls-03.mp3",
+   "durationSec": 1.89
+  },
+  "aud-stage0-04-ls-04": {
+   "file": "audio/aud-stage0-04-ls-04.mp3",
+   "durationSec": 1.89
+  },
+  "aud-hsk1-01-dlg-01": {
+   "file": "audio/aud-hsk1-01-dlg-01.mp3",
+   "durationSec": 4.32
+  },
+  "aud-hsk1-01-dlg-02": {
+   "file": "audio/aud-hsk1-01-dlg-02.mp3",
+   "durationSec": 4.1
+  },
+  "aud-hsk1-01-dlg-03": {
+   "file": "audio/aud-hsk1-01-dlg-03.mp3",
+   "durationSec": 3.26
+  },
+  "aud-hsk1-01-dlg-04": {
+   "file": "audio/aud-hsk1-01-dlg-04.mp3",
+   "durationSec": 3.19
+  },
+  "aud-hsk1-01-dlg-05": {
+   "file": "audio/aud-hsk1-01-dlg-05.mp3",
+   "durationSec": 1.89
+  },
+  "aud-hsk1-01-gr-01": {
+   "file": "audio/aud-hsk1-01-gr-01.mp3",
+   "durationSec": 1.89
+  },
+  "aud-hsk1-01-gr-02": {
+   "file": "audio/aud-hsk1-01-gr-02.mp3",
+   "durationSec": 1.89
+  },
+  "aud-hsk1-01-gr-03": {
+   "file": "audio/aud-hsk1-01-gr-03.mp3",
+   "durationSec": 2.23
+  },
+  "aud-hsk1-01-ls-01": {
+   "file": "audio/aud-hsk1-01-ls-01.mp3",
+   "durationSec": 2.61
+  },
+  "aud-hsk1-01-ls-02": {
+   "file": "audio/aud-hsk1-01-ls-02.mp3",
+   "durationSec": 2.04
+  },
+  "aud-hsk1-01-ls-03": {
+   "file": "audio/aud-hsk1-01-ls-03.mp3",
+   "durationSec": 1.89
+  },
+  "aud-hsk1-01-rp-01": {
+   "file": "audio/aud-hsk1-01-rp-01.mp3",
+   "durationSec": 4.65
+  },
+  "aud-hsk1-01-rp-02": {
+   "file": "audio/aud-hsk1-01-rp-02.mp3",
+   "durationSec": 3.93
+  },
+  "aud-hsk1-01-rp-03": {
+   "file": "audio/aud-hsk1-01-rp-03.mp3",
+   "durationSec": 2.01
+  },
+  "aud-hsk1-01-rp-04": {
+   "file": "audio/aud-hsk1-01-rp-04.mp3",
+   "durationSec": 3.55
+  },
+  "aud-hsk1-01-rp-05": {
+   "file": "audio/aud-hsk1-01-rp-05.mp3",
+   "durationSec": 1.89
+  },
+  "aud-hsk1-01-rp-06": {
+   "file": "audio/aud-hsk1-01-rp-06.mp3",
+   "durationSec": 1.89
+  },
+  "aud-hsk1-02-dlg-01": {
+   "file": "audio/aud-hsk1-02-dlg-01.mp3",
+   "durationSec": 2.25
+  },
+  "aud-hsk1-02-dlg-02": {
+   "file": "audio/aud-hsk1-02-dlg-02.mp3",
+   "durationSec": 4.03
+  },
+  "aud-hsk1-02-dlg-03": {
+   "file": "audio/aud-hsk1-02-dlg-03.mp3",
+   "durationSec": 2.06
+  },
+  "aud-hsk1-02-dlg-04": {
+   "file": "audio/aud-hsk1-02-dlg-04.mp3",
+   "durationSec": 3.65
+  },
+  "aud-hsk1-02-dlg-05": {
+   "file": "audio/aud-hsk1-02-dlg-05.mp3",
+   "durationSec": 3.86
+  },
+  "aud-hsk1-02-dlg-06": {
+   "file": "audio/aud-hsk1-02-dlg-06.mp3",
+   "durationSec": 2.66
+  },
+  "aud-hsk1-02-dlg-07": {
+   "file": "audio/aud-hsk1-02-dlg-07.mp3",
+   "durationSec": 1.94
+  },
+  "aud-hsk1-02-gr-01": {
+   "file": "audio/aud-hsk1-02-gr-01.mp3",
+   "durationSec": 1.89
+  },
+  "aud-hsk1-02-gr-02": {
+   "file": "audio/aud-hsk1-02-gr-02.mp3",
+   "durationSec": 1.89
+  },
+  "aud-hsk1-02-gr-03": {
+   "file": "audio/aud-hsk1-02-gr-03.mp3",
+   "durationSec": 1.89
+  },
+  "aud-hsk1-02-ls-01": {
+   "file": "audio/aud-hsk1-02-ls-01.mp3",
+   "durationSec": 1.89
+  },
+  "aud-hsk1-02-ls-02": {
+   "file": "audio/aud-hsk1-02-ls-02.mp3",
+   "durationSec": 1.89
+  },
+  "aud-hsk1-02-ls-03": {
+   "file": "audio/aud-hsk1-02-ls-03.mp3",
+   "durationSec": 2.25
+  },
+  "aud-hsk1-02-rp-01": {
+   "file": "audio/aud-hsk1-02-rp-01.mp3",
+   "durationSec": 3.89
+  },
+  "aud-hsk1-02-rp-02": {
+   "file": "audio/aud-hsk1-02-rp-02.mp3",
+   "durationSec": 4.97
+  },
+  "aud-hsk1-02-rp-03": {
+   "file": "audio/aud-hsk1-02-rp-03.mp3",
+   "durationSec": 2.69
+  },
+  "aud-hsk1-02-rp-04": {
+   "file": "audio/aud-hsk1-02-rp-04.mp3",
+   "durationSec": 2.09
+  },
+  "aud-hsk1-03-dlg-01": {
+   "file": "audio/aud-hsk1-03-dlg-01.mp3",
+   "durationSec": 1.89
+  },
+  "aud-hsk1-03-dlg-02": {
+   "file": "audio/aud-hsk1-03-dlg-02.mp3",
+   "durationSec": 4.8
+  },
+  "aud-hsk1-03-dlg-03": {
+   "file": "audio/aud-hsk1-03-dlg-03.mp3",
+   "durationSec": 1.92
+  },
+  "aud-hsk1-03-dlg-04": {
+   "file": "audio/aud-hsk1-03-dlg-04.mp3",
+   "durationSec": 3.19
+  },
+  "aud-hsk1-03-dlg-05": {
+   "file": "audio/aud-hsk1-03-dlg-05.mp3",
+   "durationSec": 3.55
+  },
+  "aud-hsk1-03-dlg-06": {
+   "file": "audio/aud-hsk1-03-dlg-06.mp3",
+   "durationSec": 2.21
+  },
+  "aud-hsk1-03-dlg-07": {
+   "file": "audio/aud-hsk1-03-dlg-07.mp3",
+   "durationSec": 2.16
+  },
+  "aud-hsk1-03-gr-01": {
+   "file": "audio/aud-hsk1-03-gr-01.mp3",
+   "durationSec": 1.89
+  },
+  "aud-hsk1-03-gr-02": {
+   "file": "audio/aud-hsk1-03-gr-02.mp3",
+   "durationSec": 1.89
+  },
+  "aud-hsk1-03-gr-03": {
+   "file": "audio/aud-hsk1-03-gr-03.mp3",
+   "durationSec": 1.89
+  },
+  "aud-hsk1-03-ls-01": {
+   "file": "audio/aud-hsk1-03-ls-01.mp3",
+   "durationSec": 2.13
+  },
+  "aud-hsk1-03-ls-02": {
+   "file": "audio/aud-hsk1-03-ls-02.mp3",
+   "durationSec": 1.89
+  },
+  "aud-hsk1-03-ls-03": {
+   "file": "audio/aud-hsk1-03-ls-03.mp3",
+   "durationSec": 1.89
+  },
+  "aud-hsk1-03-rp-01": {
+   "file": "audio/aud-hsk1-03-rp-01.mp3",
+   "durationSec": 2.16
+  },
+  "aud-hsk1-03-rp-02": {
+   "file": "audio/aud-hsk1-03-rp-02.mp3",
+   "durationSec": 3.55
+  },
+  "aud-hsk1-03-rp-03": {
+   "file": "audio/aud-hsk1-03-rp-03.mp3",
+   "durationSec": 1.89
+  },
+  "aud-hsk1-03-rp-04": {
+   "file": "audio/aud-hsk1-03-rp-04.mp3",
+   "durationSec": 2.21
+  },
+  "aud-hsk1-03-rp-05": {
+   "file": "audio/aud-hsk1-03-rp-05.mp3",
+   "durationSec": 2.16
+  },
+  "aud-hsk1-03-rp-06": {
+   "file": "audio/aud-hsk1-03-rp-06.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-ai": {
+   "file": "audio/aud-w-ai.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-ba": {
+   "file": "audio/aud-w-ba.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-baba": {
+   "file": "audio/aud-w-baba.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-ba-2": {
+   "file": "audio/aud-w-ba-2.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-baitian": {
+   "file": "audio/aud-w-baitian.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-bai": {
+   "file": "audio/aud-w-bai.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-ban": {
+   "file": "audio/aud-w-ban.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-baozi": {
+   "file": "audio/aud-w-baozi.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-beizi": {
+   "file": "audio/aud-w-beizi.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-ben": {
+   "file": "audio/aud-w-ben.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-bian": {
+   "file": "audio/aud-w-bian.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-bing": {
+   "file": "audio/aud-w-bing.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-bu": {
+   "file": "audio/aud-w-bu.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-bukeqi": {
+   "file": "audio/aud-w-bukeqi.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-buyao": {
+   "file": "audio/aud-w-buyao.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-cai": {
+   "file": "audio/aud-w-cai.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-cha": {
+   "file": "audio/aud-w-cha.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-chang": {
+   "file": "audio/aud-w-chang.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-chaoshi": {
+   "file": "audio/aud-w-chaoshi.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-che": {
+   "file": "audio/aud-w-che.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-chi": {
+   "file": "audio/aud-w-chi.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-chuzuche": {
+   "file": "audio/aud-w-chuzuche.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-chuan": {
+   "file": "audio/aud-w-chuan.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-dadianhua": {
+   "file": "audio/aud-w-dadianhua.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-da": {
+   "file": "audio/aud-w-da.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-dajia": {
+   "file": "audio/aud-w-dajia.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-daxue": {
+   "file": "audio/aud-w-daxue.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-daxuesheng": {
+   "file": "audio/aud-w-daxuesheng.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-dao": {
+   "file": "audio/aud-w-dao.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-de": {
+   "file": "audio/aud-w-de.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-didi": {
+   "file": "audio/aud-w-didi.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-di": {
+   "file": "audio/aud-w-di.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-dian": {
+   "file": "audio/aud-w-dian.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-dianhua": {
+   "file": "audio/aud-w-dianhua.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-diannao": {
+   "file": "audio/aud-w-diannao.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-dianshi": {
+   "file": "audio/aud-w-dianshi.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-dianying": {
+   "file": "audio/aud-w-dianying.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-dianyingyuan": {
+   "file": "audio/aud-w-dianyingyuan.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-dian-2": {
+   "file": "audio/aud-w-dian-2.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-dongxi": {
+   "file": "audio/aud-w-dongxi.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-dou": {
+   "file": "audio/aud-w-dou.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-du": {
+   "file": "audio/aud-w-du.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-dushu": {
+   "file": "audio/aud-w-dushu.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-dui": {
+   "file": "audio/aud-w-dui.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-duibuqi": {
+   "file": "audio/aud-w-duibuqi.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-duo": {
+   "file": "audio/aud-w-duo.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-duoshao": {
+   "file": "audio/aud-w-duoshao.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-erzi": {
+   "file": "audio/aud-w-erzi.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-er": {
+   "file": "audio/aud-w-er.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-fan": {
+   "file": "audio/aud-w-fan.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-fandian": {
+   "file": "audio/aud-w-fandian.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-fangjian": {
+   "file": "audio/aud-w-fangjian.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-feiji": {
+   "file": "audio/aud-w-feiji.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-feichang": {
+   "file": "audio/aud-w-feichang.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-fen": {
+   "file": "audio/aud-w-fen.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-fenzhong": {
+   "file": "audio/aud-w-fenzhong.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-gaoxing": {
+   "file": "audio/aud-w-gaoxing.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-gege": {
+   "file": "audio/aud-w-gege.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-ge": {
+   "file": "audio/aud-w-ge.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-ge-2": {
+   "file": "audio/aud-w-ge-2.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-gei": {
+   "file": "audio/aud-w-gei.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-gongzuo": {
+   "file": "audio/aud-w-gongzuo.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-gongsi": {
+   "file": "audio/aud-w-gongsi.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-gou": {
+   "file": "audio/aud-w-gou.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-gui": {
+   "file": "audio/aud-w-gui.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-guo": {
+   "file": "audio/aud-w-guo.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-hai": {
+   "file": "audio/aud-w-hai.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-haizi": {
+   "file": "audio/aud-w-haizi.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-hanyu": {
+   "file": "audio/aud-w-hanyu.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-hanzi": {
+   "file": "audio/aud-w-hanzi.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-hao": {
+   "file": "audio/aud-w-hao.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-haochi": {
+   "file": "audio/aud-w-haochi.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-haokan": {
+   "file": "audio/aud-w-haokan.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-haoting": {
+   "file": "audio/aud-w-haoting.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-haowanr": {
+   "file": "audio/aud-w-haowanr.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-hao-2": {
+   "file": "audio/aud-w-hao-2.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-he": {
+   "file": "audio/aud-w-he.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-he-2": {
+   "file": "audio/aud-w-he-2.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-hen": {
+   "file": "audio/aud-w-hen.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-hou": {
+   "file": "audio/aud-w-hou.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-hui": {
+   "file": "audio/aud-w-hui.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-hui-2": {
+   "file": "audio/aud-w-hui-2.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-huoche": {
+   "file": "audio/aud-w-huoche.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-jidan": {
+   "file": "audio/aud-w-jidan.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-ji": {
+   "file": "audio/aud-w-ji.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-jia": {
+   "file": "audio/aud-w-jia.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-jiaren": {
+   "file": "audio/aud-w-jiaren.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-jian": {
+   "file": "audio/aud-w-jian.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-jian-2": {
+   "file": "audio/aud-w-jian-2.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-jiaozi": {
+   "file": "audio/aud-w-jiaozi.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-jiao": {
+   "file": "audio/aud-w-jiao.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-jiejie": {
+   "file": "audio/aud-w-jiejie.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-jinnian": {
+   "file": "audio/aud-w-jinnian.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-jintian": {
+   "file": "audio/aud-w-jintian.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-jiu": {
+   "file": "audio/aud-w-jiu.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-juede": {
+   "file": "audio/aud-w-juede.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-kai": {
+   "file": "audio/aud-w-kai.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-kaiche": {
+   "file": "audio/aud-w-kaiche.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-kan": {
+   "file": "audio/aud-w-kan.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-kanbing": {
+   "file": "audio/aud-w-kanbing.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-kanjian": {
+   "file": "audio/aud-w-kanjian.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-keyi": {
+   "file": "audio/aud-w-keyi.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-ke": {
+   "file": "audio/aud-w-ke.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-kou": {
+   "file": "audio/aud-w-kou.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-kuai": {
+   "file": "audio/aud-w-kuai.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-lai": {
+   "file": "audio/aud-w-lai.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-laoshi": {
+   "file": "audio/aud-w-laoshi.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-le": {
+   "file": "audio/aud-w-le.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-leng": {
+   "file": "audio/aud-w-leng.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-li": {
+   "file": "audio/aud-w-li.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-liang": {
+   "file": "audio/aud-w-liang.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-ling": {
+   "file": "audio/aud-w-ling.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-liu": {
+   "file": "audio/aud-w-liu.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-mama": {
+   "file": "audio/aud-w-mama.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-ma": {
+   "file": "audio/aud-w-ma.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-mai": {
+   "file": "audio/aud-w-mai.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-mai-2": {
+   "file": "audio/aud-w-mai-2.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-mang": {
+   "file": "audio/aud-w-mang.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-mao": {
+   "file": "audio/aud-w-mao.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-meiguanxi": {
+   "file": "audio/aud-w-meiguanxi.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-meishi": {
+   "file": "audio/aud-w-meishi.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-meiyou": {
+   "file": "audio/aud-w-meiyou.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-meimei": {
+   "file": "audio/aud-w-meimei.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-men": {
+   "file": "audio/aud-w-men.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-mifan": {
+   "file": "audio/aud-w-mifan.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-mianbao": {
+   "file": "audio/aud-w-mianbao.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-miantiaor": {
+   "file": "audio/aud-w-miantiaor.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-mingzi": {
+   "file": "audio/aud-w-mingzi.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-mingnian": {
+   "file": "audio/aud-w-mingnian.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-mingtian": {
+   "file": "audio/aud-w-mingtian.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-na": {
+   "file": "audio/aud-w-na.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-nage": {
+   "file": "audio/aud-w-nage.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-nali": {
+   "file": "audio/aud-w-nali.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-nar": {
+   "file": "audio/aud-w-nar.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-naxie": {
+   "file": "audio/aud-w-naxie.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-na-2": {
+   "file": "audio/aud-w-na-2.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-nabian": {
+   "file": "audio/aud-w-nabian.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-nage-2": {
+   "file": "audio/aud-w-nage-2.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-nali-2": {
+   "file": "audio/aud-w-nali-2.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-nar-2": {
+   "file": "audio/aud-w-nar-2.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-naxie-2": {
+   "file": "audio/aud-w-naxie-2.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-nan": {
+   "file": "audio/aud-w-nan.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-nanpengyou": {
+   "file": "audio/aud-w-nanpengyou.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-ne": {
+   "file": "audio/aud-w-ne.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-neng": {
+   "file": "audio/aud-w-neng.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-ni": {
+   "file": "audio/aud-w-ni.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-nihao": {
+   "file": "audio/aud-w-nihao.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-nimen": {
+   "file": "audio/aud-w-nimen.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-nian": {
+   "file": "audio/aud-w-nian.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-nin": {
+   "file": "audio/aud-w-nin.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-niunai": {
+   "file": "audio/aud-w-niunai.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-nv": {
+   "file": "audio/aud-w-nv.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-nver": {
+   "file": "audio/aud-w-nver.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-nvpengyou": {
+   "file": "audio/aud-w-nvpengyou.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-nvshi": {
+   "file": "audio/aud-w-nvshi.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-pengyou": {
+   "file": "audio/aud-w-pengyou.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-pianyi": {
+   "file": "audio/aud-w-pianyi.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-piaoliang": {
+   "file": "audio/aud-w-piaoliang.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-pingguo": {
+   "file": "audio/aud-w-pingguo.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-qi": {
+   "file": "audio/aud-w-qi.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-qichuang": {
+   "file": "audio/aud-w-qichuang.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-qian": {
+   "file": "audio/aud-w-qian.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-qian-2": {
+   "file": "audio/aud-w-qian-2.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-qian-3": {
+   "file": "audio/aud-w-qian-3.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-qing": {
+   "file": "audio/aud-w-qing.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-qingwen": {
+   "file": "audio/aud-w-qingwen.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-qu": {
+   "file": "audio/aud-w-qu.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-qunian": {
+   "file": "audio/aud-w-qunian.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-re": {
+   "file": "audio/aud-w-re.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-ren": {
+   "file": "audio/aud-w-ren.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-renshi": {
+   "file": "audio/aud-w-renshi.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-ri": {
+   "file": "audio/aud-w-ri.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-san": {
+   "file": "audio/aud-w-san.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-shangdian": {
+   "file": "audio/aud-w-shangdian.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-shang": {
+   "file": "audio/aud-w-shang.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-shangban": {
+   "file": "audio/aud-w-shangban.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-shangke": {
+   "file": "audio/aud-w-shangke.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-shangwu": {
+   "file": "audio/aud-w-shangwu.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-shangxue": {
+   "file": "audio/aud-w-shangxue.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-shao": {
+   "file": "audio/aud-w-shao.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-sheishu": {
+   "file": "audio/aud-w-sheishu.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-shenme": {
+   "file": "audio/aud-w-shenme.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-shengbing": {
+   "file": "audio/aud-w-shengbing.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-shi": {
+   "file": "audio/aud-w-shi.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-shihou": {
+   "file": "audio/aud-w-shihou.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-shijian": {
+   "file": "audio/aud-w-shijian.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-shi-2": {
+   "file": "audio/aud-w-shi-2.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-shi-3": {
+   "file": "audio/aud-w-shi-3.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-shouji": {
+   "file": "audio/aud-w-shouji.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-shu": {
+   "file": "audio/aud-w-shu.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-shudian": {
+   "file": "audio/aud-w-shudian.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-shui": {
+   "file": "audio/aud-w-shui.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-shuiguo": {
+   "file": "audio/aud-w-shuiguo.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-shui-2": {
+   "file": "audio/aud-w-shui-2.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-shuijiao": {
+   "file": "audio/aud-w-shuijiao.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-shuo": {
+   "file": "audio/aud-w-shuo.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-shuohua": {
+   "file": "audio/aud-w-shuohua.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-si": {
+   "file": "audio/aud-w-si.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-sui": {
+   "file": "audio/aud-w-sui.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-ta": {
+   "file": "audio/aud-w-ta.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-tamen": {
+   "file": "audio/aud-w-tamen.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-ta-2": {
+   "file": "audio/aud-w-ta-2.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-tamen-2": {
+   "file": "audio/aud-w-tamen-2.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-ta-3": {
+   "file": "audio/aud-w-ta-3.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-tamen-3": {
+   "file": "audio/aud-w-tamen-3.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-tai": {
+   "file": "audio/aud-w-tai.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-tian": {
+   "file": "audio/aud-w-tian.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-tianqi": {
+   "file": "audio/aud-w-tianqi.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-ting": {
+   "file": "audio/aud-w-ting.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-tingjian": {
+   "file": "audio/aud-w-tingjian.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-tongxue": {
+   "file": "audio/aud-w-tongxue.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-wai": {
+   "file": "audio/aud-w-wai.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-waibian": {
+   "file": "audio/aud-w-waibian.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-wan": {
+   "file": "audio/aud-w-wan.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-wan-2": {
+   "file": "audio/aud-w-wan-2.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-wanfan": {
+   "file": "audio/aud-w-wanfan.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-wanshang": {
+   "file": "audio/aud-w-wanshang.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-wei": {
+   "file": "audio/aud-w-wei.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-wen": {
+   "file": "audio/aud-w-wen.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-wenti": {
+   "file": "audio/aud-w-wenti.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-wo": {
+   "file": "audio/aud-w-wo.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-women": {
+   "file": "audio/aud-w-women.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-wu": {
+   "file": "audio/aud-w-wu.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-wufan": {
+   "file": "audio/aud-w-wufan.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-xihuan": {
+   "file": "audio/aud-w-xihuan.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-xia": {
+   "file": "audio/aud-w-xia.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-xiaban": {
+   "file": "audio/aud-w-xiaban.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-xiake": {
+   "file": "audio/aud-w-xiake.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-xiawu": {
+   "file": "audio/aud-w-xiawu.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-xiayu": {
+   "file": "audio/aud-w-xiayu.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-xiansheng": {
+   "file": "audio/aud-w-xiansheng.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-xianzai": {
+   "file": "audio/aud-w-xianzai.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-xiang": {
+   "file": "audio/aud-w-xiang.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-xiao": {
+   "file": "audio/aud-w-xiao.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-xiaopengyou": {
+   "file": "audio/aud-w-xiaopengyou.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-xiaoshi": {
+   "file": "audio/aud-w-xiaoshi.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-xiaoxue": {
+   "file": "audio/aud-w-xiaoxue.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-xiaoxuesheng": {
+   "file": "audio/aud-w-xiaoxuesheng.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-xie": {
+   "file": "audio/aud-w-xie.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-xie-2": {
+   "file": "audio/aud-w-xie-2.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-xiexie": {
+   "file": "audio/aud-w-xiexie.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-xin": {
+   "file": "audio/aud-w-xin.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-xingqi": {
+   "file": "audio/aud-w-xingqi.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-xingqiri": {
+   "file": "audio/aud-w-xingqiri.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-xingqitian": {
+   "file": "audio/aud-w-xingqitian.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-xiuxi": {
+   "file": "audio/aud-w-xiuxi.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-xue": {
+   "file": "audio/aud-w-xue.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-xuesheng": {
+   "file": "audio/aud-w-xuesheng.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-xuexi": {
+   "file": "audio/aud-w-xuexi.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-xuexiao": {
+   "file": "audio/aud-w-xuexiao.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-xue-2": {
+   "file": "audio/aud-w-xue-2.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-yao": {
+   "file": "audio/aud-w-yao.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-ye": {
+   "file": "audio/aud-w-ye.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-yi": {
+   "file": "audio/aud-w-yi.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-yiban": {
+   "file": "audio/aud-w-yiban.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-yidianr": {
+   "file": "audio/aud-w-yidianr.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-yixia": {
+   "file": "audio/aud-w-yixia.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-yixie": {
+   "file": "audio/aud-w-yixie.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-yifu": {
+   "file": "audio/aud-w-yifu.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-yisheng": {
+   "file": "audio/aud-w-yisheng.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-yiyuan": {
+   "file": "audio/aud-w-yiyuan.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-yizi": {
+   "file": "audio/aud-w-yizi.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-you": {
+   "file": "audio/aud-w-you.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-youde": {
+   "file": "audio/aud-w-youde.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-youdianr": {
+   "file": "audio/aud-w-youdianr.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-youxie": {
+   "file": "audio/aud-w-youxie.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-yu": {
+   "file": "audio/aud-w-yu.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-yuan": {
+   "file": "audio/aud-w-yuan.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-yue": {
+   "file": "audio/aud-w-yue.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-zai": {
+   "file": "audio/aud-w-zai.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-zaijian": {
+   "file": "audio/aud-w-zaijian.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-zai-2": {
+   "file": "audio/aud-w-zai-2.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-zao": {
+   "file": "audio/aud-w-zao.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-zaofan": {
+   "file": "audio/aud-w-zaofan.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-zaoshang": {
+   "file": "audio/aud-w-zaoshang.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-zenme": {
+   "file": "audio/aud-w-zenme.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-zenmeyang": {
+   "file": "audio/aud-w-zenmeyang.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-zhao": {
+   "file": "audio/aud-w-zhao.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-zhe": {
+   "file": "audio/aud-w-zhe.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-zhebian": {
+   "file": "audio/aud-w-zhebian.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-zhege": {
+   "file": "audio/aud-w-zhege.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-zheli": {
+   "file": "audio/aud-w-zheli.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-zher": {
+   "file": "audio/aud-w-zher.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-zhexie": {
+   "file": "audio/aud-w-zhexie.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-zhen": {
+   "file": "audio/aud-w-zhen.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-zhengzai": {
+   "file": "audio/aud-w-zhengzai.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-zhi": {
+   "file": "audio/aud-w-zhi.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-zhidao": {
+   "file": "audio/aud-w-zhidao.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-zhongguo": {
+   "file": "audio/aud-w-zhongguo.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-zhongwen": {
+   "file": "audio/aud-w-zhongwen.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-zhongwu": {
+   "file": "audio/aud-w-zhongwu.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-zhongxue": {
+   "file": "audio/aud-w-zhongxue.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-zhongxuesheng": {
+   "file": "audio/aud-w-zhongxuesheng.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-zhu": {
+   "file": "audio/aud-w-zhu.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-zhuozi": {
+   "file": "audio/aud-w-zhuozi.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-zi": {
+   "file": "audio/aud-w-zi.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-zuotian": {
+   "file": "audio/aud-w-zuotian.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-zuo": {
+   "file": "audio/aud-w-zuo.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-zuo-2": {
+   "file": "audio/aud-w-zuo-2.mp3",
+   "durationSec": 1.89
+  },
+  "aud-w-zuofan": {
+   "file": "audio/aud-w-zuofan.mp3",
+   "durationSec": 1.89
+  }
+ }
+}

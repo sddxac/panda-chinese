@@ -1,0 +1,236 @@
+// Content validator: JSON Schema + cross-reference checks.
+// Partial mode (M1): only checks lessons that exist (references, token
+// concatenation, no above-level words in quiz/roleplay).
+// Full mode (M2): additionally requires the union of newWordIds across
+// all 30 HSK 1 lessons to equal the 300-word dictionary, no repeats.
+import Ajv2020 from 'ajv/dist/2020.js';
+import { readFileSync, readdirSync, existsSync } from 'node:fs';
+import { join, dirname } from 'node:path';
+import { fileURLToPath } from 'node:url';
+
+export interface ContentBundle {
+  lessons: any[];
+  dictEntries: any[];
+  characters: any[];
+  audioManifest: Record<string, unknown>;
+  coursePlan?: any;
+}
+export interface ValidateOptions { partial: boolean; expectedWordCount?: number }
+
+const root = join(dirname(fileURLToPath(import.meta.url)), '..');
+const readJson = (p: string) => JSON.parse(readFileSync(p, 'utf8'));
+
+function collectSentences(lesson: any): any[] {
+  const out: any[] = [];
+  for (const b of lesson.blocks ?? []) {
+    out.push(...(b.sentences ?? []), ...(b.examples ?? []));
+    for (const para of b.paragraphs ?? []) out.push(...para);
+    for (const item of b.items ?? []) if (item.sentence) out.push(item.sentence);
+    for (const node of b.nodes ?? []) {
+      if (node.sentence) out.push(node.sentence);
+      for (const c of node.choices ?? []) out.push(c.sentence);
+    }
+  }
+  return out;
+}
+
+export function validateContent(bundle: ContentBundle, opts: ValidateOptions): string[] {
+  const errors: string[] = [];
+  const ajv = new Ajv2020({ allErrors: true });
+  const lessonSchema = readJson(join(root, 'schema/lesson.schema.json'));
+  const dictSchema = readJson(join(root, 'schema/dict.schema.json'));
+  const vLesson = ajv.compile(lessonSchema);
+  const vDict = ajv.compile(dictSchema);
+
+  const dictIds = new Set(bundle.dictEntries.map((e) => e.dictId));
+  if (dictIds.size !== bundle.dictEntries.length) errors.push('dictionary: duplicate dictId');
+  const charSet = new Set(bundle.characters.map((c) => c.char));
+
+  // Lessons in order; track words introduced so far for the no-above-level rule.
+  const lessons: any[] = [...bundle.lessons].sort((a: any, b: any) => a.order - b.order);
+  const introduced = new Set<string>();
+  const seenNew = new Map<string, string>();
+
+  for (const rawLesson of lessons) {
+    const lesson: any = rawLesson;
+    if (!(vLesson as any)(lesson)) {
+      for (const e of vLesson.errors ?? []) errors.push(`${lesson.lessonId}: schema ${e.instancePath} ${e.message}`);
+      continue;
+    }
+    const dictById = new Map(bundle.dictEntries.map((e) => [e.dictId, e]));
+    for (const id of lesson.newWordIds) {
+      if (!dictIds.has(id)) errors.push(`${lesson.lessonId}: newWordId ${id} not in dictionary`);
+      else if (dictById.get(id).introducedIn !== lesson.lessonId) {
+        errors.push(`${lesson.lessonId}: word ${id} introducedIn=${dictById.get(id).introducedIn}, expected ${lesson.lessonId}`);
+      }
+      if (seenNew.has(id)) errors.push(`${lesson.lessonId}: word ${id} already introduced in ${seenNew.get(id)}`);
+      seenNew.set(id, lesson.lessonId);
+    }
+    for (const ch of lesson.newCharIds) {
+      if (!charSet.has(ch)) errors.push(`${lesson.lessonId}: newCharId ${ch} not in characters`);
+    }
+    const allowed = new Set([...introduced, ...lesson.newWordIds]);
+    // Roleplay may reuse preview words that already appeared (glossed,
+    // tap-to-define) in this lesson's dialogue/grammar examples.
+    // Quiz items stay strict: only introduced + this lesson's new words.
+    const dialogueWords = new Set<string>();
+    for (const b of lesson.blocks ?? []) {
+      if (b.type === 'dialogue' || b.type === 'grammar') {
+        for (const sent of [...(b.sentences ?? []), ...(b.examples ?? [])]) {
+          for (const t of sent.tokens ?? []) if (t.dictId) dialogueWords.add(t.dictId);
+        }
+      }
+    }
+    const roleplayAllowed = new Set([...allowed, ...dialogueWords]);
+
+    for (const s of collectSentences(lesson)) {
+      const joined = s.tokens.map((t: any) => t.t).join('');
+      if (joined !== s.zh) {
+        errors.push(`${lesson.lessonId}/${s.id}: token concatenation "${joined}" !== zh "${s.zh}"`);
+      }
+      for (const t of s.tokens) {
+        if (t.dictId && !dictIds.has(t.dictId)) {
+          errors.push(`${lesson.lessonId}/${s.id}: token dictId ${t.dictId} not in dictionary`);
+        }
+      }
+      if (s.audioId && !(s.audioId in bundle.audioManifest)) {
+        errors.push(`${lesson.lessonId}/${s.id}: audioId ${s.audioId} not in audio manifest`);
+      }
+    }
+
+    for (const b of lesson.blocks) {
+      for (const id of b.wordIds ?? []) {
+        if (!dictIds.has(id)) errors.push(`${lesson.lessonId}/${b.id}: wordId ${id} not in dictionary`);
+      }
+      // Quiz / roleplay must not test words not yet introduced.
+      if (b.type === 'quiz') {
+        for (const item of b.items ?? []) {
+          if (lesson.stage !== 'stage0' && item.dictId && !allowed.has(item.dictId)) {
+            errors.push(`${lesson.lessonId}/${b.id}: quiz tests unintroduced word ${item.dictId}`);
+          }
+        }
+      }
+      if (b.type === 'roleplay') {
+        const nodes = new Map((b.nodes ?? []).map((n: any) => [n.id, n]));
+        if (!nodes.has(b.startNodeId)) errors.push(`${lesson.lessonId}/${b.id}: startNodeId missing`);
+        const reachable = new Set<string>();
+        const stack = [b.startNodeId];
+        while (stack.length) {
+          const id = stack.pop()!;
+          if (reachable.has(id) || !nodes.has(id)) continue;
+          reachable.add(id);
+          const node: any = nodes.get(id);
+          if (node.next) stack.push(node.next);
+          for (const c of node.choices ?? []) stack.push(c.next);
+        }
+        for (const node of b.nodes ?? []) {
+          if (!reachable.has(node.id)) errors.push(`${lesson.lessonId}/${b.id}: node ${node.id} unreachable`);
+          const exits = [node.next, ...(node.choices ?? []).map((c: any) => c.next)].filter(Boolean);
+          for (const nx of exits) {
+            if (!nodes.has(nx)) errors.push(`${lesson.lessonId}/${b.id}: node ${node.id} -> missing node ${nx}`);
+          }
+          if (node.id !== 'end' && exits.length === 0) {
+            errors.push(`${lesson.lessonId}/${b.id}: node ${node.id} is a dead end`);
+          }
+          if (node.speaker === 'learner' && !(node.choices ?? []).some((c: any) => c.correct)) {
+            errors.push(`${lesson.lessonId}/${b.id}: learner node ${node.id} has no correct choice`);
+          }
+          for (const c of node.choices ?? []) {
+            for (const t of c.sentence.tokens) {
+              if (lesson.stage !== 'stage0' && t.dictId && !roleplayAllowed.has(t.dictId)) {
+                errors.push(`${lesson.lessonId}/${b.id}: roleplay uses unintroduced word ${t.dictId}`);
+              }
+            }
+          }
+        }
+      }
+    }
+    for (const id of lesson.newWordIds) introduced.add(id);
+  }
+
+  // Course-plan draft (30-lesson allocation) must cover all 300 words
+  // exactly once, and authored lessons must match their plan entry.
+  if (bundle.coursePlan?.lessons) {
+    const planned = bundle.coursePlan.lessons.flatMap((l: any) => l.wordIds ?? []);
+    if (planned.length !== dictIds.size || new Set(planned).size !== planned.length) {
+      errors.push(`course-plan: covers ${planned.length} words (${new Set(planned).size} unique), expected ${dictIds.size} unique`);
+    }
+    for (const id of planned) if (!dictIds.has(id)) errors.push(`course-plan: unknown word ${id}`);
+    for (const id of dictIds) if (!planned.includes(id)) errors.push(`course-plan: word ${id} not allocated`);
+    const planByLesson = new Map(bundle.coursePlan.lessons.map((l: any) => [l.lessonId, l.wordIds ?? []]));
+    for (const lesson of lessons) {
+      const planWords = planByLesson.get(lesson.lessonId);
+      if (planWords && JSON.stringify(planWords) !== JSON.stringify(lesson.newWordIds)) {
+        errors.push(`${lesson.lessonId}: newWordIds do not match course-plan allocation`);
+      }
+    }
+  }
+
+  if (!opts.partial) {
+    const expected = opts.expectedWordCount ?? 300;
+    if (seenNew.size !== expected) {
+      errors.push(`full mode: union of newWordIds is ${seenNew.size}, expected ${expected}`);
+    }
+    for (const id of dictIds) {
+      if (!seenNew.has(id)) errors.push(`full mode: dictionary word ${id} never introduced`);
+    }
+  }
+  return errors;
+}
+
+export function loadBundle(contentDir = join(root, 'content')): ContentBundle {
+  const lessonsDir = join(contentDir, 'lessons');
+  const lessons = existsSync(lessonsDir)
+    ? readdirSync(lessonsDir).filter((f) => f.endsWith('.json')).map((f) => readJson(join(lessonsDir, f)))
+    : [];
+  return {
+    lessons,
+    dictEntries: readJson(join(contentDir, 'dict/hsk1-dict.json')).entries,
+    characters: readJson(join(contentDir, 'dict/characters.json')).characters,
+    audioManifest: readJson(join(contentDir, 'audio/manifest.json')).entries,
+    coursePlan: existsSync(join(contentDir, 'course-plan.json'))
+      ? readJson(join(contentDir, 'course-plan.json')) : undefined,
+  };
+}
+
+const isMain = process.argv[1] && fileURLToPath(import.meta.url) === process.argv[1];
+if (isMain) {
+  const partial = process.argv.includes('--partial');
+  const bundle = loadBundle();
+  // Schema-check dict/characters files too.
+  const ajv = new Ajv2020({ allErrors: true });
+  const vDict = ajv.compile(readJson(join(root, 'schema/dict.schema.json')));
+  const fileErrors: string[] = [];
+  for (const f of ['content/dict/hsk1-dict.json', 'content/dict/characters.json']) {
+    if (!(vDict as any)(readJson(join(root, f)))) {
+      for (const e of vDict.errors ?? []) fileErrors.push(`${f}: schema ${e.instancePath} ${e.message}`);
+    }
+  }
+  // M1.3: stroke subset must cover all 246 characters with ASCII keys.
+  const strokesPath = join(root, 'content/strokes/hsk1-strokes.json');
+  if (!existsSync(strokesPath)) {
+    fileErrors.push('content/strokes/hsk1-strokes.json missing (run node tools/build-strokes.mjs)');
+  } else {
+    const strokes = readJson(strokesPath);
+    for (const c of bundle.characters) {
+      const key = `u${c.char.codePointAt(0).toString(16).padStart(4, '0')}`;
+      const entry = strokes.entries?.[key];
+      if (!entry) fileErrors.push(`strokes: missing ${key} for character in characters.json`);
+      else if (entry.strokes.length !== entry.medians.length) {
+        fileErrors.push(`strokes: ${key} strokes/medians count mismatch`);
+      }
+    }
+    for (const key of Object.keys(strokes.entries ?? {})) {
+      if (!/^u[0-9a-f]{4,6}$/.test(key)) fileErrors.push(`strokes: non-ASCII key ${key}`);
+    }
+  }
+  const errors = [...fileErrors, ...validateContent(bundle, { partial })];
+  console.log(`validate-content (${partial ? 'partial' : 'full'}): ` +
+    `${bundle.lessons.length} lesson(s), ${bundle.dictEntries.length} dict entries, ` +
+    `${bundle.characters.length} characters`);
+  if (errors.length) {
+    for (const e of errors) console.error('ERROR', e);
+    process.exit(1);
+  }
+  console.log('OK');
+}

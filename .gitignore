@@ -1,0 +1,35 @@
+# Dependencies / build output
+node_modules/
+dist/
+build/
+release/
+*.apk
+*.aab
+
+# Signing & secrets — NEVER commit
+keystore/
+*.keystore
+*.jks
+keystore-password.txt
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Local toolchains & caches
+toolchain/
+content/audio/.cache/
+tools/.cache/
+.cache/
+
+# Playwright (browsers, reports, screenshots, traces)
+.playwright-browsers/
+test-results/
+playwright-report/
+e2e-screenshots/
+blob-report/
+
+# Misc local files
+.DS_Store
+*.log
