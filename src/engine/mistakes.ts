@@ -1,6 +1,9 @@
+import { getDb } from '../data/db';
 import { getMistakesByDict, putMistake } from '../data/repositories';
-import type { Mistake, Skill } from '../data/types';
-import { ensureCardsForWord, rateAndLog, type RatingValue } from './fsrs';
+import type { FsrsCard, Mistake, ReviewLogEntry, Skill } from '../data/types';
+import {
+  applyRating, ensureCardsForWord, rateAndLog, withRatingLock, type RatingValue,
+} from './fsrs';
 import { cardIdFor } from './fsrs-queue';
 
 /**
@@ -94,17 +97,53 @@ export async function recordQuizAnswer(
   } catch { /* card does not exist (writing) — mistake book already updated */ }
 }
 
-/** Review-session rating with mistake-book linkage. */
-export async function rateCardWithMistakes(
+/**
+ * Review-session rating with mistake-book linkage, atomic (M3):
+ * card reschedule + reviewLog + mistake-book update commit in ONE
+ * IndexedDB transaction, under the same per-card in-flight lock as
+ * rateAndLog so a double-tap records exactly one rating.
+ */
+export function rateCardWithMistakes(
   cardId: string, rating: RatingValue, now: Date = new Date(),
-) {
-  const updated = await rateAndLog(cardId, rating, { now, source: 'review' });
-  if (rating === 1) {
-    await recordWrong(updated.dictId, { kind: updated.skill, now });
-  } else {
-    await recordCorrect(updated.dictId, now);
-  }
-  return updated;
+): Promise<FsrsCard> {
+  return withRatingLock(cardId, async () => {
+    const db = await getDb();
+    const tx = db.transaction(['cards', 'reviewLog', 'mistakes'], 'readwrite');
+    const card = await tx.objectStore('cards').get(cardId) as FsrsCard | undefined;
+    if (!card) {
+      await tx.done.catch(() => {});
+      throw new Error(`unknown card: ${cardId}`);
+    }
+    const updated = applyRating(card, rating, now);
+    await tx.objectStore('cards').put(updated);
+    await tx.objectStore('reviewLog').add({
+      cardId, dictId: card.dictId, skill: card.skill, rating,
+      stateBefore: card.state, reviewedAt: now.toISOString(),
+      dueAfter: updated.due, source: 'review',
+    } satisfies ReviewLogEntry);
+    const rows = await tx.objectStore('mistakes')
+      .index('dictId').getAll(card.dictId) as Mistake[];
+    const existing = rows.find((m) => m.mistakeId === `m-${card.dictId}`)
+      ?? rows.sort((a, b) => b.lastAt.localeCompare(a.lastAt))[0];
+    if (rating === 1) {
+      await tx.objectStore('mistakes').put({
+        mistakeId: `m-${card.dictId}`, dictId: card.dictId,
+        lessonId: existing?.lessonId ?? null, kind: card.skill,
+        count: (existing?.count ?? 0) + 1, correctStreak: 0,
+        resolved: false, lastAt: now.toISOString(), resolvedAt: null,
+      } satisfies Mistake);
+    } else if (existing && !existing.resolved) {
+      const correctStreak = existing.correctStreak + 1;
+      const resolved = correctStreak >= 2;
+      await tx.objectStore('mistakes').put({
+        ...existing, mistakeId: `m-${card.dictId}`, correctStreak,
+        resolved, lastAt: now.toISOString(),
+        resolvedAt: resolved ? now.toISOString() : null,
+      } satisfies Mistake);
+    }
+    await tx.done;
+    return updated;
+  });
 }
 
 /** Manual move back to 未攻克 from the mistake-book page. */

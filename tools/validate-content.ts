@@ -57,6 +57,12 @@ export function validateContent(bundle: ContentBundle, opts: ValidateOptions): s
       for (const e of vLesson.errors ?? []) errors.push(`${lesson.lessonId}: schema ${e.instancePath} ${e.message}`);
       continue;
     }
+    if (lesson.cultureNote !== undefined) {
+      const words = String(lesson.cultureNote).trim().split(/\s+/).filter(Boolean).length;
+      if (words < 20 || words > 40) {
+        errors.push(`${lesson.lessonId}: cultureNote must be 20-40 words, got ${words}`);
+      }
+    }
     const dictById = new Map(bundle.dictEntries.map((e) => [e.dictId, e]));
     for (const id of lesson.newWordIds) {
       if (!dictIds.has(id)) errors.push(`${lesson.lessonId}: newWordId ${id} not in dictionary`);

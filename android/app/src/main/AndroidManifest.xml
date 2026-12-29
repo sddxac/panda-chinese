@@ -20,6 +20,8 @@
     <!-- Speaking practice recording. Requested at runtime only when
          Record is tapped; recordings stay in app-private storage. -->
     <uses-permission android:name="android.permission.RECORD_AUDIO" />
+    <!-- Gentle haptic tap (writing complete / review cleared). -->
+    <uses-permission android:name="android.permission.VIBRATE" />
 
     <uses-feature android:name="android.hardware.microphone" android:required="false" />
 

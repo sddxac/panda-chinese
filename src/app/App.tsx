@@ -179,6 +179,10 @@ export function App() {
                 <input type="checkbox" checked={settings.writingReinforcement}
                   onChange={(e) => update({ writingReinforcement: (e.target as HTMLInputElement).checked })} />
               </label>
+              <label class="row"><span>Gentle vibration (writing done / review cleared)</span>
+                <input type="checkbox" checked={settings.haptics}
+                  onChange={(e) => update({ haptics: (e.target as HTMLInputElement).checked })} />
+              </label>
               <label class="row"><span>Pinyin display</span>
                 <select value={settings.pinyinMode}
                   onChange={(e) => update({ pinyinMode: (e.target as HTMLSelectElement).value as Settings['pinyinMode'] })}>

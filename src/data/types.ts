@@ -28,6 +28,9 @@ export interface FsrsCard {
   /** ts-fsrs learning_steps, persisted verbatim (M1.3). */
   learningSteps?: number;
   createdAt?: string;
+  /** First time any card of this word was actually studied (M1 quota:
+   *  daily new-word allowance counts from here, not createdAt). */
+  firstReviewedAt?: string | null;
 }
 
 export interface Mistake {
@@ -55,6 +58,9 @@ export interface Settings {
   pinyinMode: 'always' | 'tap' | 'hidden';
   speechRate: number;
   theme: 'light' | 'dark' | 'system';
+  /** Gentle haptic taps at two moments only (writing complete,
+   *  review queue cleared). Default on, very light. */
+  haptics: boolean;
 }
 
 export const DEFAULT_SETTINGS: Settings = {
@@ -63,6 +69,7 @@ export const DEFAULT_SETTINGS: Settings = {
   pinyinMode: 'always',
   speechRate: 1,
   theme: 'system',
+  haptics: true,
 };
 
 // ---- Lesson content types (mirror schema/lesson.schema.json) ----
@@ -99,6 +106,9 @@ export interface Lesson {
   stage: string; order: number; titleEn: string; titleZh?: string;
   canDoEn: string; newWordIds: string[]; newCharIds: string[];
   grammarPointIds?: string[]; blocks: Block[];
+  /** Optional 20-40 word English culture note (M2 spec), shown as a
+   *  minimal card at the bottom of the lesson/dialogue page. */
+  cultureNote?: string;
 }
 export interface LessonProgress {
   lessonId: string;

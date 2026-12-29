@@ -143,7 +143,7 @@ function BlockView({ block, lesson, settings, onWord, progress, onProgress }: {
         For now, play each dialogue line and repeat out loud.</p>;
     case 'writing':
       return (
-        <WritingBlock charIds={block.charIds ?? []}
+        <WritingBlock charIds={block.charIds ?? []} haptics={settings.haptics}
           onTraced={(char, mode, errors) => {
             onProgress({
               writing: {
@@ -226,6 +226,12 @@ export function LessonPlayer({ lessonId, settings, onWord, onExit }: Props) {
       <div class="card">
         {block.titleEn && <h3 class="block-title">{block.titleEn}</h3>}
         <BlockView block={block} lesson={lesson} settings={settings} onWord={onWord} progress={progress} onProgress={patchProgress} />
+        {lesson.cultureNote && block.type === 'dialogue' && (
+          <aside class="culture-note">
+            <span class="culture-note-label">Culture note</span>
+            <p>{lesson.cultureNote}</p>
+          </aside>
+        )}
       </div>
       <div class="player-nav">
         <button class="ghost-btn" disabled={index === 0} onClick={() => { player.stop(); setIndex(index - 1); }}>Back</button>

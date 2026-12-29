@@ -1,1 +1,397 @@
-{"$defs":{"card":{"properties":{"cardId":{"type":"string"},"dictId":{"type":"string"},"difficulty":{"type":"number"},"due":{"type":"string"},"elapsedDays":{"type":"number"},"introducedIn":{"type":["string","null"]},"lapses":{"type":"integer"},"lastReview":{"type":["string","null"]},"reps":{"type":"integer"},"scheduledDays":{"type":"number"},"skill":{"enum":["meaning","listening","pinyin-tone","writing"]},"source":{"enum":["lesson","favorite","mistake"]},"stability":{"type":"number"},"state":{"maximum":3,"minimum":0,"type":"integer"},"suspended":{"type":"boolean"}},"required":["cardId","dictId","skill","source","due","stability","difficulty","reps","lapses","state"],"type":"object"}},"$id":"panda-chinese/backup.schema.json","$schema":"https://json-schema.org/draft/2020-12/schema","additionalProperties":false,"properties":{"backupVersion":{"const":1},"cards":{"items":{"$ref":"#/$defs/card"},"type":"array"},"exportedAt":{"format":"date-time","type":"string"},"meta":{"items":{"required":["key","value"],"type":"object"},"type":"array"},"mistakes":{"items":{"type":"object"},"type":"array"},"progress":{"items":{"type":"object"},"type":"array"},"reviewLog":{"items":{"type":"object"},"type":"array"},"settings":{"items":{"required":["key","value"],"type":"object"},"type":"array"}},"required":["backupVersion","exportedAt","cards","reviewLog","progress","mistakes","settings","meta"],"title":"PandaChinese user-data backup","type":"object"}
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "$id": "panda-chinese/backup.schema.json",
+ "title": "PandaChinese user-data backup",
+ "type": "object",
+ "additionalProperties": false,
+ "required": [
+  "backupVersion",
+  "exportedAt",
+  "cards",
+  "reviewLog",
+  "progress",
+  "mistakes",
+  "settings",
+  "meta"
+ ],
+ "properties": {
+  "backupVersion": {
+   "const": 1
+  },
+  "exportedAt": {
+   "type": "string",
+   "format": "date-time"
+  },
+  "cards": {
+   "type": "array",
+   "items": {
+    "$ref": "#/$defs/card"
+   }
+  },
+  "reviewLog": {
+   "type": "array",
+   "items": {
+    "$ref": "#/$defs/reviewLog"
+   }
+  },
+  "progress": {
+   "type": "array",
+   "items": {
+    "$ref": "#/$defs/progress"
+   }
+  },
+  "mistakes": {
+   "type": "array",
+   "items": {
+    "$ref": "#/$defs/mistake"
+   }
+  },
+  "settings": {
+   "type": "array",
+   "items": {
+    "$ref": "#/$defs/kv"
+   }
+  },
+  "meta": {
+   "type": "array",
+   "items": {
+    "$ref": "#/$defs/kv"
+   }
+  }
+ },
+ "$defs": {
+  "isoDateTime": {
+   "type": "string",
+   "format": "date-time",
+   "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}(\\.\\d+)?(Z|[+-]\\d{2}:?\\d{2})$"
+  },
+  "card": {
+   "type": "object",
+   "required": [
+    "cardId",
+    "dictId",
+    "skill",
+    "source",
+    "due",
+    "stability",
+    "difficulty",
+    "elapsedDays",
+    "scheduledDays",
+    "reps",
+    "lapses",
+    "state"
+   ],
+   "properties": {
+    "cardId": {
+     "type": "string",
+     "minLength": 1
+    },
+    "dictId": {
+     "type": "string",
+     "minLength": 1
+    },
+    "skill": {
+     "enum": [
+      "meaning",
+      "listening",
+      "pinyin-tone",
+      "writing"
+     ]
+    },
+    "source": {
+     "enum": [
+      "lesson",
+      "favorite",
+      "mistake"
+     ]
+    },
+    "introducedIn": {
+     "type": [
+      "string",
+      "null"
+     ]
+    },
+    "due": {
+     "$ref": "#/$defs/isoDateTime"
+    },
+    "stability": {
+     "type": "number",
+     "minimum": 0
+    },
+    "difficulty": {
+     "type": "number",
+     "minimum": 0,
+     "maximum": 10
+    },
+    "elapsedDays": {
+     "type": "number",
+     "minimum": 0
+    },
+    "scheduledDays": {
+     "type": "number",
+     "minimum": 0
+    },
+    "reps": {
+     "type": "integer",
+     "minimum": 0
+    },
+    "lapses": {
+     "type": "integer",
+     "minimum": 0
+    },
+    "state": {
+     "type": "integer",
+     "minimum": 0,
+     "maximum": 3
+    },
+    "learningSteps": {
+     "type": "integer",
+     "minimum": 0,
+     "maximum": 100
+    },
+    "lastReview": {
+     "anyOf": [
+      {
+       "$ref": "#/$defs/isoDateTime"
+      },
+      {
+       "type": "null"
+      }
+     ]
+    },
+    "createdAt": {
+     "anyOf": [
+      {
+       "$ref": "#/$defs/isoDateTime"
+      },
+      {
+       "type": "null"
+      }
+     ]
+    },
+    "firstReviewedAt": {
+     "anyOf": [
+      {
+       "$ref": "#/$defs/isoDateTime"
+      },
+      {
+       "type": "null"
+      }
+     ]
+    },
+    "suspended": {
+     "type": "boolean"
+    }
+   }
+  },
+  "reviewLog": {
+   "type": "object",
+   "required": [
+    "cardId",
+    "dictId",
+    "skill",
+    "rating",
+    "stateBefore",
+    "reviewedAt",
+    "dueAfter"
+   ],
+   "properties": {
+    "cardId": {
+     "type": "string",
+     "minLength": 1
+    },
+    "dictId": {
+     "type": "string",
+     "minLength": 1
+    },
+    "skill": {
+     "enum": [
+      "meaning",
+      "listening",
+      "pinyin-tone",
+      "writing"
+     ]
+    },
+    "rating": {
+     "type": "integer",
+     "minimum": 1,
+     "maximum": 4
+    },
+    "stateBefore": {
+     "type": "integer",
+     "minimum": 0,
+     "maximum": 3
+    },
+    "reviewedAt": {
+     "$ref": "#/$defs/isoDateTime"
+    },
+    "dueAfter": {
+     "$ref": "#/$defs/isoDateTime"
+    },
+    "source": {
+     "enum": [
+      "review",
+      "quiz",
+      "listening"
+     ]
+    }
+   }
+  },
+  "progress": {
+   "type": "object",
+   "required": [
+    "lessonId",
+    "status",
+    "currentBlockIndex",
+    "completedBlockIds",
+    "updatedAt"
+   ],
+   "properties": {
+    "lessonId": {
+     "type": "string",
+     "minLength": 1
+    },
+    "status": {
+     "enum": [
+      "not-started",
+      "in-progress",
+      "completed"
+     ]
+    },
+    "currentBlockIndex": {
+     "type": "integer",
+     "minimum": 0
+    },
+    "completedBlockIds": {
+     "type": "array",
+     "items": {
+      "type": "string",
+      "minLength": 1
+     },
+     "uniqueItems": true
+    },
+    "updatedAt": {
+     "$ref": "#/$defs/isoDateTime"
+    },
+    "completedAt": {
+     "anyOf": [
+      {
+       "$ref": "#/$defs/isoDateTime"
+      },
+      {
+       "type": "null"
+      }
+     ]
+    },
+    "roleplay": {
+     "type": "object"
+    },
+    "speaking": {
+     "type": "object",
+     "additionalProperties": {
+      "type": "string"
+     }
+    },
+    "writing": {
+     "type": "object",
+     "additionalProperties": {
+      "type": "object",
+      "required": [
+       "mode",
+       "completedAt",
+       "errors"
+      ],
+      "properties": {
+       "mode": {
+        "enum": [
+         "trace",
+         "recall"
+        ]
+       },
+       "completedAt": {
+        "$ref": "#/$defs/isoDateTime"
+       },
+       "errors": {
+        "type": "integer",
+        "minimum": 0
+       }
+      }
+     }
+    }
+   }
+  },
+  "mistake": {
+   "type": "object",
+   "required": [
+    "mistakeId",
+    "dictId",
+    "kind",
+    "count",
+    "correctStreak",
+    "resolved",
+    "lastAt"
+   ],
+   "properties": {
+    "mistakeId": {
+     "type": "string",
+     "minLength": 1
+    },
+    "dictId": {
+     "type": "string",
+     "minLength": 1
+    },
+    "lessonId": {
+     "type": [
+      "string",
+      "null"
+     ]
+    },
+    "kind": {
+     "type": "string",
+     "minLength": 1
+    },
+    "detailEn": {
+     "type": "string"
+    },
+    "count": {
+     "type": "integer",
+     "minimum": 0
+    },
+    "correctStreak": {
+     "type": "integer",
+     "minimum": 0
+    },
+    "resolved": {
+     "type": "boolean"
+    },
+    "lastAt": {
+     "$ref": "#/$defs/isoDateTime"
+    },
+    "resolvedAt": {
+     "anyOf": [
+      {
+       "$ref": "#/$defs/isoDateTime"
+      },
+      {
+       "type": "null"
+      }
+     ]
+    }
+   }
+  },
+  "kv": {
+   "type": "object",
+   "required": [
+    "key",
+    "value"
+   ],
+   "properties": {
+    "key": {
+     "type": "string",
+     "minLength": 1
+    },
+    "value": {}
+   }
+  }
+ }
+}

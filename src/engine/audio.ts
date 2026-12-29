@@ -111,7 +111,15 @@ export class AudioPlayer {
       el.onerror = () => { if (isCurrent(this.state, generation)) this.speakTemporary(req.zh, rate, generation); };
       this.element = el;
       this.state.mode = 'file'; this.emit();
-      try { await el.play(); } catch { this.speakTemporary(req.zh, rate, generation); }
+      try {
+        await el.play();
+      } catch {
+        // A play() rejected because stop()/a newer clip superseded it
+        // (AbortError) must NOT fall back to TTS for the old clip.
+        if (isCurrent(this.state, generation)) {
+          this.speakTemporary(req.zh, rate, generation);
+        }
+      }
       return { mode: this.state.mode ?? 'file', generation };
     }
     return { mode: this.speakTemporary(req.zh, rate, generation), generation };

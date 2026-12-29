@@ -393,6 +393,11 @@
   },
   "titleZh": {
    "type": "string"
+  },
+  "cultureNote": {
+   "type": "string",
+   "minLength": 1,
+   "description": "Optional 20-40 word English culture note (M2 spec); word count enforced by validate-content."
   }
  },
  "required": [

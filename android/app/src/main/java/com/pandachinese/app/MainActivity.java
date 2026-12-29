@@ -12,6 +12,10 @@ import android.os.Bundle;
 import android.os.Handler;
 import android.os.Looper;
 import android.os.Build;
+import android.content.Context;
+import android.os.VibrationEffect;
+import android.os.Vibrator;
+import android.provider.Settings;
 import android.view.KeyEvent;
 import android.view.WindowInsets;
 import android.view.WindowManager;
@@ -91,6 +95,12 @@ public class MainActivity extends Activity {
     private volatile long recStartedAt = 0;
     private volatile int audioGen = 0;
     private volatile String pendingPickRequestId = null;
+    // Recording lifecycle (review M4-M6): pending permission request,
+    // and the per-sentence recording currently being written (M5).
+    private volatile String pendingRecRequestId = null;
+    private volatile String pendingRecId = null;
+    private volatile String currentRecId = null;
+    private volatile File currentRecFile = null;
 
     @Override protected void onCreate(Bundle b) {
         super.onCreate(b);
@@ -195,10 +205,95 @@ public class MainActivity extends Activity {
         return super.onKeyDown(code, e);
     }
 
+    @Override protected void onPause() {
+        super.onPause();
+        // M4: leaving the foreground stops recording + playback and
+        // cancels any pending mic-permission start; frontend resets.
+        cancelRecording("paused");
+        stopPlayer();
+    }
+
+    @Override protected void onStop() {
+        super.onStop();
+        cancelRecording("stopped");
+        stopPlayer();
+    }
+
     @Override protected void onDestroy() {
         stopPlayer();
         stopRecorderQuietly();
         super.onDestroy();
+    }
+
+    /** Stop an active/pending recording, release the mic, tell JS. */
+    private void cancelRecording(String reason) {
+        boolean wasActive = recording || pendingRecRequestId != null;
+        pendingRecRequestId = null;
+        pendingRecId = null;
+        stopRecorderQuietly();
+        if (wasActive) {
+            js("window.__recStopped && window.__recStopped(" + q(reason) + ")");
+        }
+    }
+
+    @Override public void onRequestPermissionsResult(
+            int requestCode, String[] permissions, int[] grantResults) {
+        super.onRequestPermissionsResult(requestCode, permissions, grantResults);
+        if (requestCode != REQ_MIC) return;
+        final String requestId = pendingRecRequestId;
+        final String recId = pendingRecId;
+        pendingRecRequestId = null;
+        pendingRecId = null;
+        if (requestId == null) return; // cancelled while dialog was up (M4)
+        boolean granted = grantResults.length > 0
+                && grantResults[0] == PackageManager.PERMISSION_GRANTED;
+        if (granted) {
+            ui.post(() -> startRecordingNow(requestId, recId));
+        } else {
+            // M6: distinguish soft denial from permanent ("don't ask
+            // again" / policy) so JS can guide to system settings.
+            boolean permanent = !shouldShowRequestPermissionRationale(
+                    android.Manifest.permission.RECORD_AUDIO);
+            js("window.__recError && window.__recError(" + q(requestId) + ","
+                    + q(permanent ? "permission-denied-permanent" : "permission-denied") + ")");
+        }
+    }
+
+    /** Per-sentence recording file (M5 isolation), app-private. */
+    private File recordingFile(String recordingId) {
+        String safe = (recordingId == null || recordingId.isEmpty())
+                ? "default" : recordingId.replaceAll("[^A-Za-z0-9._-]", "_");
+        if (safe.length() > 120) safe = safe.substring(0, 120);
+        File dir = new File(getFilesDir(), "recordings");
+        //noinspection ResultOfMethodCallIgnored
+        dir.mkdirs();
+        return new File(dir, "rec-" + safe + ".m4a");
+    }
+
+    private void startRecordingNow(final String requestId, final String recordingId) {
+        try {
+            stopPlayer();
+            stopRecorderQuietly();
+            File f = recordingFile(recordingId);
+            recorder = new MediaRecorder();
+            recorder.setAudioSource(MediaRecorder.AudioSource.MIC);
+            recorder.setOutputFormat(MediaRecorder.OutputFormat.MPEG_4);
+            recorder.setAudioEncoder(MediaRecorder.AudioEncoder.AAC);
+            recorder.setAudioSamplingRate(44100);
+            recorder.setAudioEncodingBitRate(96000);
+            recorder.setOutputFile(f.getAbsolutePath());
+            recorder.prepare();
+            recorder.start();
+            recording = true;
+            recStartedAt = System.currentTimeMillis();
+            currentRecId = recordingId;
+            currentRecFile = f;
+            // M6: explicit success callback.
+            js("window.__recStarted && window.__recStarted(" + q(requestId) + ")");
+        } catch (Exception e) {
+            stopRecorderQuietly();
+            js("window.__recError && window.__recError(" + q(requestId) + ",'start-failed')");
+        }
     }
 
     private void js(final String script) {
@@ -238,8 +333,7 @@ public class MainActivity extends Activity {
         stopPlayer();
         try {
             player = new MediaPlayer();
-            try {
-                AssetFileDescriptor afd = getAssets().openFd("www/" + path);
+            try (AssetFileDescriptor afd = getAssets().openFd("www/" + path)) {
                 player.setDataSource(afd.getFileDescriptor(), afd.getStartOffset(), afd.getLength());
             } catch (Exception compressed) {
                 // Asset stored compressed (openFd refuses): copy to cache once.
@@ -333,7 +427,7 @@ public class MainActivity extends Activity {
 
         @JavascriptInterface public String getCapabilities() {
             boolean play = "play".equals(BuildConfig.CHANNEL);
-            return "{\"asr\":false,\"recorder\":true,\"nativeAudio\":true,"
+            return "{\"asr\":false,\"recorder\":true,\"nativeAudio\":true,\"vibrate\":true,"
                     + "\"filePicker\":true,\"share\":true,"
                     + "\"updateCheck\":" + (!play) + ","
                     + "\"channel\":\"" + BuildConfig.CHANNEL + "\","
@@ -353,50 +447,68 @@ public class MainActivity extends Activity {
 
         @JavascriptInterface public void stopAudio() { ui.post(MainActivity.this::stopPlayer); }
 
-        @JavascriptInterface public void startRecord(final String requestId) {
+        @JavascriptInterface public void startRecord(
+                final String requestId, final String recordingId) {
             if (checkSelfPermission(android.Manifest.permission.RECORD_AUDIO)
                     != PackageManager.PERMISSION_GRANTED) {
+                // M6: wait for the permission result callback instead
+                // of erroring immediately; onPause cancels the pending
+                // start so a late grant never records unprompted (M4).
+                pendingRecRequestId = requestId;
+                pendingRecId = recordingId;
                 requestPermissions(
                         new String[]{android.Manifest.permission.RECORD_AUDIO}, REQ_MIC);
-                js("window.__recError && window.__recError(" + q(requestId) + ",'permission-denied')");
                 return;
             }
-            ui.post(() -> {
-                try {
-                    stopPlayer();
-                    stopRecorderQuietly();
-                    File f = new File(getFilesDir(), "recording.m4a");
-                    recorder = new MediaRecorder();
-                    recorder.setAudioSource(MediaRecorder.AudioSource.MIC);
-                    recorder.setOutputFormat(MediaRecorder.OutputFormat.MPEG_4);
-                    recorder.setAudioEncoder(MediaRecorder.AudioEncoder.AAC);
-                    recorder.setAudioSamplingRate(44100);
-                    recorder.setAudioEncodingBitRate(96000);
-                    recorder.setOutputFile(f.getAbsolutePath());
-                    recorder.prepare();
-                    recorder.start();
-                    recording = true;
-                    recStartedAt = System.currentTimeMillis();
-                } catch (Exception e) {
-                    stopRecorderQuietly();
-                    js("window.__recError && window.__recError(" + q(requestId) + ",'start-failed')");
-                }
-            });
+            ui.post(() -> startRecordingNow(requestId, recordingId));
         }
 
         @JavascriptInterface public void stopRecord(final String requestId) {
             ui.post(() -> {
                 long duration = recording ? System.currentTimeMillis() - recStartedAt : 0;
+                boolean wasRecording = recording;
                 stopRecorderQuietly();
-                js("window.__recDone && window.__recDone(true," + q(requestId) + "," + duration + ")");
+                js("window.__recDone && window.__recDone(" + wasRecording + ","
+                        + q(requestId) + "," + duration + ")");
             });
         }
 
-        @JavascriptInterface public void playRecording(float rate, String requestId) {
-            File f = new File(getFilesDir(), "recording.m4a");
+        @JavascriptInterface public void cancelRecord() {
+            ui.post(() -> cancelRecording("cancelled"));
+        }
+
+        @JavascriptInterface public void playRecording(
+                float rate, String requestId, String recordingId) {
+            // M5: play exactly the requested sentence's file.
+            File f = recordingId != null ? recordingFile(recordingId) : currentRecFile;
             final float r = Math.min(1.5f, Math.max(0.5f, rate));
-            if (f.isFile()) ui.post(() -> playFile(f, r, requestId));
+            if (f != null && f.isFile()) ui.post(() -> playFile(f, r, requestId));
             else js("window.__clipDone && window.__clipDone(false," + q(requestId) + ")");
+        }
+
+        /** Very light haptic tap (M2 spec); ms clamped, low amplitude. */
+        @JavascriptInterface public void vibrate(int ms) {
+            try {
+                Vibrator v = (Vibrator) getSystemService(Context.VIBRATOR_SERVICE);
+                if (v == null || !v.hasVibrator()) return;
+                long dur = Math.min(50, Math.max(1, ms));
+                if (Build.VERSION.SDK_INT >= 26) {
+                    v.vibrate(VibrationEffect.createOneShot(dur, 40));
+                } else {
+                    v.vibrate(dur);
+                }
+            } catch (Exception ignored) {}
+        }
+
+        /** System app-settings page (mic permission guide, M6). */
+        @JavascriptInterface public void openAppSettings() {
+            ui.post(() -> {
+                try {
+                    Intent i = new Intent(Settings.ACTION_APPLICATION_DETAILS_SETTINGS,
+                            Uri.parse("package:" + getPackageName()));
+                    startActivity(i);
+                } catch (Exception ignored) {}
+            });
         }
 
         /** Reserved ASR: V1 has no recognizer; UI degrades to self-rating. */

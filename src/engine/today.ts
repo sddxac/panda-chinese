@@ -60,7 +60,7 @@ export function computeTodayStats(input: {
 }): TodayStats {
   const { now } = input;
   const today = dayKey(now.toISOString());
-  const queue = queueFromCards(input.cards, now, input.dailyNewWords);
+  const queue = queueFromCards(input.cards, now, input.dailyNewWords, input.reviewLog);
 
   const activityDays = new Set<string>();
   for (const r of input.reviewLog) activityDays.add(dayKey(r.reviewedAt));
@@ -71,7 +71,7 @@ export function computeTodayStats(input: {
   for (const r of input.recordings) if (r.createdAt) activityDays.add(dayKey(r.createdAt));
 
   const reviewsToday = input.reviewLog.filter((r) => dayKey(r.reviewedAt) === today).length;
-  const newWordsToday = newWordsStartedOn(input.cards, now);
+  const newWordsToday = newWordsStartedOn(input.cards, now, input.reviewLog);
 
   // Daily goal: clear today's due queue + start dailyNewWords new words.
   // done counts today's reviews/new words; total adds what remains.

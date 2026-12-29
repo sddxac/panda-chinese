@@ -1,9 +1,10 @@
-import { useRef, useState } from 'preact/hooks';
+import { useEffect, useRef, useState } from 'preact/hooks';
 import type { Sentence } from '../data/types';
 import { PlayControls } from './PlayControls';
 import { Recorder, type RecorderState } from './recorder';
 import { recognize } from './asr';
 import { putRecording } from '../data/repositories';
+import { getBridge } from '../platform/bridge';
 
 export type SelfRating = 'again' | 'close' | 'good' | 'skipped';
 
@@ -18,10 +19,17 @@ export function RecordCompare({ sentence, lessonId, onDone }: {
   lessonId: string;
   onDone?: (rating: SelfRating, recorded: boolean) => void;
 }) {
+  const recordingId = `${lessonId}:${sentence.id}`;
   const recorderRef = useRef<Recorder>();
-  if (!recorderRef.current) recorderRef.current = new Recorder();
+  if (!recorderRef.current) recorderRef.current = new Recorder(recordingId);
   const recorder = recorderRef.current;
   const [state, setState] = useState<RecorderState>(recorder.state);
+  // M5: a different sentence invalidates the old recording's playback.
+  useEffect(() => { recorder.setRecordingId(recordingId); }, [recordingId]);
+  // M6: subscribe to async native state (started/denied/stopped).
+  useEffect(() => recorder.subscribe(setState), [recorder]);
+  // M4: unmount stops recording, cancels pending permission, frees mic.
+  useEffect(() => () => recorder.dispose(), [recorder]);
   const [rating, setRating] = useState<SelfRating | null>(null);
   const [asrNote, setAsrNote] = useState('');
 
@@ -52,10 +60,12 @@ export function RecordCompare({ sentence, lessonId, onDone }: {
       </div>
       <div class="rc-row">
         <span class="rc-label">You</span>
-        {state !== 'recording' ? (
-          <button class="chip-btn rec" onClick={start}>● Record</button>
-        ) : (
+        {state === 'recording' ? (
           <button class="chip-btn rec on" onClick={stop}>■ Stop recording</button>
+        ) : (
+          <button class="chip-btn rec" disabled={state === 'starting'} onClick={start}>
+            {state === 'starting' ? 'Starting…' : '● Record'}
+          </button>
         )}
         {state === 'ready' && (
           <button class="chip-btn" onClick={() => recorder.playMine()}>▶ My recording</button>
@@ -63,8 +73,21 @@ export function RecordCompare({ sentence, lessonId, onDone }: {
       </div>
       {state === 'recording' && <p class="muted small">Recording… speak now, then tap Stop.</p>}
       {state === 'denied' && (
-        <p class="feedback bad">Microphone permission was denied. You can allow it in
-          your browser/app settings, or skip recording — it never blocks the lesson.</p>
+        <p class="feedback bad">Microphone permission was denied. Tap Record to try
+          again, or skip recording — it never blocks the lesson.</p>
+      )}
+      {state === 'denied-permanent' && (
+        <div class="feedback bad">
+          <p>Microphone access is turned off for PandaChinese, so recording
+            cannot start. To enable it: open your system Settings → Apps →
+            PandaChinese → Permissions → Microphone → Allow, then come back.
+            Or just skip — self-rating and the rest of the lesson still work.</p>
+          {getBridge()?.openAppSettings && (
+            <button class="chip-btn" onClick={() => getBridge()?.openAppSettings?.()}>
+              Open app settings
+            </button>
+          )}
+        </div>
       )}
       {state === 'unavailable' && (
         <p class="feedback bad">Recording is not available on this device/browser.

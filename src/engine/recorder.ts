@@ -1,15 +1,27 @@
 /**
- * Recording abstraction (M1.2): Web MediaRecorder, or the native bridge
- * (startRecord/stopRecord/playRecording) inside the APK where WebView
- * getUserMedia is unreliable. Permission denial is a first-class state
- * the UI shows with a skip path -- it never blocks lesson progress.
+ * Recording abstraction (M1.2, lifecycle hardened in review M4-M6):
+ * Web MediaRecorder, or the native bridge (startRecord/stopRecord/
+ * playRecording) inside the APK where WebView getUserMedia is
+ * unreliable. Permission denial is a first-class state the UI shows
+ * with a skip path -- it never blocks lesson progress.
+ *
+ * M4: dispose() (component unmount / page leave) stops recording,
+ * cancels a pending permission request and releases the mic.
+ * M5: every recording is keyed by recordingId (lesson:sentence), so
+ * playing sentence A can never return sentence B's audio; switching
+ * sentence invalidates the previous recording's playback state.
+ * M6: native start success/failure is explicit (__recStarted /
+ * __recError); permanent permission denial is its own state so the
+ * UI can guide the learner to system settings.
  */
 import { getBridge, nextRequestId, type BridgeCallbacks } from '../platform/bridge';
 
 export type RecorderState =
-  | 'idle' | 'recording' | 'ready' | 'denied' | 'unavailable' | 'error';
+  | 'idle' | 'starting' | 'recording' | 'ready'
+  | 'denied' | 'denied-permanent' | 'unavailable' | 'error';
 
 export interface Recording {
+  recordingId: string;
   blob?: Blob;
   url?: string;          // object URL (web) for playback comparison
   durationMs?: number;
@@ -20,16 +32,18 @@ export interface Recording {
  *  until an explicit retry, everything else can return to idle. */
 export function recorderTransition(
   state: RecorderState,
-  event: 'start' | 'started' | 'stopped' | 'denied' | 'unavailable' | 'error' | 'reset',
+  event: 'start' | 'started' | 'stopped' | 'denied' | 'denied-permanent'
+    | 'unavailable' | 'error' | 'reset',
 ): RecorderState {
   switch (event) {
+    case 'start': return state === 'recording' ? 'recording' : 'starting';
     case 'started': return 'recording';
-    case 'stopped': return state === 'recording' ? 'ready' : state;
+    case 'stopped': return state === 'recording' || state === 'starting' ? 'ready' : state;
     case 'denied': return 'denied';
+    case 'denied-permanent': return 'denied-permanent';
     case 'unavailable': return 'unavailable';
     case 'error': return 'error';
     case 'reset': return 'idle';
-    case 'start': return state === 'recording' ? 'recording' : state;
   }
 }
 
@@ -41,36 +55,126 @@ export class Recorder {
   private stream: any = null;
   private startedAt = 0;
   private requestId = '';
+  private disposed = false;
+  private listeners = new Set<(s: RecorderState) => void>();
+
+  constructor(private recordingId: string = 'default') {}
 
   get native(): boolean { return !!getBridge()?.startRecord; }
+  get id(): string { return this.recordingId; }
+
+  subscribe(fn: (s: RecorderState) => void): () => void {
+    this.listeners.add(fn);
+    return () => this.listeners.delete(fn);
+  }
+  private setState(next: RecorderState) {
+    this.state = next;
+    for (const fn of this.listeners) fn(next);
+  }
+
+  /**
+   * Point this recorder at a different sentence (M5): any previous
+   * recording immediately stops being playable from here, and an
+   * in-progress recording for the old sentence is cancelled.
+   */
+  setRecordingId(id: string) {
+    if (id === this.recordingId) return;
+    this.cancelActive();
+    this.recordingId = id;
+    this.recording = null;
+    this.setState('idle');
+  }
+
+  /** Stop/cancel whatever is active and release the mic (M4). */
+  private cancelActive() {
+    const bridge = getBridge();
+    if (this.state === 'recording' || this.state === 'starting') {
+      try { bridge?.cancelRecord?.(); } catch { /* ignore */ }
+      if (!bridge?.cancelRecord && bridge?.stopRecord && this.requestId) {
+        try { bridge.stopRecord(this.requestId); } catch { /* ignore */ }
+      }
+    }
+    if (this.media) {
+      try { this.media.onstop = null; this.media.stop(); } catch { /* ignore */ }
+      this.media = null;
+    }
+    this.stream?.getTracks?.().forEach((t: any) => { try { t.stop(); } catch { /* ignore */ } });
+    this.stream = null;
+    this.chunks = [];
+  }
+
+  /**
+   * Component unmount / leaving the page (M4): stop recording,
+   * cancel a pending permission prompt, release resources, reset.
+   * A getUserMedia promise resolving after dispose has its tracks
+   * stopped immediately and never starts recording.
+   */
+  dispose() {
+    this.disposed = true;
+    this.cancelActive();
+    if (this.recording?.url) (globalThis as any).URL?.revokeObjectURL?.(this.recording.url);
+    this.recording = null;
+    this.setState('idle');
+    this.listeners.clear();
+  }
 
   async start(): Promise<RecorderState> {
+    this.disposed = false;
     this.recording = null;
     const bridge = getBridge();
     if (bridge?.startRecord) {
       this.requestId = nextRequestId('rec');
+      const requestId = this.requestId;
       const w = globalThis as BridgeCallbacks;
-      w.__recError = (id, reason) => {
-        if (id !== this.requestId) return;
-        this.state = recorderTransition(this.state,
-          /denied|permission/i.test(reason) ? 'denied' : 'error');
+      w.__recStarted = (id) => {
+        if (id !== requestId || this.disposed) return;
+        this.startedAt = Date.now();
+        this.setState(recorderTransition(this.state, 'started'));
       };
-      bridge.startRecord(this.requestId);
-      this.state = recorderTransition(this.state, 'started');
-      this.startedAt = Date.now();
+      w.__recError = (id, reason) => {
+        if (id !== requestId || this.disposed) return;
+        this.setState(recorderTransition(this.state,
+          /permanent/i.test(reason) ? 'denied-permanent'
+            : /denied|permission/i.test(reason) ? 'denied' : 'error'));
+      };
+      // Native lifecycle stop (app paused, M4): reset local state.
+      w.__recStopped = () => {
+        if (this.state === 'recording' || this.state === 'starting') {
+          this.recording = null;
+          this.setState('idle');
+        }
+      };
+      this.setState(recorderTransition(this.state, 'start'));
+      bridge.startRecord(requestId, this.recordingId);
       return this.state;
     }
     const nav = (globalThis as any).navigator;
     const MR = (globalThis as any).MediaRecorder;
     if (!nav?.mediaDevices?.getUserMedia || !MR) {
-      this.state = recorderTransition(this.state, 'unavailable');
+      this.setState(recorderTransition(this.state, 'unavailable'));
       return this.state;
     }
+    this.setState(recorderTransition(this.state, 'start'));
     try {
       this.stream = await nav.mediaDevices.getUserMedia({ audio: true });
     } catch (e: any) {
-      this.state = recorderTransition(this.state,
-        e?.name === 'NotAllowedError' || e?.name === 'SecurityError' ? 'denied' : 'error');
+      if (this.disposed) return this.state;
+      const denied = e?.name === 'NotAllowedError' || e?.name === 'SecurityError';
+      let permanent = false;
+      if (denied) {
+        try {
+          const perm = await nav.permissions?.query?.({ name: 'microphone' });
+          permanent = perm?.state === 'denied';
+        } catch { /* permissions API unsupported: treat as soft denial */ }
+      }
+      this.setState(recorderTransition(this.state,
+        permanent ? 'denied-permanent' : denied ? 'denied' : 'error'));
+      return this.state;
+    }
+    if (this.disposed) {
+      // Permission granted after unmount: release immediately (M4).
+      this.stream?.getTracks?.().forEach((t: any) => { try { t.stop(); } catch { /* ignore */ } });
+      this.stream = null;
       return this.state;
     }
     this.chunks = [];
@@ -78,16 +182,31 @@ export class Recorder {
     this.media.ondataavailable = (ev: any) => { if (ev.data?.size) this.chunks.push(ev.data); };
     this.media.start();
     this.startedAt = Date.now();
-    this.state = recorderTransition(this.state, 'started');
+    this.setState(recorderTransition(this.state, 'started'));
     return this.state;
   }
 
   async stop(): Promise<Recording | null> {
     const bridge = getBridge();
     if (bridge?.stopRecord && this.native) {
-      bridge.stopRecord(this.requestId);
-      this.recording = { native: true, durationMs: Date.now() - this.startedAt };
-      this.state = recorderTransition(this.state, 'stopped');
+      if (this.state !== 'recording') return null;
+      const requestId = this.requestId;
+      const done = new Promise<number | undefined>((resolve) => {
+        const w = globalThis as BridgeCallbacks;
+        const prev = w.__recDone;
+        const timer = setTimeout(() => resolve(undefined), 2000);
+        w.__recDone = (ok, id, durationMs) => {
+          prev?.(ok, id, durationMs);
+          if (id === requestId) { clearTimeout(timer); resolve(durationMs); }
+        };
+      });
+      bridge.stopRecord(requestId);
+      const durationMs = await done;
+      this.recording = {
+        recordingId: this.recordingId, native: true,
+        durationMs: durationMs ?? (Date.now() - this.startedAt),
+      };
+      this.setState(recorderTransition(this.state, 'stopped'));
       return this.recording;
     }
     if (!this.media) return null;
@@ -95,25 +214,28 @@ export class Recorder {
     this.media.stop();
     await done;
     this.stream?.getTracks?.().forEach((t: any) => t.stop());
+    this.stream = null;
     const blob = new Blob(this.chunks, { type: this.media.mimeType || 'audio/webm' });
     this.recording = {
+      recordingId: this.recordingId,
       blob,
       url: (globalThis as any).URL?.createObjectURL?.(blob),
       durationMs: Date.now() - this.startedAt,
     };
     this.media = null;
-    this.state = recorderTransition(this.state, 'stopped');
+    this.setState(recorderTransition(this.state, 'stopped'));
     return this.recording;
   }
 
-  /** Play back the learner's own recording for comparison. */
+  /** Play back the learner's own recording for THIS sentence (M5). */
   playMine(rate = 1): boolean {
+    if (!this.recording || this.recording.recordingId !== this.recordingId) return false;
     const bridge = getBridge();
-    if (this.recording?.native && bridge?.playRecording) {
-      bridge.playRecording(rate, nextRequestId('recplay'));
+    if (this.recording.native && bridge?.playRecording) {
+      bridge.playRecording(rate, nextRequestId('recplay'), this.recordingId);
       return true;
     }
-    if (this.recording?.url) {
+    if (this.recording.url) {
       const el = new Audio(this.recording.url);
       el.playbackRate = rate;
       (el as any).preservesPitch = true;
@@ -124,8 +246,9 @@ export class Recorder {
   }
 
   reset() {
+    this.cancelActive();
     if (this.recording?.url) (globalThis as any).URL?.revokeObjectURL?.(this.recording.url);
     this.recording = null;
-    this.state = recorderTransition(this.state, 'reset');
+    this.setState(recorderTransition(this.state, 'reset'));
   }
 }

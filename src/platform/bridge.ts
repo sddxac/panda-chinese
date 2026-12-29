@@ -12,9 +12,20 @@ export interface AndroidBridge {
   /** Play a bundled asset clip, e.g. "audio/aud-hsk1-01-dlg-01.mp3". */
   playClip?: (path: string, rate: number, requestId: string) => void;
   stopAudio?: () => void;
-  startRecord?: (requestId: string) => void;
+  /** Start recording into a per-sentence file (M5 isolation: the
+   *  recordingId keys the native file, so playing sentence A can
+   *  never return sentence B's audio). Result via __recStarted /
+   *  __recError; permission denial is reported, never silent. */
+  startRecord?: (requestId: string, recordingId?: string) => void;
   stopRecord?: (requestId: string) => void;
-  playRecording?: (rate: number, requestId: string) => void;
+  /** Play the recording stored under recordingId (M5). */
+  playRecording?: (rate: number, requestId: string, recordingId?: string) => void;
+  /** Cancel a pending/active recording and release the mic (M4). */
+  cancelRecord?: () => void;
+  /** Very light haptic tap (M2 spec), duration in ms. */
+  vibrate?: (ms: number) => void;
+  /** Open this app's system settings page (mic permission guide, M6). */
+  openAppSettings?: () => void;
   /** Reserved ASR: V1 native side returns unavailable via __asrError. */
   recognizeSpeech?: (requestId: string, lang: string, timeoutMs: number) => void;
   /** Open an https URL in the system browser. Native side enforces a
@@ -35,6 +46,11 @@ export interface BridgeCallbacks {
   __clipDone?: (ok: boolean, requestId: string) => void;
   __recDone?: (ok: boolean, requestId: string, durationMs?: number) => void;
   __recError?: (requestId: string, reason: string) => void;
+  /** Native recording actually started (M6: success is explicit). */
+  __recStarted?: (requestId: string) => void;
+  /** Native side stopped recording (app paused / lifecycle, M4):
+   *  frontend must reset its recording state. */
+  __recStopped?: (reason: string) => void;
   __asrResult?: (requestId: string, transcript: string, confidence: number) => void;
   __asrError?: (requestId: string, reason: string) => void;
   __backupPicked?: (ok: boolean, requestId: string, text: string) => void;

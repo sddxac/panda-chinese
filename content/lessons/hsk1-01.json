@@ -40,6 +40,7 @@
  "grammarPointIds": [
   "g-jiao-name"
  ],
+ "cultureNote": "In China, colleagues often greet each other by asking if you have eaten — 你吃了吗？ — rather than saying hello. It is friendly small talk, not a real invitation to lunch, so a smile and 吃了 works.",
  "blocks": [
   {
    "id": "hsk1-01-blk-dialogue",
@@ -1090,7 +1091,7 @@
       {
        "id": "c2",
        "correct": false,
-       "feedbackEn": "名字我叫 is scrambled. The order is 我叫 + name.",
+       "feedbackEn": "名字我叫 Anna — all the right words, just sitting in the wrong seats. Chinese wants 我叫 first, name last.",
        "next": "n2",
        "sentence": {
         "id": "hsk1-01-rp-03",
@@ -1293,7 +1294,7 @@
       {
        "id": "c2",
        "correct": false,
-       "feedbackEn": "什么咖啡 sounds like \"what coffee?\" — a question, not a yes.",
+       "feedbackEn": "什么咖啡？ asks \"what coffee?\" — Li Ming may start reading you the menu. A simple 好，谢谢 says yes to the offer.",
        "next": "n4",
        "sentence": {
         "id": "hsk1-01-rp-06",

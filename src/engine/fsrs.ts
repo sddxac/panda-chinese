@@ -1,7 +1,8 @@
 import { createEmptyCard, fsrs, type Card, type Grade } from 'ts-fsrs';
 import { dictById } from '../data/content';
+import { getDb } from '../data/db';
 import {
-  getAllCards, getCard, getSettings, logReview, putCard,
+  getAllCards, getAllReviewLog, getCard, getSettings, putCard,
 } from '../data/repositories';
 import type { FsrsCard, ReviewLogEntry, Skill } from '../data/types';
 import { buildReviewQueue, cardIdFor, skillsForNewWord } from './fsrs-queue';
@@ -57,13 +58,18 @@ export function newCard(
     learningSteps: empty.learning_steps,
     reps: empty.reps, lapses: empty.lapses, state: empty.state,
     lastReview: null, suspended: false, createdAt: now.toISOString(),
+    firstReviewedAt: null,
   };
 }
 
 /** Pure rating step: returns the rescheduled card (does not persist). */
 export function applyRating(card: FsrsCard, rating: RatingValue, now: Date): FsrsCard {
   const { card: next } = scheduler.next(toTsCard(card), now, rating as Grade);
-  return fromTsCard(card, next);
+  const updated = fromTsCard(card, next);
+  // M1: stamp the word's true first-study time once; the daily
+  // new-word quota counts from this, never from card creation.
+  if (!updated.firstReviewedAt) updated.firstReviewedAt = now.toISOString();
+  return updated;
 }
 
 /** Human interval preview for rating buttons, e.g. "<10m", "1d", "8d". */
@@ -139,39 +145,101 @@ export async function ensureWritingCardsForChar(
   return created;
 }
 
-/** Persist a rating + reviewLog entry. Mistake-book linkage lives in
- *  mistakes.ts (rateCardWithMistakes) to avoid a circular import. */
-export async function rateAndLog(
+/**
+ * In-flight rating lock (review M3): a double-tap / concurrent call
+ * for the same card joins the first call instead of rating twice.
+ * Released as soon as the transaction settles, so legitimately
+ * re-rating the same card later in the session still works.
+ */
+const ratingInFlight = new Map<string, Promise<FsrsCard>>();
+export function withRatingLock(
+  cardId: string, run: () => Promise<FsrsCard>,
+): Promise<FsrsCard> {
+  const existing = ratingInFlight.get(cardId);
+  if (existing) return existing;
+  const p = run().finally(() => {
+    if (ratingInFlight.get(cardId) === p) ratingInFlight.delete(cardId);
+  });
+  ratingInFlight.set(cardId, p);
+  return p;
+}
+
+/**
+ * Persist a rating + reviewLog entry atomically (review M3): read,
+ * reschedule, write card and write log inside ONE IndexedDB
+ * readwrite transaction, so a crash/close mid-rating cannot leave a
+ * rescheduled card without its log (or vice versa). Mistake-book
+ * linkage lives in mistakes.ts (rateCardWithMistakes), which uses
+ * the same lock and a single transaction including the mistake row.
+ */
+export function rateAndLog(
   cardId: string, rating: RatingValue,
   opts: { now?: Date; source?: ReviewLogEntry['source'] } = {},
 ): Promise<FsrsCard> {
-  const card = await getCard(cardId);
-  if (!card) throw new Error(`unknown card: ${cardId}`);
-  const now = opts.now ?? new Date();
-  const updated = applyRating(card, rating, now);
-  await putCard(updated);
-  await logReview({
-    cardId, dictId: card.dictId, skill: card.skill, rating,
-    stateBefore: card.state, reviewedAt: now.toISOString(),
-    dueAfter: updated.due, source: opts.source ?? 'review',
-  } satisfies ReviewLogEntry);
-  return updated;
+  return withRatingLock(cardId, async () => {
+    const now = opts.now ?? new Date();
+    const db = await getDb();
+    const tx = db.transaction(['cards', 'reviewLog'], 'readwrite');
+    const card = await tx.objectStore('cards').get(cardId) as FsrsCard | undefined;
+    if (!card) {
+      await tx.done.catch(() => {});
+      throw new Error(`unknown card: ${cardId}`);
+    }
+    const updated = applyRating(card, rating, now);
+    await tx.objectStore('cards').put(updated);
+    await tx.objectStore('reviewLog').add({
+      cardId, dictId: card.dictId, skill: card.skill, rating,
+      stateBefore: card.state, reviewedAt: now.toISOString(),
+      dueAfter: updated.due, source: opts.source ?? 'review',
+    } satisfies ReviewLogEntry);
+    await tx.done;
+    return updated;
+  });
 }
 
 const dayKey = (d: Date) => d.toISOString().slice(0, 10);
 
-/** Distinct words whose first review happened today (counts against the
- *  daily new-word cap so a big lesson does not create review debt). */
-export function newWordsStartedOn(cards: FsrsCard[], day: Date): number {
+/**
+ * Words whose FIRST study happened on `day` (review M1). Derived
+ * from each word's earliest firstReviewedAt stamp; legacy cards
+ * without the stamp fall back to the earliest reviewLog entry for
+ * the word, then to lastReview of a once-reviewed card. Card
+ * creation date (createdAt) is deliberately NOT used: a backlog of
+ * cards created yesterday but first studied today counts today,
+ * and cards created today but not yet studied count for nothing.
+ */
+export function wordsStartedOn(
+  cards: FsrsCard[], day: Date, reviewLog: ReviewLogEntry[] = [],
+): Set<string> {
   const key = dayKey(day);
-  const words = new Set<string>();
+  const firstByWord = new Map<string, string>();
+  const note = (dictId: string, iso: string | null | undefined) => {
+    if (!iso) return;
+    const prev = firstByWord.get(dictId);
+    if (!prev || iso < prev) firstByWord.set(dictId, iso);
+  };
+  for (const c of cards) note(c.dictId, c.firstReviewedAt);
+  for (const r of reviewLog) {
+    if (!firstByWord.has(r.dictId)) note(r.dictId, r.reviewedAt);
+  }
   for (const c of cards) {
-    if (c.state !== 0 && c.lastReview && dayKey(new Date(c.lastReview)) === key
-      && c.createdAt && dayKey(new Date(c.createdAt)) === key) {
-      words.add(c.dictId);
+    if (!firstByWord.has(c.dictId) && c.state !== 0 && c.reps <= 1) {
+      note(c.dictId, c.lastReview);
     }
   }
-  return words.size;
+  const words = new Set<string>();
+  for (const [dictId, iso] of firstByWord) {
+    if (dayKey(new Date(iso)) === key) words.add(dictId);
+  }
+  return words;
+}
+
+/** Distinct words whose first study happened today (counts against
+ *  the daily new-word cap so a big lesson does not create debt). */
+export function newWordsStartedOn(
+  cards: FsrsCard[], day: Date, reviewLog: ReviewLogEntry[] = [],
+): number {
+  return wordsStartedOn(cards, day, reviewLog).size;
 }
 
 export interface TodayQueue {
@@ -184,16 +252,19 @@ export interface TodayQueue {
 /** Pure queue construction from a card snapshot (injectable clock). */
 export function queueFromCards(
   cards: FsrsCard[], now: Date, dailyNewWords: number,
+  reviewLog: ReviewLogEntry[] = [],
 ): TodayQueue {
   const active = cards.filter((c) => !c.suspended);
   const due = active.filter((c) => c.state !== 0 && new Date(c.due) <= now);
   const fresh = active.filter((c) => c.state === 0)
     .sort((a, b) => (a.createdAt ?? a.due).localeCompare(b.createdAt ?? b.due)
       || a.cardId.localeCompare(b.cardId));
-  const started = newWordsStartedOn(active, now);
-  const newAllowance = Math.max(0, dailyNewWords - started);
+  const startedWords = wordsStartedOn(active, now, reviewLog);
+  const newAllowance = Math.max(0, dailyNewWords - startedWords.size);
   return {
-    queue: buildReviewQueue(due, fresh, newAllowance),
+    // Remaining skill cards of words already counted today ride
+    // along without charging the quota a second time (M1).
+    queue: buildReviewQueue(due, fresh, newAllowance, startedWords),
     dueCount: due.length,
     newAllowance,
     newAvailable: new Set(fresh.map((c) => c.dictId)).size,
@@ -201,8 +272,10 @@ export function queueFromCards(
 }
 
 export async function queueForToday(now: Date = new Date()): Promise<TodayQueue> {
-  const [cards, settings] = await Promise.all([getAllCards(), getSettings()]);
-  return queueFromCards(cards, now, settings.dailyNewWords);
+  const [cards, settings, log] = await Promise.all([
+    getAllCards(), getSettings(), getAllReviewLog(),
+  ]);
+  return queueFromCards(cards, now, settings.dailyNewWords, log as ReviewLogEntry[]);
 }
 
 /** Expected review load: due counts for today + the next `days-1` days. */

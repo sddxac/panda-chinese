@@ -1,6 +1,8 @@
-import { useEffect, useMemo, useState } from 'preact/hooks';
+import { useEffect, useMemo, useRef, useState } from 'preact/hooks';
 import { dictById, dictEntries } from '../data/content';
-import { getAllCards, getAllMistakes, getSettings } from '../data/repositories';
+import { getAllCards, getAllMistakes, getAllReviewLog, getSettings } from '../data/repositories';
+import type { ReviewLogEntry } from '../data/types';
+import { hapticTap } from '../platform/haptics';
 import type { FsrsCard, Mistake } from '../data/types';
 import { forecastDue, intervalPreview, queueFromCards, RATING_LABELS, type RatingValue } from './fsrs';
 import { rateCardWithMistakes, reopenMistake } from './mistakes';
@@ -40,12 +42,21 @@ export function ReviewPage({ onWord }: { onWord: (dictId: string) => void }) {
   const [written, setWritten] = useState<Set<string>>(new Set());
   const [forecast, setForecast] = useState<{ date: string; count: number }[]>([]);
   const [meta, setMeta] = useState({ due: 0, newAllowance: 0, newAvailable: 0 });
+  const [submitting, setSubmitting] = useState(false);
+  const [rateError, setRateError] = useState('');
+  const [hapticsOn, setHapticsOn] = useState(true);
+  // Synchronous re-entry lock (M3): set before any await, so a fast
+  // double-tap cannot start a second rating for the same card.
+  const rateLock = useRef(false);
   const requeues = useMemo(() => new Map<string, number>(), []);
 
   const load = async () => {
-    const [cards, settings] = await Promise.all([getAllCards(), getSettings()]);
+    const [cards, settings, log] = await Promise.all([
+      getAllCards(), getSettings(), getAllReviewLog(),
+    ]);
     const now = new Date();
-    const q = queueFromCards(cards, now, settings.dailyNewWords);
+    setHapticsOn(settings.haptics);
+    const q = queueFromCards(cards, now, settings.dailyNewWords, log as ReviewLogEntry[]);
     setQueue(q.queue);
     setTotal(q.queue.length);
     setDoneCount(0);
@@ -63,23 +74,37 @@ export function ReviewPage({ onWord }: { onWord: (dictId: string) => void }) {
   const answer = entry ? (card?.skill === 'pinyin-tone' ? entry.pinyin : entry.senses[0]) : '';
 
   const rate = async (rating: RatingValue) => {
-    if (!card) return;
-    const updated = await rateCardWithMistakes(card.cardId, rating);
-    setRevealed(false); setPicked(null); setWritten(new Set());
-    setDoneCount((n) => n + 1);
-    const rest = (queue ?? []).slice(1);
-    // Learning/relearning cards come back at the end of this session
-    // (learn-ahead, max 2 requeues) instead of waiting for their minute step.
-    const n = requeues.get(card.cardId) ?? 0;
-    if ((updated.state === 1 || updated.state === 3) && n < 2) {
-      requeues.set(card.cardId, n + 1);
-      rest.push(updated);
-      setTotal((t) => t + 1);
-    }
-    setQueue(rest);
-    if (rest.length === 0) {
-      const cards = await getAllCards();
-      setForecast(forecastDue(cards, new Date(), 7));
+    if (!card || rateLock.current) return; // double-tap guard (M3)
+    rateLock.current = true;
+    setSubmitting(true);
+    setRateError('');
+    try {
+      const updated = await rateCardWithMistakes(card.cardId, rating);
+      setRevealed(false); setPicked(null); setWritten(new Set());
+      setDoneCount((n) => n + 1);
+      const rest = (queue ?? []).slice(1);
+      // Learning/relearning cards come back at the end of this session
+      // (learn-ahead, max 2 requeues) instead of waiting for their minute step.
+      const n = requeues.get(card.cardId) ?? 0;
+      if ((updated.state === 1 || updated.state === 3) && n < 2) {
+        requeues.set(card.cardId, n + 1);
+        rest.push(updated);
+        setTotal((t) => t + 1);
+      }
+      setQueue(rest);
+      if (rest.length === 0) {
+        // Today's queue fully cleared: one gentle tap (M2 spec).
+        hapticTap(hapticsOn);
+        const cards = await getAllCards();
+        setForecast(forecastDue(cards, new Date(), 7));
+      }
+    } catch (e) {
+      // Explicit failure: keep the card on screen so the learner can
+      // retry; nothing was recorded (atomic transaction, M3).
+      setRateError(`Could not save that rating (${String(e)}). Tap again to retry.`);
+    } finally {
+      rateLock.current = false;
+      setSubmitting(false);
     }
   };
 
@@ -159,24 +184,24 @@ export function ReviewPage({ onWord }: { onWord: (dictId: string) => void }) {
                 <p class="muted small">Write {entry.characters.length > 1 ? 'each character of ' : ''}
                   “{entry.pinyin}” ({entry.senses[0]}) from memory.</p>
                 {entry.characters.map((ch) => (
-                  <WritingCanvas key={ch} char={ch} initialMode="recall"
+                  <WritingCanvas key={ch} char={ch} initialMode="recall" haptics={hapticsOn}
                     promptEn={`${entry.pinyin} — ${entry.senses[0]}`}
                     onComplete={(c) => setWritten(new Set([...written, c]))} />
                 ))}
                 {written.size >= entry.characters.length
                   ? <div class="review-answer">✓ {entry.hanzi} · {entry.pinyin}</div>
-                  : <button class="ghost-btn wide" onClick={() => void rate(1)}>Give up — show me later (Again)</button>}
+                  : <button class="ghost-btn wide" disabled={submitting} onClick={() => void rate(1)}>Give up — show me later (Again)</button>}
               </>
             )}
             {picked && picked !== answer && (
-              <button class="primary-btn wide" onClick={() => void rate(1)}>
+              <button class="primary-btn wide" disabled={submitting} onClick={() => void rate(1)}>
                 ✗ Not quite — this comes back soon (Again). Continue →
               </button>
             )}
             {revealed && !(picked && picked !== answer) && card.skill !== 'writing' && (
               <div class="rating-row">
                 {([1, 2, 3, 4] as RatingValue[]).map((r) => (
-                  <button key={r} type="button" class={`rating-btn r${r}`} onClick={() => void rate(r)}>
+                  <button key={r} type="button" class={`rating-btn r${r}`} disabled={submitting} onClick={() => void rate(r)}>
                     {RATING_LABELS[r]}<span>{intervalPreview(card, r, new Date())}</span>
                   </button>
                 ))}
@@ -185,12 +210,13 @@ export function ReviewPage({ onWord }: { onWord: (dictId: string) => void }) {
             {card.skill === 'writing' && written.size >= entry.characters.length && (
               <div class="rating-row">
                 {([1, 2, 3, 4] as RatingValue[]).map((r) => (
-                  <button key={r} type="button" class={`rating-btn r${r}`} onClick={() => void rate(r)}>
+                  <button key={r} type="button" class={`rating-btn r${r}`} disabled={submitting} onClick={() => void rate(r)}>
                     {RATING_LABELS[r]}<span>{intervalPreview(card, r, new Date())}</span>
                   </button>
                 ))}
               </div>
             )}
+            {rateError && <p class="feedback bad" role="alert">{rateError}</p>}
             <button class="back-btn" onClick={() => onWord(card.dictId)}>Look up {entry.hanzi} in dictionary</button>
           </div>
         )}

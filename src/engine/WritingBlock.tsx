@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState } from 'preact/hooks';
 import { charByChar, loadStrokeData } from '../data/content';
 import type { StrokeData } from '../data/types';
+import { hapticTap } from '../platform/haptics';
 import {
   applyStrokeResult, freshWritingSession, judgeStrokeInContext, STROKE_FEEDBACK_EN,
   type Pt, type WritingSession,
@@ -14,11 +15,13 @@ export type WritingMode = 'watch' | 'trace' | 'recall';
  * lenient (order + rough direction/start/end, see writing.ts); after 2
  * consecutive errors the next stroke flashes as a hint.
  */
-export function WritingCanvas({ char, promptEn, initialMode = 'trace', onComplete }: {
+export function WritingCanvas({ char, promptEn, initialMode = 'trace', onComplete, haptics = true }: {
   char: string;
   promptEn?: string;
   initialMode?: WritingMode;
   onComplete?: (char: string, mode: 'trace' | 'recall', errors: number) => void;
+  /** Gentle tap when the last stroke lands (M2 spec, setting-gated). */
+  haptics?: boolean;
 }) {
   const [data, setData] = useState<StrokeData | null>(null);
   const [mode, setMode] = useState<WritingMode>(initialMode);
@@ -93,6 +96,7 @@ export function WritingCanvas({ char, promptEn, initialMode = 'trace', onComplet
       : `${STROKE_FEEDBACK_EN[verdict.reason]}${next.hintVisible ? ' Watch the flashing stroke.' : ''}`);
     if (next.completed && !completedRef.current) {
       completedRef.current = true;
+      hapticTap(haptics);
       onComplete?.(char, mode === 'recall' ? 'recall' : 'trace', next.totalErrors);
     }
   };
@@ -154,9 +158,10 @@ export function WritingCanvas({ char, promptEn, initialMode = 'trace', onComplet
 }
 
 /** Lesson writing block: practise each character in turn. */
-export function WritingBlock({ charIds, onTraced }: {
+export function WritingBlock({ charIds, onTraced, haptics = true }: {
   charIds: string[];
   onTraced: (char: string, mode: 'trace' | 'recall', errors: number) => void;
+  haptics?: boolean;
 }) {
   const [index, setIndex] = useState(0);
   const [done, setDone] = useState<Set<string>>(new Set());
@@ -170,7 +175,7 @@ export function WritingBlock({ charIds, onTraced }: {
             onClick={() => setIndex(i)}>{c}{done.has(c) ? ' ✓' : ''}</button>
         ))}
       </div>
-      <WritingCanvas key={char} char={char} initialMode="trace"
+      <WritingCanvas key={char} char={char} initialMode="trace" haptics={haptics}
         onComplete={(c, mode, errors) => {
           setDone(new Set([...done, c]));
           onTraced(c, mode, errors);

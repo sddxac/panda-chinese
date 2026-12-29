@@ -85,3 +85,20 @@ Play 渠道预留同步记录（2026-12-29，用户确认现在做）：双渠�
 - 重打：direct APK 与 play AAB 均 BUILD_OK、375 条音频在包内。
 
 推送记录（2026-12-29）：全量推送 https://github.com/sddxac/panda-chinese ，472 文件含 375 条音频，main commit 2b29ff5a（空仓先以本地 README 初始化 fddced7c 为 parent）；经 GitHub Git Data API + 保险库 token 通道推送，keystore/密钥/缓存未入仓（远端 tree 核查无 keystore 文件）。CI 首次触发：e2e job 通过，validate-and-test 因 vitest 误收 e2e/smoke.spec.ts 失败，已加 test.exclude 修复并重推。
+
+CI 修复记录：vitest exclude 移至独立 vitest.config.ts（vite.config.ts 的 test 字段过不了 tsc，e2e webServer 构建失败），另移除误入仓的 tools/__pycache__ 并加 gitignore。最终 main 688c0209，471 文件，CI run 52612459135 双 job success。
+
+## Code Review 修复轮（2026-12-29，外部 review main@2b29ff5）
+
+- C1 备份校验加固：validateBackup 全记录校验（必需字段/completedBlockIds、严格 ISO 日期拒绝 not-a-date、数值范围、settings 结构、主键唯一性拒绝静默覆盖）；旧格式 migrateBackup 显式迁移后校验；applyBackup 清空前再完整校验，坏文件绝不破坏现有数据。schema/backup.schema.json 同步收紧。
+- C2 privacy.html 联系邮箱填 lilangbaozi@gmail.com（mailto）。
+- M1 每日新词额度按 firstReviewedAt（首次真正学习）计，不用 createdAt；旧卡从 reviewLog 推导；已占额度词的剩余技能卡不重复扣额度。
+- M2 burySiblings 改剩余卡数最多优先（同级按到期），A/B/C 各3卡输出 ABCABCABC。
+- M3 评分原子化：读卡/计算/写卡/写日志（+错词本）同一 IndexedDB 事务；per-card in-flight 锁 + ReviewPage 同步防重入/禁用按钮/显式报错。
+- M4 录音生命周期：RecordCompare 卸载 dispose、MainActivity onPause/onStop 停录音/取消待启动权限/释放并 __recStopped 通知前端重置。
+- M5 录音按 recordingId（lesson:sentence）隔离原生文件，前端切句失效旧播放。
+- M6 原生 __recStarted/__recError 显式回传、onRequestPermissionsResult 处理、永久拒绝 denied-permanent 状态 + 系统设置引导（openAppSettings），不阻塞跳过/自评。
+- Minor：audio.ts play() 取消查 generation 防误触发 TTS；openFd try-with-resources。
+- M7/M8 PWA：构建生成版本化 precache（tools/precache.mjs + vite 插件，含哈希 JS/CSS，public/sw.js 删除）；音频缓存只写完整 200，206 不入缓存，Range 基于缓存切片响应。
+- M2 趣味规范预接入：lesson schema 可选 cultureNote（20-40 词，validate 校验），L1-L3 已补（吃了吗/微信/亲属称谓），对话页底部极简卡片；L1-L3 角色扮演选错反馈改生活化冷幽默；Haptics 极轻 12ms 仅描红完成与复习队列清空两节点，设置可开关（默认开），原生 vibrate 桥 + VIBRATE 权限，Web navigator.vibrate 降级。
+- 验证：validate 局部 OK；单测 72/72（新增 review-fixes 16 个）；Playwright E2E 冒烟通过；双渠道重打 BUILD_OK（direct APK 4,336,781 字节，play AAB 4,140,197 字节，375 音频在包内，权限 INTERNET/网络状态/录音/VIBRATE）。本地 commit，未推送，待用户确认后推。

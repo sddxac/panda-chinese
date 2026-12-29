@@ -47,6 +47,7 @@
  "grammarPointIds": [
   "g-duoshao"
  ],
+ "cultureNote": "WeChat is China's everyday super-app: messaging, payments and contacts live in one place. Exchanging WeChat is often more useful than a phone number, and scanning a QR code beats typing digits in a noisy room.",
  "blocks": [
   {
    "id": "hsk1-02-blk-dialogue",
@@ -1319,7 +1320,7 @@
       {
        "id": "c2",
        "correct": false,
-       "feedbackEn": "That reads the number as one huge quantity. Phone numbers go digit by digit.",
+       "feedbackEn": "一千三百八… congratulations, you just read your phone number as a maths problem. Numbers go digit by digit: 一三八…",
        "next": "n2",
        "sentence": {
         "id": "hsk1-02-rp-03",

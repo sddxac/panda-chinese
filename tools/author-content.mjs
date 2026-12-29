@@ -99,9 +99,12 @@ function S(id, speaker, tokens, en) {
   };
   return { id, zh, tokens, en, audioId, ...(speaker ? { speaker } : {}) };
 }
-function lessonBase(lessonId, stage, order, titleEn, titleZh, canDoEn, newWordIds, grammarPointIds) {
+function lessonBase(lessonId, stage, order, titleEn, titleZh, canDoEn, newWordIds, grammarPointIds, cultureNote) {
   const newCharIds = [...new Set(newWordIds.flatMap((id) => [...byId.get(id).hanzi]))].filter((c) => chars.has(c));
-  return { schemaVersion: 1, contentVersion: CONTENT_VERSION, lessonId, stage, order, titleEn, titleZh, canDoEn, newWordIds, newCharIds, grammarPointIds };
+  const base = { schemaVersion: 1, contentVersion: CONTENT_VERSION, lessonId, stage, order, titleEn, titleZh, canDoEn, newWordIds, newCharIds, grammarPointIds };
+  // M2 spec: optional 20-40 word English culture note per lesson.
+  if (cultureNote) base.cultureNote = cultureNote;
+  return base;
 }
 const item = (id, kind, promptEn, options, answer, extra = {}) => ({ id, kind, promptEn, options, answer, ...extra });
 
@@ -221,7 +224,8 @@ const stage0 = [
 // ================= Lessons 1-3 =================
 const L1 = {
   ...lessonBase('hsk1-01', 'hsk1', 101, 'Hello, nice to meet you', '你好，认识你很高兴',
-    'Introduce yourself to a new colleague and order a coffee together.', planIds[0].wordIds, ['g-jiao-name']),
+    'Introduce yourself to a new colleague and order a coffee together.', planIds[0].wordIds, ['g-jiao-name'],
+    "In China, colleagues often greet each other by asking if you have eaten — 你吃了吗？ — rather than saying hello. It is friendly small talk, not a real invitation to lunch, so a smile and 吃了 works."),
   blocks: [
     { id: 'hsk1-01-blk-dialogue', type: 'dialogue', titleEn: 'Dialogue: coffee with a new colleague',
       sceneEn: 'Anna just joined a company in Beijing. She meets her new colleague Li Ming at the coffee machine. Bonus word: 咖啡 kāfēi = coffee (not in your 300 list yet — tap it anyway).',
@@ -258,12 +262,12 @@ const L1 = {
         { id: 'n1', speaker: 'npc', sentence: S('hsk1-01-rp-01', '李明', [T('你好'), P('！'), T('我'), T('叫'), B('李明', 'Lǐ Míng', 'Li Ming (name)'), P('。'), T('你'), T('叫'), T('什么'), T('名字'), P('？')], 'Hello! I am Li Ming. What is your name?'), next: 'n2' },
         { id: 'n2', speaker: 'learner', promptEn: 'Introduce yourself and say it is nice to meet him.', speakMode: 'choice-then-record', choices: [
           { id: 'c1', correct: true, feedbackEn: 'Natural and friendly.', next: 'n3', sentence: S('hsk1-01-rp-02', 'Anna', [T('你好'), P('，'), T('我'), T('叫'), B('Anna', 'Anna', 'Anna (name)'), P('。'), T('认识'), T('你'), T('很'), T('高兴'), P('。')], 'Hello, I am Anna. Nice to meet you.') },
-          { id: 'c2', correct: false, feedbackEn: '名字我叫 is scrambled. The order is 我叫 + name.', next: 'n2', sentence: S('hsk1-01-rp-03', 'Anna', [T('名字'), T('我'), T('叫'), B('Anna', 'Anna', 'Anna (name)'), P('。')], '(word order error)') },
+          { id: 'c2', correct: false, feedbackEn: '名字我叫 Anna — all the right words, just sitting in the wrong seats. Chinese wants 我叫 first, name last.', next: 'n2', sentence: S('hsk1-01-rp-03', 'Anna', [T('名字'), T('我'), T('叫'), B('Anna', 'Anna', 'Anna (name)'), P('。')], '(word order error)') },
         ] },
         { id: 'n3', speaker: 'npc', sentence: S('hsk1-01-rp-04', '李明', [T('我'), T('也'), T('很'), T('高兴'), P('。'), T('你'), T('喝'), B('咖啡', 'kāfēi', 'coffee (bonus word)'), T('吗'), P('？')], 'Nice to meet you too. Coffee?'), next: 'n4' },
         { id: 'n4', speaker: 'learner', promptEn: 'Say yes please, and thank him.', speakMode: 'choice-then-record', choices: [
           { id: 'c1', correct: true, feedbackEn: '好，谢谢 — short and polite, exactly how people say it.', next: 'end', sentence: S('hsk1-01-rp-05', 'Anna', [T('好'), P('，'), T('谢谢'), P('。')], 'Sure, thanks.') },
-          { id: 'c2', correct: false, feedbackEn: '什么咖啡 sounds like "what coffee?" — a question, not a yes.', next: 'n4', sentence: S('hsk1-01-rp-06', 'Anna', [T('什么'), B('咖啡', 'kāfēi', 'coffee (bonus word)'), P('？')], 'What coffee?') },
+          { id: 'c2', correct: false, feedbackEn: '什么咖啡？ asks "what coffee?" — Li Ming may start reading you the menu. A simple 好，谢谢 says yes to the offer.', next: 'n4', sentence: S('hsk1-01-rp-06', 'Anna', [T('什么'), B('咖啡', 'kāfēi', 'coffee (bonus word)'), P('？')], 'What coffee?') },
         ] },
         { id: 'end', speaker: 'system', summaryEn: 'You introduced yourself to a new colleague and accepted a coffee — in Chinese.' },
       ] },
@@ -286,7 +290,8 @@ const digitTokens = (digits) => [...digits].map((d) => {
 });
 const L2 = {
   ...lessonBase('hsk1-02', 'hsk1', 102, 'Numbers, age & exchanging contacts', '电话和年龄',
-    'Say numbers, give your phone number digit by digit, and talk about age.', planIds[1].wordIds, ['g-duoshao']),
+    'Say numbers, give your phone number digit by digit, and talk about age.', planIds[1].wordIds, ['g-duoshao'],
+    "WeChat is China's everyday super-app: messaging, payments and contacts live in one place. Exchanging WeChat is often more useful than a phone number, and scanning a QR code beats typing digits in a noisy room."),
   blocks: [
     { id: 'hsk1-02-blk-dialogue', type: 'dialogue', titleEn: 'Dialogue: let us stay in touch',
       sceneEn: 'After coffee, Anna and Li Ming swap contact details. Bonus word: 微信 Wēixìn = WeChat (not in your 300 list — in China, this is the number that matters).',
@@ -326,7 +331,7 @@ const L2 = {
         { id: 'n1', speaker: 'npc', sentence: S('hsk1-02-rp-01', '李明', [T('你'), T('有'), B('微信', 'Wēixìn', 'WeChat (bonus word)'), T('吗'), P('？'), T('你'), T('的'), T('电话'), T('是'), T('多少'), P('？')], 'Do you have WeChat? What is your number?'), next: 'n2' },
         { id: 'n2', speaker: 'learner', promptEn: 'Say yes, and give your number: 138 2077 4561.', speakMode: 'choice-then-record', choices: [
           { id: 'c1', correct: true, feedbackEn: 'Digits one by one, 一 read as yāo. Perfect.', next: 'n3', sentence: S('hsk1-02-rp-02', 'Anna', [T('有'), P('。'), T('我'), T('的'), T('电话'), T('是'), ...digitTokens('13820774561'), P('。')], 'Yes. My number is 138 2077 4561.') },
-          { id: 'c2', correct: false, feedbackEn: 'That reads the number as one huge quantity. Phone numbers go digit by digit.', next: 'n2', sentence: S('hsk1-02-rp-03', 'Anna', [T('我'), T('的'), T('电话'), T('是'), T('一'), T('百'), T('三'), T('十'), T('八'), P('。')], '(reads 138 as one hundred thirty-eight)') },
+          { id: 'c2', correct: false, feedbackEn: '一千三百八… congratulations, you just read your phone number as a maths problem. Numbers go digit by digit: 一三八…', next: 'n2', sentence: S('hsk1-02-rp-03', 'Anna', [T('我'), T('的'), T('电话'), T('是'), T('一'), T('百'), T('三'), T('十'), T('八'), P('。')], '(reads 138 as one hundred thirty-eight)') },
         ] },
         { id: 'n3', speaker: 'npc', sentence: S('hsk1-02-rp-04', '李明', [T('好'), P('，'), T('谢谢'), P('！')], 'Great, thanks!'), next: 'end' },
         { id: 'end', speaker: 'system', summaryEn: 'You exchanged contact details — the most useful survival skill in China.' },
@@ -344,7 +349,8 @@ const L2 = {
 
 const L3 = {
   ...lessonBase('hsk1-03', 'hsk1', 103, 'Talking about family', '我的家人',
-    'Say how many people are in your family and who they are.', planIds[2].wordIds, ['g-de-you']),
+    'Say how many people are in your family and who they are.', planIds[2].wordIds, ['g-de-you'],
+    "Chinese family words are precise: older and younger brothers and sisters have different names, so 哥哥 and 弟弟 are not interchangeable. Asking about family is normal friendly small talk, not prying, in everyday conversation."),
   blocks: [
     { id: 'hsk1-03-blk-dialogue', type: 'dialogue', titleEn: 'Dialogue: family chat over lunch',
       sceneEn: 'At lunch, Anna and Li Ming talk about their families — a favourite topic with new friends in China.',
@@ -383,12 +389,12 @@ const L3 = {
         { id: 'n1', speaker: 'npc', sentence: S('hsk1-03-rp-01', '李明', [T('你'), T('家'), T('有'), T('几'), T('口'), T('人'), P('？')], 'How many people are in your family?'), next: 'n2' },
         { id: 'n2', speaker: 'learner', promptEn: 'Say three people, and that you have an older brother.', speakMode: 'choice-then-record', choices: [
           { id: 'c1', correct: true, feedbackEn: '三口人 with 口, 一个哥哥 with 个. Exactly right.', next: 'n3', sentence: S('hsk1-03-rp-02', 'Anna', [T('我'), T('家'), T('有'), T('三'), T('口'), T('人'), P('。'), T('我'), T('有'), T('一'), T('个'), T('哥哥'), P('。')], 'Three of us. I have an older brother.') },
-          { id: 'c2', correct: false, feedbackEn: 'People in a family take 口, not 个: 三口人.', next: 'n2', sentence: S('hsk1-03-rp-03', 'Anna', [T('我'), T('家'), T('有'), T('三'), T('个'), T('人'), P('。')], '(wrong measure word for family)') },
+          { id: 'c2', correct: false, feedbackEn: '三个 人 sounds like counting chairs. Family members get 口, the measure word for mouths at the table: 三口人.', next: 'n2', sentence: S('hsk1-03-rp-03', 'Anna', [T('我'), T('家'), T('有'), T('三'), T('个'), T('人'), P('。')], '(wrong measure word for family)') },
         ] },
         { id: 'n3', speaker: 'npc', sentence: S('hsk1-03-rp-04', '李明', [T('你'), T('哥哥'), T('有'), T('孩子'), T('吗'), P('？')], 'Does your brother have children?'), next: 'n4' },
         { id: 'n4', speaker: 'learner', promptEn: 'Say yes, he has a daughter.', speakMode: 'choice-then-record', choices: [
           { id: 'c1', correct: true, feedbackEn: '有，他有一个女儿. Natural.', next: 'end', sentence: S('hsk1-03-rp-05', 'Anna', [T('有'), P('，'), T('他'), T('有'), T('一'), T('个'), T('女儿'), P('。')], 'Yes, he has a daughter.') },
-          { id: 'c2', correct: false, feedbackEn: 'Word order: subject first — 他有一个女儿.', next: 'n4', sentence: S('hsk1-03-rp-06', 'Anna', [T('有'), T('女儿'), T('他'), P('。')], '(word order error)') },
+          { id: 'c2', correct: false, feedbackEn: '有女儿他 — the daughter arrived before her dad did. Subject first: 他有一个女儿.', next: 'n4', sentence: S('hsk1-03-rp-06', 'Anna', [T('有'), T('女儿'), T('他'), P('。')], '(word order error)') },
         ] },
         { id: 'end', speaker: 'system', summaryEn: 'You held a family conversation — the classic Chinese small-talk topic.' },
       ] },

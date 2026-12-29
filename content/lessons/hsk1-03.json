@@ -41,6 +41,7 @@
  "grammarPointIds": [
   "g-de-you"
  ],
+ "cultureNote": "Chinese family words are precise: older and younger brothers and sisters have different names, so 哥哥 and 弟弟 are not interchangeable. Asking about family is normal friendly small talk, not prying, in everyday conversation.",
  "blocks": [
   {
    "id": "hsk1-03-blk-dialogue",
@@ -1253,7 +1254,7 @@
       {
        "id": "c2",
        "correct": false,
-       "feedbackEn": "People in a family take 口, not 个: 三口人.",
+       "feedbackEn": "三个 人 sounds like counting chairs. Family members get 口, the measure word for mouths at the table: 三口人.",
        "next": "n2",
        "sentence": {
         "id": "hsk1-03-rp-03",
@@ -1477,7 +1478,7 @@
       {
        "id": "c2",
        "correct": false,
-       "feedbackEn": "Word order: subject first — 他有一个女儿.",
+       "feedbackEn": "有女儿他 — the daughter arrived before her dad did. Subject first: 他有一个女儿.",
        "next": "n4",
        "sentence": {
         "id": "hsk1-03-rp-06",
