@@ -136,13 +136,21 @@ export class Recorder {
     this.setState('idle');
   }
 
-  /** Native lifecycle stop routed to this recorder (owner path). */
+  /** Native lifecycle stop routed to this recorder (owner path).
+   *  Fourth-review fix: also ends a stop() already in flight --
+   *  stop() bumped the generation, so the matching __recStopped
+   *  must still be received here, resolving the pending stop as
+   *  cancelled (and clearing its timeout) instead of letting
+   *  the 2s timeout mark a cancelled take 'ready'. */
   handleNativeStopped(_reason: string) {
     if (this.state === 'recording' || this.state === 'starting') {
       this.recording = null;
       this.setState('idle');
     }
     if (nativeOwner === this) nativeOwner = null;
+    const waiter = this.stopWaiter;
+    this.stopWaiter = null;
+    waiter?.({ cancelled: true });
   }
 
   /** A newer start() took over the mic: end an in-flight request
@@ -165,6 +173,11 @@ export class Recorder {
    *  native side -- cancelling then would kill ITS recording. */
   private cancelActive(notifyNative = true) {
     this.generation++;
+    // End any in-flight stop() as cancelled right away; its
+    // timeout is cleared by the waiter closure.
+    const waiter = this.stopWaiter;
+    this.stopWaiter = null;
+    waiter?.({ cancelled: true });
     const bridge = getBridge();
     if (this.requestId) nativePending.delete(this.requestId);
     if (nativeOwner === this) nativeOwner = null;
@@ -200,7 +213,8 @@ export class Recorder {
     this.listeners.clear();
   }
 
-  private doneWaiter: ((durationMs?: number) => void) | null = null;
+  private stopWaiter:
+    ((r: { cancelled: boolean; durationMs?: number }) => void) | null = null;
 
   async start(): Promise<RecorderState> {
     this.disposed = false;
@@ -231,10 +245,17 @@ export class Recorder {
               : /denied|permission/i.test(reason) ? 'denied' : 'error'));
         },
         done: (_ok, durationMs) => {
-          if (this.requestId === requestId) this.doneWaiter?.(durationMs);
+          if (this.requestId === requestId) {
+            this.stopWaiter?.({ cancelled: false, durationMs });
+          }
         },
         stopped: (reason) => {
-          if (gen === this.generation && this.requestId === requestId) {
+          // Match by requestId only, NOT generation: stop() bumps
+          // the generation, and a background cancel arriving
+          // during that stop must still land (fourth-review fix).
+          // A newer request has a different requestId, so stale
+          // stops cannot touch it.
+          if (this.requestId === requestId) {
             this.handleNativeStopped(reason);
           }
         },
@@ -263,9 +284,16 @@ export class Recorder {
       if (denied) {
         try {
           const perm = await nav.permissions?.query?.({ name: 'microphone' });
-          if (gen !== this.generation) return this.state;
           permanent = perm?.state === 'denied';
         } catch { /* permissions API unsupported: treat as soft denial */ }
+        // Fourth-review fix: validate AFTER the whole try/catch.
+        // Checking only on the success path let a rejected query
+        // from a stale request mark a restarted recording
+        // 'denied' and release ownership while the mic was live.
+        if (this.disposed || gen !== this.generation
+          || nativeOwner !== this) {
+          return this.state;
+        }
       }
       if (nativeOwner === this) nativeOwner = null;
       this.setState(recorderTransition(this.state,
@@ -294,16 +322,32 @@ export class Recorder {
       if (this.state !== 'recording') return null;
       const gen = ++this.generation;
       const requestId = this.requestId;
-      const done = new Promise<number | undefined>((resolve) => {
-        // The timeout only resolves THIS stop's promise; the
-        // generation check after the await decides whether it
-        // may still touch state (third-review fix).
-        const timer = setTimeout(() => resolve(undefined), 2000);
-        this.doneWaiter = (durationMs) => { clearTimeout(timer); resolve(durationMs); };
-      });
+      const done = new Promise<{ cancelled: boolean; durationMs?: number }>(
+        (resolve) => {
+          // The timeout only resolves THIS stop's promise; the
+          // checks after the await decide whether it may still
+          // touch state. A lifecycle cancel during the stop
+          // resolves it as cancelled and clears the timeout, so
+          // the timeout can never resurrect it as 'ready'
+          // (fourth-review fix).
+          const timer = setTimeout(() => {
+            this.stopWaiter = null;
+            resolve({ cancelled: false });
+          }, 2000);
+          this.stopWaiter = (r) => {
+            clearTimeout(timer);
+            this.stopWaiter = null;
+            resolve(r);
+          };
+        });
       bridge.stopRecord(requestId);
-      const durationMs = await done;
-      this.doneWaiter = null;
+      const result = await done;
+      const durationMs = result.durationMs;
+      if (result.cancelled) {
+        nativePending.delete(requestId);
+        if (nativeOwner === this) nativeOwner = null;
+        return null; // cancelled while stopping: never 'ready'
+      }
       if (gen !== this.generation || this.requestId !== requestId
         || this.disposed) {
         return null; // superseded while stopping: newer state wins

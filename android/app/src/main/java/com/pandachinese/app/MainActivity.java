@@ -288,14 +288,19 @@ public class MainActivity extends Activity {
         final String requestId = pendingRecRequestId;
         final String recId = pendingRecId;
         final int gen = recGen;
-        pendingRecRequestId = null;
-        pendingRecId = null;
         if (requestId == null) return; // superseded/cancelled meanwhile
         boolean granted = grantResults.length > 0
                 && grantResults[0] == PackageManager.PERMISSION_GRANTED;
         if (granted) {
+            // Keep the pending identity while the start task is
+            // queued (fourth-review fix): a bound cancel arriving
+            // before startRecordingNow runs must still find this
+            // request, bump recGen and stop the mic from opening.
+            // startRecordingNow clears it on takeover/abandon.
             ui.post(() -> startRecordingNow(requestId, recId, gen));
         } else {
+            pendingRecRequestId = null;
+            pendingRecId = null;
             // M6: distinguish soft denial from permanent ("don't ask
             // again" / policy) so JS can guide to system settings.
             boolean permanent = !shouldShowRequestPermissionRationale(
@@ -322,6 +327,13 @@ public class MainActivity extends Activity {
         // was superseded/cancelled or the page is no longer foreground
         // -- never open the mic for a stale request.
         if (gen != recGen || !foreground) {
+            // Abandoned queued start: drop OUR pending identity
+            // (only if it is still ours -- a newer request's
+            // identity must survive).
+            if (requestId != null && requestId.equals(pendingRecRequestId)) {
+                pendingRecRequestId = null;
+                pendingRecId = null;
+            }
             js("window.__recStopped && window.__recStopped("
                     + q(gen != recGen ? "superseded" : "paused") + ","
                     + q(requestId) + ")");
@@ -345,10 +357,19 @@ public class MainActivity extends Activity {
             currentRecId = recordingId;
             currentRecFile = f;
             currentRecRequestId = requestId;
+            // Successful takeover: identity moves pending -> current.
+            if (requestId != null && requestId.equals(pendingRecRequestId)) {
+                pendingRecRequestId = null;
+                pendingRecId = null;
+            }
             // M6: explicit success callback.
             js("window.__recStarted && window.__recStarted(" + q(requestId) + ")");
         } catch (Exception e) {
             stopRecorderQuietly();
+            if (requestId != null && requestId.equals(pendingRecRequestId)) {
+                pendingRecRequestId = null;
+                pendingRecId = null;
+            }
             js("window.__recError && window.__recError(" + q(requestId) + ",'start-failed')");
         }
     }
@@ -527,8 +548,14 @@ public class MainActivity extends Activity {
                         + q(previous) + ")");
             }
             currentRecRequestId = null;
-            pendingRecRequestId = null;
-            pendingRecId = null;
+            // Retain THIS request's identity from queueing until
+            // startRecordingNow takes over or it is explicitly
+            // cancelled (fourth-review fix): clearing it here left
+            // a window where a bound cancel found no identity,
+            // returned early, and the queued task still opened
+            // the mic after the page had moved on.
+            pendingRecRequestId = requestId;
+            pendingRecId = recordingId;
             if (checkSelfPermission(android.Manifest.permission.RECORD_AUDIO)
                     != PackageManager.PERMISSION_GRANTED) {
                 // M6: wait for the permission result callback instead
