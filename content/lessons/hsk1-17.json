@@ -1,0 +1,1634 @@
+{
+ "schemaVersion": 1,
+ "contentVersion": "2026-12-29-m2-batch3",
+ "lessonId": "hsk1-17",
+ "stage": "hsk1",
+ "order": 117,
+ "titleEn": "Saying no & small words",
+ "titleZh": "上海非常好",
+ "canDoEn": "Say no properly, mark finished actions, and make suggestions.",
+ "newWordIds": [
+  "w-bu",
+  "w-meiyou",
+  "w-ma",
+  "w-ne",
+  "w-ba-2",
+  "w-le",
+  "w-zhen",
+  "w-feichang",
+  "w-tai"
+ ],
+ "newCharIds": [
+  "不",
+  "没",
+  "有",
+  "吗",
+  "呢",
+  "吧",
+  "了",
+  "真",
+  "非",
+  "常",
+  "太"
+ ],
+ "grammarPointIds": [
+  "g-bu-meiyou-le"
+ ],
+ "cultureNote": "非常 and 极了 are correct but bookish. Young speakers often say 超好吃, super tasty, or soften praise with 挺好的, pretty good. Save 非常 for formal speech and writing.",
+ "blocks": [
+  {
+   "id": "hsk1-17-blk-dialogue",
+   "type": "dialogue",
+   "titleEn": "Dialogue: Monday recap",
+   "sceneEn": "Monday morning. Anna went to Shanghai on Saturday and bought nothing. Bonus words: 挺 tǐng = quite / pretty, 超 chāo = super (young, casual praise).",
+   "sentences": [
+    {
+     "id": "hsk1-17-dlg-01",
+     "zh": "星期六你去上海了吗？",
+     "tokens": [
+      {
+       "t": "星期",
+       "dictId": "w-xingqi",
+       "pinyin": "xīngqī",
+       "gloss": "week",
+       "tone": [
+        1,
+        1
+       ]
+      },
+      {
+       "t": "六",
+       "dictId": "w-liu",
+       "pinyin": "liù",
+       "gloss": "six",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "你",
+       "dictId": "w-ni",
+       "pinyin": "nǐ",
+       "gloss": "you",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "去",
+       "dictId": "w-qu",
+       "pinyin": "qù",
+       "gloss": "to go",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "上海",
+       "pinyin": "Shànghǎi",
+       "gloss": "上海 (name)",
+       "tone": [
+        4,
+        3
+       ]
+      },
+      {
+       "t": "了",
+       "dictId": "w-le",
+       "pinyin": "le",
+       "gloss": "particle marking completion or a new situation",
+       "tone": [
+        0
+       ]
+      },
+      {
+       "t": "吗",
+       "dictId": "w-ma",
+       "pinyin": "ma",
+       "gloss": "question particle",
+       "tone": [
+        0
+       ]
+      },
+      {
+       "t": "？",
+       "tone": []
+      }
+     ],
+     "en": "Did you go to Shanghai on Saturday?",
+     "audioId": "aud-hsk1-17-dlg-01",
+     "speaker": "李明"
+    },
+    {
+     "id": "hsk1-17-dlg-02",
+     "zh": "去了，上海非常好。",
+     "tokens": [
+      {
+       "t": "去",
+       "dictId": "w-qu",
+       "pinyin": "qù",
+       "gloss": "to go",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "了",
+       "dictId": "w-le",
+       "pinyin": "le",
+       "gloss": "particle marking completion or a new situation",
+       "tone": [
+        0
+       ]
+      },
+      {
+       "t": "，",
+       "tone": []
+      },
+      {
+       "t": "上海",
+       "pinyin": "Shànghǎi",
+       "gloss": "上海 (name)",
+       "tone": [
+        4,
+        3
+       ]
+      },
+      {
+       "t": "非常",
+       "dictId": "w-feichang",
+       "pinyin": "fēicháng",
+       "gloss": "very",
+       "tone": [
+        1,
+        2
+       ]
+      },
+      {
+       "t": "好",
+       "dictId": "w-hao",
+       "pinyin": "hǎo",
+       "gloss": "good",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "。",
+       "tone": []
+      }
+     ],
+     "en": "I did — Shanghai is very good.",
+     "audioId": "aud-hsk1-17-dlg-02",
+     "speaker": "Anna"
+    },
+    {
+     "id": "hsk1-17-dlg-03",
+     "zh": "你买东西了吗？",
+     "tokens": [
+      {
+       "t": "你",
+       "dictId": "w-ni",
+       "pinyin": "nǐ",
+       "gloss": "you",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "买",
+       "dictId": "w-mai",
+       "pinyin": "mǎi",
+       "gloss": "to buy",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "东西",
+       "dictId": "w-dongxi",
+       "pinyin": "dōngxi",
+       "gloss": "thing",
+       "tone": [
+        1,
+        0
+       ]
+      },
+      {
+       "t": "了",
+       "dictId": "w-le",
+       "pinyin": "le",
+       "gloss": "particle marking completion or a new situation",
+       "tone": [
+        0
+       ]
+      },
+      {
+       "t": "吗",
+       "dictId": "w-ma",
+       "pinyin": "ma",
+       "gloss": "question particle",
+       "tone": [
+        0
+       ]
+      },
+      {
+       "t": "？",
+       "tone": []
+      }
+     ],
+     "en": "Did you buy anything?",
+     "audioId": "aud-hsk1-17-dlg-03",
+     "speaker": "李明"
+    },
+    {
+     "id": "hsk1-17-dlg-04",
+     "zh": "没有，东西太贵了，我没有买。",
+     "tokens": [
+      {
+       "t": "没有",
+       "dictId": "w-meiyou",
+       "pinyin": "méiyǒu",
+       "gloss": "to not have",
+       "tone": [
+        2,
+        3
+       ]
+      },
+      {
+       "t": "，",
+       "tone": []
+      },
+      {
+       "t": "东西",
+       "dictId": "w-dongxi",
+       "pinyin": "dōngxi",
+       "gloss": "thing",
+       "tone": [
+        1,
+        0
+       ]
+      },
+      {
+       "t": "太",
+       "dictId": "w-tai",
+       "pinyin": "tài",
+       "gloss": "too",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "贵",
+       "dictId": "w-gui",
+       "pinyin": "guì",
+       "gloss": "expensive",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "了",
+       "dictId": "w-le",
+       "pinyin": "le",
+       "gloss": "particle marking completion or a new situation",
+       "tone": [
+        0
+       ]
+      },
+      {
+       "t": "，",
+       "tone": []
+      },
+      {
+       "t": "我",
+       "dictId": "w-wo",
+       "pinyin": "wǒ",
+       "gloss": "I",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "没有",
+       "dictId": "w-meiyou",
+       "pinyin": "méiyǒu",
+       "gloss": "to not have",
+       "tone": [
+        2,
+        3
+       ]
+      },
+      {
+       "t": "买",
+       "dictId": "w-mai",
+       "pinyin": "mǎi",
+       "gloss": "to buy",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "。",
+       "tone": []
+      }
+     ],
+     "en": "No — things were too expensive, I did not buy anything.",
+     "audioId": "aud-hsk1-17-dlg-04",
+     "speaker": "Anna"
+    },
+    {
+     "id": "hsk1-17-dlg-05",
+     "zh": "你喝茶了吗？",
+     "tokens": [
+      {
+       "t": "你",
+       "dictId": "w-ni",
+       "pinyin": "nǐ",
+       "gloss": "you",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "喝",
+       "dictId": "w-he",
+       "pinyin": "hē",
+       "gloss": "to drink",
+       "tone": [
+        1
+       ]
+      },
+      {
+       "t": "茶",
+       "dictId": "w-cha",
+       "pinyin": "chá",
+       "gloss": "tea",
+       "tone": [
+        2
+       ]
+      },
+      {
+       "t": "了",
+       "dictId": "w-le",
+       "pinyin": "le",
+       "gloss": "particle marking completion or a new situation",
+       "tone": [
+        0
+       ]
+      },
+      {
+       "t": "吗",
+       "dictId": "w-ma",
+       "pinyin": "ma",
+       "gloss": "question particle",
+       "tone": [
+        0
+       ]
+      },
+      {
+       "t": "？",
+       "tone": []
+      }
+     ],
+     "en": "Did you drink tea?",
+     "audioId": "aud-hsk1-17-dlg-05",
+     "speaker": "李明"
+    },
+    {
+     "id": "hsk1-17-dlg-06",
+     "zh": "喝了，茶挺好的。",
+     "tokens": [
+      {
+       "t": "喝",
+       "dictId": "w-he",
+       "pinyin": "hē",
+       "gloss": "to drink",
+       "tone": [
+        1
+       ]
+      },
+      {
+       "t": "了",
+       "dictId": "w-le",
+       "pinyin": "le",
+       "gloss": "particle marking completion or a new situation",
+       "tone": [
+        0
+       ]
+      },
+      {
+       "t": "，",
+       "tone": []
+      },
+      {
+       "t": "茶",
+       "dictId": "w-cha",
+       "pinyin": "chá",
+       "gloss": "tea",
+       "tone": [
+        2
+       ]
+      },
+      {
+       "t": "挺",
+       "pinyin": "tǐng",
+       "gloss": "quite / pretty (bonus word)",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "好",
+       "dictId": "w-hao",
+       "pinyin": "hǎo",
+       "gloss": "good",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "的",
+       "dictId": "w-de",
+       "pinyin": "de",
+       "gloss": "particle marking possession or attributes",
+       "tone": [
+        0
+       ]
+      },
+      {
+       "t": "。",
+       "tone": []
+      }
+     ],
+     "en": "I did — the tea was pretty good.",
+     "audioId": "aud-hsk1-17-dlg-06",
+     "speaker": "Anna"
+    },
+    {
+     "id": "hsk1-17-dlg-07",
+     "zh": "星期天你做什么了？",
+     "tokens": [
+      {
+       "t": "星期",
+       "dictId": "w-xingqi",
+       "pinyin": "xīngqī",
+       "gloss": "week",
+       "tone": [
+        1,
+        1
+       ]
+      },
+      {
+       "t": "天",
+       "dictId": "w-tian",
+       "pinyin": "tiān",
+       "gloss": "day",
+       "tone": [
+        1
+       ]
+      },
+      {
+       "t": "你",
+       "dictId": "w-ni",
+       "pinyin": "nǐ",
+       "gloss": "you",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "做",
+       "dictId": "w-zuo-2",
+       "pinyin": "zuò",
+       "gloss": "to do",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "什么",
+       "dictId": "w-shenme",
+       "pinyin": "shénme",
+       "gloss": "what",
+       "tone": [
+        2,
+        0
+       ]
+      },
+      {
+       "t": "了",
+       "dictId": "w-le",
+       "pinyin": "le",
+       "gloss": "particle marking completion or a new situation",
+       "tone": [
+        0
+       ]
+      },
+      {
+       "t": "？",
+       "tone": []
+      }
+     ],
+     "en": "What did you do on Sunday?",
+     "audioId": "aud-hsk1-17-dlg-07",
+     "speaker": "李明"
+    },
+    {
+     "id": "hsk1-17-dlg-08",
+     "zh": "我在家，不去公司。你呢？明天我们去吃饭吧？",
+     "tokens": [
+      {
+       "t": "我",
+       "dictId": "w-wo",
+       "pinyin": "wǒ",
+       "gloss": "I",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "在",
+       "dictId": "w-zai-2",
+       "pinyin": "zài",
+       "gloss": "at",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "家",
+       "dictId": "w-jia",
+       "pinyin": "jiā",
+       "gloss": "home",
+       "tone": [
+        1
+       ]
+      },
+      {
+       "t": "，",
+       "tone": []
+      },
+      {
+       "t": "不",
+       "dictId": "w-bu",
+       "pinyin": "bù",
+       "gloss": "not (negation)",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "去",
+       "dictId": "w-qu",
+       "pinyin": "qù",
+       "gloss": "to go",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "公司",
+       "dictId": "w-gongsi",
+       "pinyin": "gōngsī",
+       "gloss": "company",
+       "tone": [
+        1,
+        1
+       ]
+      },
+      {
+       "t": "。",
+       "tone": []
+      },
+      {
+       "t": "你",
+       "dictId": "w-ni",
+       "pinyin": "nǐ",
+       "gloss": "you",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "呢",
+       "dictId": "w-ne",
+       "pinyin": "ne",
+       "gloss": "particle for elliptical questions or ongoing action",
+       "tone": [
+        0
+       ]
+      },
+      {
+       "t": "？",
+       "tone": []
+      },
+      {
+       "t": "明天",
+       "dictId": "w-mingtian",
+       "pinyin": "míngtiān",
+       "gloss": "tomorrow",
+       "tone": [
+        2,
+        1
+       ]
+      },
+      {
+       "t": "我们",
+       "dictId": "w-women",
+       "pinyin": "wǒmen",
+       "gloss": "we",
+       "tone": [
+        3,
+        0
+       ]
+      },
+      {
+       "t": "去",
+       "dictId": "w-qu",
+       "pinyin": "qù",
+       "gloss": "to go",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "吃",
+       "dictId": "w-chi",
+       "pinyin": "chī",
+       "gloss": "to eat",
+       "tone": [
+        1
+       ]
+      },
+      {
+       "t": "饭",
+       "dictId": "w-fan",
+       "pinyin": "fàn",
+       "gloss": "cooked rice",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "吧",
+       "dictId": "w-ba-2",
+       "pinyin": "ba",
+       "gloss": "particle marking a suggestion or soft question",
+       "tone": [
+        0
+       ]
+      },
+      {
+       "t": "？",
+       "tone": []
+      }
+     ],
+     "en": "I stayed home, did not go to the office. And you? Shall we go eat tomorrow?",
+     "audioId": "aud-hsk1-17-dlg-08",
+     "speaker": "Anna"
+    }
+   ]
+  },
+  {
+   "id": "hsk1-17-blk-vocab",
+   "type": "vocab",
+   "titleEn": "New words",
+   "wordIds": [
+    "w-bu",
+    "w-meiyou",
+    "w-ma",
+    "w-ne",
+    "w-ba-2",
+    "w-le",
+    "w-zhen",
+    "w-feichang",
+    "w-tai"
+   ]
+  },
+  {
+   "id": "hsk1-17-blk-grammar",
+   "type": "grammar",
+   "titleEn": "Grammar: 不 vs 没有, 了, 太…了, 吧",
+   "grammarPointId": "g-bu-meiyou-le",
+   "explainEn": "You have met these small words for weeks; now they get names. 不 bù negates the present, habits and adjectives: 我不去公司， 茶不贵. 没有 méiyǒu negates the past and possession: 我没有买 (I did not buy), 我没有时间 (I have no time). 了 le after a verb marks a finished action: 去了， 喝了； ask with 了吗. 太…了 means too much: 太贵了 (too expensive). 吧 ba turns a sentence into a suggestion: 我们去吃饭吧. 呢 ne bounces a question back: 你呢？ And degree: 真 (really) and 非常 (very) are correct but a little bookish — friends soften praise with 挺好的 or go young with 超好吃.",
+   "pattern": "不 + present · 没有 + past/have · verb + 了 · 太…了 · …吧？",
+   "examples": [
+    {
+     "id": "hsk1-17-gr-01",
+     "zh": "我没有时间。",
+     "tokens": [
+      {
+       "t": "我",
+       "dictId": "w-wo",
+       "pinyin": "wǒ",
+       "gloss": "I",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "没有",
+       "dictId": "w-meiyou",
+       "pinyin": "méiyǒu",
+       "gloss": "to not have",
+       "tone": [
+        2,
+        3
+       ]
+      },
+      {
+       "t": "时间",
+       "dictId": "w-shijian",
+       "pinyin": "shíjiān",
+       "gloss": "time",
+       "tone": [
+        2,
+        1
+       ]
+      },
+      {
+       "t": "。",
+       "tone": []
+      }
+     ],
+     "en": "I have no time.",
+     "audioId": "aud-hsk1-17-gr-01"
+    },
+    {
+     "id": "hsk1-17-gr-02",
+     "zh": "茶太贵了。",
+     "tokens": [
+      {
+       "t": "茶",
+       "dictId": "w-cha",
+       "pinyin": "chá",
+       "gloss": "tea",
+       "tone": [
+        2
+       ]
+      },
+      {
+       "t": "太",
+       "dictId": "w-tai",
+       "pinyin": "tài",
+       "gloss": "too",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "贵",
+       "dictId": "w-gui",
+       "pinyin": "guì",
+       "gloss": "expensive",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "了",
+       "dictId": "w-le",
+       "pinyin": "le",
+       "gloss": "particle marking completion or a new situation",
+       "tone": [
+        0
+       ]
+      },
+      {
+       "t": "。",
+       "tone": []
+      }
+     ],
+     "en": "The tea is too expensive.",
+     "audioId": "aud-hsk1-17-gr-02"
+    },
+    {
+     "id": "hsk1-17-gr-03",
+     "zh": "这家菜超好吃。",
+     "tokens": [
+      {
+       "t": "这",
+       "dictId": "w-zhe",
+       "pinyin": "zhè",
+       "gloss": "this",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "家",
+       "dictId": "w-jia",
+       "pinyin": "jiā",
+       "gloss": "home",
+       "tone": [
+        1
+       ]
+      },
+      {
+       "t": "菜",
+       "dictId": "w-cai",
+       "pinyin": "cài",
+       "gloss": "dish",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "超",
+       "pinyin": "chāo",
+       "gloss": "super (bonus word)",
+       "tone": [
+        1
+       ]
+      },
+      {
+       "t": "好吃",
+       "dictId": "w-haochi",
+       "pinyin": "hǎochī",
+       "gloss": "tasty",
+       "tone": [
+        3,
+        1
+       ]
+      },
+      {
+       "t": "。",
+       "tone": []
+      }
+     ],
+     "en": "This place's dishes are super tasty.",
+     "audioId": "aud-hsk1-17-gr-03"
+    }
+   ],
+   "items": [
+    {
+     "id": "hsk1-17-gr-d1",
+     "kind": "fill-blank",
+     "promptEn": "昨天我 ___ 买东西。(I did not buy anything yesterday.)",
+     "options": [
+      "没有",
+      "不",
+      "吗"
+     ],
+     "answer": "没有",
+     "dictId": "w-meiyou",
+     "explainEn": "Past negation takes 没有; 不 is for present and habits."
+    },
+    {
+     "id": "hsk1-17-gr-d2",
+     "kind": "choose-meaning",
+     "promptEn": "太贵了 means…",
+     "options": [
+      "too expensive",
+      "very cheap",
+      "really tasty"
+     ],
+     "answer": "too expensive",
+     "dictId": "w-tai"
+    }
+   ]
+  },
+  {
+   "id": "hsk1-17-blk-listening",
+   "type": "listening",
+   "titleEn": "Listening",
+   "items": [
+    {
+     "id": "hsk1-17-l1",
+     "kind": "choose-meaning",
+     "promptEn": "Did she go to Shanghai?",
+     "options": [
+      "Yes, she went",
+      "No, she did not go",
+      "She goes tomorrow"
+     ],
+     "answer": "Yes, she went",
+     "dictId": "w-le",
+     "sentence": {
+      "id": "hsk1-17-ls-01",
+      "zh": "去了，上海真好。",
+      "tokens": [
+       {
+        "t": "去",
+        "dictId": "w-qu",
+        "pinyin": "qù",
+        "gloss": "to go",
+        "tone": [
+         4
+        ]
+       },
+       {
+        "t": "了",
+        "dictId": "w-le",
+        "pinyin": "le",
+        "gloss": "particle marking completion or a new situation",
+        "tone": [
+         0
+        ]
+       },
+       {
+        "t": "，",
+        "tone": []
+       },
+       {
+        "t": "上海",
+        "pinyin": "Shànghǎi",
+        "gloss": "上海 (name)",
+        "tone": [
+         4,
+         3
+        ]
+       },
+       {
+        "t": "真",
+        "dictId": "w-zhen",
+        "pinyin": "zhēn",
+        "gloss": "really",
+        "tone": [
+         1
+        ]
+       },
+       {
+        "t": "好",
+        "dictId": "w-hao",
+        "pinyin": "hǎo",
+        "gloss": "good",
+        "tone": [
+         3
+        ]
+       },
+       {
+        "t": "。",
+        "tone": []
+       }
+      ],
+      "en": "I did — Shanghai is really great.",
+      "audioId": "aud-hsk1-17-ls-01",
+      "speaker": "Anna"
+     }
+    },
+    {
+     "id": "hsk1-17-l2",
+     "kind": "choose-meaning",
+     "promptEn": "Did she buy anything?",
+     "options": [
+      "No, she bought nothing",
+      "Yes, she bought tea",
+      "She bought expensive things"
+     ],
+     "answer": "No, she bought nothing",
+     "dictId": "w-meiyou",
+     "sentence": {
+      "id": "hsk1-17-ls-02",
+      "zh": "我没有买东西。",
+      "tokens": [
+       {
+        "t": "我",
+        "dictId": "w-wo",
+        "pinyin": "wǒ",
+        "gloss": "I",
+        "tone": [
+         3
+        ]
+       },
+       {
+        "t": "没有",
+        "dictId": "w-meiyou",
+        "pinyin": "méiyǒu",
+        "gloss": "to not have",
+        "tone": [
+         2,
+         3
+        ]
+       },
+       {
+        "t": "买",
+        "dictId": "w-mai",
+        "pinyin": "mǎi",
+        "gloss": "to buy",
+        "tone": [
+         3
+        ]
+       },
+       {
+        "t": "东西",
+        "dictId": "w-dongxi",
+        "pinyin": "dōngxi",
+        "gloss": "thing",
+        "tone": [
+         1,
+         0
+        ]
+       },
+       {
+        "t": "。",
+        "tone": []
+       }
+      ],
+      "en": "I did not buy anything.",
+      "audioId": "aud-hsk1-17-ls-02",
+      "speaker": "Anna"
+     }
+    },
+    {
+     "id": "hsk1-17-l3",
+     "kind": "choose-meaning",
+     "promptEn": "What does she suggest?",
+     "options": [
+      "Eating together tomorrow",
+      "Going to Shanghai",
+      "Drinking tea now"
+     ],
+     "answer": "Eating together tomorrow",
+     "dictId": "w-ba-2",
+     "sentence": {
+      "id": "hsk1-17-ls-03",
+      "zh": "明天我们去吃饭吧。",
+      "tokens": [
+       {
+        "t": "明天",
+        "dictId": "w-mingtian",
+        "pinyin": "míngtiān",
+        "gloss": "tomorrow",
+        "tone": [
+         2,
+         1
+        ]
+       },
+       {
+        "t": "我们",
+        "dictId": "w-women",
+        "pinyin": "wǒmen",
+        "gloss": "we",
+        "tone": [
+         3,
+         0
+        ]
+       },
+       {
+        "t": "去",
+        "dictId": "w-qu",
+        "pinyin": "qù",
+        "gloss": "to go",
+        "tone": [
+         4
+        ]
+       },
+       {
+        "t": "吃",
+        "dictId": "w-chi",
+        "pinyin": "chī",
+        "gloss": "to eat",
+        "tone": [
+         1
+        ]
+       },
+       {
+        "t": "饭",
+        "dictId": "w-fan",
+        "pinyin": "fàn",
+        "gloss": "cooked rice",
+        "tone": [
+         4
+        ]
+       },
+       {
+        "t": "吧",
+        "dictId": "w-ba-2",
+        "pinyin": "ba",
+        "gloss": "particle marking a suggestion or soft question",
+        "tone": [
+         0
+        ]
+       },
+       {
+        "t": "。",
+        "tone": []
+       }
+      ],
+      "en": "Let us go eat tomorrow.",
+      "audioId": "aud-hsk1-17-ls-03",
+      "speaker": "Anna"
+     }
+    }
+   ]
+  },
+  {
+   "id": "hsk1-17-blk-speaking",
+   "type": "speaking",
+   "titleEn": "Speaking: shadow and compare",
+   "sentenceIds": [
+    "hsk1-17-dlg-02",
+    "hsk1-17-dlg-08"
+   ]
+  },
+  {
+   "id": "hsk1-17-blk-roleplay",
+   "type": "roleplay",
+   "titleEn": "Roleplay: the recap",
+   "sceneEn": "Li Ming asks about your Saturday shopping, then suggests eating together tomorrow. You bought nothing — too expensive.",
+   "startNodeId": "n1",
+   "nodes": [
+    {
+     "id": "n1",
+     "speaker": "npc",
+     "sentence": {
+      "id": "hsk1-17-rp-01",
+      "zh": "你买东西了吗？",
+      "tokens": [
+       {
+        "t": "你",
+        "dictId": "w-ni",
+        "pinyin": "nǐ",
+        "gloss": "you",
+        "tone": [
+         3
+        ]
+       },
+       {
+        "t": "买",
+        "dictId": "w-mai",
+        "pinyin": "mǎi",
+        "gloss": "to buy",
+        "tone": [
+         3
+        ]
+       },
+       {
+        "t": "东西",
+        "dictId": "w-dongxi",
+        "pinyin": "dōngxi",
+        "gloss": "thing",
+        "tone": [
+         1,
+         0
+        ]
+       },
+       {
+        "t": "了",
+        "dictId": "w-le",
+        "pinyin": "le",
+        "gloss": "particle marking completion or a new situation",
+        "tone": [
+         0
+        ]
+       },
+       {
+        "t": "吗",
+        "dictId": "w-ma",
+        "pinyin": "ma",
+        "gloss": "question particle",
+        "tone": [
+         0
+        ]
+       },
+       {
+        "t": "？",
+        "tone": []
+       }
+      ],
+      "en": "Did you buy anything?",
+      "audioId": "aud-hsk1-17-rp-01",
+      "speaker": "李明"
+     },
+     "next": "n2"
+    },
+    {
+     "id": "n2",
+     "speaker": "learner",
+     "promptEn": "Say no — things were too expensive.",
+     "speakMode": "choice-then-record",
+     "choices": [
+      {
+       "id": "c1",
+       "correct": true,
+       "feedbackEn": "没有 for the past, 太…了 for the price. A complete excuse.",
+       "next": "n3",
+       "sentence": {
+        "id": "hsk1-17-rp-02",
+        "zh": "没有，东西太贵了。",
+        "tokens": [
+         {
+          "t": "没有",
+          "dictId": "w-meiyou",
+          "pinyin": "méiyǒu",
+          "gloss": "to not have",
+          "tone": [
+           2,
+           3
+          ]
+         },
+         {
+          "t": "，",
+          "tone": []
+         },
+         {
+          "t": "东西",
+          "dictId": "w-dongxi",
+          "pinyin": "dōngxi",
+          "gloss": "thing",
+          "tone": [
+           1,
+           0
+          ]
+         },
+         {
+          "t": "太",
+          "dictId": "w-tai",
+          "pinyin": "tài",
+          "gloss": "too",
+          "tone": [
+           4
+          ]
+         },
+         {
+          "t": "贵",
+          "dictId": "w-gui",
+          "pinyin": "guì",
+          "gloss": "expensive",
+          "tone": [
+           4
+          ]
+         },
+         {
+          "t": "了",
+          "dictId": "w-le",
+          "pinyin": "le",
+          "gloss": "particle marking completion or a new situation",
+          "tone": [
+           0
+          ]
+         },
+         {
+          "t": "。",
+          "tone": []
+         }
+        ],
+        "en": "No — things were too expensive.",
+        "audioId": "aud-hsk1-17-rp-02",
+        "speaker": "Anna"
+       }
+      },
+      {
+       "id": "c2",
+       "correct": false,
+       "feedbackEn": "我不买了东西 sounds like you have quit buying things forever, dramatically. 我没有买 is the plain past: did not buy.",
+       "next": "n2",
+       "sentence": {
+        "id": "hsk1-17-rp-03",
+        "zh": "我不买了东西。",
+        "tokens": [
+         {
+          "t": "我",
+          "dictId": "w-wo",
+          "pinyin": "wǒ",
+          "gloss": "I",
+          "tone": [
+           3
+          ]
+         },
+         {
+          "t": "不",
+          "dictId": "w-bu",
+          "pinyin": "bù",
+          "gloss": "not (negation)",
+          "tone": [
+           4
+          ]
+         },
+         {
+          "t": "买",
+          "dictId": "w-mai",
+          "pinyin": "mǎi",
+          "gloss": "to buy",
+          "tone": [
+           3
+          ]
+         },
+         {
+          "t": "了",
+          "dictId": "w-le",
+          "pinyin": "le",
+          "gloss": "particle marking completion or a new situation",
+          "tone": [
+           0
+          ]
+         },
+         {
+          "t": "东西",
+          "dictId": "w-dongxi",
+          "pinyin": "dōngxi",
+          "gloss": "thing",
+          "tone": [
+           1,
+           0
+          ]
+         },
+         {
+          "t": "。",
+          "tone": []
+         }
+        ],
+        "en": "(word order error)",
+        "audioId": "aud-hsk1-17-rp-03",
+        "speaker": "Anna"
+       }
+      }
+     ]
+    },
+    {
+     "id": "n3",
+     "speaker": "npc",
+     "sentence": {
+      "id": "hsk1-17-rp-04",
+      "zh": "明天我们去吃饭吧？",
+      "tokens": [
+       {
+        "t": "明天",
+        "dictId": "w-mingtian",
+        "pinyin": "míngtiān",
+        "gloss": "tomorrow",
+        "tone": [
+         2,
+         1
+        ]
+       },
+       {
+        "t": "我们",
+        "dictId": "w-women",
+        "pinyin": "wǒmen",
+        "gloss": "we",
+        "tone": [
+         3,
+         0
+        ]
+       },
+       {
+        "t": "去",
+        "dictId": "w-qu",
+        "pinyin": "qù",
+        "gloss": "to go",
+        "tone": [
+         4
+        ]
+       },
+       {
+        "t": "吃",
+        "dictId": "w-chi",
+        "pinyin": "chī",
+        "gloss": "to eat",
+        "tone": [
+         1
+        ]
+       },
+       {
+        "t": "饭",
+        "dictId": "w-fan",
+        "pinyin": "fàn",
+        "gloss": "cooked rice",
+        "tone": [
+         4
+        ]
+       },
+       {
+        "t": "吧",
+        "dictId": "w-ba-2",
+        "pinyin": "ba",
+        "gloss": "particle marking a suggestion or soft question",
+        "tone": [
+         0
+        ]
+       },
+       {
+        "t": "？",
+        "tone": []
+       }
+      ],
+      "en": "Shall we go eat tomorrow?",
+      "audioId": "aud-hsk1-17-rp-04",
+      "speaker": "李明"
+     },
+     "next": "n4"
+    },
+    {
+     "id": "n4",
+     "speaker": "learner",
+     "promptEn": "Agree to the suggestion.",
+     "speakMode": "choice-then-record",
+     "choices": [
+      {
+       "id": "c1",
+       "correct": true,
+       "feedbackEn": "好 plus 吧 back — suggestion accepted in the same shape it arrived.",
+       "next": "end",
+       "sentence": {
+        "id": "hsk1-17-rp-05",
+        "zh": "好，明天去吧。",
+        "tokens": [
+         {
+          "t": "好",
+          "dictId": "w-hao",
+          "pinyin": "hǎo",
+          "gloss": "good",
+          "tone": [
+           3
+          ]
+         },
+         {
+          "t": "，",
+          "tone": []
+         },
+         {
+          "t": "明天",
+          "dictId": "w-mingtian",
+          "pinyin": "míngtiān",
+          "gloss": "tomorrow",
+          "tone": [
+           2,
+           1
+          ]
+         },
+         {
+          "t": "去",
+          "dictId": "w-qu",
+          "pinyin": "qù",
+          "gloss": "to go",
+          "tone": [
+           4
+          ]
+         },
+         {
+          "t": "吧",
+          "dictId": "w-ba-2",
+          "pinyin": "ba",
+          "gloss": "particle marking a suggestion or soft question",
+          "tone": [
+           0
+          ]
+         },
+         {
+          "t": "。",
+          "tone": []
+         }
+        ],
+        "en": "OK, let us go tomorrow.",
+        "audioId": "aud-hsk1-17-rp-05",
+        "speaker": "Anna"
+       }
+      },
+      {
+       "id": "c2",
+       "correct": false,
+       "feedbackEn": "吗吧 stacks a question particle on a suggestion particle. Pick one ending: 吧 for suggestions.",
+       "next": "n4",
+       "sentence": {
+        "id": "hsk1-17-rp-06",
+        "zh": "明天吃饭吗吧？",
+        "tokens": [
+         {
+          "t": "明天",
+          "dictId": "w-mingtian",
+          "pinyin": "míngtiān",
+          "gloss": "tomorrow",
+          "tone": [
+           2,
+           1
+          ]
+         },
+         {
+          "t": "吃",
+          "dictId": "w-chi",
+          "pinyin": "chī",
+          "gloss": "to eat",
+          "tone": [
+           1
+          ]
+         },
+         {
+          "t": "饭",
+          "dictId": "w-fan",
+          "pinyin": "fàn",
+          "gloss": "cooked rice",
+          "tone": [
+           4
+          ]
+         },
+         {
+          "t": "吗",
+          "dictId": "w-ma",
+          "pinyin": "ma",
+          "gloss": "question particle",
+          "tone": [
+           0
+          ]
+         },
+         {
+          "t": "吧",
+          "dictId": "w-ba-2",
+          "pinyin": "ba",
+          "gloss": "particle marking a suggestion or soft question",
+          "tone": [
+           0
+          ]
+         },
+         {
+          "t": "？",
+          "tone": []
+         }
+        ],
+        "en": "(particle pileup)",
+        "audioId": "aud-hsk1-17-rp-06",
+        "speaker": "Anna"
+       }
+      }
+     ]
+    },
+    {
+     "id": "end",
+     "speaker": "system",
+     "summaryEn": "You negated past and present correctly — 没有买, 不去, 太贵了, and a 吧 suggestion."
+    }
+   ]
+  },
+  {
+   "id": "hsk1-17-blk-writing",
+   "type": "writing",
+   "titleEn": "Writing: stroke order (optional)",
+   "charIds": [
+    "没",
+    "了",
+    "真",
+    "太"
+   ],
+   "mode": "trace"
+  },
+  {
+   "id": "hsk1-17-blk-quiz",
+   "type": "quiz",
+   "titleEn": "Lesson check",
+   "items": [
+    {
+     "id": "hsk1-17-q1",
+     "kind": "choose-meaning",
+     "promptEn": "没有买 means…",
+     "options": [
+      "did not buy",
+      "do not buy (order)",
+      "cannot buy"
+     ],
+     "answer": "did not buy",
+     "dictId": "w-meiyou"
+    },
+    {
+     "id": "hsk1-17-q2",
+     "kind": "fill-blank",
+     "promptEn": "东西太贵 ___。",
+     "options": [
+      "了",
+      "吗",
+      "呢"
+     ],
+     "answer": "了",
+     "dictId": "w-le"
+    },
+    {
+     "id": "hsk1-17-q3",
+     "kind": "choose-meaning",
+     "promptEn": "我们去吃饭吧 is…",
+     "options": [
+      "a suggestion",
+      "a question about price",
+      "a goodbye"
+     ],
+     "answer": "a suggestion",
+     "dictId": "w-ba-2"
+    },
+    {
+     "id": "hsk1-17-q4",
+     "kind": "choose-pinyin",
+     "promptEn": "非常 (very) is pronounced…",
+     "options": [
+      "fēicháng",
+      "fēichǎng",
+      "fèicháng"
+     ],
+     "answer": "fēicháng",
+     "dictId": "w-feichang"
+    },
+    {
+     "id": "hsk1-17-q5",
+     "kind": "choose-meaning",
+     "promptEn": "真好 means…",
+     "options": [
+      "really great",
+      "too good",
+      "not good"
+     ],
+     "answer": "really great",
+     "dictId": "w-zhen"
+    }
+   ]
+  }
+ ]
+}

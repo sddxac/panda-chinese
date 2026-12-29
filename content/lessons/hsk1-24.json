@@ -1,0 +1,1776 @@
+{
+ "schemaVersion": 1,
+ "contentVersion": "2026-12-29-m2-batch3",
+ "lessonId": "hsk1-24",
+ "stage": "hsk1",
+ "order": 124,
+ "titleEn": "School life",
+ "titleZh": "我学中文",
+ "canDoEn": "Talk about school stages and learning Chinese characters.",
+ "newWordIds": [
+  "w-xiaoxue",
+  "w-xiaoxuesheng",
+  "w-zhongxue",
+  "w-zhongxuesheng",
+  "w-daxuesheng",
+  "w-xue",
+  "w-dushu",
+  "w-du",
+  "w-shu",
+  "w-hanzi",
+  "w-zi"
+ ],
+ "newCharIds": [
+  "小",
+  "学",
+  "生",
+  "中",
+  "大",
+  "读",
+  "书",
+  "汉",
+  "字"
+ ],
+ "grammarPointIds": [
+  "g-xue-du"
+ ],
+ "cultureNote": "读书 can mean reading or being in school, which confuses learners. For the physical act, 看书 is clear. For attending school, 上学 or 上大学 names the stage precisely.",
+ "blocks": [
+  {
+   "id": "hsk1-24-blk-dialogue",
+   "type": "dialogue",
+   "titleEn": "Dialogue: school and characters",
+   "sceneEn": "Anna and Li Ming talk about their families at school, and Anna learning characters. Bonus words: 图书馆 túshūguǎn = library, 作业 zuòyè = homework.",
+   "sentences": [
+    {
+     "id": "hsk1-24-dlg-01",
+     "zh": "我妹妹在中学读书，是中学生。",
+     "tokens": [
+      {
+       "t": "我",
+       "dictId": "w-wo",
+       "pinyin": "wǒ",
+       "gloss": "I",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "妹妹",
+       "dictId": "w-meimei",
+       "pinyin": "mèimei",
+       "gloss": "younger sister",
+       "tone": [
+        4,
+        0
+       ]
+      },
+      {
+       "t": "在",
+       "dictId": "w-zai-2",
+       "pinyin": "zài",
+       "gloss": "at",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "中学",
+       "dictId": "w-zhongxue",
+       "pinyin": "zhōngxué",
+       "gloss": "middle school",
+       "tone": [
+        1,
+        2
+       ]
+      },
+      {
+       "t": "读书",
+       "dictId": "w-dushu",
+       "pinyin": "dúshū",
+       "gloss": "to read (a book)",
+       "tone": [
+        2,
+        1
+       ]
+      },
+      {
+       "t": "，",
+       "tone": []
+      },
+      {
+       "t": "是",
+       "dictId": "w-shi-3",
+       "pinyin": "shì",
+       "gloss": "to be",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "中学生",
+       "dictId": "w-zhongxuesheng",
+       "pinyin": "zhōngxuéshēng",
+       "gloss": "middle school student",
+       "tone": [
+        1,
+        2,
+        1
+       ]
+      },
+      {
+       "t": "。",
+       "tone": []
+      }
+     ],
+     "en": "My younger sister studies at a middle school; she is a middle-school student.",
+     "audioId": "aud-hsk1-24-dlg-01",
+     "speaker": "李明"
+    },
+    {
+     "id": "hsk1-24-dlg-02",
+     "zh": "我哥哥的女儿是小学生，在小学上学。",
+     "tokens": [
+      {
+       "t": "我",
+       "dictId": "w-wo",
+       "pinyin": "wǒ",
+       "gloss": "I",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "哥哥",
+       "dictId": "w-gege",
+       "pinyin": "gēge",
+       "gloss": "older brother",
+       "tone": [
+        1,
+        0
+       ]
+      },
+      {
+       "t": "的",
+       "dictId": "w-de",
+       "pinyin": "de",
+       "gloss": "particle marking possession or attributes",
+       "tone": [
+        0
+       ]
+      },
+      {
+       "t": "女儿",
+       "dictId": "w-nver",
+       "pinyin": "nǚ’ér",
+       "gloss": "daughter",
+       "tone": [
+        3,
+        2
+       ]
+      },
+      {
+       "t": "是",
+       "dictId": "w-shi-3",
+       "pinyin": "shì",
+       "gloss": "to be",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "小学生",
+       "dictId": "w-xiaoxuesheng",
+       "pinyin": "xiǎoxuéshēng",
+       "gloss": "primary school student",
+       "tone": [
+        3,
+        2,
+        1
+       ]
+      },
+      {
+       "t": "，",
+       "tone": []
+      },
+      {
+       "t": "在",
+       "dictId": "w-zai-2",
+       "pinyin": "zài",
+       "gloss": "at",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "小学",
+       "dictId": "w-xiaoxue",
+       "pinyin": "xiǎoxué",
+       "gloss": "primary school",
+       "tone": [
+        3,
+        2
+       ]
+      },
+      {
+       "t": "上学",
+       "dictId": "w-shangxue",
+       "pinyin": "shàngxué",
+       "gloss": "to go to school",
+       "tone": [
+        4,
+        2
+       ]
+      },
+      {
+       "t": "。",
+       "tone": []
+      }
+     ],
+     "en": "My older brother's daughter is a primary-school student; she goes to primary school.",
+     "audioId": "aud-hsk1-24-dlg-02",
+     "speaker": "Anna"
+    },
+    {
+     "id": "hsk1-24-dlg-03",
+     "zh": "小学生有很多作业吗？",
+     "tokens": [
+      {
+       "t": "小学生",
+       "dictId": "w-xiaoxuesheng",
+       "pinyin": "xiǎoxuéshēng",
+       "gloss": "primary school student",
+       "tone": [
+        3,
+        2,
+        1
+       ]
+      },
+      {
+       "t": "有",
+       "dictId": "w-you",
+       "pinyin": "yǒu",
+       "gloss": "to have",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "很",
+       "dictId": "w-hen",
+       "pinyin": "hěn",
+       "gloss": "very",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "多",
+       "dictId": "w-duo",
+       "pinyin": "duō",
+       "gloss": "many",
+       "tone": [
+        1
+       ]
+      },
+      {
+       "t": "作业",
+       "pinyin": "zuòyè",
+       "gloss": "homework (bonus word)",
+       "tone": [
+        4,
+        4
+       ]
+      },
+      {
+       "t": "吗",
+       "dictId": "w-ma",
+       "pinyin": "ma",
+       "gloss": "question particle",
+       "tone": [
+        0
+       ]
+      },
+      {
+       "t": "？",
+       "tone": []
+      }
+     ],
+     "en": "Do primary-school students have a lot of homework?",
+     "audioId": "aud-hsk1-24-dlg-03",
+     "speaker": "李明"
+    },
+    {
+     "id": "hsk1-24-dlg-04",
+     "zh": "不多。大学生呢？",
+     "tokens": [
+      {
+       "t": "不",
+       "dictId": "w-bu",
+       "pinyin": "bù",
+       "gloss": "not (negation)",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "多",
+       "dictId": "w-duo",
+       "pinyin": "duō",
+       "gloss": "many",
+       "tone": [
+        1
+       ]
+      },
+      {
+       "t": "。",
+       "tone": []
+      },
+      {
+       "t": "大学生",
+       "dictId": "w-daxuesheng",
+       "pinyin": "dàxuéshēng",
+       "gloss": "university student",
+       "tone": [
+        4,
+        2,
+        1
+       ]
+      },
+      {
+       "t": "呢",
+       "dictId": "w-ne",
+       "pinyin": "ne",
+       "gloss": "particle for elliptical questions or ongoing action",
+       "tone": [
+        0
+       ]
+      },
+      {
+       "t": "？",
+       "tone": []
+      }
+     ],
+     "en": "Not much. What about university students?",
+     "audioId": "aud-hsk1-24-dlg-04",
+     "speaker": "Anna"
+    },
+    {
+     "id": "hsk1-24-dlg-05",
+     "zh": "我朋友是大学生，在大学学中文，也在图书馆读书。",
+     "tokens": [
+      {
+       "t": "我",
+       "dictId": "w-wo",
+       "pinyin": "wǒ",
+       "gloss": "I",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "朋友",
+       "dictId": "w-pengyou",
+       "pinyin": "péngyou",
+       "gloss": "friend",
+       "tone": [
+        2,
+        0
+       ]
+      },
+      {
+       "t": "是",
+       "dictId": "w-shi-3",
+       "pinyin": "shì",
+       "gloss": "to be",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "大学生",
+       "dictId": "w-daxuesheng",
+       "pinyin": "dàxuéshēng",
+       "gloss": "university student",
+       "tone": [
+        4,
+        2,
+        1
+       ]
+      },
+      {
+       "t": "，",
+       "tone": []
+      },
+      {
+       "t": "在",
+       "dictId": "w-zai-2",
+       "pinyin": "zài",
+       "gloss": "at",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "大学",
+       "dictId": "w-daxue",
+       "pinyin": "dàxué",
+       "gloss": "university",
+       "tone": [
+        4,
+        2
+       ]
+      },
+      {
+       "t": "学",
+       "dictId": "w-xue",
+       "pinyin": "xué",
+       "gloss": "to learn",
+       "tone": [
+        2
+       ]
+      },
+      {
+       "t": "中文",
+       "dictId": "w-zhongwen",
+       "pinyin": "Zhōngwén",
+       "gloss": "Chinese (the language, written)",
+       "tone": [
+        1,
+        2
+       ]
+      },
+      {
+       "t": "，",
+       "tone": []
+      },
+      {
+       "t": "也",
+       "dictId": "w-ye",
+       "pinyin": "yě",
+       "gloss": "also",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "在",
+       "dictId": "w-zai-2",
+       "pinyin": "zài",
+       "gloss": "at",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "图书馆",
+       "pinyin": "túshūguǎn",
+       "gloss": "library (bonus word)",
+       "tone": [
+        2,
+        1,
+        3
+       ]
+      },
+      {
+       "t": "读书",
+       "dictId": "w-dushu",
+       "pinyin": "dúshū",
+       "gloss": "to read (a book)",
+       "tone": [
+        2,
+        1
+       ]
+      },
+      {
+       "t": "。",
+       "tone": []
+      }
+     ],
+     "en": "My friend is a university student. He studies Chinese at university and reads in the library.",
+     "audioId": "aud-hsk1-24-dlg-05",
+     "speaker": "李明"
+    },
+    {
+     "id": "hsk1-24-dlg-06",
+     "zh": "我也学中文。我读中文书，写汉字。",
+     "tokens": [
+      {
+       "t": "我",
+       "dictId": "w-wo",
+       "pinyin": "wǒ",
+       "gloss": "I",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "也",
+       "dictId": "w-ye",
+       "pinyin": "yě",
+       "gloss": "also",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "学",
+       "dictId": "w-xue",
+       "pinyin": "xué",
+       "gloss": "to learn",
+       "tone": [
+        2
+       ]
+      },
+      {
+       "t": "中文",
+       "dictId": "w-zhongwen",
+       "pinyin": "Zhōngwén",
+       "gloss": "Chinese (the language, written)",
+       "tone": [
+        1,
+        2
+       ]
+      },
+      {
+       "t": "。",
+       "tone": []
+      },
+      {
+       "t": "我",
+       "dictId": "w-wo",
+       "pinyin": "wǒ",
+       "gloss": "I",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "读",
+       "dictId": "w-du",
+       "pinyin": "dú",
+       "gloss": "to read",
+       "tone": [
+        2
+       ]
+      },
+      {
+       "t": "中文",
+       "dictId": "w-zhongwen",
+       "pinyin": "Zhōngwén",
+       "gloss": "Chinese (the language, written)",
+       "tone": [
+        1,
+        2
+       ]
+      },
+      {
+       "t": "书",
+       "dictId": "w-shu",
+       "pinyin": "shū",
+       "gloss": "book",
+       "tone": [
+        1
+       ]
+      },
+      {
+       "t": "，",
+       "tone": []
+      },
+      {
+       "t": "写",
+       "dictId": "w-xie-2",
+       "pinyin": "xiě",
+       "gloss": "to write",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "汉字",
+       "dictId": "w-hanzi",
+       "pinyin": "Hànzì",
+       "gloss": "Chinese character",
+       "tone": [
+        4,
+        4
+       ]
+      },
+      {
+       "t": "。",
+       "tone": []
+      }
+     ],
+     "en": "I study Chinese too. I read Chinese books and write characters.",
+     "audioId": "aud-hsk1-24-dlg-06",
+     "speaker": "Anna"
+    },
+    {
+     "id": "hsk1-24-dlg-07",
+     "zh": "你认识多少汉字？",
+     "tokens": [
+      {
+       "t": "你",
+       "dictId": "w-ni",
+       "pinyin": "nǐ",
+       "gloss": "you",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "认识",
+       "dictId": "w-renshi",
+       "pinyin": "rènshi",
+       "gloss": "to know (a person)",
+       "tone": [
+        4,
+        0
+       ]
+      },
+      {
+       "t": "多少",
+       "dictId": "w-duoshao",
+       "pinyin": "duōshao",
+       "gloss": "how many",
+       "tone": [
+        1,
+        0
+       ]
+      },
+      {
+       "t": "汉字",
+       "dictId": "w-hanzi",
+       "pinyin": "Hànzì",
+       "gloss": "Chinese character",
+       "tone": [
+        4,
+        4
+       ]
+      },
+      {
+       "t": "？",
+       "tone": []
+      }
+     ],
+     "en": "How many characters do you know?",
+     "audioId": "aud-hsk1-24-dlg-07",
+     "speaker": "李明"
+    },
+    {
+     "id": "hsk1-24-dlg-08",
+     "zh": "我认识一百个字。汉字很好玩儿！",
+     "tokens": [
+      {
+       "t": "我",
+       "dictId": "w-wo",
+       "pinyin": "wǒ",
+       "gloss": "I",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "认识",
+       "dictId": "w-renshi",
+       "pinyin": "rènshi",
+       "gloss": "to know (a person)",
+       "tone": [
+        4,
+        0
+       ]
+      },
+      {
+       "t": "一",
+       "dictId": "w-yi",
+       "pinyin": "yī",
+       "gloss": "one",
+       "tone": [
+        1
+       ],
+       "spokenPinyin": "yì",
+       "sandhiNote": "一 before a 3rd tone is spoken yì: 一百 yì bǎi."
+      },
+      {
+       "t": "百",
+       "dictId": "w-bai",
+       "pinyin": "bǎi",
+       "gloss": "hundred",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "个",
+       "dictId": "w-ge-2",
+       "pinyin": "gè",
+       "gloss": "general measure word",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "字",
+       "dictId": "w-zi",
+       "pinyin": "zì",
+       "gloss": "character",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "。",
+       "tone": []
+      },
+      {
+       "t": "汉字",
+       "dictId": "w-hanzi",
+       "pinyin": "Hànzì",
+       "gloss": "Chinese character",
+       "tone": [
+        4,
+        4
+       ]
+      },
+      {
+       "t": "很",
+       "dictId": "w-hen",
+       "pinyin": "hěn",
+       "gloss": "very",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "好玩儿",
+       "dictId": "w-haowanr",
+       "pinyin": "hǎowánr",
+       "gloss": "fun",
+       "tone": [
+        3,
+        2,
+        0
+       ]
+      },
+      {
+       "t": "！",
+       "tone": []
+      }
+     ],
+     "en": "I know a hundred characters. Characters are fun!",
+     "audioId": "aud-hsk1-24-dlg-08",
+     "speaker": "Anna"
+    }
+   ]
+  },
+  {
+   "id": "hsk1-24-blk-vocab",
+   "type": "vocab",
+   "titleEn": "New words",
+   "wordIds": [
+    "w-xiaoxue",
+    "w-xiaoxuesheng",
+    "w-zhongxue",
+    "w-zhongxuesheng",
+    "w-daxuesheng",
+    "w-xue",
+    "w-dushu",
+    "w-du",
+    "w-shu",
+    "w-hanzi",
+    "w-zi"
+   ]
+  },
+  {
+   "id": "hsk1-24-blk-grammar",
+   "type": "grammar",
+   "titleEn": "Grammar: 学 a subject, 读 a book",
+   "grammarPointId": "g-xue-du",
+   "explainEn": "School climbs 小学 (primary) → 中学 (middle) → 大学 (university), and students add 生: 小学生, 中学生, 大学生. For learning a subject, speech uses 学 + subject: 学中文, 学汉语. 学习 is broader and more formal — 我在学习 sounds like a report. 读 dú reads a specific text: 读中文书, 读这个字. 读书 dúshū is the set phrase for reading or being in school: 在中学读书, 在图书馆读书. 汉字 are Chinese characters; 字 is a single character or word: 一百个字, a hundred characters.",
+   "pattern": "小学/中学/大学 + 生 · 学 + subject · 读 + book · 读书 (reading / in school)",
+   "examples": [
+    {
+     "id": "hsk1-24-gr-01",
+     "zh": "我在大学学中文。",
+     "tokens": [
+      {
+       "t": "我",
+       "dictId": "w-wo",
+       "pinyin": "wǒ",
+       "gloss": "I",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "在",
+       "dictId": "w-zai-2",
+       "pinyin": "zài",
+       "gloss": "at",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "大学",
+       "dictId": "w-daxue",
+       "pinyin": "dàxué",
+       "gloss": "university",
+       "tone": [
+        4,
+        2
+       ]
+      },
+      {
+       "t": "学",
+       "dictId": "w-xue",
+       "pinyin": "xué",
+       "gloss": "to learn",
+       "tone": [
+        2
+       ]
+      },
+      {
+       "t": "中文",
+       "dictId": "w-zhongwen",
+       "pinyin": "Zhōngwén",
+       "gloss": "Chinese (the language, written)",
+       "tone": [
+        1,
+        2
+       ]
+      },
+      {
+       "t": "。",
+       "tone": []
+      }
+     ],
+     "en": "I study Chinese at university.",
+     "audioId": "aud-hsk1-24-gr-01"
+    },
+    {
+     "id": "hsk1-24-gr-02",
+     "zh": "我读这本书。",
+     "tokens": [
+      {
+       "t": "我",
+       "dictId": "w-wo",
+       "pinyin": "wǒ",
+       "gloss": "I",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "读",
+       "dictId": "w-du",
+       "pinyin": "dú",
+       "gloss": "to read",
+       "tone": [
+        2
+       ]
+      },
+      {
+       "t": "这",
+       "dictId": "w-zhe",
+       "pinyin": "zhè",
+       "gloss": "this",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "本",
+       "dictId": "w-ben",
+       "pinyin": "běn",
+       "gloss": "measure word for books and notebooks",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "书",
+       "dictId": "w-shu",
+       "pinyin": "shū",
+       "gloss": "book",
+       "tone": [
+        1
+       ]
+      },
+      {
+       "t": "。",
+       "tone": []
+      }
+     ],
+     "en": "I am reading this book.",
+     "audioId": "aud-hsk1-24-gr-02"
+    },
+    {
+     "id": "hsk1-24-gr-03",
+     "zh": "这个汉字我不认识。",
+     "tokens": [
+      {
+       "t": "这个",
+       "dictId": "w-zhege",
+       "pinyin": "zhège",
+       "gloss": "this one",
+       "tone": [
+        4,
+        0
+       ]
+      },
+      {
+       "t": "汉字",
+       "dictId": "w-hanzi",
+       "pinyin": "Hànzì",
+       "gloss": "Chinese character",
+       "tone": [
+        4,
+        4
+       ]
+      },
+      {
+       "t": "我",
+       "dictId": "w-wo",
+       "pinyin": "wǒ",
+       "gloss": "I",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "不",
+       "dictId": "w-bu",
+       "pinyin": "bù",
+       "gloss": "not (negation)",
+       "tone": [
+        4
+       ],
+       "spokenPinyin": "bú",
+       "sandhiNote": "不 is bù, but before a 4th tone it is spoken bú."
+      },
+      {
+       "t": "认识",
+       "dictId": "w-renshi",
+       "pinyin": "rènshi",
+       "gloss": "to know (a person)",
+       "tone": [
+        4,
+        0
+       ]
+      },
+      {
+       "t": "。",
+       "tone": []
+      }
+     ],
+     "en": "I do not know this character.",
+     "audioId": "aud-hsk1-24-gr-03"
+    }
+   ],
+   "items": [
+    {
+     "id": "hsk1-24-gr-d1",
+     "kind": "fill-blank",
+     "promptEn": "我读这 ___ 书。(this book)",
+     "options": [
+      "本",
+      "件",
+      "只"
+     ],
+     "answer": "本",
+     "dictId": "w-shu",
+     "explainEn": "Books take the measure word 本."
+    },
+    {
+     "id": "hsk1-24-gr-d2",
+     "kind": "choose-meaning",
+     "promptEn": "中学生 means…",
+     "options": [
+      "middle-school student",
+      "Chinese student",
+      "university student"
+     ],
+     "answer": "middle-school student",
+     "dictId": "w-zhongxuesheng"
+    }
+   ]
+  },
+  {
+   "id": "hsk1-24-blk-listening",
+   "type": "listening",
+   "titleEn": "Listening",
+   "items": [
+    {
+     "id": "hsk1-24-l1",
+     "kind": "choose-meaning",
+     "promptEn": "Where does his sister study?",
+     "options": [
+      "at a middle school",
+      "at a primary school",
+      "at university"
+     ],
+     "answer": "at a middle school",
+     "dictId": "w-zhongxue",
+     "sentence": {
+      "id": "hsk1-24-ls-01",
+      "zh": "我妹妹在中学读书。",
+      "tokens": [
+       {
+        "t": "我",
+        "dictId": "w-wo",
+        "pinyin": "wǒ",
+        "gloss": "I",
+        "tone": [
+         3
+        ]
+       },
+       {
+        "t": "妹妹",
+        "dictId": "w-meimei",
+        "pinyin": "mèimei",
+        "gloss": "younger sister",
+        "tone": [
+         4,
+         0
+        ]
+       },
+       {
+        "t": "在",
+        "dictId": "w-zai-2",
+        "pinyin": "zài",
+        "gloss": "at",
+        "tone": [
+         4
+        ]
+       },
+       {
+        "t": "中学",
+        "dictId": "w-zhongxue",
+        "pinyin": "zhōngxué",
+        "gloss": "middle school",
+        "tone": [
+         1,
+         2
+        ]
+       },
+       {
+        "t": "读书",
+        "dictId": "w-dushu",
+        "pinyin": "dúshū",
+        "gloss": "to read (a book)",
+        "tone": [
+         2,
+         1
+        ]
+       },
+       {
+        "t": "。",
+        "tone": []
+       }
+      ],
+      "en": "My younger sister studies at a middle school.",
+      "audioId": "aud-hsk1-24-ls-01",
+      "speaker": "李明"
+     }
+    },
+    {
+     "id": "hsk1-24-l2",
+     "kind": "choose-meaning",
+     "promptEn": "How many characters does she know?",
+     "options": [
+      "a hundred",
+      "fifty",
+      "ten"
+     ],
+     "answer": "a hundred",
+     "dictId": "w-zi",
+     "sentence": {
+      "id": "hsk1-24-ls-02",
+      "zh": "我认识一百个字。",
+      "tokens": [
+       {
+        "t": "我",
+        "dictId": "w-wo",
+        "pinyin": "wǒ",
+        "gloss": "I",
+        "tone": [
+         3
+        ]
+       },
+       {
+        "t": "认识",
+        "dictId": "w-renshi",
+        "pinyin": "rènshi",
+        "gloss": "to know (a person)",
+        "tone": [
+         4,
+         0
+        ]
+       },
+       {
+        "t": "一",
+        "dictId": "w-yi",
+        "pinyin": "yī",
+        "gloss": "one",
+        "tone": [
+         1
+        ],
+        "spokenPinyin": "yì",
+        "sandhiNote": "一 before a 3rd tone is spoken yì: 一百 yì bǎi."
+       },
+       {
+        "t": "百",
+        "dictId": "w-bai",
+        "pinyin": "bǎi",
+        "gloss": "hundred",
+        "tone": [
+         3
+        ]
+       },
+       {
+        "t": "个",
+        "dictId": "w-ge-2",
+        "pinyin": "gè",
+        "gloss": "general measure word",
+        "tone": [
+         4
+        ]
+       },
+       {
+        "t": "字",
+        "dictId": "w-zi",
+        "pinyin": "zì",
+        "gloss": "character",
+        "tone": [
+         4
+        ]
+       },
+       {
+        "t": "。",
+        "tone": []
+       }
+      ],
+      "en": "I know a hundred characters.",
+      "audioId": "aud-hsk1-24-ls-02",
+      "speaker": "Anna"
+     }
+    },
+    {
+     "id": "hsk1-24-l3",
+     "kind": "choose-meaning",
+     "promptEn": "What does his friend study?",
+     "options": [
+      "Chinese at university",
+      "homework at school",
+      "characters at home"
+     ],
+     "answer": "Chinese at university",
+     "dictId": "w-daxuesheng",
+     "sentence": {
+      "id": "hsk1-24-ls-03",
+      "zh": "我朋友是大学生，在大学学中文。",
+      "tokens": [
+       {
+        "t": "我",
+        "dictId": "w-wo",
+        "pinyin": "wǒ",
+        "gloss": "I",
+        "tone": [
+         3
+        ]
+       },
+       {
+        "t": "朋友",
+        "dictId": "w-pengyou",
+        "pinyin": "péngyou",
+        "gloss": "friend",
+        "tone": [
+         2,
+         0
+        ]
+       },
+       {
+        "t": "是",
+        "dictId": "w-shi-3",
+        "pinyin": "shì",
+        "gloss": "to be",
+        "tone": [
+         4
+        ]
+       },
+       {
+        "t": "大学生",
+        "dictId": "w-daxuesheng",
+        "pinyin": "dàxuéshēng",
+        "gloss": "university student",
+        "tone": [
+         4,
+         2,
+         1
+        ]
+       },
+       {
+        "t": "，",
+        "tone": []
+       },
+       {
+        "t": "在",
+        "dictId": "w-zai-2",
+        "pinyin": "zài",
+        "gloss": "at",
+        "tone": [
+         4
+        ]
+       },
+       {
+        "t": "大学",
+        "dictId": "w-daxue",
+        "pinyin": "dàxué",
+        "gloss": "university",
+        "tone": [
+         4,
+         2
+        ]
+       },
+       {
+        "t": "学",
+        "dictId": "w-xue",
+        "pinyin": "xué",
+        "gloss": "to learn",
+        "tone": [
+         2
+        ]
+       },
+       {
+        "t": "中文",
+        "dictId": "w-zhongwen",
+        "pinyin": "Zhōngwén",
+        "gloss": "Chinese (the language, written)",
+        "tone": [
+         1,
+         2
+        ]
+       },
+       {
+        "t": "。",
+        "tone": []
+       }
+      ],
+      "en": "My friend is a university student; he studies Chinese at university.",
+      "audioId": "aud-hsk1-24-ls-03",
+      "speaker": "李明"
+     }
+    }
+   ]
+  },
+  {
+   "id": "hsk1-24-blk-speaking",
+   "type": "speaking",
+   "titleEn": "Speaking: shadow and compare",
+   "sentenceIds": [
+    "hsk1-24-dlg-06",
+    "hsk1-24-dlg-08"
+   ]
+  },
+  {
+   "id": "hsk1-24-blk-roleplay",
+   "type": "roleplay",
+   "titleEn": "Roleplay: learning Chinese",
+   "sceneEn": "Li Ming asks about your Chinese. You study Chinese, read Chinese books, and know a hundred characters.",
+   "startNodeId": "n1",
+   "nodes": [
+    {
+     "id": "n1",
+     "speaker": "npc",
+     "sentence": {
+      "id": "hsk1-24-rp-01",
+      "zh": "你学什么？",
+      "tokens": [
+       {
+        "t": "你",
+        "dictId": "w-ni",
+        "pinyin": "nǐ",
+        "gloss": "you",
+        "tone": [
+         3
+        ]
+       },
+       {
+        "t": "学",
+        "dictId": "w-xue",
+        "pinyin": "xué",
+        "gloss": "to learn",
+        "tone": [
+         2
+        ]
+       },
+       {
+        "t": "什么",
+        "dictId": "w-shenme",
+        "pinyin": "shénme",
+        "gloss": "what",
+        "tone": [
+         2,
+         0
+        ]
+       },
+       {
+        "t": "？",
+        "tone": []
+       }
+      ],
+      "en": "What do you study?",
+      "audioId": "aud-hsk1-24-rp-01",
+      "speaker": "李明"
+     },
+     "next": "n2"
+    },
+    {
+     "id": "n2",
+     "speaker": "learner",
+     "promptEn": "Say you study Chinese and read Chinese books.",
+     "speakMode": "choice-then-record",
+     "choices": [
+      {
+       "id": "c1",
+       "correct": true,
+       "feedbackEn": "学中文, 读中文书 — subject with 学, book with 读.",
+       "next": "n3",
+       "sentence": {
+        "id": "hsk1-24-rp-02",
+        "zh": "我学中文，我读中文书。",
+        "tokens": [
+         {
+          "t": "我",
+          "dictId": "w-wo",
+          "pinyin": "wǒ",
+          "gloss": "I",
+          "tone": [
+           3
+          ]
+         },
+         {
+          "t": "学",
+          "dictId": "w-xue",
+          "pinyin": "xué",
+          "gloss": "to learn",
+          "tone": [
+           2
+          ]
+         },
+         {
+          "t": "中文",
+          "dictId": "w-zhongwen",
+          "pinyin": "Zhōngwén",
+          "gloss": "Chinese (the language, written)",
+          "tone": [
+           1,
+           2
+          ]
+         },
+         {
+          "t": "，",
+          "tone": []
+         },
+         {
+          "t": "我",
+          "dictId": "w-wo",
+          "pinyin": "wǒ",
+          "gloss": "I",
+          "tone": [
+           3
+          ]
+         },
+         {
+          "t": "读",
+          "dictId": "w-du",
+          "pinyin": "dú",
+          "gloss": "to read",
+          "tone": [
+           2
+          ]
+         },
+         {
+          "t": "中文",
+          "dictId": "w-zhongwen",
+          "pinyin": "Zhōngwén",
+          "gloss": "Chinese (the language, written)",
+          "tone": [
+           1,
+           2
+          ]
+         },
+         {
+          "t": "书",
+          "dictId": "w-shu",
+          "pinyin": "shū",
+          "gloss": "book",
+          "tone": [
+           1
+          ]
+         },
+         {
+          "t": "。",
+          "tone": []
+         }
+        ],
+        "en": "I study Chinese and read Chinese books.",
+        "audioId": "aud-hsk1-24-rp-02",
+        "speaker": "Anna"
+       }
+      },
+      {
+       "id": "c2",
+       "correct": false,
+       "feedbackEn": "我中文学 puts Chinese before the learning. Verb first: 我学中文.",
+       "next": "n2",
+       "sentence": {
+        "id": "hsk1-24-rp-03",
+        "zh": "我中文学。",
+        "tokens": [
+         {
+          "t": "我",
+          "dictId": "w-wo",
+          "pinyin": "wǒ",
+          "gloss": "I",
+          "tone": [
+           3
+          ]
+         },
+         {
+          "t": "中文",
+          "dictId": "w-zhongwen",
+          "pinyin": "Zhōngwén",
+          "gloss": "Chinese (the language, written)",
+          "tone": [
+           1,
+           2
+          ]
+         },
+         {
+          "t": "学",
+          "dictId": "w-xue",
+          "pinyin": "xué",
+          "gloss": "to learn",
+          "tone": [
+           2
+          ]
+         },
+         {
+          "t": "。",
+          "tone": []
+         }
+        ],
+        "en": "(word order error)",
+        "audioId": "aud-hsk1-24-rp-03",
+        "speaker": "Anna"
+       }
+      }
+     ]
+    },
+    {
+     "id": "n3",
+     "speaker": "npc",
+     "sentence": {
+      "id": "hsk1-24-rp-04",
+      "zh": "你认识多少汉字？",
+      "tokens": [
+       {
+        "t": "你",
+        "dictId": "w-ni",
+        "pinyin": "nǐ",
+        "gloss": "you",
+        "tone": [
+         3
+        ]
+       },
+       {
+        "t": "认识",
+        "dictId": "w-renshi",
+        "pinyin": "rènshi",
+        "gloss": "to know (a person)",
+        "tone": [
+         4,
+         0
+        ]
+       },
+       {
+        "t": "多少",
+        "dictId": "w-duoshao",
+        "pinyin": "duōshao",
+        "gloss": "how many",
+        "tone": [
+         1,
+         0
+        ]
+       },
+       {
+        "t": "汉字",
+        "dictId": "w-hanzi",
+        "pinyin": "Hànzì",
+        "gloss": "Chinese character",
+        "tone": [
+         4,
+         4
+        ]
+       },
+       {
+        "t": "？",
+        "tone": []
+       }
+      ],
+      "en": "How many characters do you know?",
+      "audioId": "aud-hsk1-24-rp-04",
+      "speaker": "李明"
+     },
+     "next": "n4"
+    },
+    {
+     "id": "n4",
+     "speaker": "learner",
+     "promptEn": "Say you know a hundred characters.",
+     "speakMode": "choice-then-record",
+     "choices": [
+      {
+       "id": "c1",
+       "correct": true,
+       "feedbackEn": "一百个字, measure word in place. A hundred down, a lifetime to go.",
+       "next": "end",
+       "sentence": {
+        "id": "hsk1-24-rp-05",
+        "zh": "我认识一百个字。",
+        "tokens": [
+         {
+          "t": "我",
+          "dictId": "w-wo",
+          "pinyin": "wǒ",
+          "gloss": "I",
+          "tone": [
+           3
+          ]
+         },
+         {
+          "t": "认识",
+          "dictId": "w-renshi",
+          "pinyin": "rènshi",
+          "gloss": "to know (a person)",
+          "tone": [
+           4,
+           0
+          ]
+         },
+         {
+          "t": "一",
+          "dictId": "w-yi",
+          "pinyin": "yī",
+          "gloss": "one",
+          "tone": [
+           1
+          ],
+          "spokenPinyin": "yì",
+          "sandhiNote": "一 before a 3rd tone is spoken yì: 一百 yì bǎi."
+         },
+         {
+          "t": "百",
+          "dictId": "w-bai",
+          "pinyin": "bǎi",
+          "gloss": "hundred",
+          "tone": [
+           3
+          ]
+         },
+         {
+          "t": "个",
+          "dictId": "w-ge-2",
+          "pinyin": "gè",
+          "gloss": "general measure word",
+          "tone": [
+           4
+          ]
+         },
+         {
+          "t": "字",
+          "dictId": "w-zi",
+          "pinyin": "zì",
+          "gloss": "character",
+          "tone": [
+           4
+          ]
+         },
+         {
+          "t": "。",
+          "tone": []
+         }
+        ],
+        "en": "I know a hundred characters.",
+        "audioId": "aud-hsk1-24-rp-05",
+        "speaker": "Anna"
+       }
+      },
+      {
+       "id": "c2",
+       "correct": false,
+       "feedbackEn": "一百字个 leaves 个 stranded at the end. Number, measure, noun: 一百个字.",
+       "next": "n4",
+       "sentence": {
+        "id": "hsk1-24-rp-06",
+        "zh": "我认识一百字个。",
+        "tokens": [
+         {
+          "t": "我",
+          "dictId": "w-wo",
+          "pinyin": "wǒ",
+          "gloss": "I",
+          "tone": [
+           3
+          ]
+         },
+         {
+          "t": "认识",
+          "dictId": "w-renshi",
+          "pinyin": "rènshi",
+          "gloss": "to know (a person)",
+          "tone": [
+           4,
+           0
+          ]
+         },
+         {
+          "t": "一",
+          "dictId": "w-yi",
+          "pinyin": "yī",
+          "gloss": "one",
+          "tone": [
+           1
+          ],
+          "spokenPinyin": "yì",
+          "sandhiNote": "一 before a 3rd tone is spoken yì: 一百 yì bǎi."
+         },
+         {
+          "t": "百",
+          "dictId": "w-bai",
+          "pinyin": "bǎi",
+          "gloss": "hundred",
+          "tone": [
+           3
+          ]
+         },
+         {
+          "t": "字",
+          "dictId": "w-zi",
+          "pinyin": "zì",
+          "gloss": "character",
+          "tone": [
+           4
+          ]
+         },
+         {
+          "t": "个",
+          "dictId": "w-ge-2",
+          "pinyin": "gè",
+          "gloss": "general measure word",
+          "tone": [
+           4
+          ]
+         },
+         {
+          "t": "。",
+          "tone": []
+         }
+        ],
+        "en": "(measure word error)",
+        "audioId": "aud-hsk1-24-rp-06",
+        "speaker": "Anna"
+       }
+      }
+     ]
+    },
+    {
+     "id": "end",
+     "speaker": "system",
+     "summaryEn": "You talked about school stages and your hundred characters."
+    }
+   ]
+  },
+  {
+   "id": "hsk1-24-blk-writing",
+   "type": "writing",
+   "titleEn": "Writing: stroke order (optional)",
+   "charIds": [
+    "学",
+    "书",
+    "字",
+    "读"
+   ],
+   "mode": "trace"
+  },
+  {
+   "id": "hsk1-24-blk-quiz",
+   "type": "quiz",
+   "titleEn": "Lesson check",
+   "items": [
+    {
+     "id": "hsk1-24-q1",
+     "kind": "choose-meaning",
+     "promptEn": "小学 means…",
+     "options": [
+      "primary school",
+      "middle school",
+      "university"
+     ],
+     "answer": "primary school",
+     "dictId": "w-xiaoxue"
+    },
+    {
+     "id": "hsk1-24-q2",
+     "kind": "choose-meaning",
+     "promptEn": "大学生 means…",
+     "options": [
+      "university student",
+      "big student",
+      "teacher"
+     ],
+     "answer": "university student",
+     "dictId": "w-daxuesheng"
+    },
+    {
+     "id": "hsk1-24-q3",
+     "kind": "fill-blank",
+     "promptEn": "我 ___ 中文。(study Chinese)",
+     "options": [
+      "学",
+      "读",
+      "写"
+     ],
+     "answer": "学",
+     "dictId": "w-xue"
+    },
+    {
+     "id": "hsk1-24-q4",
+     "kind": "choose-pinyin",
+     "promptEn": "汉字 (Chinese character) is pronounced…",
+     "options": [
+      "Hànzì",
+      "Hánzì",
+      "Hànzī"
+     ],
+     "answer": "Hànzì",
+     "dictId": "w-hanzi"
+    },
+    {
+     "id": "hsk1-24-q5",
+     "kind": "choose-meaning",
+     "promptEn": "读书 can mean…",
+     "options": [
+      "reading, or being in school",
+      "writing homework",
+      "teaching"
+     ],
+     "answer": "reading, or being in school",
+     "dictId": "w-dushu"
+    }
+   ]
+  }
+ ]
+}

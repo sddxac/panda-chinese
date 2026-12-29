@@ -1,0 +1,1695 @@
+{
+ "schemaVersion": 1,
+ "contentVersion": "2026-12-29-m2-batch3",
+ "lessonId": "hsk1-18",
+ "stage": "hsk1",
+ "order": 118,
+ "titleEn": "Describing things",
+ "titleZh": "我的新手机",
+ "canDoEn": "Describe things and people: big, small, new, busy, pretty, fun.",
+ "newWordIds": [
+  "w-da",
+  "w-xiao",
+  "w-xin",
+  "w-hao",
+  "w-mang",
+  "w-shao",
+  "w-duo",
+  "w-piaoliang",
+  "w-haowanr"
+ ],
+ "newCharIds": [
+  "大",
+  "小",
+  "新",
+  "好",
+  "忙",
+  "少",
+  "多",
+  "漂",
+  "亮",
+  "玩",
+  "儿"
+ ],
+ "grammarPointIds": [
+  "g-adjectives"
+ ],
+ "cultureNote": "漂亮 praises beauty, often of women, clothes or scenery. 好看 is broader and safer for people, photos, films and design. When unsure, 好看 compliments without sounding too intense.",
+ "blocks": [
+  {
+   "id": "hsk1-18-blk-dialogue",
+   "type": "dialogue",
+   "titleEn": "Dialogue: a new phone and a small cat",
+   "sceneEn": "Li Ming shows Anna his new phone; Anna is busy today but free tomorrow. Bonus word: 开心 kāixīn = happy (the everyday word; 高兴 is a little formal).",
+   "sentences": [
+    {
+     "id": "hsk1-18-dlg-01",
+     "zh": "这是我的新手机。",
+     "tokens": [
+      {
+       "t": "这",
+       "dictId": "w-zhe",
+       "pinyin": "zhè",
+       "gloss": "this",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "是",
+       "dictId": "w-shi-3",
+       "pinyin": "shì",
+       "gloss": "to be",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "我",
+       "dictId": "w-wo",
+       "pinyin": "wǒ",
+       "gloss": "I",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "的",
+       "dictId": "w-de",
+       "pinyin": "de",
+       "gloss": "particle marking possession or attributes",
+       "tone": [
+        0
+       ]
+      },
+      {
+       "t": "新",
+       "dictId": "w-xin",
+       "pinyin": "xīn",
+       "gloss": "new",
+       "tone": [
+        1
+       ]
+      },
+      {
+       "t": "手机",
+       "dictId": "w-shouji",
+       "pinyin": "shǒujī",
+       "gloss": "mobile phone",
+       "tone": [
+        3,
+        1
+       ]
+      },
+      {
+       "t": "。",
+       "tone": []
+      }
+     ],
+     "en": "This is my new phone.",
+     "audioId": "aud-hsk1-18-dlg-01",
+     "speaker": "李明"
+    },
+    {
+     "id": "hsk1-18-dlg-02",
+     "zh": "手机很大，也很好。",
+     "tokens": [
+      {
+       "t": "手机",
+       "dictId": "w-shouji",
+       "pinyin": "shǒujī",
+       "gloss": "mobile phone",
+       "tone": [
+        3,
+        1
+       ]
+      },
+      {
+       "t": "很",
+       "dictId": "w-hen",
+       "pinyin": "hěn",
+       "gloss": "very",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "大",
+       "dictId": "w-da",
+       "pinyin": "dà",
+       "gloss": "big",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "，",
+       "tone": []
+      },
+      {
+       "t": "也",
+       "dictId": "w-ye",
+       "pinyin": "yě",
+       "gloss": "also",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "很",
+       "dictId": "w-hen",
+       "pinyin": "hěn",
+       "gloss": "very",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "好",
+       "dictId": "w-hao",
+       "pinyin": "hǎo",
+       "gloss": "good",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "。",
+       "tone": []
+      }
+     ],
+     "en": "The phone is big, and very good.",
+     "audioId": "aud-hsk1-18-dlg-02",
+     "speaker": "Anna"
+    },
+    {
+     "id": "hsk1-18-dlg-03",
+     "zh": "你今天忙吗？",
+     "tokens": [
+      {
+       "t": "你",
+       "dictId": "w-ni",
+       "pinyin": "nǐ",
+       "gloss": "you",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "今天",
+       "dictId": "w-jintian",
+       "pinyin": "jīntiān",
+       "gloss": "today",
+       "tone": [
+        1,
+        1
+       ]
+      },
+      {
+       "t": "忙",
+       "dictId": "w-mang",
+       "pinyin": "máng",
+       "gloss": "busy",
+       "tone": [
+        2
+       ]
+      },
+      {
+       "t": "吗",
+       "dictId": "w-ma",
+       "pinyin": "ma",
+       "gloss": "question particle",
+       "tone": [
+        0
+       ]
+      },
+      {
+       "t": "？",
+       "tone": []
+      }
+     ],
+     "en": "Are you busy today?",
+     "audioId": "aud-hsk1-18-dlg-03",
+     "speaker": "李明"
+    },
+    {
+     "id": "hsk1-18-dlg-04",
+     "zh": "我很忙，工作很多。",
+     "tokens": [
+      {
+       "t": "我",
+       "dictId": "w-wo",
+       "pinyin": "wǒ",
+       "gloss": "I",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "很",
+       "dictId": "w-hen",
+       "pinyin": "hěn",
+       "gloss": "very",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "忙",
+       "dictId": "w-mang",
+       "pinyin": "máng",
+       "gloss": "busy",
+       "tone": [
+        2
+       ]
+      },
+      {
+       "t": "，",
+       "tone": []
+      },
+      {
+       "t": "工作",
+       "dictId": "w-gongzuo",
+       "pinyin": "gōngzuò",
+       "gloss": "work",
+       "tone": [
+        1,
+        4
+       ]
+      },
+      {
+       "t": "很",
+       "dictId": "w-hen",
+       "pinyin": "hěn",
+       "gloss": "very",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "多",
+       "dictId": "w-duo",
+       "pinyin": "duō",
+       "gloss": "many",
+       "tone": [
+        1
+       ]
+      },
+      {
+       "t": "。",
+       "tone": []
+      }
+     ],
+     "en": "I am very busy — lots of work.",
+     "audioId": "aud-hsk1-18-dlg-04",
+     "speaker": "Anna"
+    },
+    {
+     "id": "hsk1-18-dlg-05",
+     "zh": "明天你忙吗？",
+     "tokens": [
+      {
+       "t": "明天",
+       "dictId": "w-mingtian",
+       "pinyin": "míngtiān",
+       "gloss": "tomorrow",
+       "tone": [
+        2,
+        1
+       ]
+      },
+      {
+       "t": "你",
+       "dictId": "w-ni",
+       "pinyin": "nǐ",
+       "gloss": "you",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "忙",
+       "dictId": "w-mang",
+       "pinyin": "máng",
+       "gloss": "busy",
+       "tone": [
+        2
+       ]
+      },
+      {
+       "t": "吗",
+       "dictId": "w-ma",
+       "pinyin": "ma",
+       "gloss": "question particle",
+       "tone": [
+        0
+       ]
+      },
+      {
+       "t": "？",
+       "tone": []
+      }
+     ],
+     "en": "Are you busy tomorrow?",
+     "audioId": "aud-hsk1-18-dlg-05",
+     "speaker": "李明"
+    },
+    {
+     "id": "hsk1-18-dlg-06",
+     "zh": "明天我不忙，工作很少。你的新衣服很漂亮。",
+     "tokens": [
+      {
+       "t": "明天",
+       "dictId": "w-mingtian",
+       "pinyin": "míngtiān",
+       "gloss": "tomorrow",
+       "tone": [
+        2,
+        1
+       ]
+      },
+      {
+       "t": "我",
+       "dictId": "w-wo",
+       "pinyin": "wǒ",
+       "gloss": "I",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "不",
+       "dictId": "w-bu",
+       "pinyin": "bù",
+       "gloss": "not (negation)",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "忙",
+       "dictId": "w-mang",
+       "pinyin": "máng",
+       "gloss": "busy",
+       "tone": [
+        2
+       ]
+      },
+      {
+       "t": "，",
+       "tone": []
+      },
+      {
+       "t": "工作",
+       "dictId": "w-gongzuo",
+       "pinyin": "gōngzuò",
+       "gloss": "work",
+       "tone": [
+        1,
+        4
+       ]
+      },
+      {
+       "t": "很",
+       "dictId": "w-hen",
+       "pinyin": "hěn",
+       "gloss": "very",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "少",
+       "dictId": "w-shao",
+       "pinyin": "shǎo",
+       "gloss": "few",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "。",
+       "tone": []
+      },
+      {
+       "t": "你",
+       "dictId": "w-ni",
+       "pinyin": "nǐ",
+       "gloss": "you",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "的",
+       "dictId": "w-de",
+       "pinyin": "de",
+       "gloss": "particle marking possession or attributes",
+       "tone": [
+        0
+       ]
+      },
+      {
+       "t": "新",
+       "dictId": "w-xin",
+       "pinyin": "xīn",
+       "gloss": "new",
+       "tone": [
+        1
+       ]
+      },
+      {
+       "t": "衣服",
+       "dictId": "w-yifu",
+       "pinyin": "yīfu",
+       "gloss": "clothes",
+       "tone": [
+        1,
+        0
+       ]
+      },
+      {
+       "t": "很",
+       "dictId": "w-hen",
+       "pinyin": "hěn",
+       "gloss": "very",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "漂亮",
+       "dictId": "w-piaoliang",
+       "pinyin": "piàoliang",
+       "gloss": "pretty",
+       "tone": [
+        4,
+        0
+       ]
+      },
+      {
+       "t": "。",
+       "tone": []
+      }
+     ],
+     "en": "Tomorrow I am not busy — little work. Your new clothes are pretty.",
+     "audioId": "aud-hsk1-18-dlg-06",
+     "speaker": "Anna"
+    },
+    {
+     "id": "hsk1-18-dlg-07",
+     "zh": "我家的小猫很小，也很好玩儿。",
+     "tokens": [
+      {
+       "t": "我",
+       "dictId": "w-wo",
+       "pinyin": "wǒ",
+       "gloss": "I",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "家",
+       "dictId": "w-jia",
+       "pinyin": "jiā",
+       "gloss": "home",
+       "tone": [
+        1
+       ]
+      },
+      {
+       "t": "的",
+       "dictId": "w-de",
+       "pinyin": "de",
+       "gloss": "particle marking possession or attributes",
+       "tone": [
+        0
+       ]
+      },
+      {
+       "t": "小",
+       "dictId": "w-xiao",
+       "pinyin": "xiǎo",
+       "gloss": "small",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "猫",
+       "dictId": "w-mao",
+       "pinyin": "māo",
+       "gloss": "cat",
+       "tone": [
+        1
+       ]
+      },
+      {
+       "t": "很",
+       "dictId": "w-hen",
+       "pinyin": "hěn",
+       "gloss": "very",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "小",
+       "dictId": "w-xiao",
+       "pinyin": "xiǎo",
+       "gloss": "small",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "，",
+       "tone": []
+      },
+      {
+       "t": "也",
+       "dictId": "w-ye",
+       "pinyin": "yě",
+       "gloss": "also",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "很",
+       "dictId": "w-hen",
+       "pinyin": "hěn",
+       "gloss": "very",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "好玩儿",
+       "dictId": "w-haowanr",
+       "pinyin": "hǎowánr",
+       "gloss": "fun",
+       "tone": [
+        3,
+        2,
+        0
+       ]
+      },
+      {
+       "t": "。",
+       "tone": []
+      }
+     ],
+     "en": "My cat is small, and a lot of fun.",
+     "audioId": "aud-hsk1-18-dlg-07",
+     "speaker": "李明"
+    },
+    {
+     "id": "hsk1-18-dlg-08",
+     "zh": "我今天很开心，小猫真好玩儿。",
+     "tokens": [
+      {
+       "t": "我",
+       "dictId": "w-wo",
+       "pinyin": "wǒ",
+       "gloss": "I",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "今天",
+       "dictId": "w-jintian",
+       "pinyin": "jīntiān",
+       "gloss": "today",
+       "tone": [
+        1,
+        1
+       ]
+      },
+      {
+       "t": "很",
+       "dictId": "w-hen",
+       "pinyin": "hěn",
+       "gloss": "very",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "开心",
+       "pinyin": "kāixīn",
+       "gloss": "happy (bonus word)",
+       "tone": [
+        1,
+        1
+       ]
+      },
+      {
+       "t": "，",
+       "tone": []
+      },
+      {
+       "t": "小",
+       "dictId": "w-xiao",
+       "pinyin": "xiǎo",
+       "gloss": "small",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "猫",
+       "dictId": "w-mao",
+       "pinyin": "māo",
+       "gloss": "cat",
+       "tone": [
+        1
+       ]
+      },
+      {
+       "t": "真",
+       "dictId": "w-zhen",
+       "pinyin": "zhēn",
+       "gloss": "really",
+       "tone": [
+        1
+       ]
+      },
+      {
+       "t": "好玩儿",
+       "dictId": "w-haowanr",
+       "pinyin": "hǎowánr",
+       "gloss": "fun",
+       "tone": [
+        3,
+        2,
+        0
+       ]
+      },
+      {
+       "t": "。",
+       "tone": []
+      }
+     ],
+     "en": "I am very happy today — the little cat is really fun.",
+     "audioId": "aud-hsk1-18-dlg-08",
+     "speaker": "Anna"
+    }
+   ]
+  },
+  {
+   "id": "hsk1-18-blk-vocab",
+   "type": "vocab",
+   "titleEn": "New words",
+   "wordIds": [
+    "w-da",
+    "w-xiao",
+    "w-xin",
+    "w-hao",
+    "w-mang",
+    "w-shao",
+    "w-duo",
+    "w-piaoliang",
+    "w-haowanr"
+   ]
+  },
+  {
+   "id": "hsk1-18-blk-grammar",
+   "type": "grammar",
+   "titleEn": "Grammar: adjectives are verbs here",
+   "grammarPointId": "g-adjectives",
+   "explainEn": "Adjectives work like verbs: 手机很大 (the phone is big) needs no 是 — adding 是 sounds like a correction. Degree words sit in front: 很 (very, often just the default link), 真 (really), 太…了 (too), 非常 (very, formal), 挺…的 (pretty, casual). 多 duō (many) and 少 shǎo (few) describe amounts after a noun: 工作很多， 工作很少. 漂亮 praises beauty — clothes, scenery, people; for films, photos and design, 好看 (lesson 20) is the broader, safer compliment. 好玩儿 is fun for activities, places and cats.",
+   "pattern": "noun + 很/真 + adjective · 工作很多/很少",
+   "examples": [
+    {
+     "id": "hsk1-18-gr-01",
+     "zh": "我的工作很多。",
+     "tokens": [
+      {
+       "t": "我",
+       "dictId": "w-wo",
+       "pinyin": "wǒ",
+       "gloss": "I",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "的",
+       "dictId": "w-de",
+       "pinyin": "de",
+       "gloss": "particle marking possession or attributes",
+       "tone": [
+        0
+       ]
+      },
+      {
+       "t": "工作",
+       "dictId": "w-gongzuo",
+       "pinyin": "gōngzuò",
+       "gloss": "work",
+       "tone": [
+        1,
+        4
+       ]
+      },
+      {
+       "t": "很",
+       "dictId": "w-hen",
+       "pinyin": "hěn",
+       "gloss": "very",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "多",
+       "dictId": "w-duo",
+       "pinyin": "duō",
+       "gloss": "many",
+       "tone": [
+        1
+       ]
+      },
+      {
+       "t": "。",
+       "tone": []
+      }
+     ],
+     "en": "I have a lot of work.",
+     "audioId": "aud-hsk1-18-gr-01"
+    },
+    {
+     "id": "hsk1-18-gr-02",
+     "zh": "衣服很新。",
+     "tokens": [
+      {
+       "t": "衣服",
+       "dictId": "w-yifu",
+       "pinyin": "yīfu",
+       "gloss": "clothes",
+       "tone": [
+        1,
+        0
+       ]
+      },
+      {
+       "t": "很",
+       "dictId": "w-hen",
+       "pinyin": "hěn",
+       "gloss": "very",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "新",
+       "dictId": "w-xin",
+       "pinyin": "xīn",
+       "gloss": "new",
+       "tone": [
+        1
+       ]
+      },
+      {
+       "t": "。",
+       "tone": []
+      }
+     ],
+     "en": "The clothes are new.",
+     "audioId": "aud-hsk1-18-gr-02"
+    },
+    {
+     "id": "hsk1-18-gr-03",
+     "zh": "小猫很好玩儿。",
+     "tokens": [
+      {
+       "t": "小",
+       "dictId": "w-xiao",
+       "pinyin": "xiǎo",
+       "gloss": "small",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "猫",
+       "dictId": "w-mao",
+       "pinyin": "māo",
+       "gloss": "cat",
+       "tone": [
+        1
+       ]
+      },
+      {
+       "t": "很",
+       "dictId": "w-hen",
+       "pinyin": "hěn",
+       "gloss": "very",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "好玩儿",
+       "dictId": "w-haowanr",
+       "pinyin": "hǎowánr",
+       "gloss": "fun",
+       "tone": [
+        3,
+        2,
+        0
+       ]
+      },
+      {
+       "t": "。",
+       "tone": []
+      }
+     ],
+     "en": "The little cat is a lot of fun.",
+     "audioId": "aud-hsk1-18-gr-03"
+    }
+   ],
+   "items": [
+    {
+     "id": "hsk1-18-gr-d1",
+     "kind": "fill-blank",
+     "promptEn": "手机很 ___。(big)",
+     "options": [
+      "大",
+      "小",
+      "忙"
+     ],
+     "answer": "大",
+     "dictId": "w-da"
+    },
+    {
+     "id": "hsk1-18-gr-d2",
+     "kind": "choose-meaning",
+     "promptEn": "我很忙 means…",
+     "options": [
+      "I am very busy",
+      "I have little work",
+      "I am very happy"
+     ],
+     "answer": "I am very busy",
+     "dictId": "w-mang"
+    }
+   ]
+  },
+  {
+   "id": "hsk1-18-blk-listening",
+   "type": "listening",
+   "titleEn": "Listening",
+   "items": [
+    {
+     "id": "hsk1-18-l1",
+     "kind": "choose-meaning",
+     "promptEn": "What is his phone like?",
+     "options": [
+      "new and big",
+      "small and old",
+      "pretty"
+     ],
+     "answer": "new and big",
+     "dictId": "w-xin",
+     "sentence": {
+      "id": "hsk1-18-ls-01",
+      "zh": "我的新手机很大。",
+      "tokens": [
+       {
+        "t": "我",
+        "dictId": "w-wo",
+        "pinyin": "wǒ",
+        "gloss": "I",
+        "tone": [
+         3
+        ]
+       },
+       {
+        "t": "的",
+        "dictId": "w-de",
+        "pinyin": "de",
+        "gloss": "particle marking possession or attributes",
+        "tone": [
+         0
+        ]
+       },
+       {
+        "t": "新",
+        "dictId": "w-xin",
+        "pinyin": "xīn",
+        "gloss": "new",
+        "tone": [
+         1
+        ]
+       },
+       {
+        "t": "手机",
+        "dictId": "w-shouji",
+        "pinyin": "shǒujī",
+        "gloss": "mobile phone",
+        "tone": [
+         3,
+         1
+        ]
+       },
+       {
+        "t": "很",
+        "dictId": "w-hen",
+        "pinyin": "hěn",
+        "gloss": "very",
+        "tone": [
+         3
+        ]
+       },
+       {
+        "t": "大",
+        "dictId": "w-da",
+        "pinyin": "dà",
+        "gloss": "big",
+        "tone": [
+         4
+        ]
+       },
+       {
+        "t": "。",
+        "tone": []
+       }
+      ],
+      "en": "My new phone is big.",
+      "audioId": "aud-hsk1-18-ls-01",
+      "speaker": "李明"
+     }
+    },
+    {
+     "id": "hsk1-18-l2",
+     "kind": "choose-meaning",
+     "promptEn": "How is her work tomorrow?",
+     "options": [
+      "little work, not busy",
+      "lots of work",
+      "no work at all"
+     ],
+     "answer": "little work, not busy",
+     "dictId": "w-shao",
+     "sentence": {
+      "id": "hsk1-18-ls-02",
+      "zh": "明天工作很少，我不忙。",
+      "tokens": [
+       {
+        "t": "明天",
+        "dictId": "w-mingtian",
+        "pinyin": "míngtiān",
+        "gloss": "tomorrow",
+        "tone": [
+         2,
+         1
+        ]
+       },
+       {
+        "t": "工作",
+        "dictId": "w-gongzuo",
+        "pinyin": "gōngzuò",
+        "gloss": "work",
+        "tone": [
+         1,
+         4
+        ]
+       },
+       {
+        "t": "很",
+        "dictId": "w-hen",
+        "pinyin": "hěn",
+        "gloss": "very",
+        "tone": [
+         3
+        ]
+       },
+       {
+        "t": "少",
+        "dictId": "w-shao",
+        "pinyin": "shǎo",
+        "gloss": "few",
+        "tone": [
+         3
+        ]
+       },
+       {
+        "t": "，",
+        "tone": []
+       },
+       {
+        "t": "我",
+        "dictId": "w-wo",
+        "pinyin": "wǒ",
+        "gloss": "I",
+        "tone": [
+         3
+        ]
+       },
+       {
+        "t": "不",
+        "dictId": "w-bu",
+        "pinyin": "bù",
+        "gloss": "not (negation)",
+        "tone": [
+         4
+        ]
+       },
+       {
+        "t": "忙",
+        "dictId": "w-mang",
+        "pinyin": "máng",
+        "gloss": "busy",
+        "tone": [
+         2
+        ]
+       },
+       {
+        "t": "。",
+        "tone": []
+       }
+      ],
+      "en": "Tomorrow there is little work; I am not busy.",
+      "audioId": "aud-hsk1-18-ls-02",
+      "speaker": "Anna"
+     }
+    },
+    {
+     "id": "hsk1-18-l3",
+     "kind": "choose-meaning",
+     "promptEn": "What is the cat like?",
+     "options": [
+      "small and fun",
+      "big and busy",
+      "new"
+     ],
+     "answer": "small and fun",
+     "dictId": "w-haowanr",
+     "sentence": {
+      "id": "hsk1-18-ls-03",
+      "zh": "小猫很小，也很好玩儿。",
+      "tokens": [
+       {
+        "t": "小",
+        "dictId": "w-xiao",
+        "pinyin": "xiǎo",
+        "gloss": "small",
+        "tone": [
+         3
+        ]
+       },
+       {
+        "t": "猫",
+        "dictId": "w-mao",
+        "pinyin": "māo",
+        "gloss": "cat",
+        "tone": [
+         1
+        ]
+       },
+       {
+        "t": "很",
+        "dictId": "w-hen",
+        "pinyin": "hěn",
+        "gloss": "very",
+        "tone": [
+         3
+        ]
+       },
+       {
+        "t": "小",
+        "dictId": "w-xiao",
+        "pinyin": "xiǎo",
+        "gloss": "small",
+        "tone": [
+         3
+        ]
+       },
+       {
+        "t": "，",
+        "tone": []
+       },
+       {
+        "t": "也",
+        "dictId": "w-ye",
+        "pinyin": "yě",
+        "gloss": "also",
+        "tone": [
+         3
+        ]
+       },
+       {
+        "t": "很",
+        "dictId": "w-hen",
+        "pinyin": "hěn",
+        "gloss": "very",
+        "tone": [
+         3
+        ]
+       },
+       {
+        "t": "好玩儿",
+        "dictId": "w-haowanr",
+        "pinyin": "hǎowánr",
+        "gloss": "fun",
+        "tone": [
+         3,
+         2,
+         0
+        ]
+       },
+       {
+        "t": "。",
+        "tone": []
+       }
+      ],
+      "en": "The cat is small, and a lot of fun.",
+      "audioId": "aud-hsk1-18-ls-03",
+      "speaker": "李明"
+     }
+    }
+   ]
+  },
+  {
+   "id": "hsk1-18-blk-speaking",
+   "type": "speaking",
+   "titleEn": "Speaking: shadow and compare",
+   "sentenceIds": [
+    "hsk1-18-dlg-04",
+    "hsk1-18-dlg-08"
+   ]
+  },
+  {
+   "id": "hsk1-18-blk-roleplay",
+   "type": "roleplay",
+   "titleEn": "Roleplay: busy today",
+   "sceneEn": "Li Ming asks if you are busy, then about his cat. You are busy with lots of work; the cat is small and fun.",
+   "startNodeId": "n1",
+   "nodes": [
+    {
+     "id": "n1",
+     "speaker": "npc",
+     "sentence": {
+      "id": "hsk1-18-rp-01",
+      "zh": "你今天忙吗？",
+      "tokens": [
+       {
+        "t": "你",
+        "dictId": "w-ni",
+        "pinyin": "nǐ",
+        "gloss": "you",
+        "tone": [
+         3
+        ]
+       },
+       {
+        "t": "今天",
+        "dictId": "w-jintian",
+        "pinyin": "jīntiān",
+        "gloss": "today",
+        "tone": [
+         1,
+         1
+        ]
+       },
+       {
+        "t": "忙",
+        "dictId": "w-mang",
+        "pinyin": "máng",
+        "gloss": "busy",
+        "tone": [
+         2
+        ]
+       },
+       {
+        "t": "吗",
+        "dictId": "w-ma",
+        "pinyin": "ma",
+        "gloss": "question particle",
+        "tone": [
+         0
+        ]
+       },
+       {
+        "t": "？",
+        "tone": []
+       }
+      ],
+      "en": "Are you busy today?",
+      "audioId": "aud-hsk1-18-rp-01",
+      "speaker": "李明"
+     },
+     "next": "n2"
+    },
+    {
+     "id": "n2",
+     "speaker": "learner",
+     "promptEn": "Say you are very busy, with lots of work.",
+     "speakMode": "choice-then-record",
+     "choices": [
+      {
+       "id": "c1",
+       "correct": true,
+       "feedbackEn": "很忙 plus 工作很多. Sympathy incoming.",
+       "next": "n3",
+       "sentence": {
+        "id": "hsk1-18-rp-02",
+        "zh": "我很忙，工作很多。",
+        "tokens": [
+         {
+          "t": "我",
+          "dictId": "w-wo",
+          "pinyin": "wǒ",
+          "gloss": "I",
+          "tone": [
+           3
+          ]
+         },
+         {
+          "t": "很",
+          "dictId": "w-hen",
+          "pinyin": "hěn",
+          "gloss": "very",
+          "tone": [
+           3
+          ]
+         },
+         {
+          "t": "忙",
+          "dictId": "w-mang",
+          "pinyin": "máng",
+          "gloss": "busy",
+          "tone": [
+           2
+          ]
+         },
+         {
+          "t": "，",
+          "tone": []
+         },
+         {
+          "t": "工作",
+          "dictId": "w-gongzuo",
+          "pinyin": "gōngzuò",
+          "gloss": "work",
+          "tone": [
+           1,
+           4
+          ]
+         },
+         {
+          "t": "很",
+          "dictId": "w-hen",
+          "pinyin": "hěn",
+          "gloss": "very",
+          "tone": [
+           3
+          ]
+         },
+         {
+          "t": "多",
+          "dictId": "w-duo",
+          "pinyin": "duō",
+          "gloss": "many",
+          "tone": [
+           1
+          ]
+         },
+         {
+          "t": "。",
+          "tone": []
+         }
+        ],
+        "en": "I am very busy — lots of work.",
+        "audioId": "aud-hsk1-18-rp-02",
+        "speaker": "Anna"
+       }
+      },
+      {
+       "id": "c2",
+       "correct": false,
+       "feedbackEn": "我是很忙工作 inserts a 是 adjectives do not need. 我很忙 stands on its own.",
+       "next": "n2",
+       "sentence": {
+        "id": "hsk1-18-rp-03",
+        "zh": "我是很忙工作。",
+        "tokens": [
+         {
+          "t": "我",
+          "dictId": "w-wo",
+          "pinyin": "wǒ",
+          "gloss": "I",
+          "tone": [
+           3
+          ]
+         },
+         {
+          "t": "是",
+          "dictId": "w-shi-3",
+          "pinyin": "shì",
+          "gloss": "to be",
+          "tone": [
+           4
+          ]
+         },
+         {
+          "t": "很",
+          "dictId": "w-hen",
+          "pinyin": "hěn",
+          "gloss": "very",
+          "tone": [
+           3
+          ]
+         },
+         {
+          "t": "忙",
+          "dictId": "w-mang",
+          "pinyin": "máng",
+          "gloss": "busy",
+          "tone": [
+           2
+          ]
+         },
+         {
+          "t": "工作",
+          "dictId": "w-gongzuo",
+          "pinyin": "gōngzuò",
+          "gloss": "work",
+          "tone": [
+           1,
+           4
+          ]
+         },
+         {
+          "t": "。",
+          "tone": []
+         }
+        ],
+        "en": "(extra 是)",
+        "audioId": "aud-hsk1-18-rp-03",
+        "speaker": "Anna"
+       }
+      }
+     ]
+    },
+    {
+     "id": "n3",
+     "speaker": "npc",
+     "sentence": {
+      "id": "hsk1-18-rp-04",
+      "zh": "小猫怎么样？",
+      "tokens": [
+       {
+        "t": "小",
+        "dictId": "w-xiao",
+        "pinyin": "xiǎo",
+        "gloss": "small",
+        "tone": [
+         3
+        ]
+       },
+       {
+        "t": "猫",
+        "dictId": "w-mao",
+        "pinyin": "māo",
+        "gloss": "cat",
+        "tone": [
+         1
+        ]
+       },
+       {
+        "t": "怎么样",
+        "dictId": "w-zenmeyang",
+        "pinyin": "zěnmeyàng",
+        "gloss": "how is it",
+        "tone": [
+         3,
+         4,
+         0
+        ]
+       },
+       {
+        "t": "？",
+        "tone": []
+       }
+      ],
+      "en": "What is the little cat like?",
+      "audioId": "aud-hsk1-18-rp-04",
+      "speaker": "李明"
+     },
+     "next": "n4"
+    },
+    {
+     "id": "n4",
+     "speaker": "learner",
+     "promptEn": "Say the cat is small and a lot of fun.",
+     "speakMode": "choice-then-record",
+     "choices": [
+      {
+       "id": "c1",
+       "correct": true,
+       "feedbackEn": "Two adjectives, no 是, both landing.",
+       "next": "end",
+       "sentence": {
+        "id": "hsk1-18-rp-05",
+        "zh": "小猫很小，也很好玩儿。",
+        "tokens": [
+         {
+          "t": "小",
+          "dictId": "w-xiao",
+          "pinyin": "xiǎo",
+          "gloss": "small",
+          "tone": [
+           3
+          ]
+         },
+         {
+          "t": "猫",
+          "dictId": "w-mao",
+          "pinyin": "māo",
+          "gloss": "cat",
+          "tone": [
+           1
+          ]
+         },
+         {
+          "t": "很",
+          "dictId": "w-hen",
+          "pinyin": "hěn",
+          "gloss": "very",
+          "tone": [
+           3
+          ]
+         },
+         {
+          "t": "小",
+          "dictId": "w-xiao",
+          "pinyin": "xiǎo",
+          "gloss": "small",
+          "tone": [
+           3
+          ]
+         },
+         {
+          "t": "，",
+          "tone": []
+         },
+         {
+          "t": "也",
+          "dictId": "w-ye",
+          "pinyin": "yě",
+          "gloss": "also",
+          "tone": [
+           3
+          ]
+         },
+         {
+          "t": "很",
+          "dictId": "w-hen",
+          "pinyin": "hěn",
+          "gloss": "very",
+          "tone": [
+           3
+          ]
+         },
+         {
+          "t": "好玩儿",
+          "dictId": "w-haowanr",
+          "pinyin": "hǎowánr",
+          "gloss": "fun",
+          "tone": [
+           3,
+           2,
+           0
+          ]
+         },
+         {
+          "t": "。",
+          "tone": []
+         }
+        ],
+        "en": "The cat is small, and a lot of fun.",
+        "audioId": "aud-hsk1-18-rp-05",
+        "speaker": "Anna"
+       }
+      },
+      {
+       "id": "c2",
+       "correct": false,
+       "feedbackEn": "小猫很漂亮衣服 praises the cat's clothing. Unless the cat dressed up, 很小，也很好玩儿 is your sentence.",
+       "next": "n4",
+       "sentence": {
+        "id": "hsk1-18-rp-06",
+        "zh": "小猫很漂亮衣服。",
+        "tokens": [
+         {
+          "t": "小",
+          "dictId": "w-xiao",
+          "pinyin": "xiǎo",
+          "gloss": "small",
+          "tone": [
+           3
+          ]
+         },
+         {
+          "t": "猫",
+          "dictId": "w-mao",
+          "pinyin": "māo",
+          "gloss": "cat",
+          "tone": [
+           1
+          ]
+         },
+         {
+          "t": "很",
+          "dictId": "w-hen",
+          "pinyin": "hěn",
+          "gloss": "very",
+          "tone": [
+           3
+          ]
+         },
+         {
+          "t": "漂亮",
+          "dictId": "w-piaoliang",
+          "pinyin": "piàoliang",
+          "gloss": "pretty",
+          "tone": [
+           4,
+           0
+          ]
+         },
+         {
+          "t": "衣服",
+          "dictId": "w-yifu",
+          "pinyin": "yīfu",
+          "gloss": "clothes",
+          "tone": [
+           1,
+           0
+          ]
+         },
+         {
+          "t": "。",
+          "tone": []
+         }
+        ],
+        "en": "(nonsense)",
+        "audioId": "aud-hsk1-18-rp-06",
+        "speaker": "Anna"
+       }
+      }
+     ]
+    },
+    {
+     "id": "end",
+     "speaker": "system",
+     "summaryEn": "You described a phone, a workload and a cat — adjectives with 很/真, no 是 needed."
+    }
+   ]
+  },
+  {
+   "id": "hsk1-18-blk-writing",
+   "type": "writing",
+   "titleEn": "Writing: stroke order (optional)",
+   "charIds": [
+    "大",
+    "小",
+    "新",
+    "忙"
+   ],
+   "mode": "trace"
+  },
+  {
+   "id": "hsk1-18-blk-quiz",
+   "type": "quiz",
+   "titleEn": "Lesson check",
+   "items": [
+    {
+     "id": "hsk1-18-q1",
+     "kind": "choose-meaning",
+     "promptEn": "大 means…",
+     "options": [
+      "big",
+      "small",
+      "new"
+     ],
+     "answer": "big",
+     "dictId": "w-da"
+    },
+    {
+     "id": "hsk1-18-q2",
+     "kind": "choose-pinyin",
+     "promptEn": "漂亮 (pretty) is pronounced…",
+     "options": [
+      "piàoliang",
+      "piāoliang",
+      "biàoliang"
+     ],
+     "answer": "piàoliang",
+     "dictId": "w-piaoliang"
+    },
+    {
+     "id": "hsk1-18-q3",
+     "kind": "fill-blank",
+     "promptEn": "我很 ___，工作很多。(busy)",
+     "options": [
+      "忙",
+      "少",
+      "小"
+     ],
+     "answer": "忙",
+     "dictId": "w-mang"
+    },
+    {
+     "id": "hsk1-18-q4",
+     "kind": "choose-meaning",
+     "promptEn": "好玩儿 means…",
+     "options": [
+      "fun",
+      "pretty",
+      "busy"
+     ],
+     "answer": "fun",
+     "dictId": "w-haowanr"
+    },
+    {
+     "id": "hsk1-18-q5",
+     "kind": "choose-meaning",
+     "promptEn": "工作很少 means…",
+     "options": [
+      "little work",
+      "lots of work",
+      "new work"
+     ],
+     "answer": "little work",
+     "dictId": "w-shao"
+    }
+   ]
+  }
+ ]
+}

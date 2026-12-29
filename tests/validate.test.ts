@@ -2,14 +2,14 @@ import { describe, expect, it } from 'vitest';
 import { loadBundle, validateContent } from '../tools/validate-content';
 
 describe('validate-content', () => {
-  it('stage0 + lessons 1-3 pass in partial mode', () => {
+  it('stage0 + all 30 lessons pass in partial mode', () => {
     const errors = validateContent(loadBundle(), { partial: true });
     expect(errors).toEqual([]);
   });
 
-  it('full mode fails while only lessons 1-3 exist (union != 300)', () => {
+  it('full mode passes with all 30 lessons authored (union = 300)', () => {
     const errors = validateContent(loadBundle(), { partial: false });
-    expect(errors.some((e) => e.includes('full mode'))).toBe(true);
+    expect(errors).toEqual([]);
   });
 
   it('catches a deliberately wrong token concatenation vs zh', () => {

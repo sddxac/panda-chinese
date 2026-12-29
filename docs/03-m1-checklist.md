@@ -110,3 +110,13 @@ CI 修复记录：vitest exclude 移至独立 vitest.config.ts（vite.config.ts 
 - 录音：权限弹窗触发 onPause 不清待授权请求（awaitingPermission 区分真切后台，onStop 才全清）；原生排队启动加 generation+前台检查，过期/切走放弃开麦；回调按 requestId 分发（单一 dispatcher 注册表）+ 唯一原生所有者，新请求接管显式重置旧请求（单测：B 启动后 A 不再卡 starting、旧回调无作用、路由停止只重置所有者）；stopRecord 只认所有者。
 - PWA SW：移除无条件 skipWaiting/clients.claim（等旧客户端关闭再激活删旧缓存，页面可显式 postMessage SKIP_WAITING）；首次音频 Range 请求拉完整 200 入缓存再切片响应，解决在线听过离线不能听（单测覆盖生成逻辑）。
 - 验证：validate 局部 OK；单测 83/83（新增 review2-fixes 11 个）；Playwright E2E 通过；双渠道重打 BUILD_OK（direct APK 4,336,781 字节，play AAB 4,141,679 字节）。
+
+## M2 完成记录（2026-12-29，L4–L30 全量 + 音频 + 最终交付）
+
+- 内容三批本地 commit：batch1 `e840ec0`（L4–L12，含 textbook-vs-native 文档）、batch2 `fb82fb9`（L13–L21）、batch3 `8c7e78c`（L22–L30）；30 课 300 词写满、每词恰引入一次，引擎与 L1–L3 课文未动（细节见 docs/m2-batch{1,2,3}-notes.md）。父链含三次/四次 review 修复（main 远端 `7893d488`）。
+- 音频 L4–L30 生成：先 dry-run 核对 494 unique / 4,895 计费字符（540 条新条目去重后），经 custom.azure-speech 保险库通道（Azure AI Speech Standard S0 付费档、region uksouth、双人声 Xiaoxiao 女声 697 条 / Yunxi 男声 218 条）合成，hash 缓存增量——既有 375 条全部缓存命中、未重复调用。0 失败。新增 540 条 MP3 共 7,467,420 字节 / 1,453.4 秒（24.2 分钟）；全量 915 条（300 词典词 + Stage 0 22 + L1–L30 课文 593，覆盖 34 课含 Stage 0）共 11,350,935 字节 / 2,201.2 秒（36.7 分钟），manifest 915/915 generated，generation 记录已更新（2026-12-29T22:53:01Z / S0 / uksouth / 双音色 / 授权依据）。
+- 粗检（实测）：ffprobe 全量 915 条均为 mp3 / 24kHz / 单声道 / 40kbps；volumedetect 系统抽样 L4–L30 每 9 条取 1 共 60 条，max_volume −3.9…−0.7 dB（无削波）、mean_volume −23.8…−16.8 dB（无近静音）。听感未编造：变调/yāo/双人声与 L4–L30 抽听待用户真机确认。
+- 工具修正：gen-audio.py 汇总分组不再误标 "hsk1 lessons 1-3"（按实际课号标 1-30）、总量按实际条目汇总不再 ×10 外推高估（TOTAL 915 条）；仅汇总文字修正，不改合成逻辑/引擎。tests/m12.test.ts 对应期望文案同步更新。
+- 全量验证：`npm run validate` OK（34 课 / 300 词 / 246 字）；`npm run validate:full` OK（30 课 newWordIds 并集 = 300、无重复）；`npm test` 94/94（12 文件）；Playwright E2E 1/1 通过（390×844 冒烟：进 L1→点词收藏→复习评分→刷新持久化）。
+- 双渠道构建：`npm run build:apk` BUILD_OK direct，APK 12,048,214 字节（约 11.5MB），包内 915 条 mp3（zip 清单实测）；`npm run build:play` BUILD_OK play，AAB 10,760,731 字节（约 10.3MB），包内 915 条 mp3。两包均已复制 your_files（panda-chinese.apk / panda-chinese-v0.1.0-play.aab）。
+- 未决：真机抽听 L4–L30（及变调/yāo）；AAB 真机安装仍需 Play 内部轨道或 bundletool build-apks；未发布/未上架。

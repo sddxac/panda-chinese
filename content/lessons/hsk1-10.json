@@ -1,0 +1,1517 @@
+{
+ "schemaVersion": 1,
+ "contentVersion": "2026-12-29-m2-batch3",
+ "lessonId": "hsk1-10",
+ "stage": "hsk1",
+ "order": 110,
+ "titleEn": "Places around town",
+ "titleZh": "学校和医院",
+ "canDoEn": "Describe rooms and places around town, and ask where things are.",
+ "newWordIds": [
+  "w-fangjian",
+  "w-zhuozi",
+  "w-yizi",
+  "w-beizi",
+  "w-shudian",
+  "w-xuexiao",
+  "w-yiyuan",
+  "w-daxue"
+ ],
+ "newCharIds": [
+  "房",
+  "间",
+  "桌",
+  "子",
+  "椅",
+  "杯",
+  "书",
+  "学",
+  "校",
+  "医",
+  "院",
+  "大"
+ ],
+ "grammarPointIds": [
+  "g-place-you"
+ ],
+ "cultureNote": "卫生间 is the polite sign on the door, but asking a person, 厕所在哪里 sounds normal and direct. In smart hotels, 卫生间 or 洗手间 may feel more polished.",
+ "blocks": [
+  {
+   "id": "hsk1-10-blk-dialogue",
+   "type": "dialogue",
+   "titleEn": "Dialogue: Anna's flat and neighbourhood",
+   "sceneEn": "Li Ming visits Anna's flat, then asks about the neighbourhood. Bonus words: 厕所 cèsuǒ = toilet (survival word), 旁边 pángbiān = next to / beside.",
+   "sentences": [
+    {
+     "id": "hsk1-10-dlg-01",
+     "zh": "这是你的房间吗？",
+     "tokens": [
+      {
+       "t": "这",
+       "dictId": "w-zhe",
+       "pinyin": "zhè",
+       "gloss": "this",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "是",
+       "dictId": "w-shi-3",
+       "pinyin": "shì",
+       "gloss": "to be",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "你",
+       "dictId": "w-ni",
+       "pinyin": "nǐ",
+       "gloss": "you",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "的",
+       "dictId": "w-de",
+       "pinyin": "de",
+       "gloss": "particle marking possession or attributes",
+       "tone": [
+        0
+       ]
+      },
+      {
+       "t": "房间",
+       "dictId": "w-fangjian",
+       "pinyin": "fángjiān",
+       "gloss": "room",
+       "tone": [
+        2,
+        1
+       ]
+      },
+      {
+       "t": "吗",
+       "dictId": "w-ma",
+       "pinyin": "ma",
+       "gloss": "question particle",
+       "tone": [
+        0
+       ]
+      },
+      {
+       "t": "？",
+       "tone": []
+      }
+     ],
+     "en": "Is this your room?",
+     "audioId": "aud-hsk1-10-dlg-01",
+     "speaker": "李明"
+    },
+    {
+     "id": "hsk1-10-dlg-02",
+     "zh": "是。房间里有桌子和椅子。",
+     "tokens": [
+      {
+       "t": "是",
+       "dictId": "w-shi-3",
+       "pinyin": "shì",
+       "gloss": "to be",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "。",
+       "tone": []
+      },
+      {
+       "t": "房间",
+       "dictId": "w-fangjian",
+       "pinyin": "fángjiān",
+       "gloss": "room",
+       "tone": [
+        2,
+        1
+       ]
+      },
+      {
+       "t": "里",
+       "dictId": "w-li",
+       "pinyin": "lǐ",
+       "gloss": "in",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "有",
+       "dictId": "w-you",
+       "pinyin": "yǒu",
+       "gloss": "to have",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "桌子",
+       "dictId": "w-zhuozi",
+       "pinyin": "zhuōzi",
+       "gloss": "table",
+       "tone": [
+        1,
+        0
+       ]
+      },
+      {
+       "t": "和",
+       "dictId": "w-he-2",
+       "pinyin": "hé",
+       "gloss": "and",
+       "tone": [
+        2
+       ]
+      },
+      {
+       "t": "椅子",
+       "dictId": "w-yizi",
+       "pinyin": "yǐzi",
+       "gloss": "chair",
+       "tone": [
+        3,
+        0
+       ]
+      },
+      {
+       "t": "。",
+       "tone": []
+      }
+     ],
+     "en": "Yes. There is a table and chairs in the room. (preview: 里/和 come in lessons 22/27)",
+     "audioId": "aud-hsk1-10-dlg-02",
+     "speaker": "Anna"
+    },
+    {
+     "id": "hsk1-10-dlg-03",
+     "zh": "桌子上有杯子。",
+     "tokens": [
+      {
+       "t": "桌子",
+       "dictId": "w-zhuozi",
+       "pinyin": "zhuōzi",
+       "gloss": "table",
+       "tone": [
+        1,
+        0
+       ]
+      },
+      {
+       "t": "上",
+       "dictId": "w-shang",
+       "pinyin": "shàng",
+       "gloss": "on",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "有",
+       "dictId": "w-you",
+       "pinyin": "yǒu",
+       "gloss": "to have",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "杯子",
+       "dictId": "w-beizi",
+       "pinyin": "bēizi",
+       "gloss": "cup",
+       "tone": [
+        1,
+        0
+       ]
+      },
+      {
+       "t": "。",
+       "tone": []
+      }
+     ],
+     "en": "There is a cup on the table. (preview: 上 in lesson 22)",
+     "audioId": "aud-hsk1-10-dlg-03",
+     "speaker": "李明"
+    },
+    {
+     "id": "hsk1-10-dlg-04",
+     "zh": "杯子里有茶。你喝茶吗？",
+     "tokens": [
+      {
+       "t": "杯子",
+       "dictId": "w-beizi",
+       "pinyin": "bēizi",
+       "gloss": "cup",
+       "tone": [
+        1,
+        0
+       ]
+      },
+      {
+       "t": "里",
+       "dictId": "w-li",
+       "pinyin": "lǐ",
+       "gloss": "in",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "有",
+       "dictId": "w-you",
+       "pinyin": "yǒu",
+       "gloss": "to have",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "茶",
+       "dictId": "w-cha",
+       "pinyin": "chá",
+       "gloss": "tea",
+       "tone": [
+        2
+       ]
+      },
+      {
+       "t": "。",
+       "tone": []
+      },
+      {
+       "t": "你",
+       "dictId": "w-ni",
+       "pinyin": "nǐ",
+       "gloss": "you",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "喝",
+       "dictId": "w-he",
+       "pinyin": "hē",
+       "gloss": "to drink",
+       "tone": [
+        1
+       ]
+      },
+      {
+       "t": "茶",
+       "dictId": "w-cha",
+       "pinyin": "chá",
+       "gloss": "tea",
+       "tone": [
+        2
+       ]
+      },
+      {
+       "t": "吗",
+       "dictId": "w-ma",
+       "pinyin": "ma",
+       "gloss": "question particle",
+       "tone": [
+        0
+       ]
+      },
+      {
+       "t": "？",
+       "tone": []
+      }
+     ],
+     "en": "There is tea in the cup. Would you like tea?",
+     "audioId": "aud-hsk1-10-dlg-04",
+     "speaker": "Anna"
+    },
+    {
+     "id": "hsk1-10-dlg-05",
+     "zh": "谢谢。厕所在哪里？",
+     "tokens": [
+      {
+       "t": "谢谢",
+       "dictId": "w-xiexie",
+       "pinyin": "xièxie",
+       "gloss": "thank you",
+       "tone": [
+        4,
+        0
+       ]
+      },
+      {
+       "t": "。",
+       "tone": []
+      },
+      {
+       "t": "厕所",
+       "pinyin": "cèsuǒ",
+       "gloss": "toilet (bonus word)",
+       "tone": [
+        4,
+        3
+       ]
+      },
+      {
+       "t": "在",
+       "dictId": "w-zai-2",
+       "pinyin": "zài",
+       "gloss": "at",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "哪里",
+       "dictId": "w-nali",
+       "pinyin": "nǎlǐ",
+       "gloss": "where (formal)",
+       "tone": [
+        3,
+        3
+       ]
+      },
+      {
+       "t": "？",
+       "tone": []
+      }
+     ],
+     "en": "Thanks. Where is the toilet?",
+     "audioId": "aud-hsk1-10-dlg-05",
+     "speaker": "李明"
+    },
+    {
+     "id": "hsk1-10-dlg-06",
+     "zh": "在那里。",
+     "tokens": [
+      {
+       "t": "在",
+       "dictId": "w-zai-2",
+       "pinyin": "zài",
+       "gloss": "at",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "那里",
+       "dictId": "w-nali-2",
+       "pinyin": "nàlǐ",
+       "gloss": "there (formal)",
+       "tone": [
+        4,
+        3
+       ]
+      },
+      {
+       "t": "。",
+       "tone": []
+      }
+     ],
+     "en": "Over there. (preview: 那里 in lesson 30)",
+     "audioId": "aud-hsk1-10-dlg-06",
+     "speaker": "Anna"
+    },
+    {
+     "id": "hsk1-10-dlg-07",
+     "zh": "书店和医院在哪里？",
+     "tokens": [
+      {
+       "t": "书店",
+       "dictId": "w-shudian",
+       "pinyin": "shūdiàn",
+       "gloss": "bookstore",
+       "tone": [
+        1,
+        4
+       ]
+      },
+      {
+       "t": "和",
+       "dictId": "w-he-2",
+       "pinyin": "hé",
+       "gloss": "and",
+       "tone": [
+        2
+       ]
+      },
+      {
+       "t": "医院",
+       "dictId": "w-yiyuan",
+       "pinyin": "yīyuàn",
+       "gloss": "hospital",
+       "tone": [
+        1,
+        4
+       ]
+      },
+      {
+       "t": "在",
+       "dictId": "w-zai-2",
+       "pinyin": "zài",
+       "gloss": "at",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "哪里",
+       "dictId": "w-nali",
+       "pinyin": "nǎlǐ",
+       "gloss": "where (formal)",
+       "tone": [
+        3,
+        3
+       ]
+      },
+      {
+       "t": "？",
+       "tone": []
+      }
+     ],
+     "en": "Where are the bookshop and the hospital?",
+     "audioId": "aud-hsk1-10-dlg-07",
+     "speaker": "李明"
+    },
+    {
+     "id": "hsk1-10-dlg-08",
+     "zh": "书店在大学里，医院在学校旁边。",
+     "tokens": [
+      {
+       "t": "书店",
+       "dictId": "w-shudian",
+       "pinyin": "shūdiàn",
+       "gloss": "bookstore",
+       "tone": [
+        1,
+        4
+       ]
+      },
+      {
+       "t": "在",
+       "dictId": "w-zai-2",
+       "pinyin": "zài",
+       "gloss": "at",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "大学",
+       "dictId": "w-daxue",
+       "pinyin": "dàxué",
+       "gloss": "university",
+       "tone": [
+        4,
+        2
+       ]
+      },
+      {
+       "t": "里",
+       "dictId": "w-li",
+       "pinyin": "lǐ",
+       "gloss": "in",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "，",
+       "tone": []
+      },
+      {
+       "t": "医院",
+       "dictId": "w-yiyuan",
+       "pinyin": "yīyuàn",
+       "gloss": "hospital",
+       "tone": [
+        1,
+        4
+       ]
+      },
+      {
+       "t": "在",
+       "dictId": "w-zai-2",
+       "pinyin": "zài",
+       "gloss": "at",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "学校",
+       "dictId": "w-xuexiao",
+       "pinyin": "xuéxiào",
+       "gloss": "school",
+       "tone": [
+        2,
+        4
+       ]
+      },
+      {
+       "t": "旁边",
+       "pinyin": "pángbiān",
+       "gloss": "next to / beside (bonus word)",
+       "tone": [
+        2,
+        1
+       ]
+      },
+      {
+       "t": "。",
+       "tone": []
+      }
+     ],
+     "en": "The bookshop is in the university, and the hospital is next to the school.",
+     "audioId": "aud-hsk1-10-dlg-08",
+     "speaker": "Anna"
+    }
+   ]
+  },
+  {
+   "id": "hsk1-10-blk-vocab",
+   "type": "vocab",
+   "titleEn": "New words",
+   "wordIds": [
+    "w-fangjian",
+    "w-zhuozi",
+    "w-yizi",
+    "w-beizi",
+    "w-shudian",
+    "w-xuexiao",
+    "w-yiyuan",
+    "w-daxue"
+   ]
+  },
+  {
+   "id": "hsk1-10-blk-grammar",
+   "type": "grammar",
+   "titleEn": "Grammar: place + 有 + thing (there is…)",
+   "grammarPointId": "g-place-you",
+   "explainEn": "To say what exists somewhere, put the place first: 房间里有桌子 (in the room there is a table), 桌子上有杯子 (on the table there is a cup). English starts with \"there is\"; Chinese starts with the place. For where a known place is, use 在 from lesson 4: 书店在大学里 (the bookshop is in the university). Place words like 学校， 医院， 大学， 书店 all end in a \"place\" character — 校 school, 院 institution, 店 shop — so new place words get easier to guess.",
+   "pattern": "place 里/上 + 有 + thing · place + 在 + place",
+   "examples": [
+    {
+     "id": "hsk1-10-gr-01",
+     "zh": "房间里有桌子。",
+     "tokens": [
+      {
+       "t": "房间",
+       "dictId": "w-fangjian",
+       "pinyin": "fángjiān",
+       "gloss": "room",
+       "tone": [
+        2,
+        1
+       ]
+      },
+      {
+       "t": "里",
+       "dictId": "w-li",
+       "pinyin": "lǐ",
+       "gloss": "in",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "有",
+       "dictId": "w-you",
+       "pinyin": "yǒu",
+       "gloss": "to have",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "桌子",
+       "dictId": "w-zhuozi",
+       "pinyin": "zhuōzi",
+       "gloss": "table",
+       "tone": [
+        1,
+        0
+       ]
+      },
+      {
+       "t": "。",
+       "tone": []
+      }
+     ],
+     "en": "There is a table in the room.",
+     "audioId": "aud-hsk1-10-gr-01"
+    },
+    {
+     "id": "hsk1-10-gr-02",
+     "zh": "书店在大学里。",
+     "tokens": [
+      {
+       "t": "书店",
+       "dictId": "w-shudian",
+       "pinyin": "shūdiàn",
+       "gloss": "bookstore",
+       "tone": [
+        1,
+        4
+       ]
+      },
+      {
+       "t": "在",
+       "dictId": "w-zai-2",
+       "pinyin": "zài",
+       "gloss": "at",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "大学",
+       "dictId": "w-daxue",
+       "pinyin": "dàxué",
+       "gloss": "university",
+       "tone": [
+        4,
+        2
+       ]
+      },
+      {
+       "t": "里",
+       "dictId": "w-li",
+       "pinyin": "lǐ",
+       "gloss": "in",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "。",
+       "tone": []
+      }
+     ],
+     "en": "The bookshop is in the university.",
+     "audioId": "aud-hsk1-10-gr-02"
+    },
+    {
+     "id": "hsk1-10-gr-03",
+     "zh": "桌子上有两个杯子。",
+     "tokens": [
+      {
+       "t": "桌子",
+       "dictId": "w-zhuozi",
+       "pinyin": "zhuōzi",
+       "gloss": "table",
+       "tone": [
+        1,
+        0
+       ]
+      },
+      {
+       "t": "上",
+       "dictId": "w-shang",
+       "pinyin": "shàng",
+       "gloss": "on",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "有",
+       "dictId": "w-you",
+       "pinyin": "yǒu",
+       "gloss": "to have",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "两",
+       "dictId": "w-liang",
+       "pinyin": "liǎng",
+       "gloss": "two (for quantities)",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "个",
+       "dictId": "w-ge-2",
+       "pinyin": "gè",
+       "gloss": "general measure word",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "杯子",
+       "dictId": "w-beizi",
+       "pinyin": "bēizi",
+       "gloss": "cup",
+       "tone": [
+        1,
+        0
+       ]
+      },
+      {
+       "t": "。",
+       "tone": []
+      }
+     ],
+     "en": "There are two cups on the table.",
+     "audioId": "aud-hsk1-10-gr-03"
+    }
+   ],
+   "items": [
+    {
+     "id": "hsk1-10-gr-d1",
+     "kind": "fill-blank",
+     "promptEn": "房间里 ___ 桌子。(There is a table in the room.)",
+     "options": [
+      "有",
+      "是",
+      "在"
+     ],
+     "answer": "有",
+     "dictId": "w-you",
+     "explainEn": "Existence in a place takes 有, place first."
+    },
+    {
+     "id": "hsk1-10-gr-d2",
+     "kind": "choose-meaning",
+     "promptEn": "医院在学校旁边 means…",
+     "options": [
+      "The hospital is next to the school",
+      "The school is in the hospital",
+      "There is a hospital in the school"
+     ],
+     "answer": "The hospital is next to the school",
+     "dictId": "w-yiyuan"
+    }
+   ]
+  },
+  {
+   "id": "hsk1-10-blk-listening",
+   "type": "listening",
+   "titleEn": "Listening",
+   "items": [
+    {
+     "id": "hsk1-10-l1",
+     "kind": "choose-meaning",
+     "promptEn": "What is in the room?",
+     "options": [
+      "a table and chairs",
+      "a bed and a cup",
+      "a bookshop"
+     ],
+     "answer": "a table and chairs",
+     "dictId": "w-fangjian",
+     "sentence": {
+      "id": "hsk1-10-ls-01",
+      "zh": "房间里有桌子和椅子。",
+      "tokens": [
+       {
+        "t": "房间",
+        "dictId": "w-fangjian",
+        "pinyin": "fángjiān",
+        "gloss": "room",
+        "tone": [
+         2,
+         1
+        ]
+       },
+       {
+        "t": "里",
+        "dictId": "w-li",
+        "pinyin": "lǐ",
+        "gloss": "in",
+        "tone": [
+         3
+        ]
+       },
+       {
+        "t": "有",
+        "dictId": "w-you",
+        "pinyin": "yǒu",
+        "gloss": "to have",
+        "tone": [
+         3
+        ]
+       },
+       {
+        "t": "桌子",
+        "dictId": "w-zhuozi",
+        "pinyin": "zhuōzi",
+        "gloss": "table",
+        "tone": [
+         1,
+         0
+        ]
+       },
+       {
+        "t": "和",
+        "dictId": "w-he-2",
+        "pinyin": "hé",
+        "gloss": "and",
+        "tone": [
+         2
+        ]
+       },
+       {
+        "t": "椅子",
+        "dictId": "w-yizi",
+        "pinyin": "yǐzi",
+        "gloss": "chair",
+        "tone": [
+         3,
+         0
+        ]
+       },
+       {
+        "t": "。",
+        "tone": []
+       }
+      ],
+      "en": "There is a table and chairs in the room.",
+      "audioId": "aud-hsk1-10-ls-01",
+      "speaker": "Anna"
+     }
+    },
+    {
+     "id": "hsk1-10-l2",
+     "kind": "choose-meaning",
+     "promptEn": "Where is the bookshop?",
+     "options": [
+      "in the university",
+      "next to the hospital",
+      "in the school"
+     ],
+     "answer": "in the university",
+     "dictId": "w-shudian",
+     "sentence": {
+      "id": "hsk1-10-ls-02",
+      "zh": "书店在大学里。",
+      "tokens": [
+       {
+        "t": "书店",
+        "dictId": "w-shudian",
+        "pinyin": "shūdiàn",
+        "gloss": "bookstore",
+        "tone": [
+         1,
+         4
+        ]
+       },
+       {
+        "t": "在",
+        "dictId": "w-zai-2",
+        "pinyin": "zài",
+        "gloss": "at",
+        "tone": [
+         4
+        ]
+       },
+       {
+        "t": "大学",
+        "dictId": "w-daxue",
+        "pinyin": "dàxué",
+        "gloss": "university",
+        "tone": [
+         4,
+         2
+        ]
+       },
+       {
+        "t": "里",
+        "dictId": "w-li",
+        "pinyin": "lǐ",
+        "gloss": "in",
+        "tone": [
+         3
+        ]
+       },
+       {
+        "t": "。",
+        "tone": []
+       }
+      ],
+      "en": "The bookshop is in the university.",
+      "audioId": "aud-hsk1-10-ls-02",
+      "speaker": "Anna"
+     }
+    },
+    {
+     "id": "hsk1-10-l3",
+     "kind": "choose-meaning",
+     "promptEn": "What is he asking?",
+     "options": [
+      "Where is the toilet?",
+      "Where is the hospital?",
+      "Is this your room?"
+     ],
+     "answer": "Where is the toilet?",
+     "dictId": "w-nali",
+     "sentence": {
+      "id": "hsk1-10-ls-03",
+      "zh": "厕所在哪里？",
+      "tokens": [
+       {
+        "t": "厕所",
+        "pinyin": "cèsuǒ",
+        "gloss": "toilet (bonus word)",
+        "tone": [
+         4,
+         3
+        ]
+       },
+       {
+        "t": "在",
+        "dictId": "w-zai-2",
+        "pinyin": "zài",
+        "gloss": "at",
+        "tone": [
+         4
+        ]
+       },
+       {
+        "t": "哪里",
+        "dictId": "w-nali",
+        "pinyin": "nǎlǐ",
+        "gloss": "where (formal)",
+        "tone": [
+         3,
+         3
+        ]
+       },
+       {
+        "t": "？",
+        "tone": []
+       }
+      ],
+      "en": "Where is the toilet?",
+      "audioId": "aud-hsk1-10-ls-03",
+      "speaker": "李明"
+     }
+    }
+   ]
+  },
+  {
+   "id": "hsk1-10-blk-speaking",
+   "type": "speaking",
+   "titleEn": "Speaking: shadow and compare",
+   "sentenceIds": [
+    "hsk1-10-dlg-02",
+    "hsk1-10-dlg-08"
+   ]
+  },
+  {
+   "id": "hsk1-10-blk-roleplay",
+   "type": "roleplay",
+   "titleEn": "Roleplay: show a guest around",
+   "sceneEn": "Li Ming is visiting your flat. Confirm it is your room, then tell him where the bookshop is.",
+   "startNodeId": "n1",
+   "nodes": [
+    {
+     "id": "n1",
+     "speaker": "npc",
+     "sentence": {
+      "id": "hsk1-10-rp-01",
+      "zh": "这是你的房间吗？",
+      "tokens": [
+       {
+        "t": "这",
+        "dictId": "w-zhe",
+        "pinyin": "zhè",
+        "gloss": "this",
+        "tone": [
+         4
+        ]
+       },
+       {
+        "t": "是",
+        "dictId": "w-shi-3",
+        "pinyin": "shì",
+        "gloss": "to be",
+        "tone": [
+         4
+        ]
+       },
+       {
+        "t": "你",
+        "dictId": "w-ni",
+        "pinyin": "nǐ",
+        "gloss": "you",
+        "tone": [
+         3
+        ]
+       },
+       {
+        "t": "的",
+        "dictId": "w-de",
+        "pinyin": "de",
+        "gloss": "particle marking possession or attributes",
+        "tone": [
+         0
+        ]
+       },
+       {
+        "t": "房间",
+        "dictId": "w-fangjian",
+        "pinyin": "fángjiān",
+        "gloss": "room",
+        "tone": [
+         2,
+         1
+        ]
+       },
+       {
+        "t": "吗",
+        "dictId": "w-ma",
+        "pinyin": "ma",
+        "gloss": "question particle",
+        "tone": [
+         0
+        ]
+       },
+       {
+        "t": "？",
+        "tone": []
+       }
+      ],
+      "en": "Is this your room?",
+      "audioId": "aud-hsk1-10-rp-01",
+      "speaker": "李明"
+     },
+     "next": "n2"
+    },
+    {
+     "id": "n2",
+     "speaker": "learner",
+     "promptEn": "Say yes, and that there is a table and chairs in the room.",
+     "speakMode": "choice-then-record",
+     "choices": [
+      {
+       "id": "c1",
+       "correct": true,
+       "feedbackEn": "Place first, then 有. Exactly the pattern.",
+       "next": "n3",
+       "sentence": {
+        "id": "hsk1-10-rp-02",
+        "zh": "是。房间里有桌子和椅子。",
+        "tokens": [
+         {
+          "t": "是",
+          "dictId": "w-shi-3",
+          "pinyin": "shì",
+          "gloss": "to be",
+          "tone": [
+           4
+          ]
+         },
+         {
+          "t": "。",
+          "tone": []
+         },
+         {
+          "t": "房间",
+          "dictId": "w-fangjian",
+          "pinyin": "fángjiān",
+          "gloss": "room",
+          "tone": [
+           2,
+           1
+          ]
+         },
+         {
+          "t": "里",
+          "dictId": "w-li",
+          "pinyin": "lǐ",
+          "gloss": "in",
+          "tone": [
+           3
+          ]
+         },
+         {
+          "t": "有",
+          "dictId": "w-you",
+          "pinyin": "yǒu",
+          "gloss": "to have",
+          "tone": [
+           3
+          ]
+         },
+         {
+          "t": "桌子",
+          "dictId": "w-zhuozi",
+          "pinyin": "zhuōzi",
+          "gloss": "table",
+          "tone": [
+           1,
+           0
+          ]
+         },
+         {
+          "t": "和",
+          "dictId": "w-he-2",
+          "pinyin": "hé",
+          "gloss": "and",
+          "tone": [
+           2
+          ]
+         },
+         {
+          "t": "椅子",
+          "dictId": "w-yizi",
+          "pinyin": "yǐzi",
+          "gloss": "chair",
+          "tone": [
+           3,
+           0
+          ]
+         },
+         {
+          "t": "。",
+          "tone": []
+         }
+        ],
+        "en": "Yes. There is a table and chairs in the room.",
+        "audioId": "aud-hsk1-10-rp-02",
+        "speaker": "Anna"
+       }
+      },
+      {
+       "id": "c2",
+       "correct": false,
+       "feedbackEn": "桌子在房间上 puts the table on top of the room, roof included. Inside is 里: 房间里有桌子.",
+       "next": "n2",
+       "sentence": {
+        "id": "hsk1-10-rp-03",
+        "zh": "是。桌子在房间上。",
+        "tokens": [
+         {
+          "t": "是",
+          "dictId": "w-shi-3",
+          "pinyin": "shì",
+          "gloss": "to be",
+          "tone": [
+           4
+          ]
+         },
+         {
+          "t": "。",
+          "tone": []
+         },
+         {
+          "t": "桌子",
+          "dictId": "w-zhuozi",
+          "pinyin": "zhuōzi",
+          "gloss": "table",
+          "tone": [
+           1,
+           0
+          ]
+         },
+         {
+          "t": "在",
+          "dictId": "w-zai-2",
+          "pinyin": "zài",
+          "gloss": "at",
+          "tone": [
+           4
+          ]
+         },
+         {
+          "t": "房间",
+          "dictId": "w-fangjian",
+          "pinyin": "fángjiān",
+          "gloss": "room",
+          "tone": [
+           2,
+           1
+          ]
+         },
+         {
+          "t": "上",
+          "dictId": "w-shang",
+          "pinyin": "shàng",
+          "gloss": "on",
+          "tone": [
+           4
+          ]
+         },
+         {
+          "t": "。",
+          "tone": []
+         }
+        ],
+        "en": "(wrong position word)",
+        "audioId": "aud-hsk1-10-rp-03",
+        "speaker": "Anna"
+       }
+      }
+     ]
+    },
+    {
+     "id": "n3",
+     "speaker": "npc",
+     "sentence": {
+      "id": "hsk1-10-rp-04",
+      "zh": "书店在哪里？",
+      "tokens": [
+       {
+        "t": "书店",
+        "dictId": "w-shudian",
+        "pinyin": "shūdiàn",
+        "gloss": "bookstore",
+        "tone": [
+         1,
+         4
+        ]
+       },
+       {
+        "t": "在",
+        "dictId": "w-zai-2",
+        "pinyin": "zài",
+        "gloss": "at",
+        "tone": [
+         4
+        ]
+       },
+       {
+        "t": "哪里",
+        "dictId": "w-nali",
+        "pinyin": "nǎlǐ",
+        "gloss": "where (formal)",
+        "tone": [
+         3,
+         3
+        ]
+       },
+       {
+        "t": "？",
+        "tone": []
+       }
+      ],
+      "en": "Where is the bookshop?",
+      "audioId": "aud-hsk1-10-rp-04",
+      "speaker": "李明"
+     },
+     "next": "n4"
+    },
+    {
+     "id": "n4",
+     "speaker": "learner",
+     "promptEn": "Say the bookshop is in the university.",
+     "speakMode": "choice-then-record",
+     "choices": [
+      {
+       "id": "c1",
+       "correct": true,
+       "feedbackEn": "书店在大学里 — small place, big place, clear.",
+       "next": "end",
+       "sentence": {
+        "id": "hsk1-10-rp-05",
+        "zh": "书店在大学里。",
+        "tokens": [
+         {
+          "t": "书店",
+          "dictId": "w-shudian",
+          "pinyin": "shūdiàn",
+          "gloss": "bookstore",
+          "tone": [
+           1,
+           4
+          ]
+         },
+         {
+          "t": "在",
+          "dictId": "w-zai-2",
+          "pinyin": "zài",
+          "gloss": "at",
+          "tone": [
+           4
+          ]
+         },
+         {
+          "t": "大学",
+          "dictId": "w-daxue",
+          "pinyin": "dàxué",
+          "gloss": "university",
+          "tone": [
+           4,
+           2
+          ]
+         },
+         {
+          "t": "里",
+          "dictId": "w-li",
+          "pinyin": "lǐ",
+          "gloss": "in",
+          "tone": [
+           3
+          ]
+         },
+         {
+          "t": "。",
+          "tone": []
+         }
+        ],
+        "en": "The bookshop is in the university.",
+        "audioId": "aud-hsk1-10-rp-05",
+        "speaker": "Anna"
+       }
+      },
+      {
+       "id": "c2",
+       "correct": false,
+       "feedbackEn": "大学在书店里 squeezes a whole university inside a bookshop. Impressive shelving, wrong sentence.",
+       "next": "n4",
+       "sentence": {
+        "id": "hsk1-10-rp-06",
+        "zh": "大学在书店里。",
+        "tokens": [
+         {
+          "t": "大学",
+          "dictId": "w-daxue",
+          "pinyin": "dàxué",
+          "gloss": "university",
+          "tone": [
+           4,
+           2
+          ]
+         },
+         {
+          "t": "在",
+          "dictId": "w-zai-2",
+          "pinyin": "zài",
+          "gloss": "at",
+          "tone": [
+           4
+          ]
+         },
+         {
+          "t": "书店",
+          "dictId": "w-shudian",
+          "pinyin": "shūdiàn",
+          "gloss": "bookstore",
+          "tone": [
+           1,
+           4
+          ]
+         },
+         {
+          "t": "里",
+          "dictId": "w-li",
+          "pinyin": "lǐ",
+          "gloss": "in",
+          "tone": [
+           3
+          ]
+         },
+         {
+          "t": "。",
+          "tone": []
+         }
+        ],
+        "en": "(reversed)",
+        "audioId": "aud-hsk1-10-rp-06",
+        "speaker": "Anna"
+       }
+      }
+     ]
+    },
+    {
+     "id": "end",
+     "speaker": "system",
+     "summaryEn": "You described a room and located places — place first, then 有 or 在."
+    }
+   ]
+  },
+  {
+   "id": "hsk1-10-blk-writing",
+   "type": "writing",
+   "titleEn": "Writing: stroke order (optional)",
+   "charIds": [
+    "房",
+    "桌",
+    "椅",
+    "杯"
+   ],
+   "mode": "trace"
+  },
+  {
+   "id": "hsk1-10-blk-quiz",
+   "type": "quiz",
+   "titleEn": "Lesson check",
+   "items": [
+    {
+     "id": "hsk1-10-q1",
+     "kind": "choose-meaning",
+     "promptEn": "医院 means…",
+     "options": [
+      "hospital",
+      "school",
+      "university"
+     ],
+     "answer": "hospital",
+     "dictId": "w-yiyuan"
+    },
+    {
+     "id": "hsk1-10-q2",
+     "kind": "choose-pinyin",
+     "promptEn": "书店 (bookshop) is pronounced…",
+     "options": [
+      "shūdiàn",
+      "shūdiǎn",
+      "sūdiàn"
+     ],
+     "answer": "shūdiàn",
+     "dictId": "w-shudian"
+    },
+    {
+     "id": "hsk1-10-q3",
+     "kind": "fill-blank",
+     "promptEn": "桌子上有 ___。",
+     "options": [
+      "杯子",
+      "学校",
+      "医院"
+     ],
+     "answer": "杯子",
+     "dictId": "w-beizi"
+    },
+    {
+     "id": "hsk1-10-q4",
+     "kind": "choose-meaning",
+     "promptEn": "大学 means…",
+     "options": [
+      "university",
+      "school",
+      "room"
+     ],
+     "answer": "university",
+     "dictId": "w-daxue"
+    },
+    {
+     "id": "hsk1-10-q5",
+     "kind": "choose-pinyin",
+     "promptEn": "椅子 (chair) is pronounced…",
+     "options": [
+      "yǐzi",
+      "yīzi",
+      "yìzi"
+     ],
+     "answer": "yǐzi",
+     "dictId": "w-yizi"
+    }
+   ]
+  }
+ ]
+}

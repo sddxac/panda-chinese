@@ -132,13 +132,14 @@ describe('recording degradation + ASR', () => {
 });
 
 describe('gen-audio.py dry-run', () => {
-  it('reports 375 entries, dual voices, 30-lesson estimate, no API', () => {
+  it('reports 915 entries, dual voices, actual totals, no API', () => {
     const out = execFileSync('python3', ['tools/gen-audio.py', '--dry-run'],
       { cwd: process.cwd(), encoding: 'utf-8' });
-    expect(out).toContain('entries: 375');
+    expect(out).toContain('entries: 915');
     expect(out).toContain('zh-CN-XiaoxiaoNeural');
     expect(out).toContain('zh-CN-YunxiNeural');
-    expect(out).toContain('FULL 30-lesson estimate');
+    expect(out).toContain('hsk1 lessons 1-30');
+    expect(out).toContain('TOTAL (actual planned entries)');
     expect(out).toContain('dry-run: no API called');
   });
 });

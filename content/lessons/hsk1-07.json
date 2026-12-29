@@ -1,0 +1,1610 @@
+{
+ "schemaVersion": 1,
+ "contentVersion": "2026-12-29-m2-batch3",
+ "lessonId": "hsk1-07",
+ "stage": "hsk1",
+ "order": 107,
+ "titleEn": "Food & drink basics",
+ "titleZh": "来一杯茶",
+ "canDoEn": "Order food and drink, and talk about what you eat at home.",
+ "newWordIds": [
+  "w-chi",
+  "w-he",
+  "w-cha",
+  "w-shui",
+  "w-fan",
+  "w-mifan",
+  "w-miantiaor",
+  "w-mianbao",
+  "w-jiaozi",
+  "w-baozi",
+  "w-zuofan"
+ ],
+ "newCharIds": [
+  "吃",
+  "喝",
+  "茶",
+  "水",
+  "饭",
+  "米",
+  "面",
+  "条",
+  "儿",
+  "包",
+  "子",
+  "做"
+ ],
+ "grammarPointIds": [
+  "g-chi-he"
+ ],
+ "cultureNote": "做饭 is cooking at home. 做菜 focuses on dishes, while busy city evenings often end with 点外卖, ordering delivery. Knowing all three matches how dinner decisions actually happen.",
+ "blocks": [
+  {
+   "id": "hsk1-07-blk-dialogue",
+   "type": "dialogue",
+   "titleEn": "Dialogue: lunch at a noodle place",
+   "sceneEn": "At lunch, Anna and Li Ming order at a small noodle place. Bonus words: 杯 bēi = cup/glass (for ordering drinks), 点外卖 diǎn wàimài = order delivery.",
+   "sentences": [
+    {
+     "id": "hsk1-07-dlg-01",
+     "zh": "中午我们吃面条儿，好吗？",
+     "tokens": [
+      {
+       "t": "中午",
+       "dictId": "w-zhongwu",
+       "pinyin": "zhōngwǔ",
+       "gloss": "noon",
+       "tone": [
+        1,
+        3
+       ]
+      },
+      {
+       "t": "我们",
+       "dictId": "w-women",
+       "pinyin": "wǒmen",
+       "gloss": "we",
+       "tone": [
+        3,
+        0
+       ]
+      },
+      {
+       "t": "吃",
+       "dictId": "w-chi",
+       "pinyin": "chī",
+       "gloss": "to eat",
+       "tone": [
+        1
+       ]
+      },
+      {
+       "t": "面条儿",
+       "dictId": "w-miantiaor",
+       "pinyin": "miàntiáor",
+       "gloss": "noodles",
+       "tone": [
+        4,
+        2,
+        0
+       ]
+      },
+      {
+       "t": "，",
+       "tone": []
+      },
+      {
+       "t": "好",
+       "dictId": "w-hao",
+       "pinyin": "hǎo",
+       "gloss": "good",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "吗",
+       "dictId": "w-ma",
+       "pinyin": "ma",
+       "gloss": "question particle",
+       "tone": [
+        0
+       ]
+      },
+      {
+       "t": "？",
+       "tone": []
+      }
+     ],
+     "en": "Shall we eat noodles at noon?",
+     "audioId": "aud-hsk1-07-dlg-01",
+     "speaker": "李明"
+    },
+    {
+     "id": "hsk1-07-dlg-02",
+     "zh": "好。我吃饺子，你吃面条儿。",
+     "tokens": [
+      {
+       "t": "好",
+       "dictId": "w-hao",
+       "pinyin": "hǎo",
+       "gloss": "good",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "。",
+       "tone": []
+      },
+      {
+       "t": "我",
+       "dictId": "w-wo",
+       "pinyin": "wǒ",
+       "gloss": "I",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "吃",
+       "dictId": "w-chi",
+       "pinyin": "chī",
+       "gloss": "to eat",
+       "tone": [
+        1
+       ]
+      },
+      {
+       "t": "饺子",
+       "dictId": "w-jiaozi",
+       "pinyin": "jiǎozi",
+       "gloss": "dumpling (jiǎozi)",
+       "tone": [
+        3,
+        0
+       ]
+      },
+      {
+       "t": "，",
+       "tone": []
+      },
+      {
+       "t": "你",
+       "dictId": "w-ni",
+       "pinyin": "nǐ",
+       "gloss": "you",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "吃",
+       "dictId": "w-chi",
+       "pinyin": "chī",
+       "gloss": "to eat",
+       "tone": [
+        1
+       ]
+      },
+      {
+       "t": "面条儿",
+       "dictId": "w-miantiaor",
+       "pinyin": "miàntiáor",
+       "gloss": "noodles",
+       "tone": [
+        4,
+        2,
+        0
+       ]
+      },
+      {
+       "t": "。",
+       "tone": []
+      }
+     ],
+     "en": "OK. I will have dumplings, you have noodles.",
+     "audioId": "aud-hsk1-07-dlg-02",
+     "speaker": "Anna"
+    },
+    {
+     "id": "hsk1-07-dlg-03",
+     "zh": "你喝茶吗？来一杯茶。",
+     "tokens": [
+      {
+       "t": "你",
+       "dictId": "w-ni",
+       "pinyin": "nǐ",
+       "gloss": "you",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "喝",
+       "dictId": "w-he",
+       "pinyin": "hē",
+       "gloss": "to drink",
+       "tone": [
+        1
+       ]
+      },
+      {
+       "t": "茶",
+       "dictId": "w-cha",
+       "pinyin": "chá",
+       "gloss": "tea",
+       "tone": [
+        2
+       ]
+      },
+      {
+       "t": "吗",
+       "dictId": "w-ma",
+       "pinyin": "ma",
+       "gloss": "question particle",
+       "tone": [
+        0
+       ]
+      },
+      {
+       "t": "？",
+       "tone": []
+      },
+      {
+       "t": "来",
+       "dictId": "w-lai",
+       "pinyin": "lái",
+       "gloss": "to come",
+       "tone": [
+        2
+       ]
+      },
+      {
+       "t": "一",
+       "dictId": "w-yi",
+       "pinyin": "yī",
+       "gloss": "one",
+       "tone": [
+        1
+       ],
+       "spokenPinyin": "yì",
+       "sandhiNote": "一 before a 1st tone is spoken yì: 一杯 yì bēi."
+      },
+      {
+       "t": "杯",
+       "pinyin": "bēi",
+       "gloss": "cup (measure word for drinks) (bonus word)",
+       "tone": [
+        1
+       ]
+      },
+      {
+       "t": "茶",
+       "dictId": "w-cha",
+       "pinyin": "chá",
+       "gloss": "tea",
+       "tone": [
+        2
+       ]
+      },
+      {
+       "t": "。",
+       "tone": []
+      }
+     ],
+     "en": "Tea? A cup of tea, please. (来一杯茶 is how you order)",
+     "audioId": "aud-hsk1-07-dlg-03",
+     "speaker": "李明"
+    },
+    {
+     "id": "hsk1-07-dlg-04",
+     "zh": "谢谢。我也喝水。",
+     "tokens": [
+      {
+       "t": "谢谢",
+       "dictId": "w-xiexie",
+       "pinyin": "xièxie",
+       "gloss": "thank you",
+       "tone": [
+        4,
+        0
+       ]
+      },
+      {
+       "t": "。",
+       "tone": []
+      },
+      {
+       "t": "我",
+       "dictId": "w-wo",
+       "pinyin": "wǒ",
+       "gloss": "I",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "也",
+       "dictId": "w-ye",
+       "pinyin": "yě",
+       "gloss": "also",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "喝",
+       "dictId": "w-he",
+       "pinyin": "hē",
+       "gloss": "to drink",
+       "tone": [
+        1
+       ]
+      },
+      {
+       "t": "水",
+       "dictId": "w-shui",
+       "pinyin": "shuǐ",
+       "gloss": "water",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "。",
+       "tone": []
+      }
+     ],
+     "en": "Thanks. I will drink water too.",
+     "audioId": "aud-hsk1-07-dlg-04",
+     "speaker": "Anna"
+    },
+    {
+     "id": "hsk1-07-dlg-05",
+     "zh": "这家的包子很好吃。",
+     "tokens": [
+      {
+       "t": "这",
+       "dictId": "w-zhe",
+       "pinyin": "zhè",
+       "gloss": "this",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "家",
+       "dictId": "w-jia",
+       "pinyin": "jiā",
+       "gloss": "home",
+       "tone": [
+        1
+       ]
+      },
+      {
+       "t": "的",
+       "dictId": "w-de",
+       "pinyin": "de",
+       "gloss": "particle marking possession or attributes",
+       "tone": [
+        0
+       ]
+      },
+      {
+       "t": "包子",
+       "dictId": "w-baozi",
+       "pinyin": "bāozi",
+       "gloss": "steamed stuffed bun",
+       "tone": [
+        1,
+        0
+       ]
+      },
+      {
+       "t": "很",
+       "dictId": "w-hen",
+       "pinyin": "hěn",
+       "gloss": "very",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "好吃",
+       "dictId": "w-haochi",
+       "pinyin": "hǎochī",
+       "gloss": "tasty",
+       "tone": [
+        3,
+        1
+       ]
+      },
+      {
+       "t": "。",
+       "tone": []
+      }
+     ],
+     "en": "This place's steamed buns are very tasty. (preview: 好吃 comes next lesson)",
+     "audioId": "aud-hsk1-07-dlg-05",
+     "speaker": "李明"
+    },
+    {
+     "id": "hsk1-07-dlg-06",
+     "zh": "好，我吃一个包子，不吃米饭。",
+     "tokens": [
+      {
+       "t": "好",
+       "dictId": "w-hao",
+       "pinyin": "hǎo",
+       "gloss": "good",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "，",
+       "tone": []
+      },
+      {
+       "t": "我",
+       "dictId": "w-wo",
+       "pinyin": "wǒ",
+       "gloss": "I",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "吃",
+       "dictId": "w-chi",
+       "pinyin": "chī",
+       "gloss": "to eat",
+       "tone": [
+        1
+       ]
+      },
+      {
+       "t": "一",
+       "dictId": "w-yi",
+       "pinyin": "yī",
+       "gloss": "one",
+       "tone": [
+        1
+       ],
+       "spokenPinyin": "yí",
+       "sandhiNote": "一 before a 4th tone is spoken yí: 一个 yí gè."
+      },
+      {
+       "t": "个",
+       "dictId": "w-ge-2",
+       "pinyin": "gè",
+       "gloss": "general measure word",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "包子",
+       "dictId": "w-baozi",
+       "pinyin": "bāozi",
+       "gloss": "steamed stuffed bun",
+       "tone": [
+        1,
+        0
+       ]
+      },
+      {
+       "t": "，",
+       "tone": []
+      },
+      {
+       "t": "不",
+       "dictId": "w-bu",
+       "pinyin": "bù",
+       "gloss": "not (negation)",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "吃",
+       "dictId": "w-chi",
+       "pinyin": "chī",
+       "gloss": "to eat",
+       "tone": [
+        1
+       ]
+      },
+      {
+       "t": "米饭",
+       "dictId": "w-mifan",
+       "pinyin": "mǐfàn",
+       "gloss": "cooked rice",
+       "tone": [
+        3,
+        4
+       ]
+      },
+      {
+       "t": "。",
+       "tone": []
+      }
+     ],
+     "en": "OK, I will have a bun, not rice.",
+     "audioId": "aud-hsk1-07-dlg-06",
+     "speaker": "Anna"
+    },
+    {
+     "id": "hsk1-07-dlg-07",
+     "zh": "你在家做饭吗？",
+     "tokens": [
+      {
+       "t": "你",
+       "dictId": "w-ni",
+       "pinyin": "nǐ",
+       "gloss": "you",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "在",
+       "dictId": "w-zai-2",
+       "pinyin": "zài",
+       "gloss": "at",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "家",
+       "dictId": "w-jia",
+       "pinyin": "jiā",
+       "gloss": "home",
+       "tone": [
+        1
+       ]
+      },
+      {
+       "t": "做饭",
+       "dictId": "w-zuofan",
+       "pinyin": "zuò fàn",
+       "gloss": "to cook",
+       "tone": [
+        4,
+        4
+       ]
+      },
+      {
+       "t": "吗",
+       "dictId": "w-ma",
+       "pinyin": "ma",
+       "gloss": "question particle",
+       "tone": [
+        0
+       ]
+      },
+      {
+       "t": "？",
+       "tone": []
+      }
+     ],
+     "en": "Do you cook at home?",
+     "audioId": "aud-hsk1-07-dlg-07",
+     "speaker": "李明"
+    },
+    {
+     "id": "hsk1-07-dlg-08",
+     "zh": "我不做饭，我吃面包。晚上我点外卖。",
+     "tokens": [
+      {
+       "t": "我",
+       "dictId": "w-wo",
+       "pinyin": "wǒ",
+       "gloss": "I",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "不",
+       "dictId": "w-bu",
+       "pinyin": "bù",
+       "gloss": "not (negation)",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "做饭",
+       "dictId": "w-zuofan",
+       "pinyin": "zuò fàn",
+       "gloss": "to cook",
+       "tone": [
+        4,
+        4
+       ]
+      },
+      {
+       "t": "，",
+       "tone": []
+      },
+      {
+       "t": "我",
+       "dictId": "w-wo",
+       "pinyin": "wǒ",
+       "gloss": "I",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "吃",
+       "dictId": "w-chi",
+       "pinyin": "chī",
+       "gloss": "to eat",
+       "tone": [
+        1
+       ]
+      },
+      {
+       "t": "面包",
+       "dictId": "w-mianbao",
+       "pinyin": "miànbāo",
+       "gloss": "bread",
+       "tone": [
+        4,
+        1
+       ]
+      },
+      {
+       "t": "。",
+       "tone": []
+      },
+      {
+       "t": "晚上",
+       "dictId": "w-wanshang",
+       "pinyin": "wǎnshang",
+       "gloss": "evening",
+       "tone": [
+        3,
+        0
+       ]
+      },
+      {
+       "t": "我",
+       "dictId": "w-wo",
+       "pinyin": "wǒ",
+       "gloss": "I",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "点外卖",
+       "pinyin": "diǎn wàimài",
+       "gloss": "order delivery food (bonus word)",
+       "tone": [
+        3,
+        4,
+        4
+       ]
+      },
+      {
+       "t": "。",
+       "tone": []
+      }
+     ],
+     "en": "I do not cook; I eat bread. In the evening I order delivery.",
+     "audioId": "aud-hsk1-07-dlg-08",
+     "speaker": "Anna"
+    }
+   ]
+  },
+  {
+   "id": "hsk1-07-blk-vocab",
+   "type": "vocab",
+   "titleEn": "New words",
+   "wordIds": [
+    "w-chi",
+    "w-he",
+    "w-cha",
+    "w-shui",
+    "w-fan",
+    "w-mifan",
+    "w-miantiaor",
+    "w-mianbao",
+    "w-jiaozi",
+    "w-baozi",
+    "w-zuofan"
+   ]
+  },
+  {
+   "id": "hsk1-07-blk-grammar",
+   "type": "grammar",
+   "titleEn": "Grammar: 吃 food, 喝 drinks, 来一杯 to order",
+   "grammarPointId": "g-chi-he",
+   "explainEn": "吃 chī is for solid food （吃饺子， 吃米饭， 吃饭 = have a meal), 喝 hē is for drinks （喝茶， 喝水）. Swapping them — 喝饺子 — gets you a smile and no dumplings. Ordering in a restaurant, 我要 (I want) can sound demanding; the everyday pattern is 来 + number + measure + item: 来一杯茶 (a cup of tea, please), 来一个包子. 饭 fàn alone means a meal or cooked rice; 米饭 is specifically cooked rice, and 做饭 is to cook.",
+   "pattern": "吃 + food · 喝 + drink · 来一杯/一个 + item (ordering)",
+   "examples": [
+    {
+     "id": "hsk1-07-gr-01",
+     "zh": "我吃饭。",
+     "tokens": [
+      {
+       "t": "我",
+       "dictId": "w-wo",
+       "pinyin": "wǒ",
+       "gloss": "I",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "吃",
+       "dictId": "w-chi",
+       "pinyin": "chī",
+       "gloss": "to eat",
+       "tone": [
+        1
+       ]
+      },
+      {
+       "t": "饭",
+       "dictId": "w-fan",
+       "pinyin": "fàn",
+       "gloss": "cooked rice",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "。",
+       "tone": []
+      }
+     ],
+     "en": "I am having a meal / eating.",
+     "audioId": "aud-hsk1-07-gr-01"
+    },
+    {
+     "id": "hsk1-07-gr-02",
+     "zh": "来一杯水，谢谢。",
+     "tokens": [
+      {
+       "t": "来",
+       "dictId": "w-lai",
+       "pinyin": "lái",
+       "gloss": "to come",
+       "tone": [
+        2
+       ]
+      },
+      {
+       "t": "一",
+       "dictId": "w-yi",
+       "pinyin": "yī",
+       "gloss": "one",
+       "tone": [
+        1
+       ],
+       "spokenPinyin": "yì",
+       "sandhiNote": "一 before a 1st tone is spoken yì."
+      },
+      {
+       "t": "杯",
+       "pinyin": "bēi",
+       "gloss": "cup (measure word for drinks) (bonus word)",
+       "tone": [
+        1
+       ]
+      },
+      {
+       "t": "水",
+       "dictId": "w-shui",
+       "pinyin": "shuǐ",
+       "gloss": "water",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "，",
+       "tone": []
+      },
+      {
+       "t": "谢谢",
+       "dictId": "w-xiexie",
+       "pinyin": "xièxie",
+       "gloss": "thank you",
+       "tone": [
+        4,
+        0
+       ]
+      },
+      {
+       "t": "。",
+       "tone": []
+      }
+     ],
+     "en": "A glass of water, please.",
+     "audioId": "aud-hsk1-07-gr-02"
+    },
+    {
+     "id": "hsk1-07-gr-03",
+     "zh": "我在家做饭。",
+     "tokens": [
+      {
+       "t": "我",
+       "dictId": "w-wo",
+       "pinyin": "wǒ",
+       "gloss": "I",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "在",
+       "dictId": "w-zai-2",
+       "pinyin": "zài",
+       "gloss": "at",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "家",
+       "dictId": "w-jia",
+       "pinyin": "jiā",
+       "gloss": "home",
+       "tone": [
+        1
+       ]
+      },
+      {
+       "t": "做饭",
+       "dictId": "w-zuofan",
+       "pinyin": "zuò fàn",
+       "gloss": "to cook",
+       "tone": [
+        4,
+        4
+       ]
+      },
+      {
+       "t": "。",
+       "tone": []
+      }
+     ],
+     "en": "I cook at home.",
+     "audioId": "aud-hsk1-07-gr-03"
+    }
+   ],
+   "items": [
+    {
+     "id": "hsk1-07-gr-d1",
+     "kind": "fill-blank",
+     "promptEn": "我 ___ 茶。(I drink tea.)",
+     "options": [
+      "喝",
+      "吃",
+      "做饭"
+     ],
+     "answer": "喝",
+     "dictId": "w-he",
+     "explainEn": "Drinks take 喝, solid food takes 吃."
+    },
+    {
+     "id": "hsk1-07-gr-d2",
+     "kind": "fill-blank",
+     "promptEn": "我 ___ 饺子。(I eat dumplings.)",
+     "options": [
+      "吃",
+      "喝",
+      "来"
+     ],
+     "answer": "吃",
+     "dictId": "w-chi"
+    }
+   ]
+  },
+  {
+   "id": "hsk1-07-blk-listening",
+   "type": "listening",
+   "titleEn": "Listening",
+   "items": [
+    {
+     "id": "hsk1-07-l1",
+     "kind": "choose-meaning",
+     "promptEn": "What will she eat?",
+     "options": [
+      "dumplings",
+      "noodles",
+      "bread"
+     ],
+     "answer": "dumplings",
+     "dictId": "w-jiaozi",
+     "sentence": {
+      "id": "hsk1-07-ls-01",
+      "zh": "我吃饺子。",
+      "tokens": [
+       {
+        "t": "我",
+        "dictId": "w-wo",
+        "pinyin": "wǒ",
+        "gloss": "I",
+        "tone": [
+         3
+        ]
+       },
+       {
+        "t": "吃",
+        "dictId": "w-chi",
+        "pinyin": "chī",
+        "gloss": "to eat",
+        "tone": [
+         1
+        ]
+       },
+       {
+        "t": "饺子",
+        "dictId": "w-jiaozi",
+        "pinyin": "jiǎozi",
+        "gloss": "dumpling (jiǎozi)",
+        "tone": [
+         3,
+         0
+        ]
+       },
+       {
+        "t": "。",
+        "tone": []
+       }
+      ],
+      "en": "I will have dumplings.",
+      "audioId": "aud-hsk1-07-ls-01",
+      "speaker": "Anna"
+     }
+    },
+    {
+     "id": "hsk1-07-l2",
+     "kind": "choose-meaning",
+     "promptEn": "What did he order?",
+     "options": [
+      "a cup of tea",
+      "a glass of water",
+      "a bun"
+     ],
+     "answer": "a cup of tea",
+     "dictId": "w-cha",
+     "sentence": {
+      "id": "hsk1-07-ls-02",
+      "zh": "来一杯茶。",
+      "tokens": [
+       {
+        "t": "来",
+        "dictId": "w-lai",
+        "pinyin": "lái",
+        "gloss": "to come",
+        "tone": [
+         2
+        ]
+       },
+       {
+        "t": "一",
+        "dictId": "w-yi",
+        "pinyin": "yī",
+        "gloss": "one",
+        "tone": [
+         1
+        ],
+        "spokenPinyin": "yì",
+        "sandhiNote": "一 before a 1st tone is spoken yì."
+       },
+       {
+        "t": "杯",
+        "pinyin": "bēi",
+        "gloss": "cup (measure word for drinks) (bonus word)",
+        "tone": [
+         1
+        ]
+       },
+       {
+        "t": "茶",
+        "dictId": "w-cha",
+        "pinyin": "chá",
+        "gloss": "tea",
+        "tone": [
+         2
+        ]
+       },
+       {
+        "t": "。",
+        "tone": []
+       }
+      ],
+      "en": "A cup of tea, please.",
+      "audioId": "aud-hsk1-07-ls-02",
+      "speaker": "李明"
+     }
+    },
+    {
+     "id": "hsk1-07-l3",
+     "kind": "choose-meaning",
+     "promptEn": "What does she do at home?",
+     "options": [
+      "cooks",
+      "orders delivery",
+      "eats bread"
+     ],
+     "answer": "cooks",
+     "dictId": "w-zuofan",
+     "sentence": {
+      "id": "hsk1-07-ls-03",
+      "zh": "Anna在家做饭。",
+      "tokens": [
+       {
+        "t": "Anna",
+        "pinyin": "Anna",
+        "gloss": "Anna (name)",
+        "tone": [
+         0,
+         0,
+         0,
+         0
+        ]
+       },
+       {
+        "t": "在",
+        "dictId": "w-zai-2",
+        "pinyin": "zài",
+        "gloss": "at",
+        "tone": [
+         4
+        ]
+       },
+       {
+        "t": "家",
+        "dictId": "w-jia",
+        "pinyin": "jiā",
+        "gloss": "home",
+        "tone": [
+         1
+        ]
+       },
+       {
+        "t": "做饭",
+        "dictId": "w-zuofan",
+        "pinyin": "zuò fàn",
+        "gloss": "to cook",
+        "tone": [
+         4,
+         4
+        ]
+       },
+       {
+        "t": "。",
+        "tone": []
+       }
+      ],
+      "en": "Anna cooks at home.",
+      "audioId": "aud-hsk1-07-ls-03",
+      "speaker": "Anna"
+     }
+    }
+   ]
+  },
+  {
+   "id": "hsk1-07-blk-speaking",
+   "type": "speaking",
+   "titleEn": "Speaking: shadow and compare",
+   "sentenceIds": [
+    "hsk1-07-dlg-03",
+    "hsk1-07-dlg-08"
+   ]
+  },
+  {
+   "id": "hsk1-07-blk-roleplay",
+   "type": "roleplay",
+   "titleEn": "Roleplay: order lunch",
+   "sceneEn": "You are Anna at a noodle place. You want dumplings and a cup of tea; in the evening you order delivery.",
+   "startNodeId": "n1",
+   "nodes": [
+    {
+     "id": "n1",
+     "speaker": "npc",
+     "sentence": {
+      "id": "hsk1-07-rp-01",
+      "zh": "你吃什么？",
+      "tokens": [
+       {
+        "t": "你",
+        "dictId": "w-ni",
+        "pinyin": "nǐ",
+        "gloss": "you",
+        "tone": [
+         3
+        ]
+       },
+       {
+        "t": "吃",
+        "dictId": "w-chi",
+        "pinyin": "chī",
+        "gloss": "to eat",
+        "tone": [
+         1
+        ]
+       },
+       {
+        "t": "什么",
+        "dictId": "w-shenme",
+        "pinyin": "shénme",
+        "gloss": "what",
+        "tone": [
+         2,
+         0
+        ]
+       },
+       {
+        "t": "？",
+        "tone": []
+       }
+      ],
+      "en": "What would you like to eat?",
+      "audioId": "aud-hsk1-07-rp-01",
+      "speaker": "李明"
+     },
+     "next": "n2"
+    },
+    {
+     "id": "n2",
+     "speaker": "learner",
+     "promptEn": "Say dumplings, and a cup of tea.",
+     "speakMode": "choice-then-record",
+     "choices": [
+      {
+       "id": "c1",
+       "correct": true,
+       "feedbackEn": "吃饺子， 来一杯茶 — ordering like a regular.",
+       "next": "n3",
+       "sentence": {
+        "id": "hsk1-07-rp-02",
+        "zh": "我吃饺子，来一杯茶。",
+        "tokens": [
+         {
+          "t": "我",
+          "dictId": "w-wo",
+          "pinyin": "wǒ",
+          "gloss": "I",
+          "tone": [
+           3
+          ]
+         },
+         {
+          "t": "吃",
+          "dictId": "w-chi",
+          "pinyin": "chī",
+          "gloss": "to eat",
+          "tone": [
+           1
+          ]
+         },
+         {
+          "t": "饺子",
+          "dictId": "w-jiaozi",
+          "pinyin": "jiǎozi",
+          "gloss": "dumpling (jiǎozi)",
+          "tone": [
+           3,
+           0
+          ]
+         },
+         {
+          "t": "，",
+          "tone": []
+         },
+         {
+          "t": "来",
+          "dictId": "w-lai",
+          "pinyin": "lái",
+          "gloss": "to come",
+          "tone": [
+           2
+          ]
+         },
+         {
+          "t": "一",
+          "dictId": "w-yi",
+          "pinyin": "yī",
+          "gloss": "one",
+          "tone": [
+           1
+          ],
+          "spokenPinyin": "yì",
+          "sandhiNote": "一 before a 1st tone is spoken yì."
+         },
+         {
+          "t": "杯",
+          "pinyin": "bēi",
+          "gloss": "cup (measure word for drinks) (bonus word)",
+          "tone": [
+           1
+          ]
+         },
+         {
+          "t": "茶",
+          "dictId": "w-cha",
+          "pinyin": "chá",
+          "gloss": "tea",
+          "tone": [
+           2
+          ]
+         },
+         {
+          "t": "。",
+          "tone": []
+         }
+        ],
+        "en": "Dumplings for me, and a cup of tea please.",
+        "audioId": "aud-hsk1-07-rp-02",
+        "speaker": "Anna"
+       }
+      },
+      {
+       "id": "c2",
+       "correct": false,
+       "feedbackEn": "喝饺子 means drinking the dumplings, and 吃茶 is eating the tea. The waiter is impressed but confused: 吃 food, 喝 drinks.",
+       "next": "n2",
+       "sentence": {
+        "id": "hsk1-07-rp-03",
+        "zh": "我喝饺子，吃茶。",
+        "tokens": [
+         {
+          "t": "我",
+          "dictId": "w-wo",
+          "pinyin": "wǒ",
+          "gloss": "I",
+          "tone": [
+           3
+          ]
+         },
+         {
+          "t": "喝",
+          "dictId": "w-he",
+          "pinyin": "hē",
+          "gloss": "to drink",
+          "tone": [
+           1
+          ]
+         },
+         {
+          "t": "饺子",
+          "dictId": "w-jiaozi",
+          "pinyin": "jiǎozi",
+          "gloss": "dumpling (jiǎozi)",
+          "tone": [
+           3,
+           0
+          ]
+         },
+         {
+          "t": "，",
+          "tone": []
+         },
+         {
+          "t": "吃",
+          "dictId": "w-chi",
+          "pinyin": "chī",
+          "gloss": "to eat",
+          "tone": [
+           1
+          ]
+         },
+         {
+          "t": "茶",
+          "dictId": "w-cha",
+          "pinyin": "chá",
+          "gloss": "tea",
+          "tone": [
+           2
+          ]
+         },
+         {
+          "t": "。",
+          "tone": []
+         }
+        ],
+        "en": "(吃/喝 swapped)",
+        "audioId": "aud-hsk1-07-rp-03",
+        "speaker": "Anna"
+       }
+      }
+     ]
+    },
+    {
+     "id": "n3",
+     "speaker": "npc",
+     "sentence": {
+      "id": "hsk1-07-rp-04",
+      "zh": "你在家做饭吗？",
+      "tokens": [
+       {
+        "t": "你",
+        "dictId": "w-ni",
+        "pinyin": "nǐ",
+        "gloss": "you",
+        "tone": [
+         3
+        ]
+       },
+       {
+        "t": "在",
+        "dictId": "w-zai-2",
+        "pinyin": "zài",
+        "gloss": "at",
+        "tone": [
+         4
+        ]
+       },
+       {
+        "t": "家",
+        "dictId": "w-jia",
+        "pinyin": "jiā",
+        "gloss": "home",
+        "tone": [
+         1
+        ]
+       },
+       {
+        "t": "做饭",
+        "dictId": "w-zuofan",
+        "pinyin": "zuò fàn",
+        "gloss": "to cook",
+        "tone": [
+         4,
+         4
+        ]
+       },
+       {
+        "t": "吗",
+        "dictId": "w-ma",
+        "pinyin": "ma",
+        "gloss": "question particle",
+        "tone": [
+         0
+        ]
+       },
+       {
+        "t": "？",
+        "tone": []
+       }
+      ],
+      "en": "Do you cook at home?",
+      "audioId": "aud-hsk1-07-rp-04",
+      "speaker": "李明"
+     },
+     "next": "n4"
+    },
+    {
+     "id": "n4",
+     "speaker": "learner",
+     "promptEn": "Say you do not cook; in the evening you order delivery.",
+     "speakMode": "choice-then-record",
+     "choices": [
+      {
+       "id": "c1",
+       "correct": true,
+       "feedbackEn": "Honest and very city-life. 点外卖 is the phrase you will use weekly.",
+       "next": "end",
+       "sentence": {
+        "id": "hsk1-07-rp-05",
+        "zh": "我不做饭，晚上我点外卖。",
+        "tokens": [
+         {
+          "t": "我",
+          "dictId": "w-wo",
+          "pinyin": "wǒ",
+          "gloss": "I",
+          "tone": [
+           3
+          ]
+         },
+         {
+          "t": "不",
+          "dictId": "w-bu",
+          "pinyin": "bù",
+          "gloss": "not (negation)",
+          "tone": [
+           4
+          ]
+         },
+         {
+          "t": "做饭",
+          "dictId": "w-zuofan",
+          "pinyin": "zuò fàn",
+          "gloss": "to cook",
+          "tone": [
+           4,
+           4
+          ]
+         },
+         {
+          "t": "，",
+          "tone": []
+         },
+         {
+          "t": "晚上",
+          "dictId": "w-wanshang",
+          "pinyin": "wǎnshang",
+          "gloss": "evening",
+          "tone": [
+           3,
+           0
+          ]
+         },
+         {
+          "t": "我",
+          "dictId": "w-wo",
+          "pinyin": "wǒ",
+          "gloss": "I",
+          "tone": [
+           3
+          ]
+         },
+         {
+          "t": "点外卖",
+          "pinyin": "diǎn wàimài",
+          "gloss": "order delivery food (bonus word)",
+          "tone": [
+           3,
+           4,
+           4
+          ]
+         },
+         {
+          "t": "。",
+          "tone": []
+         }
+        ],
+        "en": "I do not cook; in the evening I order delivery.",
+        "audioId": "aud-hsk1-07-rp-05",
+        "speaker": "Anna"
+       }
+      },
+      {
+       "id": "c2",
+       "correct": false,
+       "feedbackEn": "我吃做饭 sounds like eating the act of cooking. 做饭 is the verb: 我不做饭.",
+       "next": "n4",
+       "sentence": {
+        "id": "hsk1-07-rp-06",
+        "zh": "我吃做饭。",
+        "tokens": [
+         {
+          "t": "我",
+          "dictId": "w-wo",
+          "pinyin": "wǒ",
+          "gloss": "I",
+          "tone": [
+           3
+          ]
+         },
+         {
+          "t": "吃",
+          "dictId": "w-chi",
+          "pinyin": "chī",
+          "gloss": "to eat",
+          "tone": [
+           1
+          ]
+         },
+         {
+          "t": "做饭",
+          "dictId": "w-zuofan",
+          "pinyin": "zuò fàn",
+          "gloss": "to cook",
+          "tone": [
+           4,
+           4
+          ]
+         },
+         {
+          "t": "。",
+          "tone": []
+         }
+        ],
+        "en": "(word order error)",
+        "audioId": "aud-hsk1-07-rp-06",
+        "speaker": "Anna"
+       }
+      }
+     ]
+    },
+    {
+     "id": "end",
+     "speaker": "system",
+     "summaryEn": "You ordered food and drink — 吃 for food, 喝 for drinks, 来一杯 to order."
+    }
+   ]
+  },
+  {
+   "id": "hsk1-07-blk-writing",
+   "type": "writing",
+   "titleEn": "Writing: stroke order (optional)",
+   "charIds": [
+    "吃",
+    "喝",
+    "茶",
+    "饭"
+   ],
+   "mode": "trace"
+  },
+  {
+   "id": "hsk1-07-blk-quiz",
+   "type": "quiz",
+   "titleEn": "Lesson check",
+   "items": [
+    {
+     "id": "hsk1-07-q1",
+     "kind": "choose-meaning",
+     "promptEn": "面条儿 means…",
+     "options": [
+      "noodles",
+      "bread",
+      "dumplings"
+     ],
+     "answer": "noodles",
+     "dictId": "w-miantiaor"
+    },
+    {
+     "id": "hsk1-07-q2",
+     "kind": "choose-pinyin",
+     "promptEn": "饺子 (dumplings) is pronounced…",
+     "options": [
+      "jiǎozi",
+      "jiāozi",
+      "qiǎozi"
+     ],
+     "answer": "jiǎozi",
+     "dictId": "w-jiaozi"
+    },
+    {
+     "id": "hsk1-07-q3",
+     "kind": "fill-blank",
+     "promptEn": "我 ___ 茶。",
+     "options": [
+      "喝",
+      "吃",
+      "做"
+     ],
+     "answer": "喝",
+     "dictId": "w-he"
+    },
+    {
+     "id": "hsk1-07-q4",
+     "kind": "choose-meaning",
+     "promptEn": "包子 means…",
+     "options": [
+      "steamed stuffed bun",
+      "cooked rice",
+      "tea"
+     ],
+     "answer": "steamed stuffed bun",
+     "dictId": "w-baozi"
+    },
+    {
+     "id": "hsk1-07-q5",
+     "kind": "choose-meaning",
+     "promptEn": "面包 means…",
+     "options": [
+      "bread",
+      "noodles",
+      "a meal"
+     ],
+     "answer": "bread",
+     "dictId": "w-mianbao"
+    }
+   ]
+  }
+ ]
+}

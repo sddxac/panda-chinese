@@ -1,0 +1,1759 @@
+{
+ "schemaVersion": 1,
+ "contentVersion": "2026-12-29-m2-batch3",
+ "lessonId": "hsk1-15",
+ "stage": "hsk1",
+ "order": 115,
+ "titleEn": "Home life",
+ "titleZh": "我家有猫",
+ "canDoEn": "Talk about home, children and pets, and say what you are doing.",
+ "newWordIds": [
+  "w-erzi",
+  "w-nver",
+  "w-haizi",
+  "w-xiaopengyou",
+  "w-mao",
+  "w-gou",
+  "w-yifu",
+  "w-chuan",
+  "w-zhu",
+  "w-zuo-2"
+ ],
+ "newCharIds": [
+  "儿",
+  "子",
+  "女",
+  "孩",
+  "小",
+  "朋",
+  "友",
+  "猫",
+  "狗",
+  "衣",
+  "服",
+  "穿",
+  "住",
+  "做"
+ ],
+ "grammarPointIds": [
+  "g-zhu-chuan-zuo"
+ ],
+ "cultureNote": "多少岁 is the textbook question. Adults usually ask 多大了, while 几岁 is for children. Age is normal small talk in China, though some adults still prefer not to answer precisely.",
+ "blocks": [
+  {
+   "id": "hsk1-15-blk-dialogue",
+   "type": "dialogue",
+   "titleEn": "Dialogue: at Li Ming's home",
+   "sceneEn": "Anna visits Li Ming at home and shows a photo of her niece. Bonus word: 小孩 xiǎohái = child (the everyday word parents use).",
+   "sentences": [
+    {
+     "id": "hsk1-15-dlg-01",
+     "zh": "这是我家，我住在北京。",
+     "tokens": [
+      {
+       "t": "这",
+       "dictId": "w-zhe",
+       "pinyin": "zhè",
+       "gloss": "this",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "是",
+       "dictId": "w-shi-3",
+       "pinyin": "shì",
+       "gloss": "to be",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "我",
+       "dictId": "w-wo",
+       "pinyin": "wǒ",
+       "gloss": "I",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "家",
+       "dictId": "w-jia",
+       "pinyin": "jiā",
+       "gloss": "home",
+       "tone": [
+        1
+       ]
+      },
+      {
+       "t": "，",
+       "tone": []
+      },
+      {
+       "t": "我",
+       "dictId": "w-wo",
+       "pinyin": "wǒ",
+       "gloss": "I",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "住",
+       "dictId": "w-zhu",
+       "pinyin": "zhù",
+       "gloss": "to live",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "在",
+       "dictId": "w-zai-2",
+       "pinyin": "zài",
+       "gloss": "at",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "北京",
+       "pinyin": "Běijīng",
+       "gloss": "北京 (name)",
+       "tone": [
+        3,
+        1
+       ]
+      },
+      {
+       "t": "。",
+       "tone": []
+      }
+     ],
+     "en": "This is my home; I live in Beijing.",
+     "audioId": "aud-hsk1-15-dlg-01",
+     "speaker": "李明"
+    },
+    {
+     "id": "hsk1-15-dlg-02",
+     "zh": "你家有猫，也有狗！我喜欢猫。",
+     "tokens": [
+      {
+       "t": "你",
+       "dictId": "w-ni",
+       "pinyin": "nǐ",
+       "gloss": "you",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "家",
+       "dictId": "w-jia",
+       "pinyin": "jiā",
+       "gloss": "home",
+       "tone": [
+        1
+       ]
+      },
+      {
+       "t": "有",
+       "dictId": "w-you",
+       "pinyin": "yǒu",
+       "gloss": "to have",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "猫",
+       "dictId": "w-mao",
+       "pinyin": "māo",
+       "gloss": "cat",
+       "tone": [
+        1
+       ]
+      },
+      {
+       "t": "，",
+       "tone": []
+      },
+      {
+       "t": "也",
+       "dictId": "w-ye",
+       "pinyin": "yě",
+       "gloss": "also",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "有",
+       "dictId": "w-you",
+       "pinyin": "yǒu",
+       "gloss": "to have",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "狗",
+       "dictId": "w-gou",
+       "pinyin": "gǒu",
+       "gloss": "dog",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "！",
+       "tone": []
+      },
+      {
+       "t": "我",
+       "dictId": "w-wo",
+       "pinyin": "wǒ",
+       "gloss": "I",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "喜欢",
+       "dictId": "w-xihuan",
+       "pinyin": "xǐhuan",
+       "gloss": "to like",
+       "tone": [
+        3,
+        0
+       ]
+      },
+      {
+       "t": "猫",
+       "dictId": "w-mao",
+       "pinyin": "māo",
+       "gloss": "cat",
+       "tone": [
+        1
+       ]
+      },
+      {
+       "t": "。",
+       "tone": []
+      }
+     ],
+     "en": "You have a cat and a dog! I like cats.",
+     "audioId": "aud-hsk1-15-dlg-02",
+     "speaker": "Anna"
+    },
+    {
+     "id": "hsk1-15-dlg-03",
+     "zh": "猫在房间里，狗也在房间里。",
+     "tokens": [
+      {
+       "t": "猫",
+       "dictId": "w-mao",
+       "pinyin": "māo",
+       "gloss": "cat",
+       "tone": [
+        1
+       ]
+      },
+      {
+       "t": "在",
+       "dictId": "w-zai-2",
+       "pinyin": "zài",
+       "gloss": "at",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "房间",
+       "dictId": "w-fangjian",
+       "pinyin": "fángjiān",
+       "gloss": "room",
+       "tone": [
+        2,
+        1
+       ]
+      },
+      {
+       "t": "里",
+       "dictId": "w-li",
+       "pinyin": "lǐ",
+       "gloss": "in",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "，",
+       "tone": []
+      },
+      {
+       "t": "狗",
+       "dictId": "w-gou",
+       "pinyin": "gǒu",
+       "gloss": "dog",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "也",
+       "dictId": "w-ye",
+       "pinyin": "yě",
+       "gloss": "also",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "在",
+       "dictId": "w-zai-2",
+       "pinyin": "zài",
+       "gloss": "at",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "房间",
+       "dictId": "w-fangjian",
+       "pinyin": "fángjiān",
+       "gloss": "room",
+       "tone": [
+        2,
+        1
+       ]
+      },
+      {
+       "t": "里",
+       "dictId": "w-li",
+       "pinyin": "lǐ",
+       "gloss": "in",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "。",
+       "tone": []
+      }
+     ],
+     "en": "The cat is in the room, and the dog is in the room too. (preview: 里 in lesson 22)",
+     "audioId": "aud-hsk1-15-dlg-03",
+     "speaker": "李明"
+    },
+    {
+     "id": "hsk1-15-dlg-04",
+     "zh": "这是我哥哥的女儿。",
+     "tokens": [
+      {
+       "t": "这",
+       "dictId": "w-zhe",
+       "pinyin": "zhè",
+       "gloss": "this",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "是",
+       "dictId": "w-shi-3",
+       "pinyin": "shì",
+       "gloss": "to be",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "我",
+       "dictId": "w-wo",
+       "pinyin": "wǒ",
+       "gloss": "I",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "哥哥",
+       "dictId": "w-gege",
+       "pinyin": "gēge",
+       "gloss": "older brother",
+       "tone": [
+        1,
+        0
+       ]
+      },
+      {
+       "t": "的",
+       "dictId": "w-de",
+       "pinyin": "de",
+       "gloss": "particle marking possession or attributes",
+       "tone": [
+        0
+       ]
+      },
+      {
+       "t": "女儿",
+       "dictId": "w-nver",
+       "pinyin": "nǚ’ér",
+       "gloss": "daughter",
+       "tone": [
+        3,
+        2
+       ]
+      },
+      {
+       "t": "。",
+       "tone": []
+      }
+     ],
+     "en": "This is my older brother's daughter.",
+     "audioId": "aud-hsk1-15-dlg-04",
+     "speaker": "Anna"
+    },
+    {
+     "id": "hsk1-15-dlg-05",
+     "zh": "她几岁？",
+     "tokens": [
+      {
+       "t": "她",
+       "dictId": "w-ta-3",
+       "pinyin": "tā",
+       "gloss": "she",
+       "tone": [
+        1
+       ]
+      },
+      {
+       "t": "几",
+       "dictId": "w-ji",
+       "pinyin": "jǐ",
+       "gloss": "how many",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "岁",
+       "dictId": "w-sui",
+       "pinyin": "suì",
+       "gloss": "year (of age)",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "？",
+       "tone": []
+      }
+     ],
+     "en": "How old is she? (几岁 is how you ask a child's age; preview: 她 in lesson 25)",
+     "audioId": "aud-hsk1-15-dlg-05",
+     "speaker": "李明"
+    },
+    {
+     "id": "hsk1-15-dlg-06",
+     "zh": "她五岁，是小朋友。她穿的衣服很漂亮。",
+     "tokens": [
+      {
+       "t": "她",
+       "dictId": "w-ta-3",
+       "pinyin": "tā",
+       "gloss": "she",
+       "tone": [
+        1
+       ]
+      },
+      {
+       "t": "五",
+       "dictId": "w-wu",
+       "pinyin": "wǔ",
+       "gloss": "five",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "岁",
+       "dictId": "w-sui",
+       "pinyin": "suì",
+       "gloss": "year (of age)",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "，",
+       "tone": []
+      },
+      {
+       "t": "是",
+       "dictId": "w-shi-3",
+       "pinyin": "shì",
+       "gloss": "to be",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "小朋友",
+       "dictId": "w-xiaopengyou",
+       "pinyin": "xiǎopéngyǒu",
+       "gloss": "child (form of address)",
+       "tone": [
+        3,
+        2,
+        3
+       ]
+      },
+      {
+       "t": "。",
+       "tone": []
+      },
+      {
+       "t": "她",
+       "dictId": "w-ta-3",
+       "pinyin": "tā",
+       "gloss": "she",
+       "tone": [
+        1
+       ]
+      },
+      {
+       "t": "穿",
+       "dictId": "w-chuan",
+       "pinyin": "chuān",
+       "gloss": "to wear",
+       "tone": [
+        1
+       ]
+      },
+      {
+       "t": "的",
+       "dictId": "w-de",
+       "pinyin": "de",
+       "gloss": "particle marking possession or attributes",
+       "tone": [
+        0
+       ]
+      },
+      {
+       "t": "衣服",
+       "dictId": "w-yifu",
+       "pinyin": "yīfu",
+       "gloss": "clothes",
+       "tone": [
+        1,
+        0
+       ]
+      },
+      {
+       "t": "很",
+       "dictId": "w-hen",
+       "pinyin": "hěn",
+       "gloss": "very",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "漂亮",
+       "dictId": "w-piaoliang",
+       "pinyin": "piàoliang",
+       "gloss": "pretty",
+       "tone": [
+        4,
+        0
+       ]
+      },
+      {
+       "t": "。",
+       "tone": []
+      }
+     ],
+     "en": "She is five, a little kid. The clothes she is wearing are pretty. (preview: 漂亮 in lesson 18)",
+     "audioId": "aud-hsk1-15-dlg-06",
+     "speaker": "Anna"
+    },
+    {
+     "id": "hsk1-15-dlg-07",
+     "zh": "我的朋友有一个儿子，也五岁。两个孩子是朋友。",
+     "tokens": [
+      {
+       "t": "我",
+       "dictId": "w-wo",
+       "pinyin": "wǒ",
+       "gloss": "I",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "的",
+       "dictId": "w-de",
+       "pinyin": "de",
+       "gloss": "particle marking possession or attributes",
+       "tone": [
+        0
+       ]
+      },
+      {
+       "t": "朋友",
+       "dictId": "w-pengyou",
+       "pinyin": "péngyou",
+       "gloss": "friend",
+       "tone": [
+        2,
+        0
+       ]
+      },
+      {
+       "t": "有",
+       "dictId": "w-you",
+       "pinyin": "yǒu",
+       "gloss": "to have",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "一",
+       "dictId": "w-yi",
+       "pinyin": "yī",
+       "gloss": "one",
+       "tone": [
+        1
+       ]
+      },
+      {
+       "t": "个",
+       "dictId": "w-ge-2",
+       "pinyin": "gè",
+       "gloss": "general measure word",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "儿子",
+       "dictId": "w-erzi",
+       "pinyin": "érzi",
+       "gloss": "son",
+       "tone": [
+        2,
+        0
+       ]
+      },
+      {
+       "t": "，",
+       "tone": []
+      },
+      {
+       "t": "也",
+       "dictId": "w-ye",
+       "pinyin": "yě",
+       "gloss": "also",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "五",
+       "dictId": "w-wu",
+       "pinyin": "wǔ",
+       "gloss": "five",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "岁",
+       "dictId": "w-sui",
+       "pinyin": "suì",
+       "gloss": "year (of age)",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "。",
+       "tone": []
+      },
+      {
+       "t": "两",
+       "dictId": "w-liang",
+       "pinyin": "liǎng",
+       "gloss": "two (for quantities)",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "个",
+       "dictId": "w-ge-2",
+       "pinyin": "gè",
+       "gloss": "general measure word",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "孩子",
+       "dictId": "w-haizi",
+       "pinyin": "háizi",
+       "gloss": "child",
+       "tone": [
+        2,
+        0
+       ]
+      },
+      {
+       "t": "是",
+       "dictId": "w-shi-3",
+       "pinyin": "shì",
+       "gloss": "to be",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "朋友",
+       "dictId": "w-pengyou",
+       "pinyin": "péngyou",
+       "gloss": "friend",
+       "tone": [
+        2,
+        0
+       ]
+      },
+      {
+       "t": "。",
+       "tone": []
+      }
+     ],
+     "en": "My friend has a son, also five. The two children are friends. (preview: 两 in lesson 21)",
+     "audioId": "aud-hsk1-15-dlg-07",
+     "speaker": "李明"
+    },
+    {
+     "id": "hsk1-15-dlg-08",
+     "zh": "你明天做什么？我在家做饭。",
+     "tokens": [
+      {
+       "t": "你",
+       "dictId": "w-ni",
+       "pinyin": "nǐ",
+       "gloss": "you",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "明天",
+       "dictId": "w-mingtian",
+       "pinyin": "míngtiān",
+       "gloss": "tomorrow",
+       "tone": [
+        2,
+        1
+       ]
+      },
+      {
+       "t": "做",
+       "dictId": "w-zuo-2",
+       "pinyin": "zuò",
+       "gloss": "to do",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "什么",
+       "dictId": "w-shenme",
+       "pinyin": "shénme",
+       "gloss": "what",
+       "tone": [
+        2,
+        0
+       ]
+      },
+      {
+       "t": "？",
+       "tone": []
+      },
+      {
+       "t": "我",
+       "dictId": "w-wo",
+       "pinyin": "wǒ",
+       "gloss": "I",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "在",
+       "dictId": "w-zai-2",
+       "pinyin": "zài",
+       "gloss": "at",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "家",
+       "dictId": "w-jia",
+       "pinyin": "jiā",
+       "gloss": "home",
+       "tone": [
+        1
+       ]
+      },
+      {
+       "t": "做饭",
+       "dictId": "w-zuofan",
+       "pinyin": "zuò fàn",
+       "gloss": "to cook",
+       "tone": [
+        4,
+        4
+       ]
+      },
+      {
+       "t": "。",
+       "tone": []
+      }
+     ],
+     "en": "What are you doing tomorrow? I will cook at home.",
+     "audioId": "aud-hsk1-15-dlg-08",
+     "speaker": "Anna"
+    }
+   ]
+  },
+  {
+   "id": "hsk1-15-blk-vocab",
+   "type": "vocab",
+   "titleEn": "New words",
+   "wordIds": [
+    "w-erzi",
+    "w-nver",
+    "w-haizi",
+    "w-xiaopengyou",
+    "w-mao",
+    "w-gou",
+    "w-yifu",
+    "w-chuan",
+    "w-zhu",
+    "w-zuo-2"
+   ]
+  },
+  {
+   "id": "hsk1-15-blk-grammar",
+   "type": "grammar",
+   "titleEn": "Grammar: 住在, 穿衣服, 做什么",
+   "grammarPointId": "g-zhu-chuan-zuo",
+   "explainEn": "住 zhù is to live somewhere, and it takes 在 + place: 我住在北京 (I live in Beijing). 穿 chuān is to wear or put on clothes: 她穿的衣服 (the clothes she is wearing). 做 zuò is the general do/make: 你明天做什么？ (what are you doing tomorrow) — but cooking is the fixed chunk 做饭 from lesson 7, never 做 alone for a meal. For children's ages, ask 几岁 (how many years, small number); 多少岁 is the textbook form, and adults usually get 多大了. Parents chatting often say 小孩 for their child: 我家小孩五岁.",
+   "pattern": "住在 + place · 穿 + 衣服 · 做什么？ · child + 几岁？",
+   "examples": [
+    {
+     "id": "hsk1-15-gr-01",
+     "zh": "我住在上海。",
+     "tokens": [
+      {
+       "t": "我",
+       "dictId": "w-wo",
+       "pinyin": "wǒ",
+       "gloss": "I",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "住",
+       "dictId": "w-zhu",
+       "pinyin": "zhù",
+       "gloss": "to live",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "在",
+       "dictId": "w-zai-2",
+       "pinyin": "zài",
+       "gloss": "at",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "上海",
+       "pinyin": "Shànghǎi",
+       "gloss": "上海 (name)",
+       "tone": [
+        4,
+        3
+       ]
+      },
+      {
+       "t": "。",
+       "tone": []
+      }
+     ],
+     "en": "I live in Shanghai.",
+     "audioId": "aud-hsk1-15-gr-01"
+    },
+    {
+     "id": "hsk1-15-gr-02",
+     "zh": "她穿的衣服很漂亮。",
+     "tokens": [
+      {
+       "t": "她",
+       "dictId": "w-ta-3",
+       "pinyin": "tā",
+       "gloss": "she",
+       "tone": [
+        1
+       ]
+      },
+      {
+       "t": "穿",
+       "dictId": "w-chuan",
+       "pinyin": "chuān",
+       "gloss": "to wear",
+       "tone": [
+        1
+       ]
+      },
+      {
+       "t": "的",
+       "dictId": "w-de",
+       "pinyin": "de",
+       "gloss": "particle marking possession or attributes",
+       "tone": [
+        0
+       ]
+      },
+      {
+       "t": "衣服",
+       "dictId": "w-yifu",
+       "pinyin": "yīfu",
+       "gloss": "clothes",
+       "tone": [
+        1,
+        0
+       ]
+      },
+      {
+       "t": "很",
+       "dictId": "w-hen",
+       "pinyin": "hěn",
+       "gloss": "very",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "漂亮",
+       "dictId": "w-piaoliang",
+       "pinyin": "piàoliang",
+       "gloss": "pretty",
+       "tone": [
+        4,
+        0
+       ]
+      },
+      {
+       "t": "。",
+       "tone": []
+      }
+     ],
+     "en": "The clothes she is wearing are pretty. (preview: 漂亮 in lesson 18)",
+     "audioId": "aud-hsk1-15-gr-02"
+    },
+    {
+     "id": "hsk1-15-gr-03",
+     "zh": "我家小孩五岁。",
+     "tokens": [
+      {
+       "t": "我",
+       "dictId": "w-wo",
+       "pinyin": "wǒ",
+       "gloss": "I",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "家",
+       "dictId": "w-jia",
+       "pinyin": "jiā",
+       "gloss": "home",
+       "tone": [
+        1
+       ]
+      },
+      {
+       "t": "小孩",
+       "pinyin": "xiǎohái",
+       "gloss": "child (bonus word)",
+       "tone": [
+        3,
+        2
+       ]
+      },
+      {
+       "t": "五",
+       "dictId": "w-wu",
+       "pinyin": "wǔ",
+       "gloss": "five",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "岁",
+       "dictId": "w-sui",
+       "pinyin": "suì",
+       "gloss": "year (of age)",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "。",
+       "tone": []
+      }
+     ],
+     "en": "My child is five.",
+     "audioId": "aud-hsk1-15-gr-03"
+    }
+   ],
+   "items": [
+    {
+     "id": "hsk1-15-gr-d1",
+     "kind": "fill-blank",
+     "promptEn": "我 ___ 在北京。(I live in Beijing.)",
+     "options": [
+      "住",
+      "穿",
+      "做"
+     ],
+     "answer": "住",
+     "dictId": "w-zhu"
+    },
+    {
+     "id": "hsk1-15-gr-d2",
+     "kind": "fill-blank",
+     "promptEn": "你明天 ___ 什么？(What are you doing tomorrow?)",
+     "options": [
+      "做",
+      "住",
+      "穿"
+     ],
+     "answer": "做",
+     "dictId": "w-zuo-2"
+    }
+   ]
+  },
+  {
+   "id": "hsk1-15-blk-listening",
+   "type": "listening",
+   "titleEn": "Listening",
+   "items": [
+    {
+     "id": "hsk1-15-l1",
+     "kind": "choose-meaning",
+     "promptEn": "What pets does he have?",
+     "options": [
+      "a cat and a dog",
+      "two cats",
+      "a dog only"
+     ],
+     "answer": "a cat and a dog",
+     "dictId": "w-mao",
+     "sentence": {
+      "id": "hsk1-15-ls-01",
+      "zh": "你家有猫，也有狗。",
+      "tokens": [
+       {
+        "t": "你",
+        "dictId": "w-ni",
+        "pinyin": "nǐ",
+        "gloss": "you",
+        "tone": [
+         3
+        ]
+       },
+       {
+        "t": "家",
+        "dictId": "w-jia",
+        "pinyin": "jiā",
+        "gloss": "home",
+        "tone": [
+         1
+        ]
+       },
+       {
+        "t": "有",
+        "dictId": "w-you",
+        "pinyin": "yǒu",
+        "gloss": "to have",
+        "tone": [
+         3
+        ]
+       },
+       {
+        "t": "猫",
+        "dictId": "w-mao",
+        "pinyin": "māo",
+        "gloss": "cat",
+        "tone": [
+         1
+        ]
+       },
+       {
+        "t": "，",
+        "tone": []
+       },
+       {
+        "t": "也",
+        "dictId": "w-ye",
+        "pinyin": "yě",
+        "gloss": "also",
+        "tone": [
+         3
+        ]
+       },
+       {
+        "t": "有",
+        "dictId": "w-you",
+        "pinyin": "yǒu",
+        "gloss": "to have",
+        "tone": [
+         3
+        ]
+       },
+       {
+        "t": "狗",
+        "dictId": "w-gou",
+        "pinyin": "gǒu",
+        "gloss": "dog",
+        "tone": [
+         3
+        ]
+       },
+       {
+        "t": "。",
+        "tone": []
+       }
+      ],
+      "en": "You have a cat and a dog.",
+      "audioId": "aud-hsk1-15-ls-01",
+      "speaker": "Anna"
+     }
+    },
+    {
+     "id": "hsk1-15-l2",
+     "kind": "choose-meaning",
+     "promptEn": "How old is the daughter?",
+     "options": [
+      "five",
+      "fifteen",
+      "fifty"
+     ],
+     "answer": "five",
+     "dictId": "w-nver",
+     "sentence": {
+      "id": "hsk1-15-ls-02",
+      "zh": "她五岁。",
+      "tokens": [
+       {
+        "t": "她",
+        "dictId": "w-ta-3",
+        "pinyin": "tā",
+        "gloss": "she",
+        "tone": [
+         1
+        ]
+       },
+       {
+        "t": "五",
+        "dictId": "w-wu",
+        "pinyin": "wǔ",
+        "gloss": "five",
+        "tone": [
+         3
+        ]
+       },
+       {
+        "t": "岁",
+        "dictId": "w-sui",
+        "pinyin": "suì",
+        "gloss": "year (of age)",
+        "tone": [
+         4
+        ]
+       },
+       {
+        "t": "。",
+        "tone": []
+       }
+      ],
+      "en": "She is five.",
+      "audioId": "aud-hsk1-15-ls-02",
+      "speaker": "Anna"
+     }
+    },
+    {
+     "id": "hsk1-15-l3",
+     "kind": "choose-meaning",
+     "promptEn": "Where does he live?",
+     "options": [
+      "Beijing",
+      "Shanghai",
+      "at the university"
+     ],
+     "answer": "Beijing",
+     "dictId": "w-zhu",
+     "sentence": {
+      "id": "hsk1-15-ls-03",
+      "zh": "我住在北京。",
+      "tokens": [
+       {
+        "t": "我",
+        "dictId": "w-wo",
+        "pinyin": "wǒ",
+        "gloss": "I",
+        "tone": [
+         3
+        ]
+       },
+       {
+        "t": "住",
+        "dictId": "w-zhu",
+        "pinyin": "zhù",
+        "gloss": "to live",
+        "tone": [
+         4
+        ]
+       },
+       {
+        "t": "在",
+        "dictId": "w-zai-2",
+        "pinyin": "zài",
+        "gloss": "at",
+        "tone": [
+         4
+        ]
+       },
+       {
+        "t": "北京",
+        "pinyin": "Běijīng",
+        "gloss": "北京 (name)",
+        "tone": [
+         3,
+         1
+        ]
+       },
+       {
+        "t": "。",
+        "tone": []
+       }
+      ],
+      "en": "I live in Beijing.",
+      "audioId": "aud-hsk1-15-ls-03",
+      "speaker": "李明"
+     }
+    }
+   ]
+  },
+  {
+   "id": "hsk1-15-blk-speaking",
+   "type": "speaking",
+   "titleEn": "Speaking: shadow and compare",
+   "sentenceIds": [
+    "hsk1-15-dlg-01",
+    "hsk1-15-dlg-08"
+   ]
+  },
+  {
+   "id": "hsk1-15-blk-roleplay",
+   "type": "roleplay",
+   "titleEn": "Roleplay: home and family",
+   "sceneEn": "Li Ming asks where you live and about your brother's daughter. You live in Beijing; she is five.",
+   "startNodeId": "n1",
+   "nodes": [
+    {
+     "id": "n1",
+     "speaker": "npc",
+     "sentence": {
+      "id": "hsk1-15-rp-01",
+      "zh": "你住在哪里？",
+      "tokens": [
+       {
+        "t": "你",
+        "dictId": "w-ni",
+        "pinyin": "nǐ",
+        "gloss": "you",
+        "tone": [
+         3
+        ]
+       },
+       {
+        "t": "住",
+        "dictId": "w-zhu",
+        "pinyin": "zhù",
+        "gloss": "to live",
+        "tone": [
+         4
+        ]
+       },
+       {
+        "t": "在",
+        "dictId": "w-zai-2",
+        "pinyin": "zài",
+        "gloss": "at",
+        "tone": [
+         4
+        ]
+       },
+       {
+        "t": "哪里",
+        "dictId": "w-nali",
+        "pinyin": "nǎlǐ",
+        "gloss": "where (formal)",
+        "tone": [
+         3,
+         3
+        ]
+       },
+       {
+        "t": "？",
+        "tone": []
+       }
+      ],
+      "en": "Where do you live?",
+      "audioId": "aud-hsk1-15-rp-01",
+      "speaker": "李明"
+     },
+     "next": "n2"
+    },
+    {
+     "id": "n2",
+     "speaker": "learner",
+     "promptEn": "Say you live in Beijing.",
+     "speakMode": "choice-then-record",
+     "choices": [
+      {
+       "id": "c1",
+       "correct": true,
+       "feedbackEn": "住在北京 — live, in, place. In that order.",
+       "next": "n3",
+       "sentence": {
+        "id": "hsk1-15-rp-02",
+        "zh": "我住在北京。",
+        "tokens": [
+         {
+          "t": "我",
+          "dictId": "w-wo",
+          "pinyin": "wǒ",
+          "gloss": "I",
+          "tone": [
+           3
+          ]
+         },
+         {
+          "t": "住",
+          "dictId": "w-zhu",
+          "pinyin": "zhù",
+          "gloss": "to live",
+          "tone": [
+           4
+          ]
+         },
+         {
+          "t": "在",
+          "dictId": "w-zai-2",
+          "pinyin": "zài",
+          "gloss": "at",
+          "tone": [
+           4
+          ]
+         },
+         {
+          "t": "北京",
+          "pinyin": "Běijīng",
+          "gloss": "北京 (name)",
+          "tone": [
+           3,
+           1
+          ]
+         },
+         {
+          "t": "。",
+          "tone": []
+         }
+        ],
+        "en": "I live in Beijing.",
+        "audioId": "aud-hsk1-15-rp-02",
+        "speaker": "Anna"
+       }
+      },
+      {
+       "id": "c2",
+       "correct": false,
+       "feedbackEn": "我住北京在 leaves 在 stranded at the end. It belongs before the place: 住在北京.",
+       "next": "n2",
+       "sentence": {
+        "id": "hsk1-15-rp-03",
+        "zh": "我住北京在。",
+        "tokens": [
+         {
+          "t": "我",
+          "dictId": "w-wo",
+          "pinyin": "wǒ",
+          "gloss": "I",
+          "tone": [
+           3
+          ]
+         },
+         {
+          "t": "住",
+          "dictId": "w-zhu",
+          "pinyin": "zhù",
+          "gloss": "to live",
+          "tone": [
+           4
+          ]
+         },
+         {
+          "t": "北京",
+          "pinyin": "Běijīng",
+          "gloss": "北京 (name)",
+          "tone": [
+           3,
+           1
+          ]
+         },
+         {
+          "t": "在",
+          "dictId": "w-zai-2",
+          "pinyin": "zài",
+          "gloss": "at",
+          "tone": [
+           4
+          ]
+         },
+         {
+          "t": "。",
+          "tone": []
+         }
+        ],
+        "en": "(word order error)",
+        "audioId": "aud-hsk1-15-rp-03",
+        "speaker": "Anna"
+       }
+      }
+     ]
+    },
+    {
+     "id": "n3",
+     "speaker": "npc",
+     "sentence": {
+      "id": "hsk1-15-rp-04",
+      "zh": "你哥哥的女儿几岁？",
+      "tokens": [
+       {
+        "t": "你",
+        "dictId": "w-ni",
+        "pinyin": "nǐ",
+        "gloss": "you",
+        "tone": [
+         3
+        ]
+       },
+       {
+        "t": "哥哥",
+        "dictId": "w-gege",
+        "pinyin": "gēge",
+        "gloss": "older brother",
+        "tone": [
+         1,
+         0
+        ]
+       },
+       {
+        "t": "的",
+        "dictId": "w-de",
+        "pinyin": "de",
+        "gloss": "particle marking possession or attributes",
+        "tone": [
+         0
+        ]
+       },
+       {
+        "t": "女儿",
+        "dictId": "w-nver",
+        "pinyin": "nǚ’ér",
+        "gloss": "daughter",
+        "tone": [
+         3,
+         2
+        ]
+       },
+       {
+        "t": "几",
+        "dictId": "w-ji",
+        "pinyin": "jǐ",
+        "gloss": "how many",
+        "tone": [
+         3
+        ]
+       },
+       {
+        "t": "岁",
+        "dictId": "w-sui",
+        "pinyin": "suì",
+        "gloss": "year (of age)",
+        "tone": [
+         4
+        ]
+       },
+       {
+        "t": "？",
+        "tone": []
+       }
+      ],
+      "en": "How old is your brother's daughter?",
+      "audioId": "aud-hsk1-15-rp-04",
+      "speaker": "李明"
+     },
+     "next": "n4"
+    },
+    {
+     "id": "n4",
+     "speaker": "learner",
+     "promptEn": "Say she is five, a little kid.",
+     "speakMode": "choice-then-record",
+     "choices": [
+      {
+       "id": "c1",
+       "correct": true,
+       "feedbackEn": "五岁 with no verb needed, just like your own age in lesson 2.",
+       "next": "end",
+       "sentence": {
+        "id": "hsk1-15-rp-05",
+        "zh": "她五岁，是小朋友。",
+        "tokens": [
+         {
+          "t": "她",
+          "dictId": "w-ta-3",
+          "pinyin": "tā",
+          "gloss": "she",
+          "tone": [
+           1
+          ]
+         },
+         {
+          "t": "五",
+          "dictId": "w-wu",
+          "pinyin": "wǔ",
+          "gloss": "five",
+          "tone": [
+           3
+          ]
+         },
+         {
+          "t": "岁",
+          "dictId": "w-sui",
+          "pinyin": "suì",
+          "gloss": "year (of age)",
+          "tone": [
+           4
+          ]
+         },
+         {
+          "t": "，",
+          "tone": []
+         },
+         {
+          "t": "是",
+          "dictId": "w-shi-3",
+          "pinyin": "shì",
+          "gloss": "to be",
+          "tone": [
+           4
+          ]
+         },
+         {
+          "t": "小朋友",
+          "dictId": "w-xiaopengyou",
+          "pinyin": "xiǎopéngyǒu",
+          "gloss": "child (form of address)",
+          "tone": [
+           3,
+           2,
+           3
+          ]
+         },
+         {
+          "t": "。",
+          "tone": []
+         }
+        ],
+        "en": "She is five, a little kid.",
+        "audioId": "aud-hsk1-15-rp-05",
+        "speaker": "Anna"
+       }
+      },
+      {
+       "id": "c2",
+       "correct": false,
+       "feedbackEn": "她五岁衣服 makes her five years of clothing. Age stands alone: 她五岁.",
+       "next": "n4",
+       "sentence": {
+        "id": "hsk1-15-rp-06",
+        "zh": "她五岁衣服。",
+        "tokens": [
+         {
+          "t": "她",
+          "dictId": "w-ta-3",
+          "pinyin": "tā",
+          "gloss": "she",
+          "tone": [
+           1
+          ]
+         },
+         {
+          "t": "五",
+          "dictId": "w-wu",
+          "pinyin": "wǔ",
+          "gloss": "five",
+          "tone": [
+           3
+          ]
+         },
+         {
+          "t": "岁",
+          "dictId": "w-sui",
+          "pinyin": "suì",
+          "gloss": "year (of age)",
+          "tone": [
+           4
+          ]
+         },
+         {
+          "t": "衣服",
+          "dictId": "w-yifu",
+          "pinyin": "yīfu",
+          "gloss": "clothes",
+          "tone": [
+           1,
+           0
+          ]
+         },
+         {
+          "t": "。",
+          "tone": []
+         }
+        ],
+        "en": "(nonsense)",
+        "audioId": "aud-hsk1-15-rp-06",
+        "speaker": "Anna"
+       }
+      }
+     ]
+    },
+    {
+     "id": "end",
+     "speaker": "system",
+     "summaryEn": "You talked about home, pets and children — 住在, 几岁, 小朋友."
+    }
+   ]
+  },
+  {
+   "id": "hsk1-15-blk-writing",
+   "type": "writing",
+   "titleEn": "Writing: stroke order (optional)",
+   "charIds": [
+    "猫",
+    "狗",
+    "衣",
+    "住"
+   ],
+   "mode": "trace"
+  },
+  {
+   "id": "hsk1-15-blk-quiz",
+   "type": "quiz",
+   "titleEn": "Lesson check",
+   "items": [
+    {
+     "id": "hsk1-15-q1",
+     "kind": "choose-meaning",
+     "promptEn": "猫 means…",
+     "options": [
+      "cat",
+      "dog",
+      "child"
+     ],
+     "answer": "cat",
+     "dictId": "w-mao"
+    },
+    {
+     "id": "hsk1-15-q2",
+     "kind": "choose-pinyin",
+     "promptEn": "衣服 (clothes) is pronounced…",
+     "options": [
+      "yīfu",
+      "yīfú",
+      "yìfu"
+     ],
+     "answer": "yīfu",
+     "dictId": "w-yifu"
+    },
+    {
+     "id": "hsk1-15-q3",
+     "kind": "fill-blank",
+     "promptEn": "我 ___ 在上海。(I live in Shanghai.)",
+     "options": [
+      "住",
+      "穿",
+      "做"
+     ],
+     "answer": "住",
+     "dictId": "w-zhu"
+    },
+    {
+     "id": "hsk1-15-q4",
+     "kind": "choose-meaning",
+     "promptEn": "孩子 means…",
+     "options": [
+      "child / children",
+      "son",
+      "daughter"
+     ],
+     "answer": "child / children",
+     "dictId": "w-haizi"
+    },
+    {
+     "id": "hsk1-15-q5",
+     "kind": "choose-meaning",
+     "promptEn": "儿子 means…",
+     "options": [
+      "son",
+      "daughter",
+      "little friend"
+     ],
+     "answer": "son",
+     "dictId": "w-erzi"
+    }
+   ]
+  }
+ ]
+}

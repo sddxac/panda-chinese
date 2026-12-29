@@ -1,0 +1,1722 @@
+{
+ "schemaVersion": 1,
+ "contentVersion": "2026-12-29-m2-batch3",
+ "lessonId": "hsk1-14",
+ "stage": "hsk1",
+ "order": 114,
+ "titleEn": "Weather, health & rest",
+ "titleZh": "我生病了",
+ "canDoEn": "Talk about the weather, and say you are ill and going to see a doctor.",
+ "newWordIds": [
+  "w-tianqi",
+  "w-leng",
+  "w-re",
+  "w-xiayu",
+  "w-yu",
+  "w-xue-2",
+  "w-bing",
+  "w-shengbing",
+  "w-kanbing",
+  "w-yisheng"
+ ],
+ "newCharIds": [
+  "天",
+  "气",
+  "冷",
+  "热",
+  "下",
+  "雨",
+  "雪",
+  "病",
+  "生",
+  "看",
+  "医"
+ ],
+ "grammarPointIds": [
+  "g-weather-health"
+ ],
+ "cultureNote": "看病 is correct, but people often name the place or person: 去医院, 看医生. It sounds less like a textbook verb and tells listeners exactly where you will be.",
+ "blocks": [
+  {
+   "id": "hsk1-14-blk-dialogue",
+   "type": "dialogue",
+   "titleEn": "Dialogue: cold, rain, and a fever",
+   "sceneEn": "A cold, rainy morning. Anna is ill and will see a doctor in the afternoon. Bonus word: 发烧 fāshāo = have a fever.",
+   "sentences": [
+    {
+     "id": "hsk1-14-dlg-01",
+     "zh": "今天天气很冷，下雨了。",
+     "tokens": [
+      {
+       "t": "今天",
+       "dictId": "w-jintian",
+       "pinyin": "jīntiān",
+       "gloss": "today",
+       "tone": [
+        1,
+        1
+       ]
+      },
+      {
+       "t": "天气",
+       "dictId": "w-tianqi",
+       "pinyin": "tiānqì",
+       "gloss": "weather",
+       "tone": [
+        1,
+        4
+       ]
+      },
+      {
+       "t": "很",
+       "dictId": "w-hen",
+       "pinyin": "hěn",
+       "gloss": "very",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "冷",
+       "dictId": "w-leng",
+       "pinyin": "lěng",
+       "gloss": "cold",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "，",
+       "tone": []
+      },
+      {
+       "t": "下雨",
+       "dictId": "w-xiayu",
+       "pinyin": "xià yǔ",
+       "gloss": "to rain",
+       "tone": [
+        4,
+        3
+       ]
+      },
+      {
+       "t": "了",
+       "dictId": "w-le",
+       "pinyin": "le",
+       "gloss": "particle marking completion or a new situation",
+       "tone": [
+        0
+       ]
+      },
+      {
+       "t": "。",
+       "tone": []
+      }
+     ],
+     "en": "It is very cold today, and it is raining. (preview: 了 in lesson 17)",
+     "audioId": "aud-hsk1-14-dlg-01",
+     "speaker": "李明"
+    },
+    {
+     "id": "hsk1-14-dlg-02",
+     "zh": "明天也下雨吗？",
+     "tokens": [
+      {
+       "t": "明天",
+       "dictId": "w-mingtian",
+       "pinyin": "míngtiān",
+       "gloss": "tomorrow",
+       "tone": [
+        2,
+        1
+       ]
+      },
+      {
+       "t": "也",
+       "dictId": "w-ye",
+       "pinyin": "yě",
+       "gloss": "also",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "下雨",
+       "dictId": "w-xiayu",
+       "pinyin": "xià yǔ",
+       "gloss": "to rain",
+       "tone": [
+        4,
+        3
+       ]
+      },
+      {
+       "t": "吗",
+       "dictId": "w-ma",
+       "pinyin": "ma",
+       "gloss": "question particle",
+       "tone": [
+        0
+       ]
+      },
+      {
+       "t": "？",
+       "tone": []
+      }
+     ],
+     "en": "Will it rain tomorrow too?",
+     "audioId": "aud-hsk1-14-dlg-02",
+     "speaker": "Anna"
+    },
+    {
+     "id": "hsk1-14-dlg-03",
+     "zh": "明天有雪，也很冷。你好吗？",
+     "tokens": [
+      {
+       "t": "明天",
+       "dictId": "w-mingtian",
+       "pinyin": "míngtiān",
+       "gloss": "tomorrow",
+       "tone": [
+        2,
+        1
+       ]
+      },
+      {
+       "t": "有",
+       "dictId": "w-you",
+       "pinyin": "yǒu",
+       "gloss": "to have",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "雪",
+       "dictId": "w-xue-2",
+       "pinyin": "xuě",
+       "gloss": "snow",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "，",
+       "tone": []
+      },
+      {
+       "t": "也",
+       "dictId": "w-ye",
+       "pinyin": "yě",
+       "gloss": "also",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "很",
+       "dictId": "w-hen",
+       "pinyin": "hěn",
+       "gloss": "very",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "冷",
+       "dictId": "w-leng",
+       "pinyin": "lěng",
+       "gloss": "cold",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "。",
+       "tone": []
+      },
+      {
+       "t": "你",
+       "dictId": "w-ni",
+       "pinyin": "nǐ",
+       "gloss": "you",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "好",
+       "dictId": "w-hao",
+       "pinyin": "hǎo",
+       "gloss": "good",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "吗",
+       "dictId": "w-ma",
+       "pinyin": "ma",
+       "gloss": "question particle",
+       "tone": [
+        0
+       ]
+      },
+      {
+       "t": "？",
+       "tone": []
+      }
+     ],
+     "en": "There will be snow tomorrow, and it will be cold too. Are you OK?",
+     "audioId": "aud-hsk1-14-dlg-03",
+     "speaker": "李明"
+    },
+    {
+     "id": "hsk1-14-dlg-04",
+     "zh": "我生病了，我有点发烧。",
+     "tokens": [
+      {
+       "t": "我",
+       "dictId": "w-wo",
+       "pinyin": "wǒ",
+       "gloss": "I",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "生病",
+       "dictId": "w-shengbing",
+       "pinyin": "shēngbìng",
+       "gloss": "to fall ill",
+       "tone": [
+        1,
+        4
+       ]
+      },
+      {
+       "t": "了",
+       "dictId": "w-le",
+       "pinyin": "le",
+       "gloss": "particle marking completion or a new situation",
+       "tone": [
+        0
+       ]
+      },
+      {
+       "t": "，",
+       "tone": []
+      },
+      {
+       "t": "我",
+       "dictId": "w-wo",
+       "pinyin": "wǒ",
+       "gloss": "I",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "有",
+       "dictId": "w-you",
+       "pinyin": "yǒu",
+       "gloss": "to have",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "点",
+       "dictId": "w-dian",
+       "pinyin": "diǎn",
+       "gloss": "o'clock (hour)",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "发烧",
+       "pinyin": "fāshāo",
+       "gloss": "have a fever (bonus word)",
+       "tone": [
+        1,
+        1
+       ]
+      },
+      {
+       "t": "。",
+       "tone": []
+      }
+     ],
+     "en": "I am ill — I have a bit of a fever. (有点 = a bit)",
+     "audioId": "aud-hsk1-14-dlg-04",
+     "speaker": "Anna"
+    },
+    {
+     "id": "hsk1-14-dlg-05",
+     "zh": "你去看医生吗？医院的医生很好。",
+     "tokens": [
+      {
+       "t": "你",
+       "dictId": "w-ni",
+       "pinyin": "nǐ",
+       "gloss": "you",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "去",
+       "dictId": "w-qu",
+       "pinyin": "qù",
+       "gloss": "to go",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "看",
+       "dictId": "w-kan",
+       "pinyin": "kàn",
+       "gloss": "to look at",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "医生",
+       "dictId": "w-yisheng",
+       "pinyin": "yīshēng",
+       "gloss": "doctor",
+       "tone": [
+        1,
+        1
+       ]
+      },
+      {
+       "t": "吗",
+       "dictId": "w-ma",
+       "pinyin": "ma",
+       "gloss": "question particle",
+       "tone": [
+        0
+       ]
+      },
+      {
+       "t": "？",
+       "tone": []
+      },
+      {
+       "t": "医院",
+       "dictId": "w-yiyuan",
+       "pinyin": "yīyuàn",
+       "gloss": "hospital",
+       "tone": [
+        1,
+        4
+       ]
+      },
+      {
+       "t": "的",
+       "dictId": "w-de",
+       "pinyin": "de",
+       "gloss": "particle marking possession or attributes",
+       "tone": [
+        0
+       ]
+      },
+      {
+       "t": "医生",
+       "dictId": "w-yisheng",
+       "pinyin": "yīshēng",
+       "gloss": "doctor",
+       "tone": [
+        1,
+        1
+       ]
+      },
+      {
+       "t": "很",
+       "dictId": "w-hen",
+       "pinyin": "hěn",
+       "gloss": "very",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "好",
+       "dictId": "w-hao",
+       "pinyin": "hǎo",
+       "gloss": "good",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "。",
+       "tone": []
+      }
+     ],
+     "en": "Are you going to see a doctor? The doctors at the hospital are good. (preview: 看 in lesson 26)",
+     "audioId": "aud-hsk1-14-dlg-05",
+     "speaker": "李明"
+    },
+    {
+     "id": "hsk1-14-dlg-06",
+     "zh": "我下午去医院看病。",
+     "tokens": [
+      {
+       "t": "我",
+       "dictId": "w-wo",
+       "pinyin": "wǒ",
+       "gloss": "I",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "下午",
+       "dictId": "w-xiawu",
+       "pinyin": "xiàwǔ",
+       "gloss": "afternoon",
+       "tone": [
+        4,
+        3
+       ]
+      },
+      {
+       "t": "去",
+       "dictId": "w-qu",
+       "pinyin": "qù",
+       "gloss": "to go",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "医院",
+       "dictId": "w-yiyuan",
+       "pinyin": "yīyuàn",
+       "gloss": "hospital",
+       "tone": [
+        1,
+        4
+       ]
+      },
+      {
+       "t": "看病",
+       "dictId": "w-kanbing",
+       "pinyin": "kànbìng",
+       "gloss": "to see a doctor",
+       "tone": [
+        4,
+        4
+       ]
+      },
+      {
+       "t": "。",
+       "tone": []
+      }
+     ],
+     "en": "I am going to the hospital this afternoon to see a doctor.",
+     "audioId": "aud-hsk1-14-dlg-06",
+     "speaker": "Anna"
+    },
+    {
+     "id": "hsk1-14-dlg-07",
+     "zh": "今天很冷，你不要去公司，在家喝水。",
+     "tokens": [
+      {
+       "t": "今天",
+       "dictId": "w-jintian",
+       "pinyin": "jīntiān",
+       "gloss": "today",
+       "tone": [
+        1,
+        1
+       ]
+      },
+      {
+       "t": "很",
+       "dictId": "w-hen",
+       "pinyin": "hěn",
+       "gloss": "very",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "冷",
+       "dictId": "w-leng",
+       "pinyin": "lěng",
+       "gloss": "cold",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "，",
+       "tone": []
+      },
+      {
+       "t": "你",
+       "dictId": "w-ni",
+       "pinyin": "nǐ",
+       "gloss": "you",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "不要",
+       "dictId": "w-buyao",
+       "pinyin": "búyào",
+       "gloss": "do not (ask somebody to not do something)",
+       "tone": [
+        2,
+        4
+       ]
+      },
+      {
+       "t": "去",
+       "dictId": "w-qu",
+       "pinyin": "qù",
+       "gloss": "to go",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "公司",
+       "dictId": "w-gongsi",
+       "pinyin": "gōngsī",
+       "gloss": "company",
+       "tone": [
+        1,
+        1
+       ]
+      },
+      {
+       "t": "，",
+       "tone": []
+      },
+      {
+       "t": "在",
+       "dictId": "w-zai-2",
+       "pinyin": "zài",
+       "gloss": "at",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "家",
+       "dictId": "w-jia",
+       "pinyin": "jiā",
+       "gloss": "home",
+       "tone": [
+        1
+       ]
+      },
+      {
+       "t": "喝",
+       "dictId": "w-he",
+       "pinyin": "hē",
+       "gloss": "to drink",
+       "tone": [
+        1
+       ]
+      },
+      {
+       "t": "水",
+       "dictId": "w-shui",
+       "pinyin": "shuǐ",
+       "gloss": "water",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "。",
+       "tone": []
+      }
+     ],
+     "en": "It is cold today. Do not go to the office — stay home and drink water.",
+     "audioId": "aud-hsk1-14-dlg-07",
+     "speaker": "李明"
+    },
+    {
+     "id": "hsk1-14-dlg-08",
+     "zh": "好，谢谢。明天天气热吗？",
+     "tokens": [
+      {
+       "t": "好",
+       "dictId": "w-hao",
+       "pinyin": "hǎo",
+       "gloss": "good",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "，",
+       "tone": []
+      },
+      {
+       "t": "谢谢",
+       "dictId": "w-xiexie",
+       "pinyin": "xièxie",
+       "gloss": "thank you",
+       "tone": [
+        4,
+        0
+       ]
+      },
+      {
+       "t": "。",
+       "tone": []
+      },
+      {
+       "t": "明天",
+       "dictId": "w-mingtian",
+       "pinyin": "míngtiān",
+       "gloss": "tomorrow",
+       "tone": [
+        2,
+        1
+       ]
+      },
+      {
+       "t": "天气",
+       "dictId": "w-tianqi",
+       "pinyin": "tiānqì",
+       "gloss": "weather",
+       "tone": [
+        1,
+        4
+       ]
+      },
+      {
+       "t": "热",
+       "dictId": "w-re",
+       "pinyin": "rè",
+       "gloss": "hot",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "吗",
+       "dictId": "w-ma",
+       "pinyin": "ma",
+       "gloss": "question particle",
+       "tone": [
+        0
+       ]
+      },
+      {
+       "t": "？",
+       "tone": []
+      }
+     ],
+     "en": "OK, thanks. Will it be warm tomorrow?",
+     "audioId": "aud-hsk1-14-dlg-08",
+     "speaker": "Anna"
+    }
+   ]
+  },
+  {
+   "id": "hsk1-14-blk-vocab",
+   "type": "vocab",
+   "titleEn": "New words",
+   "wordIds": [
+    "w-tianqi",
+    "w-leng",
+    "w-re",
+    "w-xiayu",
+    "w-yu",
+    "w-xue-2",
+    "w-bing",
+    "w-shengbing",
+    "w-kanbing",
+    "w-yisheng"
+   ]
+  },
+  {
+   "id": "hsk1-14-blk-grammar",
+   "type": "grammar",
+   "titleEn": "Grammar: weather, and being ill",
+   "grammarPointId": "g-weather-health",
+   "explainEn": "Weather is 天气 + adjective: 天气很冷 (cold), 天气很热 (hot). Rain is a verb: 下雨 (to rain) — 今天下雨, it rains today. Snow is usually 有雪 (there is snow) in simple sentences. For health: 生病 is to fall ill （我生病了， I am ill — 了 marks the new situation, lesson 17), 病 is the illness itself, and 看病 is to see a doctor. In daily speech people often name the place or person instead: 去医院 (go to the hospital), 看医生 (see a doctor). A doctor is 医生; in the north you may also hear 大夫 as a warm way to address one, but 医生 is the safe default.",
+   "pattern": "天气很冷/很热 · 下雨 / 有雪 · 生病了 · 去医院看病",
+   "examples": [
+    {
+     "id": "hsk1-14-gr-01",
+     "zh": "今天天气很热。",
+     "tokens": [
+      {
+       "t": "今天",
+       "dictId": "w-jintian",
+       "pinyin": "jīntiān",
+       "gloss": "today",
+       "tone": [
+        1,
+        1
+       ]
+      },
+      {
+       "t": "天气",
+       "dictId": "w-tianqi",
+       "pinyin": "tiānqì",
+       "gloss": "weather",
+       "tone": [
+        1,
+        4
+       ]
+      },
+      {
+       "t": "很",
+       "dictId": "w-hen",
+       "pinyin": "hěn",
+       "gloss": "very",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "热",
+       "dictId": "w-re",
+       "pinyin": "rè",
+       "gloss": "hot",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "。",
+       "tone": []
+      }
+     ],
+     "en": "It is very hot today.",
+     "audioId": "aud-hsk1-14-gr-01"
+    },
+    {
+     "id": "hsk1-14-gr-02",
+     "zh": "明天有雨，我不去公司。",
+     "tokens": [
+      {
+       "t": "明天",
+       "dictId": "w-mingtian",
+       "pinyin": "míngtiān",
+       "gloss": "tomorrow",
+       "tone": [
+        2,
+        1
+       ]
+      },
+      {
+       "t": "有",
+       "dictId": "w-you",
+       "pinyin": "yǒu",
+       "gloss": "to have",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "雨",
+       "dictId": "w-yu",
+       "pinyin": "yǔ",
+       "gloss": "rain",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "，",
+       "tone": []
+      },
+      {
+       "t": "我",
+       "dictId": "w-wo",
+       "pinyin": "wǒ",
+       "gloss": "I",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "不",
+       "dictId": "w-bu",
+       "pinyin": "bù",
+       "gloss": "not (negation)",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "去",
+       "dictId": "w-qu",
+       "pinyin": "qù",
+       "gloss": "to go",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "公司",
+       "dictId": "w-gongsi",
+       "pinyin": "gōngsī",
+       "gloss": "company",
+       "tone": [
+        1,
+        1
+       ]
+      },
+      {
+       "t": "。",
+       "tone": []
+      }
+     ],
+     "en": "There will be rain tomorrow; I am not going to the office.",
+     "audioId": "aud-hsk1-14-gr-02"
+    },
+    {
+     "id": "hsk1-14-gr-03",
+     "zh": "我生病了，下午去看病。",
+     "tokens": [
+      {
+       "t": "我",
+       "dictId": "w-wo",
+       "pinyin": "wǒ",
+       "gloss": "I",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "生病",
+       "dictId": "w-shengbing",
+       "pinyin": "shēngbìng",
+       "gloss": "to fall ill",
+       "tone": [
+        1,
+        4
+       ]
+      },
+      {
+       "t": "了",
+       "dictId": "w-le",
+       "pinyin": "le",
+       "gloss": "particle marking completion or a new situation",
+       "tone": [
+        0
+       ]
+      },
+      {
+       "t": "，",
+       "tone": []
+      },
+      {
+       "t": "下午",
+       "dictId": "w-xiawu",
+       "pinyin": "xiàwǔ",
+       "gloss": "afternoon",
+       "tone": [
+        4,
+        3
+       ]
+      },
+      {
+       "t": "去",
+       "dictId": "w-qu",
+       "pinyin": "qù",
+       "gloss": "to go",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "看病",
+       "dictId": "w-kanbing",
+       "pinyin": "kànbìng",
+       "gloss": "to see a doctor",
+       "tone": [
+        4,
+        4
+       ]
+      },
+      {
+       "t": "。",
+       "tone": []
+      }
+     ],
+     "en": "I am ill; this afternoon I am going to see a doctor.",
+     "audioId": "aud-hsk1-14-gr-03"
+    }
+   ],
+   "items": [
+    {
+     "id": "hsk1-14-gr-d1",
+     "kind": "fill-blank",
+     "promptEn": "今天天气很 ___，下雨了。(cold)",
+     "options": [
+      "冷",
+      "热",
+      "雪"
+     ],
+     "answer": "冷",
+     "dictId": "w-leng"
+    },
+    {
+     "id": "hsk1-14-gr-d2",
+     "kind": "choose-meaning",
+     "promptEn": "我生病了 means…",
+     "options": [
+      "I am ill",
+      "I am a doctor",
+      "I am cold"
+     ],
+     "answer": "I am ill",
+     "dictId": "w-shengbing"
+    }
+   ]
+  },
+  {
+   "id": "hsk1-14-blk-listening",
+   "type": "listening",
+   "titleEn": "Listening",
+   "items": [
+    {
+     "id": "hsk1-14-l1",
+     "kind": "choose-meaning",
+     "promptEn": "What is the weather today?",
+     "options": [
+      "cold and raining",
+      "hot and sunny",
+      "snowy"
+     ],
+     "answer": "cold and raining",
+     "dictId": "w-tianqi",
+     "sentence": {
+      "id": "hsk1-14-ls-01",
+      "zh": "今天天气很冷，下雨了。",
+      "tokens": [
+       {
+        "t": "今天",
+        "dictId": "w-jintian",
+        "pinyin": "jīntiān",
+        "gloss": "today",
+        "tone": [
+         1,
+         1
+        ]
+       },
+       {
+        "t": "天气",
+        "dictId": "w-tianqi",
+        "pinyin": "tiānqì",
+        "gloss": "weather",
+        "tone": [
+         1,
+         4
+        ]
+       },
+       {
+        "t": "很",
+        "dictId": "w-hen",
+        "pinyin": "hěn",
+        "gloss": "very",
+        "tone": [
+         3
+        ]
+       },
+       {
+        "t": "冷",
+        "dictId": "w-leng",
+        "pinyin": "lěng",
+        "gloss": "cold",
+        "tone": [
+         3
+        ]
+       },
+       {
+        "t": "，",
+        "tone": []
+       },
+       {
+        "t": "下雨",
+        "dictId": "w-xiayu",
+        "pinyin": "xià yǔ",
+        "gloss": "to rain",
+        "tone": [
+         4,
+         3
+        ]
+       },
+       {
+        "t": "了",
+        "dictId": "w-le",
+        "pinyin": "le",
+        "gloss": "particle marking completion or a new situation",
+        "tone": [
+         0
+        ]
+       },
+       {
+        "t": "。",
+        "tone": []
+       }
+      ],
+      "en": "It is very cold today, and it is raining.",
+      "audioId": "aud-hsk1-14-ls-01",
+      "speaker": "李明"
+     }
+    },
+    {
+     "id": "hsk1-14-l2",
+     "kind": "choose-meaning",
+     "promptEn": "What will there be tomorrow?",
+     "options": [
+      "snow",
+      "rain",
+      "a fever"
+     ],
+     "answer": "snow",
+     "dictId": "w-xue-2",
+     "sentence": {
+      "id": "hsk1-14-ls-02",
+      "zh": "明天有雪。",
+      "tokens": [
+       {
+        "t": "明天",
+        "dictId": "w-mingtian",
+        "pinyin": "míngtiān",
+        "gloss": "tomorrow",
+        "tone": [
+         2,
+         1
+        ]
+       },
+       {
+        "t": "有",
+        "dictId": "w-you",
+        "pinyin": "yǒu",
+        "gloss": "to have",
+        "tone": [
+         3
+        ]
+       },
+       {
+        "t": "雪",
+        "dictId": "w-xue-2",
+        "pinyin": "xuě",
+        "gloss": "snow",
+        "tone": [
+         3
+        ]
+       },
+       {
+        "t": "。",
+        "tone": []
+       }
+      ],
+      "en": "There will be snow tomorrow.",
+      "audioId": "aud-hsk1-14-ls-02",
+      "speaker": "李明"
+     }
+    },
+    {
+     "id": "hsk1-14-l3",
+     "kind": "choose-meaning",
+     "promptEn": "Where is she going this afternoon?",
+     "options": [
+      "to the hospital",
+      "to the office",
+      "to Shanghai"
+     ],
+     "answer": "to the hospital",
+     "dictId": "w-kanbing",
+     "sentence": {
+      "id": "hsk1-14-ls-03",
+      "zh": "我下午去医院看病。",
+      "tokens": [
+       {
+        "t": "我",
+        "dictId": "w-wo",
+        "pinyin": "wǒ",
+        "gloss": "I",
+        "tone": [
+         3
+        ]
+       },
+       {
+        "t": "下午",
+        "dictId": "w-xiawu",
+        "pinyin": "xiàwǔ",
+        "gloss": "afternoon",
+        "tone": [
+         4,
+         3
+        ]
+       },
+       {
+        "t": "去",
+        "dictId": "w-qu",
+        "pinyin": "qù",
+        "gloss": "to go",
+        "tone": [
+         4
+        ]
+       },
+       {
+        "t": "医院",
+        "dictId": "w-yiyuan",
+        "pinyin": "yīyuàn",
+        "gloss": "hospital",
+        "tone": [
+         1,
+         4
+        ]
+       },
+       {
+        "t": "看病",
+        "dictId": "w-kanbing",
+        "pinyin": "kànbìng",
+        "gloss": "to see a doctor",
+        "tone": [
+         4,
+         4
+        ]
+       },
+       {
+        "t": "。",
+        "tone": []
+       }
+      ],
+      "en": "I am going to the hospital this afternoon to see a doctor.",
+      "audioId": "aud-hsk1-14-ls-03",
+      "speaker": "Anna"
+     }
+    }
+   ]
+  },
+  {
+   "id": "hsk1-14-blk-speaking",
+   "type": "speaking",
+   "titleEn": "Speaking: shadow and compare",
+   "sentenceIds": [
+    "hsk1-14-dlg-04",
+    "hsk1-14-dlg-06"
+   ]
+  },
+  {
+   "id": "hsk1-14-blk-roleplay",
+   "type": "roleplay",
+   "titleEn": "Roleplay: calling in ill",
+   "sceneEn": "Li Ming checks on you on a cold morning. You are ill with a fever and will see a doctor this afternoon.",
+   "startNodeId": "n1",
+   "nodes": [
+    {
+     "id": "n1",
+     "speaker": "npc",
+     "sentence": {
+      "id": "hsk1-14-rp-01",
+      "zh": "你好吗？",
+      "tokens": [
+       {
+        "t": "你",
+        "dictId": "w-ni",
+        "pinyin": "nǐ",
+        "gloss": "you",
+        "tone": [
+         3
+        ]
+       },
+       {
+        "t": "好",
+        "dictId": "w-hao",
+        "pinyin": "hǎo",
+        "gloss": "good",
+        "tone": [
+         3
+        ]
+       },
+       {
+        "t": "吗",
+        "dictId": "w-ma",
+        "pinyin": "ma",
+        "gloss": "question particle",
+        "tone": [
+         0
+        ]
+       },
+       {
+        "t": "？",
+        "tone": []
+       }
+      ],
+      "en": "Are you OK?",
+      "audioId": "aud-hsk1-14-rp-01",
+      "speaker": "李明"
+     },
+     "next": "n2"
+    },
+    {
+     "id": "n2",
+     "speaker": "learner",
+     "promptEn": "Say you are ill and have a bit of a fever.",
+     "speakMode": "choice-then-record",
+     "choices": [
+      {
+       "id": "c1",
+       "correct": true,
+       "feedbackEn": "生病了 plus 有点发烧. Clear, and it earns you sympathy.",
+       "next": "n3",
+       "sentence": {
+        "id": "hsk1-14-rp-02",
+        "zh": "我生病了，我有点发烧。",
+        "tokens": [
+         {
+          "t": "我",
+          "dictId": "w-wo",
+          "pinyin": "wǒ",
+          "gloss": "I",
+          "tone": [
+           3
+          ]
+         },
+         {
+          "t": "生病",
+          "dictId": "w-shengbing",
+          "pinyin": "shēngbìng",
+          "gloss": "to fall ill",
+          "tone": [
+           1,
+           4
+          ]
+         },
+         {
+          "t": "了",
+          "dictId": "w-le",
+          "pinyin": "le",
+          "gloss": "particle marking completion or a new situation",
+          "tone": [
+           0
+          ]
+         },
+         {
+          "t": "，",
+          "tone": []
+         },
+         {
+          "t": "我",
+          "dictId": "w-wo",
+          "pinyin": "wǒ",
+          "gloss": "I",
+          "tone": [
+           3
+          ]
+         },
+         {
+          "t": "有",
+          "dictId": "w-you",
+          "pinyin": "yǒu",
+          "gloss": "to have",
+          "tone": [
+           3
+          ]
+         },
+         {
+          "t": "点",
+          "dictId": "w-dian",
+          "pinyin": "diǎn",
+          "gloss": "o'clock (hour)",
+          "tone": [
+           3
+          ]
+         },
+         {
+          "t": "发烧",
+          "pinyin": "fāshāo",
+          "gloss": "have a fever (bonus word)",
+          "tone": [
+           1,
+           1
+          ]
+         },
+         {
+          "t": "。",
+          "tone": []
+         }
+        ],
+        "en": "I am ill — I have a bit of a fever.",
+        "audioId": "aud-hsk1-14-rp-02",
+        "speaker": "Anna"
+       }
+      },
+      {
+       "id": "c2",
+       "correct": false,
+       "feedbackEn": "我是病 announces \"I am an illness\". You have one, you are not one: 我生病了.",
+       "next": "n2",
+       "sentence": {
+        "id": "hsk1-14-rp-03",
+        "zh": "我是病。",
+        "tokens": [
+         {
+          "t": "我",
+          "dictId": "w-wo",
+          "pinyin": "wǒ",
+          "gloss": "I",
+          "tone": [
+           3
+          ]
+         },
+         {
+          "t": "是",
+          "dictId": "w-shi-3",
+          "pinyin": "shì",
+          "gloss": "to be",
+          "tone": [
+           4
+          ]
+         },
+         {
+          "t": "病",
+          "dictId": "w-bing",
+          "pinyin": "bìng",
+          "gloss": "illness",
+          "tone": [
+           4
+          ]
+         },
+         {
+          "t": "。",
+          "tone": []
+         }
+        ],
+        "en": "(wrong verb)",
+        "audioId": "aud-hsk1-14-rp-03",
+        "speaker": "Anna"
+       }
+      }
+     ]
+    },
+    {
+     "id": "n3",
+     "speaker": "npc",
+     "sentence": {
+      "id": "hsk1-14-rp-04",
+      "zh": "你下午去看医生吗？",
+      "tokens": [
+       {
+        "t": "你",
+        "dictId": "w-ni",
+        "pinyin": "nǐ",
+        "gloss": "you",
+        "tone": [
+         3
+        ]
+       },
+       {
+        "t": "下午",
+        "dictId": "w-xiawu",
+        "pinyin": "xiàwǔ",
+        "gloss": "afternoon",
+        "tone": [
+         4,
+         3
+        ]
+       },
+       {
+        "t": "去",
+        "dictId": "w-qu",
+        "pinyin": "qù",
+        "gloss": "to go",
+        "tone": [
+         4
+        ]
+       },
+       {
+        "t": "看",
+        "dictId": "w-kan",
+        "pinyin": "kàn",
+        "gloss": "to look at",
+        "tone": [
+         4
+        ]
+       },
+       {
+        "t": "医生",
+        "dictId": "w-yisheng",
+        "pinyin": "yīshēng",
+        "gloss": "doctor",
+        "tone": [
+         1,
+         1
+        ]
+       },
+       {
+        "t": "吗",
+        "dictId": "w-ma",
+        "pinyin": "ma",
+        "gloss": "question particle",
+        "tone": [
+         0
+        ]
+       },
+       {
+        "t": "？",
+        "tone": []
+       }
+      ],
+      "en": "Are you seeing a doctor this afternoon?",
+      "audioId": "aud-hsk1-14-rp-04",
+      "speaker": "李明"
+     },
+     "next": "n4"
+    },
+    {
+     "id": "n4",
+     "speaker": "learner",
+     "promptEn": "Say yes, you are going to the hospital to see a doctor.",
+     "speakMode": "choice-then-record",
+     "choices": [
+      {
+       "id": "c1",
+       "correct": true,
+       "feedbackEn": "去医院看病 — place, then purpose. Exactly how people say it.",
+       "next": "end",
+       "sentence": {
+        "id": "hsk1-14-rp-05",
+        "zh": "是，我下午去医院看病。",
+        "tokens": [
+         {
+          "t": "是",
+          "dictId": "w-shi-3",
+          "pinyin": "shì",
+          "gloss": "to be",
+          "tone": [
+           4
+          ]
+         },
+         {
+          "t": "，",
+          "tone": []
+         },
+         {
+          "t": "我",
+          "dictId": "w-wo",
+          "pinyin": "wǒ",
+          "gloss": "I",
+          "tone": [
+           3
+          ]
+         },
+         {
+          "t": "下午",
+          "dictId": "w-xiawu",
+          "pinyin": "xiàwǔ",
+          "gloss": "afternoon",
+          "tone": [
+           4,
+           3
+          ]
+         },
+         {
+          "t": "去",
+          "dictId": "w-qu",
+          "pinyin": "qù",
+          "gloss": "to go",
+          "tone": [
+           4
+          ]
+         },
+         {
+          "t": "医院",
+          "dictId": "w-yiyuan",
+          "pinyin": "yīyuàn",
+          "gloss": "hospital",
+          "tone": [
+           1,
+           4
+          ]
+         },
+         {
+          "t": "看病",
+          "dictId": "w-kanbing",
+          "pinyin": "kànbìng",
+          "gloss": "to see a doctor",
+          "tone": [
+           4,
+           4
+          ]
+         },
+         {
+          "t": "。",
+          "tone": []
+         }
+        ],
+        "en": "Yes, I am going to the hospital this afternoon to see a doctor.",
+        "audioId": "aud-hsk1-14-rp-05",
+        "speaker": "Anna"
+       }
+      },
+      {
+       "id": "c2",
+       "correct": false,
+       "feedbackEn": "去医生看医院 sends you to the doctor to look at the hospital. The hospital is the destination: 去医院看病.",
+       "next": "n4",
+       "sentence": {
+        "id": "hsk1-14-rp-06",
+        "zh": "我去医生看医院。",
+        "tokens": [
+         {
+          "t": "我",
+          "dictId": "w-wo",
+          "pinyin": "wǒ",
+          "gloss": "I",
+          "tone": [
+           3
+          ]
+         },
+         {
+          "t": "去",
+          "dictId": "w-qu",
+          "pinyin": "qù",
+          "gloss": "to go",
+          "tone": [
+           4
+          ]
+         },
+         {
+          "t": "医生",
+          "dictId": "w-yisheng",
+          "pinyin": "yīshēng",
+          "gloss": "doctor",
+          "tone": [
+           1,
+           1
+          ]
+         },
+         {
+          "t": "看",
+          "dictId": "w-kan",
+          "pinyin": "kàn",
+          "gloss": "to look at",
+          "tone": [
+           4
+          ]
+         },
+         {
+          "t": "医院",
+          "dictId": "w-yiyuan",
+          "pinyin": "yīyuàn",
+          "gloss": "hospital",
+          "tone": [
+           1,
+           4
+          ]
+         },
+         {
+          "t": "。",
+          "tone": []
+         }
+        ],
+        "en": "(swapped)",
+        "audioId": "aud-hsk1-14-rp-06",
+        "speaker": "Anna"
+       }
+      }
+     ]
+    },
+    {
+     "id": "end",
+     "speaker": "system",
+     "summaryEn": "You reported being ill and seeing a doctor — 生病了, 有点发烧, 去医院看病."
+    }
+   ]
+  },
+  {
+   "id": "hsk1-14-blk-writing",
+   "type": "writing",
+   "titleEn": "Writing: stroke order (optional)",
+   "charIds": [
+    "冷",
+    "热",
+    "雨",
+    "雪"
+   ],
+   "mode": "trace"
+  },
+  {
+   "id": "hsk1-14-blk-quiz",
+   "type": "quiz",
+   "titleEn": "Lesson check",
+   "items": [
+    {
+     "id": "hsk1-14-q1",
+     "kind": "choose-meaning",
+     "promptEn": "天气 means…",
+     "options": [
+      "weather",
+      "sky",
+      "rain"
+     ],
+     "answer": "weather",
+     "dictId": "w-tianqi"
+    },
+    {
+     "id": "hsk1-14-q2",
+     "kind": "choose-pinyin",
+     "promptEn": "下雨 (to rain) is pronounced…",
+     "options": [
+      "xià yǔ",
+      "xià yù",
+      "xiá yǔ"
+     ],
+     "answer": "xià yǔ",
+     "dictId": "w-xiayu"
+    },
+    {
+     "id": "hsk1-14-q3",
+     "kind": "fill-blank",
+     "promptEn": "明天有 ___。(There will be snow tomorrow.)",
+     "options": [
+      "雪",
+      "雨",
+      "冷"
+     ],
+     "answer": "雪",
+     "dictId": "w-xue-2"
+    },
+    {
+     "id": "hsk1-14-q4",
+     "kind": "choose-meaning",
+     "promptEn": "医生 means…",
+     "options": [
+      "doctor",
+      "hospital",
+      "illness"
+     ],
+     "answer": "doctor",
+     "dictId": "w-yisheng"
+    },
+    {
+     "id": "hsk1-14-q5",
+     "kind": "choose-meaning",
+     "promptEn": "看病 means…",
+     "options": [
+      "to see a doctor",
+      "to be ill",
+      "to look at a hospital"
+     ],
+     "answer": "to see a doctor",
+     "dictId": "w-kanbing"
+    }
+   ]
+  }
+ ]
+}

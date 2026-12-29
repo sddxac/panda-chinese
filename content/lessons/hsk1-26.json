@@ -1,0 +1,1812 @@
+{
+ "schemaVersion": 1,
+ "contentVersion": "2026-12-29-m2-batch3",
+ "lessonId": "hsk1-26",
+ "stage": "hsk1",
+ "order": 126,
+ "titleEn": "Supermarket & finding things",
+ "titleZh": "在超市买东西",
+ "canDoEn": "Shop in a supermarket, find things, and read prices.",
+ "newWordIds": [
+  "w-chaoshi",
+  "w-niunai",
+  "w-shuiguo",
+  "w-yuan",
+  "w-qian",
+  "w-zhao",
+  "w-kai",
+  "w-kan",
+  "w-kanjian",
+  "w-jidan",
+  "w-pingguo",
+  "w-dian-2"
+ ],
+ "newCharIds": [
+  "超",
+  "市",
+  "牛",
+  "奶",
+  "水",
+  "果",
+  "元",
+  "千",
+  "找",
+  "开",
+  "看",
+  "见",
+  "鸡",
+  "蛋",
+  "苹"
+ ],
+ "grammarPointIds": [
+  "g-kan-kanjian"
+ ],
+ "cultureNote": "Prices are written in 元, but spoken in 块, with 毛 for ten-cent units: 五块五. Reading a price tag aloud with 元 sounds like a newsreader, not a shopper.",
+ "blocks": [
+  {
+   "id": "hsk1-26-blk-dialogue",
+   "type": "dialogue",
+   "titleEn": "Dialogue: supermarket run",
+   "sceneEn": "Anna shops with Li Ming in a big supermarket. Bonus words: 便利店 biànlìdiàn = convenience store, 打折 dǎzhé = on discount.",
+   "sentences": [
+    {
+     "id": "hsk1-26-dlg-01",
+     "zh": "这家超市很大。你想买什么？",
+     "tokens": [
+      {
+       "t": "这",
+       "dictId": "w-zhe",
+       "pinyin": "zhè",
+       "gloss": "this",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "家",
+       "dictId": "w-jia",
+       "pinyin": "jiā",
+       "gloss": "home",
+       "tone": [
+        1
+       ]
+      },
+      {
+       "t": "超市",
+       "dictId": "w-chaoshi",
+       "pinyin": "chāoshì",
+       "gloss": "supermarket",
+       "tone": [
+        1,
+        4
+       ]
+      },
+      {
+       "t": "很",
+       "dictId": "w-hen",
+       "pinyin": "hěn",
+       "gloss": "very",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "大",
+       "dictId": "w-da",
+       "pinyin": "dà",
+       "gloss": "big",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "。",
+       "tone": []
+      },
+      {
+       "t": "你",
+       "dictId": "w-ni",
+       "pinyin": "nǐ",
+       "gloss": "you",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "想",
+       "dictId": "w-xiang",
+       "pinyin": "xiǎng",
+       "gloss": "to want",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "买",
+       "dictId": "w-mai",
+       "pinyin": "mǎi",
+       "gloss": "to buy",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "什么",
+       "dictId": "w-shenme",
+       "pinyin": "shénme",
+       "gloss": "what",
+       "tone": [
+        2,
+        0
+       ]
+      },
+      {
+       "t": "？",
+       "tone": []
+      }
+     ],
+     "en": "This supermarket is big. What do you want to buy?",
+     "audioId": "aud-hsk1-26-dlg-01",
+     "speaker": "李明"
+    },
+    {
+     "id": "hsk1-26-dlg-02",
+     "zh": "我想买牛奶，也想买鸡蛋。",
+     "tokens": [
+      {
+       "t": "我",
+       "dictId": "w-wo",
+       "pinyin": "wǒ",
+       "gloss": "I",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "想",
+       "dictId": "w-xiang",
+       "pinyin": "xiǎng",
+       "gloss": "to want",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "买",
+       "dictId": "w-mai",
+       "pinyin": "mǎi",
+       "gloss": "to buy",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "牛奶",
+       "dictId": "w-niunai",
+       "pinyin": "niúnǎi",
+       "gloss": "milk",
+       "tone": [
+        2,
+        3
+       ]
+      },
+      {
+       "t": "，",
+       "tone": []
+      },
+      {
+       "t": "也",
+       "dictId": "w-ye",
+       "pinyin": "yě",
+       "gloss": "also",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "想",
+       "dictId": "w-xiang",
+       "pinyin": "xiǎng",
+       "gloss": "to want",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "买",
+       "dictId": "w-mai",
+       "pinyin": "mǎi",
+       "gloss": "to buy",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "鸡蛋",
+       "dictId": "w-jidan",
+       "pinyin": "jīdàn",
+       "gloss": "egg",
+       "tone": [
+        1,
+        4
+       ]
+      },
+      {
+       "t": "。",
+       "tone": []
+      }
+     ],
+     "en": "I want to buy milk, and eggs too.",
+     "audioId": "aud-hsk1-26-dlg-02",
+     "speaker": "Anna"
+    },
+    {
+     "id": "hsk1-26-dlg-03",
+     "zh": "牛奶在水果后边。鸡蛋在牛奶下边。",
+     "tokens": [
+      {
+       "t": "牛奶",
+       "dictId": "w-niunai",
+       "pinyin": "niúnǎi",
+       "gloss": "milk",
+       "tone": [
+        2,
+        3
+       ]
+      },
+      {
+       "t": "在",
+       "dictId": "w-zai-2",
+       "pinyin": "zài",
+       "gloss": "at",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "水果",
+       "dictId": "w-shuiguo",
+       "pinyin": "shuǐguǒ",
+       "gloss": "fruit",
+       "tone": [
+        3,
+        3
+       ]
+      },
+      {
+       "t": "后",
+       "dictId": "w-hou",
+       "pinyin": "hòu",
+       "gloss": "after",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "边",
+       "dictId": "w-bian",
+       "pinyin": "biān",
+       "gloss": "side",
+       "tone": [
+        1
+       ]
+      },
+      {
+       "t": "。",
+       "tone": []
+      },
+      {
+       "t": "鸡蛋",
+       "dictId": "w-jidan",
+       "pinyin": "jīdàn",
+       "gloss": "egg",
+       "tone": [
+        1,
+        4
+       ]
+      },
+      {
+       "t": "在",
+       "dictId": "w-zai-2",
+       "pinyin": "zài",
+       "gloss": "at",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "牛奶",
+       "dictId": "w-niunai",
+       "pinyin": "niúnǎi",
+       "gloss": "milk",
+       "tone": [
+        2,
+        3
+       ]
+      },
+      {
+       "t": "下",
+       "dictId": "w-xia",
+       "pinyin": "xià",
+       "gloss": "down",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "边",
+       "dictId": "w-bian",
+       "pinyin": "biān",
+       "gloss": "side",
+       "tone": [
+        1
+       ]
+      },
+      {
+       "t": "。",
+       "tone": []
+      }
+     ],
+     "en": "The milk is behind the fruit. The eggs are under the milk.",
+     "audioId": "aud-hsk1-26-dlg-03",
+     "speaker": "李明"
+    },
+    {
+     "id": "hsk1-26-dlg-04",
+     "zh": "我看见牛奶了。苹果五元吗？",
+     "tokens": [
+      {
+       "t": "我",
+       "dictId": "w-wo",
+       "pinyin": "wǒ",
+       "gloss": "I",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "看见",
+       "dictId": "w-kanjian",
+       "pinyin": "kànjiàn",
+       "gloss": "to see",
+       "tone": [
+        4,
+        4
+       ]
+      },
+      {
+       "t": "牛奶",
+       "dictId": "w-niunai",
+       "pinyin": "niúnǎi",
+       "gloss": "milk",
+       "tone": [
+        2,
+        3
+       ]
+      },
+      {
+       "t": "了",
+       "dictId": "w-le",
+       "pinyin": "le",
+       "gloss": "particle marking completion or a new situation",
+       "tone": [
+        0
+       ]
+      },
+      {
+       "t": "。",
+       "tone": []
+      },
+      {
+       "t": "苹果",
+       "dictId": "w-pingguo",
+       "pinyin": "píngguǒ",
+       "gloss": "apple",
+       "tone": [
+        2,
+        3
+       ]
+      },
+      {
+       "t": "五",
+       "dictId": "w-wu",
+       "pinyin": "wǔ",
+       "gloss": "five",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "元",
+       "dictId": "w-yuan",
+       "pinyin": "yuán",
+       "gloss": "yuan (Chinese currency unit)",
+       "tone": [
+        2
+       ]
+      },
+      {
+       "t": "吗",
+       "dictId": "w-ma",
+       "pinyin": "ma",
+       "gloss": "question particle",
+       "tone": [
+        0
+       ]
+      },
+      {
+       "t": "？",
+       "tone": []
+      }
+     ],
+     "en": "I can see the milk now. Are the apples five yuan? (reading the price tag)",
+     "audioId": "aud-hsk1-26-dlg-04",
+     "speaker": "Anna"
+    },
+    {
+     "id": "hsk1-26-dlg-05",
+     "zh": "是，五块。今天水果打折。",
+     "tokens": [
+      {
+       "t": "是",
+       "dictId": "w-shi-3",
+       "pinyin": "shì",
+       "gloss": "to be",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "，",
+       "tone": []
+      },
+      {
+       "t": "五",
+       "dictId": "w-wu",
+       "pinyin": "wǔ",
+       "gloss": "five",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "块",
+       "dictId": "w-kuai",
+       "pinyin": "kuài",
+       "gloss": "yuan (colloquial money unit)",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "。",
+       "tone": []
+      },
+      {
+       "t": "今天",
+       "dictId": "w-jintian",
+       "pinyin": "jīntiān",
+       "gloss": "today",
+       "tone": [
+        1,
+        1
+       ]
+      },
+      {
+       "t": "水果",
+       "dictId": "w-shuiguo",
+       "pinyin": "shuǐguǒ",
+       "gloss": "fruit",
+       "tone": [
+        3,
+        3
+       ]
+      },
+      {
+       "t": "打折",
+       "pinyin": "dǎzhé",
+       "gloss": "on discount (bonus word)",
+       "tone": [
+        3,
+        2
+       ]
+      },
+      {
+       "t": "。",
+       "tone": []
+      }
+     ],
+     "en": "Yes, five kuai. Fruit is on discount today.",
+     "audioId": "aud-hsk1-26-dlg-05",
+     "speaker": "李明"
+    },
+    {
+     "id": "hsk1-26-dlg-06",
+     "zh": "我想找一家便利店，也想看衣服。",
+     "tokens": [
+      {
+       "t": "我",
+       "dictId": "w-wo",
+       "pinyin": "wǒ",
+       "gloss": "I",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "想",
+       "dictId": "w-xiang",
+       "pinyin": "xiǎng",
+       "gloss": "to want",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "找",
+       "dictId": "w-zhao",
+       "pinyin": "zhǎo",
+       "gloss": "to look for",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "一",
+       "dictId": "w-yi",
+       "pinyin": "yī",
+       "gloss": "one",
+       "tone": [
+        1
+       ],
+       "spokenPinyin": "yì",
+       "sandhiNote": "一 before a 1st tone is spoken yì: 一家 yì jiā."
+      },
+      {
+       "t": "家",
+       "dictId": "w-jia",
+       "pinyin": "jiā",
+       "gloss": "home",
+       "tone": [
+        1
+       ]
+      },
+      {
+       "t": "便利店",
+       "pinyin": "biànlìdiàn",
+       "gloss": "convenience store (bonus word)",
+       "tone": [
+        4,
+        4,
+        4
+       ]
+      },
+      {
+       "t": "，",
+       "tone": []
+      },
+      {
+       "t": "也",
+       "dictId": "w-ye",
+       "pinyin": "yě",
+       "gloss": "also",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "想",
+       "dictId": "w-xiang",
+       "pinyin": "xiǎng",
+       "gloss": "to want",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "看",
+       "dictId": "w-kan",
+       "pinyin": "kàn",
+       "gloss": "to look at",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "衣服",
+       "dictId": "w-yifu",
+       "pinyin": "yīfu",
+       "gloss": "clothes",
+       "tone": [
+        1,
+        0
+       ]
+      },
+      {
+       "t": "。",
+       "tone": []
+      }
+     ],
+     "en": "I want to find a convenience store, and look at clothes too.",
+     "audioId": "aud-hsk1-26-dlg-06",
+     "speaker": "Anna"
+    },
+    {
+     "id": "hsk1-26-dlg-07",
+     "zh": "超市外边有一家店，九点开。",
+     "tokens": [
+      {
+       "t": "超市",
+       "dictId": "w-chaoshi",
+       "pinyin": "chāoshì",
+       "gloss": "supermarket",
+       "tone": [
+        1,
+        4
+       ]
+      },
+      {
+       "t": "外边",
+       "dictId": "w-waibian",
+       "pinyin": "wàibian",
+       "gloss": "outside",
+       "tone": [
+        4,
+        0
+       ]
+      },
+      {
+       "t": "有",
+       "dictId": "w-you",
+       "pinyin": "yǒu",
+       "gloss": "to have",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "一",
+       "dictId": "w-yi",
+       "pinyin": "yī",
+       "gloss": "one",
+       "tone": [
+        1
+       ],
+       "spokenPinyin": "yì",
+       "sandhiNote": "一 before a 1st tone is spoken yì: 一家 yì jiā."
+      },
+      {
+       "t": "家",
+       "dictId": "w-jia",
+       "pinyin": "jiā",
+       "gloss": "home",
+       "tone": [
+        1
+       ]
+      },
+      {
+       "t": "店",
+       "dictId": "w-dian-2",
+       "pinyin": "diàn",
+       "gloss": "shop",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "，",
+       "tone": []
+      },
+      {
+       "t": "九",
+       "dictId": "w-jiu",
+       "pinyin": "jiǔ",
+       "gloss": "nine",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "点",
+       "dictId": "w-dian",
+       "pinyin": "diǎn",
+       "gloss": "o'clock (hour)",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "开",
+       "dictId": "w-kai",
+       "pinyin": "kāi",
+       "gloss": "to open",
+       "tone": [
+        1
+       ]
+      },
+      {
+       "t": "。",
+       "tone": []
+      }
+     ],
+     "en": "There is a shop outside the supermarket; it opens at nine.",
+     "audioId": "aud-hsk1-26-dlg-07",
+     "speaker": "李明"
+    },
+    {
+     "id": "hsk1-26-dlg-08",
+     "zh": "这件衣服一千块，太贵了！",
+     "tokens": [
+      {
+       "t": "这",
+       "dictId": "w-zhe",
+       "pinyin": "zhè",
+       "gloss": "this",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "件",
+       "dictId": "w-jian-2",
+       "pinyin": "jiàn",
+       "gloss": "measure for clothes and matters",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "衣服",
+       "dictId": "w-yifu",
+       "pinyin": "yīfu",
+       "gloss": "clothes",
+       "tone": [
+        1,
+        0
+       ]
+      },
+      {
+       "t": "一",
+       "dictId": "w-yi",
+       "pinyin": "yī",
+       "gloss": "one",
+       "tone": [
+        1
+       ],
+       "spokenPinyin": "yì",
+       "sandhiNote": "一 before a 1st tone is spoken yì: 一千 yì qiān."
+      },
+      {
+       "t": "千",
+       "dictId": "w-qian",
+       "pinyin": "qiān",
+       "gloss": "thousand",
+       "tone": [
+        1
+       ]
+      },
+      {
+       "t": "块",
+       "dictId": "w-kuai",
+       "pinyin": "kuài",
+       "gloss": "yuan (colloquial money unit)",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "，",
+       "tone": []
+      },
+      {
+       "t": "太",
+       "dictId": "w-tai",
+       "pinyin": "tài",
+       "gloss": "too",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "贵",
+       "dictId": "w-gui",
+       "pinyin": "guì",
+       "gloss": "expensive",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "了",
+       "dictId": "w-le",
+       "pinyin": "le",
+       "gloss": "particle marking completion or a new situation",
+       "tone": [
+        0
+       ]
+      },
+      {
+       "t": "！",
+       "tone": []
+      }
+     ],
+     "en": "This item of clothing is a thousand yuan — too expensive!",
+     "audioId": "aud-hsk1-26-dlg-08",
+     "speaker": "Anna"
+    }
+   ]
+  },
+  {
+   "id": "hsk1-26-blk-vocab",
+   "type": "vocab",
+   "titleEn": "New words",
+   "wordIds": [
+    "w-chaoshi",
+    "w-niunai",
+    "w-shuiguo",
+    "w-yuan",
+    "w-qian",
+    "w-zhao",
+    "w-kai",
+    "w-kan",
+    "w-kanjian",
+    "w-jidan",
+    "w-pingguo",
+    "w-dian-2"
+   ]
+  },
+  {
+   "id": "hsk1-26-blk-grammar",
+   "type": "grammar",
+   "titleEn": "Grammar: 看 (look) vs 看见 (actually see)",
+   "grammarPointId": "g-kan-kanjian",
+   "explainEn": "看 kàn is the action of looking; 看见 kànjiàn means the sight actually reached you — the same split as 听 and 听见. 我在找牛奶 (I am looking for the milk) but 我看见了 (I see it now). 找 zhǎo is to look for something you want to find. 开 kāi opens things and shops: 这家店九点开 (this shop opens at nine); you already know 开车, to drive. Prices are written with 元 but spoken in 块: the tag says 五元, people say 五块. Big prices climb 百 (hundred) then 千 qiān (thousand): 一千块.",
+   "pattern": "找 + thing · 看见了 (spotted it) · shop + time + 开 · written 元, spoken 块",
+   "examples": [
+    {
+     "id": "hsk1-26-gr-01",
+     "zh": "你看见我的手机了吗？",
+     "tokens": [
+      {
+       "t": "你",
+       "dictId": "w-ni",
+       "pinyin": "nǐ",
+       "gloss": "you",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "看见",
+       "dictId": "w-kanjian",
+       "pinyin": "kànjiàn",
+       "gloss": "to see",
+       "tone": [
+        4,
+        4
+       ]
+      },
+      {
+       "t": "我",
+       "dictId": "w-wo",
+       "pinyin": "wǒ",
+       "gloss": "I",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "的",
+       "dictId": "w-de",
+       "pinyin": "de",
+       "gloss": "particle marking possession or attributes",
+       "tone": [
+        0
+       ]
+      },
+      {
+       "t": "手机",
+       "dictId": "w-shouji",
+       "pinyin": "shǒujī",
+       "gloss": "mobile phone",
+       "tone": [
+        3,
+        1
+       ]
+      },
+      {
+       "t": "了",
+       "dictId": "w-le",
+       "pinyin": "le",
+       "gloss": "particle marking completion or a new situation",
+       "tone": [
+        0
+       ]
+      },
+      {
+       "t": "吗",
+       "dictId": "w-ma",
+       "pinyin": "ma",
+       "gloss": "question particle",
+       "tone": [
+        0
+       ]
+      },
+      {
+       "t": "？",
+       "tone": []
+      }
+     ],
+     "en": "Have you seen my phone?",
+     "audioId": "aud-hsk1-26-gr-01"
+    },
+    {
+     "id": "hsk1-26-gr-02",
+     "zh": "这家店九点开。",
+     "tokens": [
+      {
+       "t": "这",
+       "dictId": "w-zhe",
+       "pinyin": "zhè",
+       "gloss": "this",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "家",
+       "dictId": "w-jia",
+       "pinyin": "jiā",
+       "gloss": "home",
+       "tone": [
+        1
+       ]
+      },
+      {
+       "t": "店",
+       "dictId": "w-dian-2",
+       "pinyin": "diàn",
+       "gloss": "shop",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "九",
+       "dictId": "w-jiu",
+       "pinyin": "jiǔ",
+       "gloss": "nine",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "点",
+       "dictId": "w-dian",
+       "pinyin": "diǎn",
+       "gloss": "o'clock (hour)",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "开",
+       "dictId": "w-kai",
+       "pinyin": "kāi",
+       "gloss": "to open",
+       "tone": [
+        1
+       ]
+      },
+      {
+       "t": "。",
+       "tone": []
+      }
+     ],
+     "en": "This shop opens at nine.",
+     "audioId": "aud-hsk1-26-gr-02"
+    },
+    {
+     "id": "hsk1-26-gr-03",
+     "zh": "苹果五元，鸡蛋十元。",
+     "tokens": [
+      {
+       "t": "苹果",
+       "dictId": "w-pingguo",
+       "pinyin": "píngguǒ",
+       "gloss": "apple",
+       "tone": [
+        2,
+        3
+       ]
+      },
+      {
+       "t": "五",
+       "dictId": "w-wu",
+       "pinyin": "wǔ",
+       "gloss": "five",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "元",
+       "dictId": "w-yuan",
+       "pinyin": "yuán",
+       "gloss": "yuan (Chinese currency unit)",
+       "tone": [
+        2
+       ]
+      },
+      {
+       "t": "，",
+       "tone": []
+      },
+      {
+       "t": "鸡蛋",
+       "dictId": "w-jidan",
+       "pinyin": "jīdàn",
+       "gloss": "egg",
+       "tone": [
+        1,
+        4
+       ]
+      },
+      {
+       "t": "十",
+       "dictId": "w-shi",
+       "pinyin": "shí",
+       "gloss": "ten",
+       "tone": [
+        2
+       ]
+      },
+      {
+       "t": "元",
+       "dictId": "w-yuan",
+       "pinyin": "yuán",
+       "gloss": "yuan (Chinese currency unit)",
+       "tone": [
+        2
+       ]
+      },
+      {
+       "t": "。",
+       "tone": []
+      }
+     ],
+     "en": "Apples five yuan, eggs ten yuan. (as written on the tags)",
+     "audioId": "aud-hsk1-26-gr-03"
+    }
+   ],
+   "items": [
+    {
+     "id": "hsk1-26-gr-d1",
+     "kind": "fill-blank",
+     "promptEn": "我 ___ 牛奶了。(I spotted the milk.)",
+     "options": [
+      "看见",
+      "听见",
+      "说话"
+     ],
+     "answer": "看见",
+     "dictId": "w-kanjian",
+     "explainEn": "看见 means it actually reached your eyes."
+    },
+    {
+     "id": "hsk1-26-gr-d2",
+     "kind": "fill-blank",
+     "promptEn": "这件衣服一 ___ 块。(a thousand yuan)",
+     "options": [
+      "千",
+      "本",
+      "只"
+     ],
+     "answer": "千",
+     "dictId": "w-qian"
+    }
+   ]
+  },
+  {
+   "id": "hsk1-26-blk-listening",
+   "type": "listening",
+   "titleEn": "Listening",
+   "items": [
+    {
+     "id": "hsk1-26-l1",
+     "kind": "choose-meaning",
+     "promptEn": "Where is the milk?",
+     "options": [
+      "behind the fruit",
+      "under the eggs",
+      "outside the supermarket"
+     ],
+     "answer": "behind the fruit",
+     "dictId": "w-niunai",
+     "sentence": {
+      "id": "hsk1-26-ls-01",
+      "zh": "牛奶在水果后边。",
+      "tokens": [
+       {
+        "t": "牛奶",
+        "dictId": "w-niunai",
+        "pinyin": "niúnǎi",
+        "gloss": "milk",
+        "tone": [
+         2,
+         3
+        ]
+       },
+       {
+        "t": "在",
+        "dictId": "w-zai-2",
+        "pinyin": "zài",
+        "gloss": "at",
+        "tone": [
+         4
+        ]
+       },
+       {
+        "t": "水果",
+        "dictId": "w-shuiguo",
+        "pinyin": "shuǐguǒ",
+        "gloss": "fruit",
+        "tone": [
+         3,
+         3
+        ]
+       },
+       {
+        "t": "后",
+        "dictId": "w-hou",
+        "pinyin": "hòu",
+        "gloss": "after",
+        "tone": [
+         4
+        ]
+       },
+       {
+        "t": "边",
+        "dictId": "w-bian",
+        "pinyin": "biān",
+        "gloss": "side",
+        "tone": [
+         1
+        ]
+       },
+       {
+        "t": "。",
+        "tone": []
+       }
+      ],
+      "en": "The milk is behind the fruit.",
+      "audioId": "aud-hsk1-26-ls-01",
+      "speaker": "李明"
+     }
+    },
+    {
+     "id": "hsk1-26-l2",
+     "kind": "choose-meaning",
+     "promptEn": "How much are the apples?",
+     "options": [
+      "five yuan",
+      "ten yuan",
+      "a thousand yuan"
+     ],
+     "answer": "five yuan",
+     "dictId": "w-yuan",
+     "sentence": {
+      "id": "hsk1-26-ls-02",
+      "zh": "苹果五元。",
+      "tokens": [
+       {
+        "t": "苹果",
+        "dictId": "w-pingguo",
+        "pinyin": "píngguǒ",
+        "gloss": "apple",
+        "tone": [
+         2,
+         3
+        ]
+       },
+       {
+        "t": "五",
+        "dictId": "w-wu",
+        "pinyin": "wǔ",
+        "gloss": "five",
+        "tone": [
+         3
+        ]
+       },
+       {
+        "t": "元",
+        "dictId": "w-yuan",
+        "pinyin": "yuán",
+        "gloss": "yuan (Chinese currency unit)",
+        "tone": [
+         2
+        ]
+       },
+       {
+        "t": "。",
+        "tone": []
+       }
+      ],
+      "en": "The apples are five yuan.",
+      "audioId": "aud-hsk1-26-ls-02",
+      "speaker": "Anna"
+     }
+    },
+    {
+     "id": "hsk1-26-l3",
+     "kind": "choose-meaning",
+     "promptEn": "What does he think of the clothes?",
+     "options": [
+      "a thousand yuan, too expensive",
+      "on discount today",
+      "very cheap"
+     ],
+     "answer": "a thousand yuan, too expensive",
+     "dictId": "w-qian",
+     "sentence": {
+      "id": "hsk1-26-ls-03",
+      "zh": "这件衣服一千块，太贵了！",
+      "tokens": [
+       {
+        "t": "这",
+        "dictId": "w-zhe",
+        "pinyin": "zhè",
+        "gloss": "this",
+        "tone": [
+         4
+        ]
+       },
+       {
+        "t": "件",
+        "dictId": "w-jian-2",
+        "pinyin": "jiàn",
+        "gloss": "measure for clothes and matters",
+        "tone": [
+         4
+        ]
+       },
+       {
+        "t": "衣服",
+        "dictId": "w-yifu",
+        "pinyin": "yīfu",
+        "gloss": "clothes",
+        "tone": [
+         1,
+         0
+        ]
+       },
+       {
+        "t": "一",
+        "dictId": "w-yi",
+        "pinyin": "yī",
+        "gloss": "one",
+        "tone": [
+         1
+        ],
+        "spokenPinyin": "yì",
+        "sandhiNote": "一 before a 1st tone is spoken yì: 一千 yì qiān."
+       },
+       {
+        "t": "千",
+        "dictId": "w-qian",
+        "pinyin": "qiān",
+        "gloss": "thousand",
+        "tone": [
+         1
+        ]
+       },
+       {
+        "t": "块",
+        "dictId": "w-kuai",
+        "pinyin": "kuài",
+        "gloss": "yuan (colloquial money unit)",
+        "tone": [
+         4
+        ]
+       },
+       {
+        "t": "，",
+        "tone": []
+       },
+       {
+        "t": "太",
+        "dictId": "w-tai",
+        "pinyin": "tài",
+        "gloss": "too",
+        "tone": [
+         4
+        ]
+       },
+       {
+        "t": "贵",
+        "dictId": "w-gui",
+        "pinyin": "guì",
+        "gloss": "expensive",
+        "tone": [
+         4
+        ]
+       },
+       {
+        "t": "了",
+        "dictId": "w-le",
+        "pinyin": "le",
+        "gloss": "particle marking completion or a new situation",
+        "tone": [
+         0
+        ]
+       },
+       {
+        "t": "！",
+        "tone": []
+       }
+      ],
+      "en": "This item of clothing is a thousand yuan — too expensive!",
+      "audioId": "aud-hsk1-26-ls-03",
+      "speaker": "李明"
+     }
+    }
+   ]
+  },
+  {
+   "id": "hsk1-26-blk-speaking",
+   "type": "speaking",
+   "titleEn": "Speaking: shadow and compare",
+   "sentenceIds": [
+    "hsk1-26-dlg-02",
+    "hsk1-26-dlg-04"
+   ]
+  },
+  {
+   "id": "hsk1-26-blk-roleplay",
+   "type": "roleplay",
+   "titleEn": "Roleplay: supermarket list",
+   "sceneEn": "You are Anna in the supermarket. You want milk and eggs; apples are five yuan.",
+   "startNodeId": "n1",
+   "nodes": [
+    {
+     "id": "n1",
+     "speaker": "npc",
+     "sentence": {
+      "id": "hsk1-26-rp-01",
+      "zh": "你想买什么？",
+      "tokens": [
+       {
+        "t": "你",
+        "dictId": "w-ni",
+        "pinyin": "nǐ",
+        "gloss": "you",
+        "tone": [
+         3
+        ]
+       },
+       {
+        "t": "想",
+        "dictId": "w-xiang",
+        "pinyin": "xiǎng",
+        "gloss": "to want",
+        "tone": [
+         3
+        ]
+       },
+       {
+        "t": "买",
+        "dictId": "w-mai",
+        "pinyin": "mǎi",
+        "gloss": "to buy",
+        "tone": [
+         3
+        ]
+       },
+       {
+        "t": "什么",
+        "dictId": "w-shenme",
+        "pinyin": "shénme",
+        "gloss": "what",
+        "tone": [
+         2,
+         0
+        ]
+       },
+       {
+        "t": "？",
+        "tone": []
+       }
+      ],
+      "en": "What do you want to buy?",
+      "audioId": "aud-hsk1-26-rp-01",
+      "speaker": "李明"
+     },
+     "next": "n2"
+    },
+    {
+     "id": "n2",
+     "speaker": "learner",
+     "promptEn": "Say you want to buy milk, and eggs too.",
+     "speakMode": "choice-then-record",
+     "choices": [
+      {
+       "id": "c1",
+       "correct": true,
+       "feedbackEn": "想买 twice, list complete. Breakfast is saved.",
+       "next": "n3",
+       "sentence": {
+        "id": "hsk1-26-rp-02",
+        "zh": "我想买牛奶，也想买鸡蛋。",
+        "tokens": [
+         {
+          "t": "我",
+          "dictId": "w-wo",
+          "pinyin": "wǒ",
+          "gloss": "I",
+          "tone": [
+           3
+          ]
+         },
+         {
+          "t": "想",
+          "dictId": "w-xiang",
+          "pinyin": "xiǎng",
+          "gloss": "to want",
+          "tone": [
+           3
+          ]
+         },
+         {
+          "t": "买",
+          "dictId": "w-mai",
+          "pinyin": "mǎi",
+          "gloss": "to buy",
+          "tone": [
+           3
+          ]
+         },
+         {
+          "t": "牛奶",
+          "dictId": "w-niunai",
+          "pinyin": "niúnǎi",
+          "gloss": "milk",
+          "tone": [
+           2,
+           3
+          ]
+         },
+         {
+          "t": "，",
+          "tone": []
+         },
+         {
+          "t": "也",
+          "dictId": "w-ye",
+          "pinyin": "yě",
+          "gloss": "also",
+          "tone": [
+           3
+          ]
+         },
+         {
+          "t": "想",
+          "dictId": "w-xiang",
+          "pinyin": "xiǎng",
+          "gloss": "to want",
+          "tone": [
+           3
+          ]
+         },
+         {
+          "t": "买",
+          "dictId": "w-mai",
+          "pinyin": "mǎi",
+          "gloss": "to buy",
+          "tone": [
+           3
+          ]
+         },
+         {
+          "t": "鸡蛋",
+          "dictId": "w-jidan",
+          "pinyin": "jīdàn",
+          "gloss": "egg",
+          "tone": [
+           1,
+           4
+          ]
+         },
+         {
+          "t": "。",
+          "tone": []
+         }
+        ],
+        "en": "I want to buy milk, and eggs too.",
+        "audioId": "aud-hsk1-26-rp-02",
+        "speaker": "Anna"
+       }
+      },
+      {
+       "id": "c2",
+       "correct": false,
+       "feedbackEn": "我买想牛奶 buys first and wants later. 想 goes before the verb: 我想买牛奶.",
+       "next": "n2",
+       "sentence": {
+        "id": "hsk1-26-rp-03",
+        "zh": "我买想牛奶。",
+        "tokens": [
+         {
+          "t": "我",
+          "dictId": "w-wo",
+          "pinyin": "wǒ",
+          "gloss": "I",
+          "tone": [
+           3
+          ]
+         },
+         {
+          "t": "买",
+          "dictId": "w-mai",
+          "pinyin": "mǎi",
+          "gloss": "to buy",
+          "tone": [
+           3
+          ]
+         },
+         {
+          "t": "想",
+          "dictId": "w-xiang",
+          "pinyin": "xiǎng",
+          "gloss": "to want",
+          "tone": [
+           3
+          ]
+         },
+         {
+          "t": "牛奶",
+          "dictId": "w-niunai",
+          "pinyin": "niúnǎi",
+          "gloss": "milk",
+          "tone": [
+           2,
+           3
+          ]
+         },
+         {
+          "t": "。",
+          "tone": []
+         }
+        ],
+        "en": "(word order error)",
+        "audioId": "aud-hsk1-26-rp-03",
+        "speaker": "Anna"
+       }
+      }
+     ]
+    },
+    {
+     "id": "n3",
+     "speaker": "npc",
+     "sentence": {
+      "id": "hsk1-26-rp-04",
+      "zh": "苹果多少钱？",
+      "tokens": [
+       {
+        "t": "苹果",
+        "dictId": "w-pingguo",
+        "pinyin": "píngguǒ",
+        "gloss": "apple",
+        "tone": [
+         2,
+         3
+        ]
+       },
+       {
+        "t": "多少",
+        "dictId": "w-duoshao",
+        "pinyin": "duōshao",
+        "gloss": "how many",
+        "tone": [
+         1,
+         0
+        ]
+       },
+       {
+        "t": "钱",
+        "dictId": "w-qian-3",
+        "pinyin": "qián",
+        "gloss": "money",
+        "tone": [
+         2
+        ]
+       },
+       {
+        "t": "？",
+        "tone": []
+       }
+      ],
+      "en": "How much are the apples?",
+      "audioId": "aud-hsk1-26-rp-04",
+      "speaker": "李明"
+     },
+     "next": "n4"
+    },
+    {
+     "id": "n4",
+     "speaker": "learner",
+     "promptEn": "Say five yuan, the way people say it.",
+     "speakMode": "choice-then-record",
+     "choices": [
+      {
+       "id": "c1",
+       "correct": true,
+       "feedbackEn": "五块, spoken style. The tag can keep its 元.",
+       "next": "end",
+       "sentence": {
+        "id": "hsk1-26-rp-05",
+        "zh": "五块。",
+        "tokens": [
+         {
+          "t": "五",
+          "dictId": "w-wu",
+          "pinyin": "wǔ",
+          "gloss": "five",
+          "tone": [
+           3
+          ]
+         },
+         {
+          "t": "块",
+          "dictId": "w-kuai",
+          "pinyin": "kuài",
+          "gloss": "yuan (colloquial money unit)",
+          "tone": [
+           4
+          ]
+         },
+         {
+          "t": "。",
+          "tone": []
+         }
+        ],
+        "en": "Five yuan.",
+        "audioId": "aud-hsk1-26-rp-05",
+        "speaker": "Anna"
+       }
+      },
+      {
+       "id": "c2",
+       "correct": false,
+       "feedbackEn": "五元块 reads the tag and the spoken form at once. Pick one: written 五元, spoken 五块.",
+       "next": "n4",
+       "sentence": {
+        "id": "hsk1-26-rp-06",
+        "zh": "五元块。",
+        "tokens": [
+         {
+          "t": "五",
+          "dictId": "w-wu",
+          "pinyin": "wǔ",
+          "gloss": "five",
+          "tone": [
+           3
+          ]
+         },
+         {
+          "t": "元",
+          "dictId": "w-yuan",
+          "pinyin": "yuán",
+          "gloss": "yuan (Chinese currency unit)",
+          "tone": [
+           2
+          ]
+         },
+         {
+          "t": "块",
+          "dictId": "w-kuai",
+          "pinyin": "kuài",
+          "gloss": "yuan (colloquial money unit)",
+          "tone": [
+           4
+          ]
+         },
+         {
+          "t": "。",
+          "tone": []
+         }
+        ],
+        "en": "(mixed price systems)",
+        "audioId": "aud-hsk1-26-rp-06",
+        "speaker": "Anna"
+       }
+      }
+     ]
+    },
+    {
+     "id": "end",
+     "speaker": "system",
+     "summaryEn": "You shopped a supermarket — found the milk, read the tags, said the prices like a local."
+    }
+   ]
+  },
+  {
+   "id": "hsk1-26-blk-writing",
+   "type": "writing",
+   "titleEn": "Writing: stroke order (optional)",
+   "charIds": [
+    "超",
+    "找",
+    "看",
+    "果"
+   ],
+   "mode": "trace"
+  },
+  {
+   "id": "hsk1-26-blk-quiz",
+   "type": "quiz",
+   "titleEn": "Lesson check",
+   "items": [
+    {
+     "id": "hsk1-26-q1",
+     "kind": "choose-meaning",
+     "promptEn": "超市 means…",
+     "options": [
+      "supermarket",
+      "convenience store",
+      "bookshop"
+     ],
+     "answer": "supermarket",
+     "dictId": "w-chaoshi"
+    },
+    {
+     "id": "hsk1-26-q2",
+     "kind": "choose-meaning",
+     "promptEn": "牛奶 means…",
+     "options": [
+      "milk",
+      "egg",
+      "fruit"
+     ],
+     "answer": "milk",
+     "dictId": "w-niunai"
+    },
+    {
+     "id": "hsk1-26-q3",
+     "kind": "fill-blank",
+     "promptEn": "我 ___ 牛奶了。(I can see the milk now.)",
+     "options": [
+      "看见",
+      "看",
+      "找"
+     ],
+     "answer": "看见",
+     "dictId": "w-kanjian"
+    },
+    {
+     "id": "hsk1-26-q4",
+     "kind": "choose-meaning",
+     "promptEn": "元 is used for prices…",
+     "options": [
+      "in writing; speech says 块",
+      "only in speech",
+      "only for thousands"
+     ],
+     "answer": "in writing; speech says 块",
+     "dictId": "w-yuan"
+    },
+    {
+     "id": "hsk1-26-q5",
+     "kind": "choose-pinyin",
+     "promptEn": "千 (thousand) is pronounced…",
+     "options": [
+      "qiān",
+      "qián",
+      "jiān"
+     ],
+     "answer": "qiān",
+     "dictId": "w-qian"
+    }
+   ]
+  }
+ ]
+}

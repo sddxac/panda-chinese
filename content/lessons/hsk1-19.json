@@ -1,0 +1,1911 @@
+{
+ "schemaVersion": 1,
+ "contentVersion": "2026-12-29-m2-batch3",
+ "lessonId": "hsk1-19",
+ "stage": "hsk1",
+ "order": 119,
+ "titleEn": "Polite phrases & phone calls",
+ "titleZh": "喂，你好",
+ "canDoEn": "Make a phone call, apologise at the right weight, and say goodbye.",
+ "newWordIds": [
+  "w-qing",
+  "w-wei",
+  "w-dadianhua",
+  "w-duibuqi",
+  "w-bukeqi",
+  "w-meiguanxi",
+  "w-meishi",
+  "w-zai",
+  "w-zaijian"
+ ],
+ "newCharIds": [
+  "请",
+  "喂",
+  "打",
+  "电",
+  "话",
+  "对",
+  "不",
+  "起",
+  "客",
+  "气",
+  "没",
+  "关",
+  "系",
+  "事",
+  "再",
+  "见"
+ ],
+ "grammarPointIds": [
+  "g-polite-phone"
+ ],
+ "cultureNote": "对不起 is a real apology for real fault. For bumping, interrupting or asking favours, 不好意思 is the everyday softener. Overusing 对不起 makes small moments feel strangely serious.",
+ "blocks": [
+  {
+   "id": "hsk1-19-blk-dialogue",
+   "type": "dialogue",
+   "titleEn": "Dialogue: a phone call about dinner",
+   "sceneEn": "Anna phones Li Ming: she cannot make dinner tomorrow, so he invites her on Saturday. Bonus words: 不好意思 bù hǎoyìsi = excuse me / sorry (small things), 发微信 fā Wēixìn = send a WeChat message. Friends parting in person often just say 拜拜 or 先走了 (I am off now) instead of 再见.",
+   "sentences": [
+    {
+     "id": "hsk1-19-dlg-01",
+     "zh": "喂，你好，我是李明。",
+     "tokens": [
+      {
+       "t": "喂",
+       "dictId": "w-wei",
+       "pinyin": "wèi",
+       "gloss": "hello (on the phone)",
+       "tone": [
+        4
+       ],
+       "spokenPinyin": "wéi",
+       "sandhiNote": "喂 is wèi in the dictionary, but answering the phone it rises: wéi."
+      },
+      {
+       "t": "，",
+       "tone": []
+      },
+      {
+       "t": "你好",
+       "dictId": "w-nihao",
+       "pinyin": "nǐ hǎo",
+       "gloss": "hello",
+       "tone": [
+        3,
+        3
+       ],
+       "spokenPinyin": "ní hǎo",
+       "sandhiNote": "Two 3rd tones in a row: the first is spoken as a 2nd tone. You will hear ní hǎo."
+      },
+      {
+       "t": "，",
+       "tone": []
+      },
+      {
+       "t": "我",
+       "dictId": "w-wo",
+       "pinyin": "wǒ",
+       "gloss": "I",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "是",
+       "dictId": "w-shi-3",
+       "pinyin": "shì",
+       "gloss": "to be",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "李明",
+       "pinyin": "Lǐ Míng",
+       "gloss": "李明 (name)",
+       "tone": [
+        3,
+        2
+       ]
+      },
+      {
+       "t": "。",
+       "tone": []
+      }
+     ],
+     "en": "Hello, this is Li Ming.",
+     "audioId": "aud-hsk1-19-dlg-01",
+     "speaker": "李明"
+    },
+    {
+     "id": "hsk1-19-dlg-02",
+     "zh": "李明，我是Anna。不好意思，我今天很忙。",
+     "tokens": [
+      {
+       "t": "李明",
+       "pinyin": "Lǐ Míng",
+       "gloss": "李明 (name)",
+       "tone": [
+        3,
+        2
+       ]
+      },
+      {
+       "t": "，",
+       "tone": []
+      },
+      {
+       "t": "我",
+       "dictId": "w-wo",
+       "pinyin": "wǒ",
+       "gloss": "I",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "是",
+       "dictId": "w-shi-3",
+       "pinyin": "shì",
+       "gloss": "to be",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "Anna",
+       "pinyin": "Anna",
+       "gloss": "Anna (name)",
+       "tone": [
+        0,
+        0,
+        0,
+        0
+       ]
+      },
+      {
+       "t": "。",
+       "tone": []
+      },
+      {
+       "t": "不好意思",
+       "pinyin": "bù hǎoyìsi",
+       "gloss": "excuse me / sorry (small things) (bonus word)",
+       "tone": [
+        4,
+        3,
+        4,
+        0
+       ]
+      },
+      {
+       "t": "，",
+       "tone": []
+      },
+      {
+       "t": "我",
+       "dictId": "w-wo",
+       "pinyin": "wǒ",
+       "gloss": "I",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "今天",
+       "dictId": "w-jintian",
+       "pinyin": "jīntiān",
+       "gloss": "today",
+       "tone": [
+        1,
+        1
+       ]
+      },
+      {
+       "t": "很",
+       "dictId": "w-hen",
+       "pinyin": "hěn",
+       "gloss": "very",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "忙",
+       "dictId": "w-mang",
+       "pinyin": "máng",
+       "gloss": "busy",
+       "tone": [
+        2
+       ]
+      },
+      {
+       "t": "。",
+       "tone": []
+      }
+     ],
+     "en": "Li Ming, it is Anna. Sorry — I am very busy today.",
+     "audioId": "aud-hsk1-19-dlg-02",
+     "speaker": "Anna"
+    },
+    {
+     "id": "hsk1-19-dlg-03",
+     "zh": "没事。你打电话有什么问题？",
+     "tokens": [
+      {
+       "t": "没事",
+       "dictId": "w-meishi",
+       "pinyin": "méishì",
+       "gloss": "it's nothing",
+       "tone": [
+        2,
+        4
+       ]
+      },
+      {
+       "t": "。",
+       "tone": []
+      },
+      {
+       "t": "你",
+       "dictId": "w-ni",
+       "pinyin": "nǐ",
+       "gloss": "you",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "打电话",
+       "dictId": "w-dadianhua",
+       "pinyin": "dǎ diànhuà",
+       "gloss": "to make a phone call",
+       "tone": [
+        3,
+        4,
+        4
+       ]
+      },
+      {
+       "t": "有",
+       "dictId": "w-you",
+       "pinyin": "yǒu",
+       "gloss": "to have",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "什么",
+       "dictId": "w-shenme",
+       "pinyin": "shénme",
+       "gloss": "what",
+       "tone": [
+        2,
+        0
+       ]
+      },
+      {
+       "t": "问题",
+       "dictId": "w-wenti",
+       "pinyin": "wèntí",
+       "gloss": "question",
+       "tone": [
+        4,
+        2
+       ]
+      },
+      {
+       "t": "？",
+       "tone": []
+      }
+     ],
+     "en": "No problem. What is the matter — why the call?",
+     "audioId": "aud-hsk1-19-dlg-03",
+     "speaker": "李明"
+    },
+    {
+     "id": "hsk1-19-dlg-04",
+     "zh": "对不起，明天我不能去吃饭。",
+     "tokens": [
+      {
+       "t": "对不起",
+       "dictId": "w-duibuqi",
+       "pinyin": "duìbuqǐ",
+       "gloss": "sorry",
+       "tone": [
+        4,
+        3,
+        0
+       ]
+      },
+      {
+       "t": "，",
+       "tone": []
+      },
+      {
+       "t": "明天",
+       "dictId": "w-mingtian",
+       "pinyin": "míngtiān",
+       "gloss": "tomorrow",
+       "tone": [
+        2,
+        1
+       ]
+      },
+      {
+       "t": "我",
+       "dictId": "w-wo",
+       "pinyin": "wǒ",
+       "gloss": "I",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "不",
+       "dictId": "w-bu",
+       "pinyin": "bù",
+       "gloss": "not (negation)",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "能",
+       "dictId": "w-neng",
+       "pinyin": "néng",
+       "gloss": "can",
+       "tone": [
+        2
+       ]
+      },
+      {
+       "t": "去",
+       "dictId": "w-qu",
+       "pinyin": "qù",
+       "gloss": "to go",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "吃",
+       "dictId": "w-chi",
+       "pinyin": "chī",
+       "gloss": "to eat",
+       "tone": [
+        1
+       ]
+      },
+      {
+       "t": "饭",
+       "dictId": "w-fan",
+       "pinyin": "fàn",
+       "gloss": "cooked rice",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "。",
+       "tone": []
+      }
+     ],
+     "en": "Sorry, I cannot go to dinner tomorrow.",
+     "audioId": "aud-hsk1-19-dlg-04",
+     "speaker": "Anna"
+    },
+    {
+     "id": "hsk1-19-dlg-05",
+     "zh": "没关系。星期六我请你吃饭，可以吗？",
+     "tokens": [
+      {
+       "t": "没关系",
+       "dictId": "w-meiguanxi",
+       "pinyin": "méi guānxi",
+       "gloss": "it doesn't matter",
+       "tone": [
+        2,
+        1,
+        0
+       ]
+      },
+      {
+       "t": "。",
+       "tone": []
+      },
+      {
+       "t": "星期",
+       "dictId": "w-xingqi",
+       "pinyin": "xīngqī",
+       "gloss": "week",
+       "tone": [
+        1,
+        1
+       ]
+      },
+      {
+       "t": "六",
+       "dictId": "w-liu",
+       "pinyin": "liù",
+       "gloss": "six",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "我",
+       "dictId": "w-wo",
+       "pinyin": "wǒ",
+       "gloss": "I",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "请",
+       "dictId": "w-qing",
+       "pinyin": "qǐng",
+       "gloss": "please",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "你",
+       "dictId": "w-ni",
+       "pinyin": "nǐ",
+       "gloss": "you",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "吃",
+       "dictId": "w-chi",
+       "pinyin": "chī",
+       "gloss": "to eat",
+       "tone": [
+        1
+       ]
+      },
+      {
+       "t": "饭",
+       "dictId": "w-fan",
+       "pinyin": "fàn",
+       "gloss": "cooked rice",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "，",
+       "tone": []
+      },
+      {
+       "t": "可以",
+       "dictId": "w-keyi",
+       "pinyin": "kěyǐ",
+       "gloss": "can",
+       "tone": [
+        3,
+        3
+       ]
+      },
+      {
+       "t": "吗",
+       "dictId": "w-ma",
+       "pinyin": "ma",
+       "gloss": "question particle",
+       "tone": [
+        0
+       ]
+      },
+      {
+       "t": "？",
+       "tone": []
+      }
+     ],
+     "en": "Never mind. On Saturday I will treat you to dinner — OK?",
+     "audioId": "aud-hsk1-19-dlg-05",
+     "speaker": "李明"
+    },
+    {
+     "id": "hsk1-19-dlg-06",
+     "zh": "可以，谢谢你。星期六几点？",
+     "tokens": [
+      {
+       "t": "可以",
+       "dictId": "w-keyi",
+       "pinyin": "kěyǐ",
+       "gloss": "can",
+       "tone": [
+        3,
+        3
+       ]
+      },
+      {
+       "t": "，",
+       "tone": []
+      },
+      {
+       "t": "谢谢",
+       "dictId": "w-xiexie",
+       "pinyin": "xièxie",
+       "gloss": "thank you",
+       "tone": [
+        4,
+        0
+       ]
+      },
+      {
+       "t": "你",
+       "dictId": "w-ni",
+       "pinyin": "nǐ",
+       "gloss": "you",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "。",
+       "tone": []
+      },
+      {
+       "t": "星期",
+       "dictId": "w-xingqi",
+       "pinyin": "xīngqī",
+       "gloss": "week",
+       "tone": [
+        1,
+        1
+       ]
+      },
+      {
+       "t": "六",
+       "dictId": "w-liu",
+       "pinyin": "liù",
+       "gloss": "six",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "几",
+       "dictId": "w-ji",
+       "pinyin": "jǐ",
+       "gloss": "how many",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "点",
+       "dictId": "w-dian",
+       "pinyin": "diǎn",
+       "gloss": "o'clock (hour)",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "？",
+       "tone": []
+      }
+     ],
+     "en": "OK, thank you. What time on Saturday?",
+     "audioId": "aud-hsk1-19-dlg-06",
+     "speaker": "Anna"
+    },
+    {
+     "id": "hsk1-19-dlg-07",
+     "zh": "不客气。星期六下午六点。有问题发微信吧。",
+     "tokens": [
+      {
+       "t": "不客气",
+       "dictId": "w-bukeqi",
+       "pinyin": "bú kèqi",
+       "gloss": "you're welcome",
+       "tone": [
+        2,
+        4,
+        0
+       ]
+      },
+      {
+       "t": "。",
+       "tone": []
+      },
+      {
+       "t": "星期",
+       "dictId": "w-xingqi",
+       "pinyin": "xīngqī",
+       "gloss": "week",
+       "tone": [
+        1,
+        1
+       ]
+      },
+      {
+       "t": "六",
+       "dictId": "w-liu",
+       "pinyin": "liù",
+       "gloss": "six",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "下午",
+       "dictId": "w-xiawu",
+       "pinyin": "xiàwǔ",
+       "gloss": "afternoon",
+       "tone": [
+        4,
+        3
+       ]
+      },
+      {
+       "t": "六",
+       "dictId": "w-liu",
+       "pinyin": "liù",
+       "gloss": "six",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "点",
+       "dictId": "w-dian",
+       "pinyin": "diǎn",
+       "gloss": "o'clock (hour)",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "。",
+       "tone": []
+      },
+      {
+       "t": "有",
+       "dictId": "w-you",
+       "pinyin": "yǒu",
+       "gloss": "to have",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "问题",
+       "dictId": "w-wenti",
+       "pinyin": "wèntí",
+       "gloss": "question",
+       "tone": [
+        4,
+        2
+       ]
+      },
+      {
+       "t": "发微信",
+       "pinyin": "fā Wēixìn",
+       "gloss": "send a WeChat message (bonus word)",
+       "tone": [
+        1,
+        1,
+        4
+       ]
+      },
+      {
+       "t": "吧",
+       "dictId": "w-ba-2",
+       "pinyin": "ba",
+       "gloss": "particle marking a suggestion or soft question",
+       "tone": [
+        0
+       ]
+      },
+      {
+       "t": "。",
+       "tone": []
+      }
+     ],
+     "en": "You are welcome. Saturday at six in the evening. If anything comes up, send me a WeChat.",
+     "audioId": "aud-hsk1-19-dlg-07",
+     "speaker": "李明"
+    },
+    {
+     "id": "hsk1-19-dlg-08",
+     "zh": "好，我星期五再打电话。再见！",
+     "tokens": [
+      {
+       "t": "好",
+       "dictId": "w-hao",
+       "pinyin": "hǎo",
+       "gloss": "good",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "，",
+       "tone": []
+      },
+      {
+       "t": "我",
+       "dictId": "w-wo",
+       "pinyin": "wǒ",
+       "gloss": "I",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "星期",
+       "dictId": "w-xingqi",
+       "pinyin": "xīngqī",
+       "gloss": "week",
+       "tone": [
+        1,
+        1
+       ]
+      },
+      {
+       "t": "五",
+       "dictId": "w-wu",
+       "pinyin": "wǔ",
+       "gloss": "five",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "再",
+       "dictId": "w-zai",
+       "pinyin": "zài",
+       "gloss": "again",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "打电话",
+       "dictId": "w-dadianhua",
+       "pinyin": "dǎ diànhuà",
+       "gloss": "to make a phone call",
+       "tone": [
+        3,
+        4,
+        4
+       ]
+      },
+      {
+       "t": "。",
+       "tone": []
+      },
+      {
+       "t": "再见",
+       "dictId": "w-zaijian",
+       "pinyin": "zàijiàn",
+       "gloss": "goodbye",
+       "tone": [
+        4,
+        4
+       ]
+      },
+      {
+       "t": "！",
+       "tone": []
+      }
+     ],
+     "en": "OK, I will call again on Friday. Goodbye!",
+     "audioId": "aud-hsk1-19-dlg-08",
+     "speaker": "Anna"
+    }
+   ]
+  },
+  {
+   "id": "hsk1-19-blk-vocab",
+   "type": "vocab",
+   "titleEn": "New words",
+   "wordIds": [
+    "w-qing",
+    "w-wei",
+    "w-dadianhua",
+    "w-duibuqi",
+    "w-bukeqi",
+    "w-meiguanxi",
+    "w-meishi",
+    "w-zai",
+    "w-zaijian"
+   ]
+  },
+  {
+   "id": "hsk1-19-blk-grammar",
+   "type": "grammar",
+   "titleEn": "Grammar: sorry at the right weight, 请, 再",
+   "grammarPointId": "g-polite-phone",
+   "explainEn": "Two sorries: 对不起 is a real apology for real fault — cancelling dinner counts. 不好意思 is the everyday softener for bumping, interrupting, or opening a request. Replies: 没事 (no problem, the all-purpose one), 没关系 (never mind), 不客气 (you are welcome, polite with strangers; friends often just say 没事). 请 qǐng is please, and also to invite/treat: 我请你吃饭 means dinner is on me. 再 zài + verb is do again / later: 我再打电话. On the phone, 喂 rises to wéi; face to face, shouting 喂 at a person is rude. And daily contact usually starts on WeChat — 有事发微信 — with calls for the urgent or formal.",
+   "pattern": "不好意思 (small) vs 对不起 (real) · 我请你吃饭 · 再 + verb",
+   "examples": [
+    {
+     "id": "hsk1-19-gr-01",
+     "zh": "我请你喝茶。",
+     "tokens": [
+      {
+       "t": "我",
+       "dictId": "w-wo",
+       "pinyin": "wǒ",
+       "gloss": "I",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "请",
+       "dictId": "w-qing",
+       "pinyin": "qǐng",
+       "gloss": "please",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "你",
+       "dictId": "w-ni",
+       "pinyin": "nǐ",
+       "gloss": "you",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "喝",
+       "dictId": "w-he",
+       "pinyin": "hē",
+       "gloss": "to drink",
+       "tone": [
+        1
+       ]
+      },
+      {
+       "t": "茶",
+       "dictId": "w-cha",
+       "pinyin": "chá",
+       "gloss": "tea",
+       "tone": [
+        2
+       ]
+      },
+      {
+       "t": "。",
+       "tone": []
+      }
+     ],
+     "en": "Tea is on me.",
+     "audioId": "aud-hsk1-19-gr-01"
+    },
+    {
+     "id": "hsk1-19-gr-02",
+     "zh": "对不起，我今天很忙。",
+     "tokens": [
+      {
+       "t": "对不起",
+       "dictId": "w-duibuqi",
+       "pinyin": "duìbuqǐ",
+       "gloss": "sorry",
+       "tone": [
+        4,
+        3,
+        0
+       ]
+      },
+      {
+       "t": "，",
+       "tone": []
+      },
+      {
+       "t": "我",
+       "dictId": "w-wo",
+       "pinyin": "wǒ",
+       "gloss": "I",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "今天",
+       "dictId": "w-jintian",
+       "pinyin": "jīntiān",
+       "gloss": "today",
+       "tone": [
+        1,
+        1
+       ]
+      },
+      {
+       "t": "很",
+       "dictId": "w-hen",
+       "pinyin": "hěn",
+       "gloss": "very",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "忙",
+       "dictId": "w-mang",
+       "pinyin": "máng",
+       "gloss": "busy",
+       "tone": [
+        2
+       ]
+      },
+      {
+       "t": "。",
+       "tone": []
+      }
+     ],
+     "en": "Sorry, I am very busy today.",
+     "audioId": "aud-hsk1-19-gr-02"
+    },
+    {
+     "id": "hsk1-19-gr-03",
+     "zh": "我明天再打电话。",
+     "tokens": [
+      {
+       "t": "我",
+       "dictId": "w-wo",
+       "pinyin": "wǒ",
+       "gloss": "I",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "明天",
+       "dictId": "w-mingtian",
+       "pinyin": "míngtiān",
+       "gloss": "tomorrow",
+       "tone": [
+        2,
+        1
+       ]
+      },
+      {
+       "t": "再",
+       "dictId": "w-zai",
+       "pinyin": "zài",
+       "gloss": "again",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "打电话",
+       "dictId": "w-dadianhua",
+       "pinyin": "dǎ diànhuà",
+       "gloss": "to make a phone call",
+       "tone": [
+        3,
+        4,
+        4
+       ]
+      },
+      {
+       "t": "。",
+       "tone": []
+      }
+     ],
+     "en": "I will call again tomorrow.",
+     "audioId": "aud-hsk1-19-gr-03"
+    }
+   ],
+   "items": [
+    {
+     "id": "hsk1-19-gr-d1",
+     "kind": "fill-blank",
+     "promptEn": "___，明天我不能去吃饭。(a real apology for cancelling)",
+     "options": [
+      "对不起",
+      "不客气",
+      "再见"
+     ],
+     "answer": "对不起",
+     "dictId": "w-duibuqi",
+     "explainEn": "Cancelling plans is real fault: 对不起. Small bumps get 不好意思."
+    },
+    {
+     "id": "hsk1-19-gr-d2",
+     "kind": "choose-meaning",
+     "promptEn": "再打电话 means…",
+     "options": [
+      "call again",
+      "call now",
+      "do not call"
+     ],
+     "answer": "call again",
+     "dictId": "w-zai"
+    }
+   ]
+  },
+  {
+   "id": "hsk1-19-blk-listening",
+   "type": "listening",
+   "titleEn": "Listening",
+   "items": [
+    {
+     "id": "hsk1-19-l1",
+     "kind": "choose-meaning",
+     "promptEn": "Who answered the phone?",
+     "options": [
+      "Li Ming",
+      "Anna",
+      "Teacher Wang"
+     ],
+     "answer": "Li Ming",
+     "dictId": "w-wei",
+     "sentence": {
+      "id": "hsk1-19-ls-01",
+      "zh": "喂，你好，我是李明。",
+      "tokens": [
+       {
+        "t": "喂",
+        "dictId": "w-wei",
+        "pinyin": "wèi",
+        "gloss": "hello (on the phone)",
+        "tone": [
+         4
+        ],
+        "spokenPinyin": "wéi",
+        "sandhiNote": "Answering the phone, 喂 rises: wéi."
+       },
+       {
+        "t": "，",
+        "tone": []
+       },
+       {
+        "t": "你好",
+        "dictId": "w-nihao",
+        "pinyin": "nǐ hǎo",
+        "gloss": "hello",
+        "tone": [
+         3,
+         3
+        ],
+        "spokenPinyin": "ní hǎo",
+        "sandhiNote": "Two 3rd tones in a row: the first is spoken as a 2nd tone. You will hear ní hǎo."
+       },
+       {
+        "t": "，",
+        "tone": []
+       },
+       {
+        "t": "我",
+        "dictId": "w-wo",
+        "pinyin": "wǒ",
+        "gloss": "I",
+        "tone": [
+         3
+        ]
+       },
+       {
+        "t": "是",
+        "dictId": "w-shi-3",
+        "pinyin": "shì",
+        "gloss": "to be",
+        "tone": [
+         4
+        ]
+       },
+       {
+        "t": "李明",
+        "pinyin": "Lǐ Míng",
+        "gloss": "李明 (name)",
+        "tone": [
+         3,
+         2
+        ]
+       },
+       {
+        "t": "。",
+        "tone": []
+       }
+      ],
+      "en": "Hello, this is Li Ming.",
+      "audioId": "aud-hsk1-19-ls-01",
+      "speaker": "李明"
+     }
+    },
+    {
+     "id": "hsk1-19-l2",
+     "kind": "choose-meaning",
+     "promptEn": "What does he offer?",
+     "options": [
+      "Dinner on Saturday, his treat",
+      "Tea tomorrow",
+      "A phone call on Friday"
+     ],
+     "answer": "Dinner on Saturday, his treat",
+     "dictId": "w-qing",
+     "sentence": {
+      "id": "hsk1-19-ls-02",
+      "zh": "星期六我请你吃饭。",
+      "tokens": [
+       {
+        "t": "星期",
+        "dictId": "w-xingqi",
+        "pinyin": "xīngqī",
+        "gloss": "week",
+        "tone": [
+         1,
+         1
+        ]
+       },
+       {
+        "t": "六",
+        "dictId": "w-liu",
+        "pinyin": "liù",
+        "gloss": "six",
+        "tone": [
+         4
+        ]
+       },
+       {
+        "t": "我",
+        "dictId": "w-wo",
+        "pinyin": "wǒ",
+        "gloss": "I",
+        "tone": [
+         3
+        ]
+       },
+       {
+        "t": "请",
+        "dictId": "w-qing",
+        "pinyin": "qǐng",
+        "gloss": "please",
+        "tone": [
+         3
+        ]
+       },
+       {
+        "t": "你",
+        "dictId": "w-ni",
+        "pinyin": "nǐ",
+        "gloss": "you",
+        "tone": [
+         3
+        ]
+       },
+       {
+        "t": "吃",
+        "dictId": "w-chi",
+        "pinyin": "chī",
+        "gloss": "to eat",
+        "tone": [
+         1
+        ]
+       },
+       {
+        "t": "饭",
+        "dictId": "w-fan",
+        "pinyin": "fàn",
+        "gloss": "cooked rice",
+        "tone": [
+         4
+        ]
+       },
+       {
+        "t": "。",
+        "tone": []
+       }
+      ],
+      "en": "On Saturday I will treat you to dinner.",
+      "audioId": "aud-hsk1-19-ls-02",
+      "speaker": "李明"
+     }
+    },
+    {
+     "id": "hsk1-19-l3",
+     "kind": "choose-meaning",
+     "promptEn": "When will she call again?",
+     "options": [
+      "Friday",
+      "Saturday",
+      "tomorrow"
+     ],
+     "answer": "Friday",
+     "dictId": "w-dadianhua",
+     "sentence": {
+      "id": "hsk1-19-ls-03",
+      "zh": "我星期五再打电话。",
+      "tokens": [
+       {
+        "t": "我",
+        "dictId": "w-wo",
+        "pinyin": "wǒ",
+        "gloss": "I",
+        "tone": [
+         3
+        ]
+       },
+       {
+        "t": "星期",
+        "dictId": "w-xingqi",
+        "pinyin": "xīngqī",
+        "gloss": "week",
+        "tone": [
+         1,
+         1
+        ]
+       },
+       {
+        "t": "五",
+        "dictId": "w-wu",
+        "pinyin": "wǔ",
+        "gloss": "five",
+        "tone": [
+         3
+        ]
+       },
+       {
+        "t": "再",
+        "dictId": "w-zai",
+        "pinyin": "zài",
+        "gloss": "again",
+        "tone": [
+         4
+        ]
+       },
+       {
+        "t": "打电话",
+        "dictId": "w-dadianhua",
+        "pinyin": "dǎ diànhuà",
+        "gloss": "to make a phone call",
+        "tone": [
+         3,
+         4,
+         4
+        ]
+       },
+       {
+        "t": "。",
+        "tone": []
+       }
+      ],
+      "en": "I will call again on Friday.",
+      "audioId": "aud-hsk1-19-ls-03",
+      "speaker": "Anna"
+     }
+    }
+   ]
+  },
+  {
+   "id": "hsk1-19-blk-speaking",
+   "type": "speaking",
+   "titleEn": "Speaking: shadow and compare",
+   "sentenceIds": [
+    "hsk1-19-dlg-02",
+    "hsk1-19-dlg-08"
+   ]
+  },
+  {
+   "id": "hsk1-19-blk-roleplay",
+   "type": "roleplay",
+   "titleEn": "Roleplay: the call",
+   "sceneEn": "You phone Li Ming. You are busy today; he invites you to dinner on Saturday instead.",
+   "startNodeId": "n1",
+   "nodes": [
+    {
+     "id": "n1",
+     "speaker": "npc",
+     "sentence": {
+      "id": "hsk1-19-rp-01",
+      "zh": "喂，你好。",
+      "tokens": [
+       {
+        "t": "喂",
+        "dictId": "w-wei",
+        "pinyin": "wèi",
+        "gloss": "hello (on the phone)",
+        "tone": [
+         4
+        ],
+        "spokenPinyin": "wéi",
+        "sandhiNote": "Answering the phone, 喂 rises: wéi."
+       },
+       {
+        "t": "，",
+        "tone": []
+       },
+       {
+        "t": "你好",
+        "dictId": "w-nihao",
+        "pinyin": "nǐ hǎo",
+        "gloss": "hello",
+        "tone": [
+         3,
+         3
+        ],
+        "spokenPinyin": "ní hǎo",
+        "sandhiNote": "Two 3rd tones in a row: the first is spoken as a 2nd tone. You will hear ní hǎo."
+       },
+       {
+        "t": "。",
+        "tone": []
+       }
+      ],
+      "en": "Hello.",
+      "audioId": "aud-hsk1-19-rp-01",
+      "speaker": "李明"
+     },
+     "next": "n2"
+    },
+    {
+     "id": "n2",
+     "speaker": "learner",
+     "promptEn": "Say it is Anna, sorry, you are very busy today.",
+     "speakMode": "choice-then-record",
+     "choices": [
+      {
+       "id": "c1",
+       "correct": true,
+       "feedbackEn": "不好意思 at exactly the right weight for a busy day.",
+       "next": "n3",
+       "sentence": {
+        "id": "hsk1-19-rp-02",
+        "zh": "李明，我是Anna。不好意思，我今天很忙。",
+        "tokens": [
+         {
+          "t": "李明",
+          "pinyin": "Lǐ Míng",
+          "gloss": "李明 (name)",
+          "tone": [
+           3,
+           2
+          ]
+         },
+         {
+          "t": "，",
+          "tone": []
+         },
+         {
+          "t": "我",
+          "dictId": "w-wo",
+          "pinyin": "wǒ",
+          "gloss": "I",
+          "tone": [
+           3
+          ]
+         },
+         {
+          "t": "是",
+          "dictId": "w-shi-3",
+          "pinyin": "shì",
+          "gloss": "to be",
+          "tone": [
+           4
+          ]
+         },
+         {
+          "t": "Anna",
+          "pinyin": "Anna",
+          "gloss": "Anna (name)",
+          "tone": [
+           0,
+           0,
+           0,
+           0
+          ]
+         },
+         {
+          "t": "。",
+          "tone": []
+         },
+         {
+          "t": "不好意思",
+          "pinyin": "bù hǎoyìsi",
+          "gloss": "excuse me / sorry (small things) (bonus word)",
+          "tone": [
+           4,
+           3,
+           4,
+           0
+          ]
+         },
+         {
+          "t": "，",
+          "tone": []
+         },
+         {
+          "t": "我",
+          "dictId": "w-wo",
+          "pinyin": "wǒ",
+          "gloss": "I",
+          "tone": [
+           3
+          ]
+         },
+         {
+          "t": "今天",
+          "dictId": "w-jintian",
+          "pinyin": "jīntiān",
+          "gloss": "today",
+          "tone": [
+           1,
+           1
+          ]
+         },
+         {
+          "t": "很",
+          "dictId": "w-hen",
+          "pinyin": "hěn",
+          "gloss": "very",
+          "tone": [
+           3
+          ]
+         },
+         {
+          "t": "忙",
+          "dictId": "w-mang",
+          "pinyin": "máng",
+          "gloss": "busy",
+          "tone": [
+           2
+          ]
+         },
+         {
+          "t": "。",
+          "tone": []
+         }
+        ],
+        "en": "Li Ming, it is Anna. Sorry — I am very busy today.",
+        "audioId": "aud-hsk1-19-rp-02",
+        "speaker": "Anna"
+       }
+      },
+      {
+       "id": "c2",
+       "correct": false,
+       "feedbackEn": "我是电话 introduces you as a telephone. 我是Anna, with 不好意思 for the busy day, keeps you human.",
+       "next": "n2",
+       "sentence": {
+        "id": "hsk1-19-rp-03",
+        "zh": "对不起，我是电话。",
+        "tokens": [
+         {
+          "t": "对不起",
+          "dictId": "w-duibuqi",
+          "pinyin": "duìbuqǐ",
+          "gloss": "sorry",
+          "tone": [
+           4,
+           3,
+           0
+          ]
+         },
+         {
+          "t": "，",
+          "tone": []
+         },
+         {
+          "t": "我",
+          "dictId": "w-wo",
+          "pinyin": "wǒ",
+          "gloss": "I",
+          "tone": [
+           3
+          ]
+         },
+         {
+          "t": "是",
+          "dictId": "w-shi-3",
+          "pinyin": "shì",
+          "gloss": "to be",
+          "tone": [
+           4
+          ]
+         },
+         {
+          "t": "电话",
+          "dictId": "w-dianhua",
+          "pinyin": "diànhuà",
+          "gloss": "telephone",
+          "tone": [
+           4,
+           4
+          ]
+         },
+         {
+          "t": "。",
+          "tone": []
+         }
+        ],
+        "en": "(wrong identity)",
+        "audioId": "aud-hsk1-19-rp-03",
+        "speaker": "Anna"
+       }
+      }
+     ]
+    },
+    {
+     "id": "n3",
+     "speaker": "npc",
+     "sentence": {
+      "id": "hsk1-19-rp-04",
+      "zh": "星期六我请你吃饭，可以吗？",
+      "tokens": [
+       {
+        "t": "星期",
+        "dictId": "w-xingqi",
+        "pinyin": "xīngqī",
+        "gloss": "week",
+        "tone": [
+         1,
+         1
+        ]
+       },
+       {
+        "t": "六",
+        "dictId": "w-liu",
+        "pinyin": "liù",
+        "gloss": "six",
+        "tone": [
+         4
+        ]
+       },
+       {
+        "t": "我",
+        "dictId": "w-wo",
+        "pinyin": "wǒ",
+        "gloss": "I",
+        "tone": [
+         3
+        ]
+       },
+       {
+        "t": "请",
+        "dictId": "w-qing",
+        "pinyin": "qǐng",
+        "gloss": "please",
+        "tone": [
+         3
+        ]
+       },
+       {
+        "t": "你",
+        "dictId": "w-ni",
+        "pinyin": "nǐ",
+        "gloss": "you",
+        "tone": [
+         3
+        ]
+       },
+       {
+        "t": "吃",
+        "dictId": "w-chi",
+        "pinyin": "chī",
+        "gloss": "to eat",
+        "tone": [
+         1
+        ]
+       },
+       {
+        "t": "饭",
+        "dictId": "w-fan",
+        "pinyin": "fàn",
+        "gloss": "cooked rice",
+        "tone": [
+         4
+        ]
+       },
+       {
+        "t": "，",
+        "tone": []
+       },
+       {
+        "t": "可以",
+        "dictId": "w-keyi",
+        "pinyin": "kěyǐ",
+        "gloss": "can",
+        "tone": [
+         3,
+         3
+        ]
+       },
+       {
+        "t": "吗",
+        "dictId": "w-ma",
+        "pinyin": "ma",
+        "gloss": "question particle",
+        "tone": [
+         0
+        ]
+       },
+       {
+        "t": "？",
+        "tone": []
+       }
+      ],
+      "en": "On Saturday I will treat you to dinner — OK?",
+      "audioId": "aud-hsk1-19-rp-04",
+      "speaker": "李明"
+     },
+     "next": "n4"
+    },
+    {
+     "id": "n4",
+     "speaker": "learner",
+     "promptEn": "Accept and thank him.",
+     "speakMode": "choice-then-record",
+     "choices": [
+      {
+       "id": "c1",
+       "correct": true,
+       "feedbackEn": "可以，谢谢 — accepted and thanked, with 再打电话 to confirm.",
+       "next": "end",
+       "sentence": {
+        "id": "hsk1-19-rp-05",
+        "zh": "可以，谢谢你。我星期五再打电话。",
+        "tokens": [
+         {
+          "t": "可以",
+          "dictId": "w-keyi",
+          "pinyin": "kěyǐ",
+          "gloss": "can",
+          "tone": [
+           3,
+           3
+          ]
+         },
+         {
+          "t": "，",
+          "tone": []
+         },
+         {
+          "t": "谢谢",
+          "dictId": "w-xiexie",
+          "pinyin": "xièxie",
+          "gloss": "thank you",
+          "tone": [
+           4,
+           0
+          ]
+         },
+         {
+          "t": "你",
+          "dictId": "w-ni",
+          "pinyin": "nǐ",
+          "gloss": "you",
+          "tone": [
+           3
+          ]
+         },
+         {
+          "t": "。",
+          "tone": []
+         },
+         {
+          "t": "我",
+          "dictId": "w-wo",
+          "pinyin": "wǒ",
+          "gloss": "I",
+          "tone": [
+           3
+          ]
+         },
+         {
+          "t": "星期",
+          "dictId": "w-xingqi",
+          "pinyin": "xīngqī",
+          "gloss": "week",
+          "tone": [
+           1,
+           1
+          ]
+         },
+         {
+          "t": "五",
+          "dictId": "w-wu",
+          "pinyin": "wǔ",
+          "gloss": "five",
+          "tone": [
+           3
+          ]
+         },
+         {
+          "t": "再",
+          "dictId": "w-zai",
+          "pinyin": "zài",
+          "gloss": "again",
+          "tone": [
+           4
+          ]
+         },
+         {
+          "t": "打电话",
+          "dictId": "w-dadianhua",
+          "pinyin": "dǎ diànhuà",
+          "gloss": "to make a phone call",
+          "tone": [
+           3,
+           4,
+           4
+          ]
+         },
+         {
+          "t": "。",
+          "tone": []
+         }
+        ],
+        "en": "OK, thank you. I will call again on Friday.",
+        "audioId": "aud-hsk1-19-rp-05",
+        "speaker": "Anna"
+       }
+      },
+      {
+       "id": "c2",
+       "correct": false,
+       "feedbackEn": "我请你吃饭我 ends with a spare 我 and accidentally makes you the host. He offered; 可以，谢谢 accepts.",
+       "next": "n4",
+       "sentence": {
+        "id": "hsk1-19-rp-06",
+        "zh": "我请你吃饭我。",
+        "tokens": [
+         {
+          "t": "我",
+          "dictId": "w-wo",
+          "pinyin": "wǒ",
+          "gloss": "I",
+          "tone": [
+           3
+          ]
+         },
+         {
+          "t": "请",
+          "dictId": "w-qing",
+          "pinyin": "qǐng",
+          "gloss": "please",
+          "tone": [
+           3
+          ]
+         },
+         {
+          "t": "你",
+          "dictId": "w-ni",
+          "pinyin": "nǐ",
+          "gloss": "you",
+          "tone": [
+           3
+          ]
+         },
+         {
+          "t": "吃",
+          "dictId": "w-chi",
+          "pinyin": "chī",
+          "gloss": "to eat",
+          "tone": [
+           1
+          ]
+         },
+         {
+          "t": "饭",
+          "dictId": "w-fan",
+          "pinyin": "fàn",
+          "gloss": "cooked rice",
+          "tone": [
+           4
+          ]
+         },
+         {
+          "t": "我",
+          "dictId": "w-wo",
+          "pinyin": "wǒ",
+          "gloss": "I",
+          "tone": [
+           3
+          ]
+         },
+         {
+          "t": "。",
+          "tone": []
+         }
+        ],
+        "en": "(word order error)",
+        "audioId": "aud-hsk1-19-rp-06",
+        "speaker": "Anna"
+       }
+      }
+     ]
+    },
+    {
+     "id": "end",
+     "speaker": "system",
+     "summaryEn": "You made a call, apologised at the right weight, and accepted an invitation — 没事, 发微信, 再见."
+    }
+   ]
+  },
+  {
+   "id": "hsk1-19-blk-writing",
+   "type": "writing",
+   "titleEn": "Writing: stroke order (optional)",
+   "charIds": [
+    "请",
+    "喂",
+    "对",
+    "再"
+   ],
+   "mode": "trace"
+  },
+  {
+   "id": "hsk1-19-blk-quiz",
+   "type": "quiz",
+   "titleEn": "Lesson check",
+   "items": [
+    {
+     "id": "hsk1-19-q1",
+     "kind": "choose-meaning",
+     "promptEn": "喂 is…",
+     "options": [
+      "hello (on the phone)",
+      "goodbye",
+      "please"
+     ],
+     "answer": "hello (on the phone)",
+     "dictId": "w-wei"
+    },
+    {
+     "id": "hsk1-19-q2",
+     "kind": "choose-pinyin",
+     "promptEn": "打电话 (make a phone call) is pronounced…",
+     "options": [
+      "dǎ diànhuà",
+      "dá diànhuà",
+      "dǎ diànhuā"
+     ],
+     "answer": "dǎ diànhuà",
+     "dictId": "w-dadianhua"
+    },
+    {
+     "id": "hsk1-19-q3",
+     "kind": "fill-blank",
+     "promptEn": "___，明天我不能去吃饭。",
+     "options": [
+      "对不起",
+      "不客气",
+      "没事"
+     ],
+     "answer": "对不起",
+     "dictId": "w-duibuqi"
+    },
+    {
+     "id": "hsk1-19-q4",
+     "kind": "choose-meaning",
+     "promptEn": "没事 as a reply means…",
+     "options": [
+      "no problem / it is fine",
+      "you are welcome (formal)",
+      "goodbye"
+     ],
+     "answer": "no problem / it is fine",
+     "dictId": "w-meishi"
+    },
+    {
+     "id": "hsk1-19-q5",
+     "kind": "choose-meaning",
+     "promptEn": "再见 means…",
+     "options": [
+      "goodbye",
+      "see you again tomorrow only",
+      "thank you"
+     ],
+     "answer": "goodbye",
+     "dictId": "w-zaijian"
+    }
+   ]
+  }
+ ]
+}

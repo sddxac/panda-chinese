@@ -1,0 +1,1715 @@
+{
+ "schemaVersion": 1,
+ "contentVersion": "2026-12-29-m2-batch3",
+ "lessonId": "hsk1-20",
+ "stage": "hsk1",
+ "order": 120,
+ "titleEn": "Tech, film & music",
+ "titleZh": "你喜欢看电影吗？",
+ "canDoEn": "Talk about films, TV, music and computers, and say what you heard.",
+ "newWordIds": [
+  "w-diannao",
+  "w-dianshi",
+  "w-dianying",
+  "w-dianyingyuan",
+  "w-ge",
+  "w-chang",
+  "w-ting",
+  "w-tingjian",
+  "w-shuo",
+  "w-shuohua",
+  "w-haokan",
+  "w-haoting"
+ ],
+ "newCharIds": [
+  "电",
+  "脑",
+  "视",
+  "影",
+  "院",
+  "歌",
+  "唱",
+  "听",
+  "见",
+  "说",
+  "话",
+  "好",
+  "看"
+ ],
+ "grammarPointIds": [
+  "g-ting-tingjian"
+ ],
+ "cultureNote": "听 and 看 are the actions; 听见 and 看见 mean the sound or sight actually reached you. English hides this difference, Chinese marks it. 我在听 but 我没听见 is perfectly logical.",
+ "blocks": [
+  {
+   "id": "hsk1-20-blk-dialogue",
+   "type": "dialogue",
+   "titleEn": "Dialogue: films and songs",
+   "sceneEn": "Evening chat about films and music. Bonus word: 字幕 zìmù = subtitles (your best friend in a Chinese film).",
+   "sentences": [
+    {
+     "id": "hsk1-20-dlg-01",
+     "zh": "你喜欢看电影吗？",
+     "tokens": [
+      {
+       "t": "你",
+       "dictId": "w-ni",
+       "pinyin": "nǐ",
+       "gloss": "you",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "喜欢",
+       "dictId": "w-xihuan",
+       "pinyin": "xǐhuan",
+       "gloss": "to like",
+       "tone": [
+        3,
+        0
+       ]
+      },
+      {
+       "t": "看",
+       "dictId": "w-kan",
+       "pinyin": "kàn",
+       "gloss": "to look at",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "电影",
+       "dictId": "w-dianying",
+       "pinyin": "diànyǐng",
+       "gloss": "movie",
+       "tone": [
+        4,
+        3
+       ]
+      },
+      {
+       "t": "吗",
+       "dictId": "w-ma",
+       "pinyin": "ma",
+       "gloss": "question particle",
+       "tone": [
+        0
+       ]
+      },
+      {
+       "t": "？",
+       "tone": []
+      }
+     ],
+     "en": "Do you like watching films? (preview: 看 in lesson 26)",
+     "audioId": "aud-hsk1-20-dlg-01",
+     "speaker": "李明"
+    },
+    {
+     "id": "hsk1-20-dlg-02",
+     "zh": "喜欢。我去电影院，也在家看电视。",
+     "tokens": [
+      {
+       "t": "喜欢",
+       "dictId": "w-xihuan",
+       "pinyin": "xǐhuan",
+       "gloss": "to like",
+       "tone": [
+        3,
+        0
+       ]
+      },
+      {
+       "t": "。",
+       "tone": []
+      },
+      {
+       "t": "我",
+       "dictId": "w-wo",
+       "pinyin": "wǒ",
+       "gloss": "I",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "去",
+       "dictId": "w-qu",
+       "pinyin": "qù",
+       "gloss": "to go",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "电影院",
+       "dictId": "w-dianyingyuan",
+       "pinyin": "diànyǐngyuàn",
+       "gloss": "cinema",
+       "tone": [
+        4,
+        3,
+        4
+       ]
+      },
+      {
+       "t": "，",
+       "tone": []
+      },
+      {
+       "t": "也",
+       "dictId": "w-ye",
+       "pinyin": "yě",
+       "gloss": "also",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "在",
+       "dictId": "w-zai-2",
+       "pinyin": "zài",
+       "gloss": "at",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "家",
+       "dictId": "w-jia",
+       "pinyin": "jiā",
+       "gloss": "home",
+       "tone": [
+        1
+       ]
+      },
+      {
+       "t": "看",
+       "dictId": "w-kan",
+       "pinyin": "kàn",
+       "gloss": "to look at",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "电视",
+       "dictId": "w-dianshi",
+       "pinyin": "diànshì",
+       "gloss": "television",
+       "tone": [
+        4,
+        4
+       ]
+      },
+      {
+       "t": "。",
+       "tone": []
+      }
+     ],
+     "en": "I do. I go to the cinema, and I also watch TV at home.",
+     "audioId": "aud-hsk1-20-dlg-02",
+     "speaker": "Anna"
+    },
+    {
+     "id": "hsk1-20-dlg-03",
+     "zh": "我的电脑很大，电影有字幕。",
+     "tokens": [
+      {
+       "t": "我",
+       "dictId": "w-wo",
+       "pinyin": "wǒ",
+       "gloss": "I",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "的",
+       "dictId": "w-de",
+       "pinyin": "de",
+       "gloss": "particle marking possession or attributes",
+       "tone": [
+        0
+       ]
+      },
+      {
+       "t": "电脑",
+       "dictId": "w-diannao",
+       "pinyin": "diànnǎo",
+       "gloss": "computer",
+       "tone": [
+        4,
+        3
+       ]
+      },
+      {
+       "t": "很",
+       "dictId": "w-hen",
+       "pinyin": "hěn",
+       "gloss": "very",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "大",
+       "dictId": "w-da",
+       "pinyin": "dà",
+       "gloss": "big",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "，",
+       "tone": []
+      },
+      {
+       "t": "电影",
+       "dictId": "w-dianying",
+       "pinyin": "diànyǐng",
+       "gloss": "movie",
+       "tone": [
+        4,
+        3
+       ]
+      },
+      {
+       "t": "有",
+       "dictId": "w-you",
+       "pinyin": "yǒu",
+       "gloss": "to have",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "字幕",
+       "pinyin": "zìmù",
+       "gloss": "subtitles (bonus word)",
+       "tone": [
+        4,
+        4
+       ]
+      },
+      {
+       "t": "。",
+       "tone": []
+      }
+     ],
+     "en": "My computer is big, and the film has subtitles.",
+     "audioId": "aud-hsk1-20-dlg-03",
+     "speaker": "李明"
+    },
+    {
+     "id": "hsk1-20-dlg-04",
+     "zh": "电影好看吗？",
+     "tokens": [
+      {
+       "t": "电影",
+       "dictId": "w-dianying",
+       "pinyin": "diànyǐng",
+       "gloss": "movie",
+       "tone": [
+        4,
+        3
+       ]
+      },
+      {
+       "t": "好看",
+       "dictId": "w-haokan",
+       "pinyin": "hǎokàn",
+       "gloss": "good-looking",
+       "tone": [
+        3,
+        4
+       ]
+      },
+      {
+       "t": "吗",
+       "dictId": "w-ma",
+       "pinyin": "ma",
+       "gloss": "question particle",
+       "tone": [
+        0
+       ]
+      },
+      {
+       "t": "？",
+       "tone": []
+      }
+     ],
+     "en": "Is the film good?",
+     "audioId": "aud-hsk1-20-dlg-04",
+     "speaker": "Anna"
+    },
+    {
+     "id": "hsk1-20-dlg-05",
+     "zh": "很好看。你听歌吗？",
+     "tokens": [
+      {
+       "t": "很",
+       "dictId": "w-hen",
+       "pinyin": "hěn",
+       "gloss": "very",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "好看",
+       "dictId": "w-haokan",
+       "pinyin": "hǎokàn",
+       "gloss": "good-looking",
+       "tone": [
+        3,
+        4
+       ]
+      },
+      {
+       "t": "。",
+       "tone": []
+      },
+      {
+       "t": "你",
+       "dictId": "w-ni",
+       "pinyin": "nǐ",
+       "gloss": "you",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "听",
+       "dictId": "w-ting",
+       "pinyin": "tīng",
+       "gloss": "to listen",
+       "tone": [
+        1
+       ]
+      },
+      {
+       "t": "歌",
+       "dictId": "w-ge",
+       "pinyin": "gē",
+       "gloss": "song",
+       "tone": [
+        1
+       ]
+      },
+      {
+       "t": "吗",
+       "dictId": "w-ma",
+       "pinyin": "ma",
+       "gloss": "question particle",
+       "tone": [
+        0
+       ]
+      },
+      {
+       "t": "？",
+       "tone": []
+      }
+     ],
+     "en": "Very good. Do you listen to songs?",
+     "audioId": "aud-hsk1-20-dlg-05",
+     "speaker": "李明"
+    },
+    {
+     "id": "hsk1-20-dlg-06",
+     "zh": "我听歌，也唱歌。",
+     "tokens": [
+      {
+       "t": "我",
+       "dictId": "w-wo",
+       "pinyin": "wǒ",
+       "gloss": "I",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "听",
+       "dictId": "w-ting",
+       "pinyin": "tīng",
+       "gloss": "to listen",
+       "tone": [
+        1
+       ]
+      },
+      {
+       "t": "歌",
+       "dictId": "w-ge",
+       "pinyin": "gē",
+       "gloss": "song",
+       "tone": [
+        1
+       ]
+      },
+      {
+       "t": "，",
+       "tone": []
+      },
+      {
+       "t": "也",
+       "dictId": "w-ye",
+       "pinyin": "yě",
+       "gloss": "also",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "唱",
+       "dictId": "w-chang",
+       "pinyin": "chàng",
+       "gloss": "to sing",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "歌",
+       "dictId": "w-ge",
+       "pinyin": "gē",
+       "gloss": "song",
+       "tone": [
+        1
+       ]
+      },
+      {
+       "t": "。",
+       "tone": []
+      }
+     ],
+     "en": "I listen to songs, and I sing too.",
+     "audioId": "aud-hsk1-20-dlg-06",
+     "speaker": "Anna"
+    },
+    {
+     "id": "hsk1-20-dlg-07",
+     "zh": "你唱歌很好听。我说中文，你听见吗？",
+     "tokens": [
+      {
+       "t": "你",
+       "dictId": "w-ni",
+       "pinyin": "nǐ",
+       "gloss": "you",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "唱",
+       "dictId": "w-chang",
+       "pinyin": "chàng",
+       "gloss": "to sing",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "歌",
+       "dictId": "w-ge",
+       "pinyin": "gē",
+       "gloss": "song",
+       "tone": [
+        1
+       ]
+      },
+      {
+       "t": "很",
+       "dictId": "w-hen",
+       "pinyin": "hěn",
+       "gloss": "very",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "好听",
+       "dictId": "w-haoting",
+       "pinyin": "hǎotīng",
+       "gloss": "pleasant to hear",
+       "tone": [
+        3,
+        1
+       ]
+      },
+      {
+       "t": "。",
+       "tone": []
+      },
+      {
+       "t": "我",
+       "dictId": "w-wo",
+       "pinyin": "wǒ",
+       "gloss": "I",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "说",
+       "dictId": "w-shuo",
+       "pinyin": "shuō",
+       "gloss": "to say",
+       "tone": [
+        1
+       ]
+      },
+      {
+       "t": "中文",
+       "dictId": "w-zhongwen",
+       "pinyin": "Zhōngwén",
+       "gloss": "Chinese (the language, written)",
+       "tone": [
+        1,
+        2
+       ]
+      },
+      {
+       "t": "，",
+       "tone": []
+      },
+      {
+       "t": "你",
+       "dictId": "w-ni",
+       "pinyin": "nǐ",
+       "gloss": "you",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "听见",
+       "dictId": "w-tingjian",
+       "pinyin": "tīngjiàn",
+       "gloss": "to hear",
+       "tone": [
+        1,
+        4
+       ]
+      },
+      {
+       "t": "吗",
+       "dictId": "w-ma",
+       "pinyin": "ma",
+       "gloss": "question particle",
+       "tone": [
+        0
+       ]
+      },
+      {
+       "t": "？",
+       "tone": []
+      }
+     ],
+     "en": "You sing very well. I am speaking Chinese — can you hear me?",
+     "audioId": "aud-hsk1-20-dlg-07",
+     "speaker": "李明"
+    },
+    {
+     "id": "hsk1-20-dlg-08",
+     "zh": "我听见了。我喜欢和你说话。",
+     "tokens": [
+      {
+       "t": "我",
+       "dictId": "w-wo",
+       "pinyin": "wǒ",
+       "gloss": "I",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "听见",
+       "dictId": "w-tingjian",
+       "pinyin": "tīngjiàn",
+       "gloss": "to hear",
+       "tone": [
+        1,
+        4
+       ]
+      },
+      {
+       "t": "了",
+       "dictId": "w-le",
+       "pinyin": "le",
+       "gloss": "particle marking completion or a new situation",
+       "tone": [
+        0
+       ]
+      },
+      {
+       "t": "。",
+       "tone": []
+      },
+      {
+       "t": "我",
+       "dictId": "w-wo",
+       "pinyin": "wǒ",
+       "gloss": "I",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "喜欢",
+       "dictId": "w-xihuan",
+       "pinyin": "xǐhuan",
+       "gloss": "to like",
+       "tone": [
+        3,
+        0
+       ]
+      },
+      {
+       "t": "和",
+       "dictId": "w-he-2",
+       "pinyin": "hé",
+       "gloss": "and",
+       "tone": [
+        2
+       ]
+      },
+      {
+       "t": "你",
+       "dictId": "w-ni",
+       "pinyin": "nǐ",
+       "gloss": "you",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "说话",
+       "dictId": "w-shuohua",
+       "pinyin": "shuōhuà",
+       "gloss": "to speak",
+       "tone": [
+        1,
+        4
+       ]
+      },
+      {
+       "t": "。",
+       "tone": []
+      }
+     ],
+     "en": "I heard you. I like talking with you. (preview: 和 in lesson 27)",
+     "audioId": "aud-hsk1-20-dlg-08",
+     "speaker": "Anna"
+    }
+   ]
+  },
+  {
+   "id": "hsk1-20-blk-vocab",
+   "type": "vocab",
+   "titleEn": "New words",
+   "wordIds": [
+    "w-diannao",
+    "w-dianshi",
+    "w-dianying",
+    "w-dianyingyuan",
+    "w-ge",
+    "w-chang",
+    "w-ting",
+    "w-tingjian",
+    "w-shuo",
+    "w-shuohua",
+    "w-haokan",
+    "w-haoting"
+   ]
+  },
+  {
+   "id": "hsk1-20-blk-grammar",
+   "type": "grammar",
+   "titleEn": "Grammar: 听 vs 听见, 好看 / 好听, 说中文 / 说话",
+   "grammarPointId": "g-ting-tingjian",
+   "explainEn": "听 tīng is the action of listening; 听见 tīngjiàn is the sound actually reaching you: 你听见吗？ (can you hear?), 我听见了 (I heard it). English hides this, Chinese marks it — 我在听 but 我没听见 is perfectly logical. 好 + verb makes a compliment pattern: 好看 (good to watch — films, photos, people), 好听 (good to hear — songs, voices), and you already know 好吃 (good to eat) and 好玩儿 (fun). 说 shuō takes a language or content: 说中文. 说话 is the activity of talking: 我喜欢和你说话.",
+   "pattern": "听 (action) vs 听见 (reached you) · 好看/好听/好吃 · 说中文 / 说话",
+   "examples": [
+    {
+     "id": "hsk1-20-gr-01",
+     "zh": "我听歌。",
+     "tokens": [
+      {
+       "t": "我",
+       "dictId": "w-wo",
+       "pinyin": "wǒ",
+       "gloss": "I",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "听",
+       "dictId": "w-ting",
+       "pinyin": "tīng",
+       "gloss": "to listen",
+       "tone": [
+        1
+       ]
+      },
+      {
+       "t": "歌",
+       "dictId": "w-ge",
+       "pinyin": "gē",
+       "gloss": "song",
+       "tone": [
+        1
+       ]
+      },
+      {
+       "t": "。",
+       "tone": []
+      }
+     ],
+     "en": "I listen to songs.",
+     "audioId": "aud-hsk1-20-gr-01"
+    },
+    {
+     "id": "hsk1-20-gr-02",
+     "zh": "你听见了吗？",
+     "tokens": [
+      {
+       "t": "你",
+       "dictId": "w-ni",
+       "pinyin": "nǐ",
+       "gloss": "you",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "听见",
+       "dictId": "w-tingjian",
+       "pinyin": "tīngjiàn",
+       "gloss": "to hear",
+       "tone": [
+        1,
+        4
+       ]
+      },
+      {
+       "t": "了",
+       "dictId": "w-le",
+       "pinyin": "le",
+       "gloss": "particle marking completion or a new situation",
+       "tone": [
+        0
+       ]
+      },
+      {
+       "t": "吗",
+       "dictId": "w-ma",
+       "pinyin": "ma",
+       "gloss": "question particle",
+       "tone": [
+        0
+       ]
+      },
+      {
+       "t": "？",
+       "tone": []
+      }
+     ],
+     "en": "Did you hear it?",
+     "audioId": "aud-hsk1-20-gr-02"
+    },
+    {
+     "id": "hsk1-20-gr-03",
+     "zh": "你的歌很好听。",
+     "tokens": [
+      {
+       "t": "你",
+       "dictId": "w-ni",
+       "pinyin": "nǐ",
+       "gloss": "you",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "的",
+       "dictId": "w-de",
+       "pinyin": "de",
+       "gloss": "particle marking possession or attributes",
+       "tone": [
+        0
+       ]
+      },
+      {
+       "t": "歌",
+       "dictId": "w-ge",
+       "pinyin": "gē",
+       "gloss": "song",
+       "tone": [
+        1
+       ]
+      },
+      {
+       "t": "很",
+       "dictId": "w-hen",
+       "pinyin": "hěn",
+       "gloss": "very",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "好听",
+       "dictId": "w-haoting",
+       "pinyin": "hǎotīng",
+       "gloss": "pleasant to hear",
+       "tone": [
+        3,
+        1
+       ]
+      },
+      {
+       "t": "。",
+       "tone": []
+      }
+     ],
+     "en": "Your song is lovely to listen to.",
+     "audioId": "aud-hsk1-20-gr-03"
+    }
+   ],
+   "items": [
+    {
+     "id": "hsk1-20-gr-d1",
+     "kind": "fill-blank",
+     "promptEn": "我 ___ 了，你说话很好听。(I heard you.)",
+     "options": [
+      "听见",
+      "听",
+      "唱"
+     ],
+     "answer": "听见",
+     "dictId": "w-tingjian",
+     "explainEn": "The sound reached you: 听见, not just 听."
+    },
+    {
+     "id": "hsk1-20-gr-d2",
+     "kind": "choose-meaning",
+     "promptEn": "好听 describes…",
+     "options": [
+      "a song or voice",
+      "a film",
+      "a dish"
+     ],
+     "answer": "a song or voice",
+     "dictId": "w-haoting"
+    }
+   ]
+  },
+  {
+   "id": "hsk1-20-blk-listening",
+   "type": "listening",
+   "titleEn": "Listening",
+   "items": [
+    {
+     "id": "hsk1-20-l1",
+     "kind": "choose-meaning",
+     "promptEn": "Where does she watch films?",
+     "options": [
+      "cinema and TV at home",
+      "only on her computer",
+      "only at the cinema"
+     ],
+     "answer": "cinema and TV at home",
+     "dictId": "w-dianyingyuan",
+     "sentence": {
+      "id": "hsk1-20-ls-01",
+      "zh": "我去电影院，也在家看电视。",
+      "tokens": [
+       {
+        "t": "我",
+        "dictId": "w-wo",
+        "pinyin": "wǒ",
+        "gloss": "I",
+        "tone": [
+         3
+        ]
+       },
+       {
+        "t": "去",
+        "dictId": "w-qu",
+        "pinyin": "qù",
+        "gloss": "to go",
+        "tone": [
+         4
+        ]
+       },
+       {
+        "t": "电影院",
+        "dictId": "w-dianyingyuan",
+        "pinyin": "diànyǐngyuàn",
+        "gloss": "cinema",
+        "tone": [
+         4,
+         3,
+         4
+        ]
+       },
+       {
+        "t": "，",
+        "tone": []
+       },
+       {
+        "t": "也",
+        "dictId": "w-ye",
+        "pinyin": "yě",
+        "gloss": "also",
+        "tone": [
+         3
+        ]
+       },
+       {
+        "t": "在",
+        "dictId": "w-zai-2",
+        "pinyin": "zài",
+        "gloss": "at",
+        "tone": [
+         4
+        ]
+       },
+       {
+        "t": "家",
+        "dictId": "w-jia",
+        "pinyin": "jiā",
+        "gloss": "home",
+        "tone": [
+         1
+        ]
+       },
+       {
+        "t": "看",
+        "dictId": "w-kan",
+        "pinyin": "kàn",
+        "gloss": "to look at",
+        "tone": [
+         4
+        ]
+       },
+       {
+        "t": "电视",
+        "dictId": "w-dianshi",
+        "pinyin": "diànshì",
+        "gloss": "television",
+        "tone": [
+         4,
+         4
+        ]
+       },
+       {
+        "t": "。",
+        "tone": []
+       }
+      ],
+      "en": "I go to the cinema, and I also watch TV at home.",
+      "audioId": "aud-hsk1-20-ls-01",
+      "speaker": "Anna"
+     }
+    },
+    {
+     "id": "hsk1-20-l2",
+     "kind": "choose-meaning",
+     "promptEn": "What does she do?",
+     "options": [
+      "listens to songs and sings",
+      "only sings",
+      "writes songs"
+     ],
+     "answer": "listens to songs and sings",
+     "dictId": "w-chang",
+     "sentence": {
+      "id": "hsk1-20-ls-02",
+      "zh": "我听歌，也唱歌。",
+      "tokens": [
+       {
+        "t": "我",
+        "dictId": "w-wo",
+        "pinyin": "wǒ",
+        "gloss": "I",
+        "tone": [
+         3
+        ]
+       },
+       {
+        "t": "听",
+        "dictId": "w-ting",
+        "pinyin": "tīng",
+        "gloss": "to listen",
+        "tone": [
+         1
+        ]
+       },
+       {
+        "t": "歌",
+        "dictId": "w-ge",
+        "pinyin": "gē",
+        "gloss": "song",
+        "tone": [
+         1
+        ]
+       },
+       {
+        "t": "，",
+        "tone": []
+       },
+       {
+        "t": "也",
+        "dictId": "w-ye",
+        "pinyin": "yě",
+        "gloss": "also",
+        "tone": [
+         3
+        ]
+       },
+       {
+        "t": "唱",
+        "dictId": "w-chang",
+        "pinyin": "chàng",
+        "gloss": "to sing",
+        "tone": [
+         4
+        ]
+       },
+       {
+        "t": "歌",
+        "dictId": "w-ge",
+        "pinyin": "gē",
+        "gloss": "song",
+        "tone": [
+         1
+        ]
+       },
+       {
+        "t": "。",
+        "tone": []
+       }
+      ],
+      "en": "I listen to songs, and I sing too.",
+      "audioId": "aud-hsk1-20-ls-02",
+      "speaker": "Anna"
+     }
+    },
+    {
+     "id": "hsk1-20-l3",
+     "kind": "choose-meaning",
+     "promptEn": "Did she hear him?",
+     "options": [
+      "Yes, she heard him",
+      "No, she did not hear",
+      "She was singing"
+     ],
+     "answer": "Yes, she heard him",
+     "dictId": "w-tingjian",
+     "sentence": {
+      "id": "hsk1-20-ls-03",
+      "zh": "我听见了。",
+      "tokens": [
+       {
+        "t": "我",
+        "dictId": "w-wo",
+        "pinyin": "wǒ",
+        "gloss": "I",
+        "tone": [
+         3
+        ]
+       },
+       {
+        "t": "听见",
+        "dictId": "w-tingjian",
+        "pinyin": "tīngjiàn",
+        "gloss": "to hear",
+        "tone": [
+         1,
+         4
+        ]
+       },
+       {
+        "t": "了",
+        "dictId": "w-le",
+        "pinyin": "le",
+        "gloss": "particle marking completion or a new situation",
+        "tone": [
+         0
+        ]
+       },
+       {
+        "t": "。",
+        "tone": []
+       }
+      ],
+      "en": "I heard you.",
+      "audioId": "aud-hsk1-20-ls-03",
+      "speaker": "Anna"
+     }
+    }
+   ]
+  },
+  {
+   "id": "hsk1-20-blk-speaking",
+   "type": "speaking",
+   "titleEn": "Speaking: shadow and compare",
+   "sentenceIds": [
+    "hsk1-20-dlg-02",
+    "hsk1-20-dlg-08"
+   ]
+  },
+  {
+   "id": "hsk1-20-blk-roleplay",
+   "type": "roleplay",
+   "titleEn": "Roleplay: film night",
+   "sceneEn": "Li Ming asks about films, then whether you heard his song. You go to the cinema; you heard it, and it was lovely.",
+   "startNodeId": "n1",
+   "nodes": [
+    {
+     "id": "n1",
+     "speaker": "npc",
+     "sentence": {
+      "id": "hsk1-20-rp-01",
+      "zh": "你喜欢看电影吗？",
+      "tokens": [
+       {
+        "t": "你",
+        "dictId": "w-ni",
+        "pinyin": "nǐ",
+        "gloss": "you",
+        "tone": [
+         3
+        ]
+       },
+       {
+        "t": "喜欢",
+        "dictId": "w-xihuan",
+        "pinyin": "xǐhuan",
+        "gloss": "to like",
+        "tone": [
+         3,
+         0
+        ]
+       },
+       {
+        "t": "看",
+        "dictId": "w-kan",
+        "pinyin": "kàn",
+        "gloss": "to look at",
+        "tone": [
+         4
+        ]
+       },
+       {
+        "t": "电影",
+        "dictId": "w-dianying",
+        "pinyin": "diànyǐng",
+        "gloss": "movie",
+        "tone": [
+         4,
+         3
+        ]
+       },
+       {
+        "t": "吗",
+        "dictId": "w-ma",
+        "pinyin": "ma",
+        "gloss": "question particle",
+        "tone": [
+         0
+        ]
+       },
+       {
+        "t": "？",
+        "tone": []
+       }
+      ],
+      "en": "Do you like watching films?",
+      "audioId": "aud-hsk1-20-rp-01",
+      "speaker": "李明"
+     },
+     "next": "n2"
+    },
+    {
+     "id": "n2",
+     "speaker": "learner",
+     "promptEn": "Say yes, you go to the cinema to watch films.",
+     "speakMode": "choice-then-record",
+     "choices": [
+      {
+       "id": "c1",
+       "correct": true,
+       "feedbackEn": "去电影院看电影: place, then purpose. Film night sorted.",
+       "next": "n3",
+       "sentence": {
+        "id": "hsk1-20-rp-02",
+        "zh": "喜欢，我去电影院看电影。",
+        "tokens": [
+         {
+          "t": "喜欢",
+          "dictId": "w-xihuan",
+          "pinyin": "xǐhuan",
+          "gloss": "to like",
+          "tone": [
+           3,
+           0
+          ]
+         },
+         {
+          "t": "，",
+          "tone": []
+         },
+         {
+          "t": "我",
+          "dictId": "w-wo",
+          "pinyin": "wǒ",
+          "gloss": "I",
+          "tone": [
+           3
+          ]
+         },
+         {
+          "t": "去",
+          "dictId": "w-qu",
+          "pinyin": "qù",
+          "gloss": "to go",
+          "tone": [
+           4
+          ]
+         },
+         {
+          "t": "电影院",
+          "dictId": "w-dianyingyuan",
+          "pinyin": "diànyǐngyuàn",
+          "gloss": "cinema",
+          "tone": [
+           4,
+           3,
+           4
+          ]
+         },
+         {
+          "t": "看",
+          "dictId": "w-kan",
+          "pinyin": "kàn",
+          "gloss": "to look at",
+          "tone": [
+           4
+          ]
+         },
+         {
+          "t": "电影",
+          "dictId": "w-dianying",
+          "pinyin": "diànyǐng",
+          "gloss": "movie",
+          "tone": [
+           4,
+           3
+          ]
+         },
+         {
+          "t": "。",
+          "tone": []
+         }
+        ],
+        "en": "I do — I go to the cinema to watch films.",
+        "audioId": "aud-hsk1-20-rp-02",
+        "speaker": "Anna"
+       }
+      },
+      {
+       "id": "c2",
+       "correct": false,
+       "feedbackEn": "电影院看我 has the cinema watching you. Tempting plot twist, wrong sentence: 我去电影院看电影.",
+       "next": "n2",
+       "sentence": {
+        "id": "hsk1-20-rp-03",
+        "zh": "我喜欢电影院看我。",
+        "tokens": [
+         {
+          "t": "我",
+          "dictId": "w-wo",
+          "pinyin": "wǒ",
+          "gloss": "I",
+          "tone": [
+           3
+          ]
+         },
+         {
+          "t": "喜欢",
+          "dictId": "w-xihuan",
+          "pinyin": "xǐhuan",
+          "gloss": "to like",
+          "tone": [
+           3,
+           0
+          ]
+         },
+         {
+          "t": "电影院",
+          "dictId": "w-dianyingyuan",
+          "pinyin": "diànyǐngyuàn",
+          "gloss": "cinema",
+          "tone": [
+           4,
+           3,
+           4
+          ]
+         },
+         {
+          "t": "看",
+          "dictId": "w-kan",
+          "pinyin": "kàn",
+          "gloss": "to look at",
+          "tone": [
+           4
+          ]
+         },
+         {
+          "t": "我",
+          "dictId": "w-wo",
+          "pinyin": "wǒ",
+          "gloss": "I",
+          "tone": [
+           3
+          ]
+         },
+         {
+          "t": "。",
+          "tone": []
+         }
+        ],
+        "en": "(reversed)",
+        "audioId": "aud-hsk1-20-rp-03",
+        "speaker": "Anna"
+       }
+      }
+     ]
+    },
+    {
+     "id": "n3",
+     "speaker": "npc",
+     "sentence": {
+      "id": "hsk1-20-rp-04",
+      "zh": "你听见我的歌吗？",
+      "tokens": [
+       {
+        "t": "你",
+        "dictId": "w-ni",
+        "pinyin": "nǐ",
+        "gloss": "you",
+        "tone": [
+         3
+        ]
+       },
+       {
+        "t": "听见",
+        "dictId": "w-tingjian",
+        "pinyin": "tīngjiàn",
+        "gloss": "to hear",
+        "tone": [
+         1,
+         4
+        ]
+       },
+       {
+        "t": "我",
+        "dictId": "w-wo",
+        "pinyin": "wǒ",
+        "gloss": "I",
+        "tone": [
+         3
+        ]
+       },
+       {
+        "t": "的",
+        "dictId": "w-de",
+        "pinyin": "de",
+        "gloss": "particle marking possession or attributes",
+        "tone": [
+         0
+        ]
+       },
+       {
+        "t": "歌",
+        "dictId": "w-ge",
+        "pinyin": "gē",
+        "gloss": "song",
+        "tone": [
+         1
+        ]
+       },
+       {
+        "t": "吗",
+        "dictId": "w-ma",
+        "pinyin": "ma",
+        "gloss": "question particle",
+        "tone": [
+         0
+        ]
+       },
+       {
+        "t": "？",
+        "tone": []
+       }
+      ],
+      "en": "Did you hear my song?",
+      "audioId": "aud-hsk1-20-rp-04",
+      "speaker": "李明"
+     },
+     "next": "n4"
+    },
+    {
+     "id": "n4",
+     "speaker": "learner",
+     "promptEn": "Say you heard it, and he sings very well.",
+     "speakMode": "choice-then-record",
+     "choices": [
+      {
+       "id": "c1",
+       "correct": true,
+       "feedbackEn": "听见了 for the sound landing, 好听 for the compliment.",
+       "next": "end",
+       "sentence": {
+        "id": "hsk1-20-rp-05",
+        "zh": "我听见了，你唱歌很好听。",
+        "tokens": [
+         {
+          "t": "我",
+          "dictId": "w-wo",
+          "pinyin": "wǒ",
+          "gloss": "I",
+          "tone": [
+           3
+          ]
+         },
+         {
+          "t": "听见",
+          "dictId": "w-tingjian",
+          "pinyin": "tīngjiàn",
+          "gloss": "to hear",
+          "tone": [
+           1,
+           4
+          ]
+         },
+         {
+          "t": "了",
+          "dictId": "w-le",
+          "pinyin": "le",
+          "gloss": "particle marking completion or a new situation",
+          "tone": [
+           0
+          ]
+         },
+         {
+          "t": "，",
+          "tone": []
+         },
+         {
+          "t": "你",
+          "dictId": "w-ni",
+          "pinyin": "nǐ",
+          "gloss": "you",
+          "tone": [
+           3
+          ]
+         },
+         {
+          "t": "唱",
+          "dictId": "w-chang",
+          "pinyin": "chàng",
+          "gloss": "to sing",
+          "tone": [
+           4
+          ]
+         },
+         {
+          "t": "歌",
+          "dictId": "w-ge",
+          "pinyin": "gē",
+          "gloss": "song",
+          "tone": [
+           1
+          ]
+         },
+         {
+          "t": "很",
+          "dictId": "w-hen",
+          "pinyin": "hěn",
+          "gloss": "very",
+          "tone": [
+           3
+          ]
+         },
+         {
+          "t": "好听",
+          "dictId": "w-haoting",
+          "pinyin": "hǎotīng",
+          "gloss": "pleasant to hear",
+          "tone": [
+           3,
+           1
+          ]
+         },
+         {
+          "t": "。",
+          "tone": []
+         }
+        ],
+        "en": "I heard it — you sing very well.",
+        "audioId": "aud-hsk1-20-rp-05",
+        "speaker": "Anna"
+       }
+      },
+      {
+       "id": "c2",
+       "correct": false,
+       "feedbackEn": "我听歌了 says you listened to songs. For the sound landing, 听见 is the word: 我听见了.",
+       "next": "n4",
+       "sentence": {
+        "id": "hsk1-20-rp-06",
+        "zh": "我听歌了。",
+        "tokens": [
+         {
+          "t": "我",
+          "dictId": "w-wo",
+          "pinyin": "wǒ",
+          "gloss": "I",
+          "tone": [
+           3
+          ]
+         },
+         {
+          "t": "听",
+          "dictId": "w-ting",
+          "pinyin": "tīng",
+          "gloss": "to listen",
+          "tone": [
+           1
+          ]
+         },
+         {
+          "t": "歌",
+          "dictId": "w-ge",
+          "pinyin": "gē",
+          "gloss": "song",
+          "tone": [
+           1
+          ]
+         },
+         {
+          "t": "了",
+          "dictId": "w-le",
+          "pinyin": "le",
+          "gloss": "particle marking completion or a new situation",
+          "tone": [
+           0
+          ]
+         },
+         {
+          "t": "。",
+          "tone": []
+         }
+        ],
+        "en": "(listened, not heard)",
+        "audioId": "aud-hsk1-20-rp-06",
+        "speaker": "Anna"
+       }
+      }
+     ]
+    },
+    {
+     "id": "end",
+     "speaker": "system",
+     "summaryEn": "You talked films and music — 听见 for hearing it land, 好看 and 好听 for compliments."
+    }
+   ]
+  },
+  {
+   "id": "hsk1-20-blk-writing",
+   "type": "writing",
+   "titleEn": "Writing: stroke order (optional)",
+   "charIds": [
+    "电",
+    "影",
+    "歌",
+    "听"
+   ],
+   "mode": "trace"
+  },
+  {
+   "id": "hsk1-20-blk-quiz",
+   "type": "quiz",
+   "titleEn": "Lesson check",
+   "items": [
+    {
+     "id": "hsk1-20-q1",
+     "kind": "choose-meaning",
+     "promptEn": "电脑 means…",
+     "options": [
+      "computer",
+      "television",
+      "cinema"
+     ],
+     "answer": "computer",
+     "dictId": "w-diannao"
+    },
+    {
+     "id": "hsk1-20-q2",
+     "kind": "choose-pinyin",
+     "promptEn": "电影院 (cinema) is pronounced…",
+     "options": [
+      "diànyǐngyuàn",
+      "diànyīngyuàn",
+      "diànyǐngyuán"
+     ],
+     "answer": "diànyǐngyuàn",
+     "dictId": "w-dianyingyuan"
+    },
+    {
+     "id": "hsk1-20-q3",
+     "kind": "fill-blank",
+     "promptEn": "我 ___ 了。(I heard it.)",
+     "options": [
+      "听见",
+      "唱",
+      "说"
+     ],
+     "answer": "听见",
+     "dictId": "w-tingjian"
+    },
+    {
+     "id": "hsk1-20-q4",
+     "kind": "choose-meaning",
+     "promptEn": "好看 describes…",
+     "options": [
+      "a film, photo or person",
+      "a song",
+      "a dish"
+     ],
+     "answer": "a film, photo or person",
+     "dictId": "w-haokan"
+    },
+    {
+     "id": "hsk1-20-q5",
+     "kind": "choose-meaning",
+     "promptEn": "说话 means…",
+     "options": [
+      "to talk / speak",
+      "to sing",
+      "to listen"
+     ],
+     "answer": "to talk / speak",
+     "dictId": "w-shuohua"
+    }
+   ]
+  }
+ ]
+}

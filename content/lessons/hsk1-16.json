@@ -1,0 +1,1663 @@
+{
+ "schemaVersion": 1,
+ "contentVersion": "2026-12-29-m2-batch3",
+ "lessonId": "hsk1-16",
+ "stage": "hsk1",
+ "order": 116,
+ "titleEn": "Asking questions",
+ "titleZh": "哪个是小王？",
+ "canDoEn": "Ask who, which, how and how-about questions, and soften \"I don't know\".",
+ "newWordIds": [
+  "w-sheishu",
+  "w-nage",
+  "w-naxie",
+  "w-zenme",
+  "w-zenmeyang",
+  "w-wenti",
+  "w-wen",
+  "w-qingwen",
+  "w-zhidao"
+ ],
+ "newCharIds": [
+  "谁",
+  "哪",
+  "个",
+  "些",
+  "怎",
+  "么",
+  "样",
+  "问",
+  "题",
+  "请",
+  "知",
+  "道"
+ ],
+ "grammarPointIds": [
+  "g-question-words"
+ ],
+ "cultureNote": "A flat 我不知道 can end a conversation. 我不太清楚, I am not too sure, is softer and often followed by a suggestion. Use it when helping someone find an answer.",
+ "blocks": [
+  {
+   "id": "hsk1-16-blk-dialogue",
+   "type": "dialogue",
+   "titleEn": "Dialogue: finding Teacher Wang",
+   "sceneEn": "In the office, Anna is looking for Teacher Wang. Bonus words: 麻烦问一下 máfan wèn yíxià = excuse me, may I ask (softer than 请问), 清楚 qīngchu = clear / sure (in 不太清楚, not too sure).",
+   "sentences": [
+    {
+     "id": "hsk1-16-dlg-01",
+     "zh": "请问，王老师在哪里？",
+     "tokens": [
+      {
+       "t": "请问",
+       "dictId": "w-qingwen",
+       "pinyin": "qǐngwèn",
+       "gloss": "excuse me, may I ask",
+       "tone": [
+        3,
+        4
+       ]
+      },
+      {
+       "t": "，",
+       "tone": []
+      },
+      {
+       "t": "王",
+       "pinyin": "Wáng",
+       "gloss": "王 (name)",
+       "tone": [
+        2
+       ]
+      },
+      {
+       "t": "老师",
+       "dictId": "w-laoshi",
+       "pinyin": "lǎoshī",
+       "gloss": "teacher",
+       "tone": [
+        3,
+        1
+       ]
+      },
+      {
+       "t": "在",
+       "dictId": "w-zai-2",
+       "pinyin": "zài",
+       "gloss": "at",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "哪里",
+       "dictId": "w-nali",
+       "pinyin": "nǎlǐ",
+       "gloss": "where (formal)",
+       "tone": [
+        3,
+        3
+       ]
+      },
+      {
+       "t": "？",
+       "tone": []
+      }
+     ],
+     "en": "Excuse me, where is Teacher Wang?",
+     "audioId": "aud-hsk1-16-dlg-01",
+     "speaker": "Anna"
+    },
+    {
+     "id": "hsk1-16-dlg-02",
+     "zh": "我不太清楚。这个问题你问小王。",
+     "tokens": [
+      {
+       "t": "我",
+       "dictId": "w-wo",
+       "pinyin": "wǒ",
+       "gloss": "I",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "不",
+       "dictId": "w-bu",
+       "pinyin": "bù",
+       "gloss": "not (negation)",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "太",
+       "dictId": "w-tai",
+       "pinyin": "tài",
+       "gloss": "too",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "清楚",
+       "pinyin": "qīngchu",
+       "gloss": "clear / sure (bonus word)",
+       "tone": [
+        1,
+        0
+       ]
+      },
+      {
+       "t": "。",
+       "tone": []
+      },
+      {
+       "t": "这个",
+       "dictId": "w-zhege",
+       "pinyin": "zhège",
+       "gloss": "this one",
+       "tone": [
+        4,
+        0
+       ]
+      },
+      {
+       "t": "问题",
+       "dictId": "w-wenti",
+       "pinyin": "wèntí",
+       "gloss": "question",
+       "tone": [
+        4,
+        2
+       ]
+      },
+      {
+       "t": "你",
+       "dictId": "w-ni",
+       "pinyin": "nǐ",
+       "gloss": "you",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "问",
+       "dictId": "w-wen",
+       "pinyin": "wèn",
+       "gloss": "to ask",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "小王",
+       "pinyin": "Xiǎo Wáng",
+       "gloss": "小王 (name)",
+       "tone": [
+        3,
+        2
+       ]
+      },
+      {
+       "t": "。",
+       "tone": []
+      }
+     ],
+     "en": "I am not too sure. Ask Xiao Wang this question. (preview: 太 in lesson 17, 这个 in lesson 21)",
+     "audioId": "aud-hsk1-16-dlg-02",
+     "speaker": "李明"
+    },
+    {
+     "id": "hsk1-16-dlg-03",
+     "zh": "小王是谁？哪个是小王？",
+     "tokens": [
+      {
+       "t": "小王",
+       "pinyin": "Xiǎo Wáng",
+       "gloss": "小王 (name)",
+       "tone": [
+        3,
+        2
+       ]
+      },
+      {
+       "t": "是",
+       "dictId": "w-shi-3",
+       "pinyin": "shì",
+       "gloss": "to be",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "谁",
+       "dictId": "w-sheishu",
+       "pinyin": "shéi/shuí",
+       "gloss": "who",
+       "tone": [
+        2
+       ]
+      },
+      {
+       "t": "？",
+       "tone": []
+      },
+      {
+       "t": "哪个",
+       "dictId": "w-nage",
+       "pinyin": "nǎge",
+       "gloss": "which one",
+       "tone": [
+        3,
+        0
+       ]
+      },
+      {
+       "t": "是",
+       "dictId": "w-shi-3",
+       "pinyin": "shì",
+       "gloss": "to be",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "小王",
+       "pinyin": "Xiǎo Wáng",
+       "gloss": "小王 (name)",
+       "tone": [
+        3,
+        2
+       ]
+      },
+      {
+       "t": "？",
+       "tone": []
+      }
+     ],
+     "en": "Who is Xiao Wang? Which one is Xiao Wang?",
+     "audioId": "aud-hsk1-16-dlg-03",
+     "speaker": "Anna"
+    },
+    {
+     "id": "hsk1-16-dlg-04",
+     "zh": "那是小王，他是我的同学。",
+     "tokens": [
+      {
+       "t": "那",
+       "dictId": "w-na-2",
+       "pinyin": "nà",
+       "gloss": "that",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "是",
+       "dictId": "w-shi-3",
+       "pinyin": "shì",
+       "gloss": "to be",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "小王",
+       "pinyin": "Xiǎo Wáng",
+       "gloss": "小王 (name)",
+       "tone": [
+        3,
+        2
+       ]
+      },
+      {
+       "t": "，",
+       "tone": []
+      },
+      {
+       "t": "他",
+       "dictId": "w-ta",
+       "pinyin": "tā",
+       "gloss": "he",
+       "tone": [
+        1
+       ]
+      },
+      {
+       "t": "是",
+       "dictId": "w-shi-3",
+       "pinyin": "shì",
+       "gloss": "to be",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "我",
+       "dictId": "w-wo",
+       "pinyin": "wǒ",
+       "gloss": "I",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "的",
+       "dictId": "w-de",
+       "pinyin": "de",
+       "gloss": "particle marking possession or attributes",
+       "tone": [
+        0
+       ]
+      },
+      {
+       "t": "同学",
+       "dictId": "w-tongxue",
+       "pinyin": "tóngxué",
+       "gloss": "classmate",
+       "tone": [
+        2,
+        2
+       ]
+      },
+      {
+       "t": "。",
+       "tone": []
+      }
+     ],
+     "en": "That is Xiao Wang; he is my classmate. (preview: 他 in lesson 25)",
+     "audioId": "aud-hsk1-16-dlg-04",
+     "speaker": "李明"
+    },
+    {
+     "id": "hsk1-16-dlg-05",
+     "zh": "哪些人是学生，你知道吗？",
+     "tokens": [
+      {
+       "t": "哪些",
+       "dictId": "w-naxie",
+       "pinyin": "nǎxiē",
+       "gloss": "which ones",
+       "tone": [
+        3,
+        1
+       ]
+      },
+      {
+       "t": "人",
+       "dictId": "w-ren",
+       "pinyin": "rén",
+       "gloss": "person",
+       "tone": [
+        2
+       ]
+      },
+      {
+       "t": "是",
+       "dictId": "w-shi-3",
+       "pinyin": "shì",
+       "gloss": "to be",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "学生",
+       "dictId": "w-xuesheng",
+       "pinyin": "xuéshēng",
+       "gloss": "student",
+       "tone": [
+        2,
+        1
+       ]
+      },
+      {
+       "t": "，",
+       "tone": []
+      },
+      {
+       "t": "你",
+       "dictId": "w-ni",
+       "pinyin": "nǐ",
+       "gloss": "you",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "知道",
+       "dictId": "w-zhidao",
+       "pinyin": "zhīdào",
+       "gloss": "to know",
+       "tone": [
+        1,
+        4
+       ]
+      },
+      {
+       "t": "吗",
+       "dictId": "w-ma",
+       "pinyin": "ma",
+       "gloss": "question particle",
+       "tone": [
+        0
+       ]
+      },
+      {
+       "t": "？",
+       "tone": []
+      }
+     ],
+     "en": "Which people are students — do you know?",
+     "audioId": "aud-hsk1-16-dlg-05",
+     "speaker": "Anna"
+    },
+    {
+     "id": "hsk1-16-dlg-06",
+     "zh": "小王和他的朋友是学生。",
+     "tokens": [
+      {
+       "t": "小王",
+       "pinyin": "Xiǎo Wáng",
+       "gloss": "小王 (name)",
+       "tone": [
+        3,
+        2
+       ]
+      },
+      {
+       "t": "和",
+       "dictId": "w-he-2",
+       "pinyin": "hé",
+       "gloss": "and",
+       "tone": [
+        2
+       ]
+      },
+      {
+       "t": "他",
+       "dictId": "w-ta",
+       "pinyin": "tā",
+       "gloss": "he",
+       "tone": [
+        1
+       ]
+      },
+      {
+       "t": "的",
+       "dictId": "w-de",
+       "pinyin": "de",
+       "gloss": "particle marking possession or attributes",
+       "tone": [
+        0
+       ]
+      },
+      {
+       "t": "朋友",
+       "dictId": "w-pengyou",
+       "pinyin": "péngyou",
+       "gloss": "friend",
+       "tone": [
+        2,
+        0
+       ]
+      },
+      {
+       "t": "是",
+       "dictId": "w-shi-3",
+       "pinyin": "shì",
+       "gloss": "to be",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "学生",
+       "dictId": "w-xuesheng",
+       "pinyin": "xuéshēng",
+       "gloss": "student",
+       "tone": [
+        2,
+        1
+       ]
+      },
+      {
+       "t": "。",
+       "tone": []
+      }
+     ],
+     "en": "Xiao Wang and his friend are students. (preview: 和 in lesson 27)",
+     "audioId": "aud-hsk1-16-dlg-06",
+     "speaker": "李明"
+    },
+    {
+     "id": "hsk1-16-dlg-07",
+     "zh": "大学怎么样？怎么去大学？",
+     "tokens": [
+      {
+       "t": "大学",
+       "dictId": "w-daxue",
+       "pinyin": "dàxué",
+       "gloss": "university",
+       "tone": [
+        4,
+        2
+       ]
+      },
+      {
+       "t": "怎么样",
+       "dictId": "w-zenmeyang",
+       "pinyin": "zěnmeyàng",
+       "gloss": "how is it",
+       "tone": [
+        3,
+        4,
+        0
+       ]
+      },
+      {
+       "t": "？",
+       "tone": []
+      },
+      {
+       "t": "怎么",
+       "dictId": "w-zenme",
+       "pinyin": "zěnme",
+       "gloss": "how",
+       "tone": [
+        3,
+        0
+       ]
+      },
+      {
+       "t": "去",
+       "dictId": "w-qu",
+       "pinyin": "qù",
+       "gloss": "to go",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "大学",
+       "dictId": "w-daxue",
+       "pinyin": "dàxué",
+       "gloss": "university",
+       "tone": [
+        4,
+        2
+       ]
+      },
+      {
+       "t": "？",
+       "tone": []
+      }
+     ],
+     "en": "What is the university like? How do I get to the university?",
+     "audioId": "aud-hsk1-16-dlg-07",
+     "speaker": "Anna"
+    },
+    {
+     "id": "hsk1-16-dlg-08",
+     "zh": "大学很好，坐火车去。",
+     "tokens": [
+      {
+       "t": "大学",
+       "dictId": "w-daxue",
+       "pinyin": "dàxué",
+       "gloss": "university",
+       "tone": [
+        4,
+        2
+       ]
+      },
+      {
+       "t": "很",
+       "dictId": "w-hen",
+       "pinyin": "hěn",
+       "gloss": "very",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "好",
+       "dictId": "w-hao",
+       "pinyin": "hǎo",
+       "gloss": "good",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "，",
+       "tone": []
+      },
+      {
+       "t": "坐",
+       "dictId": "w-zuo",
+       "pinyin": "zuò",
+       "gloss": "to sit",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "火车",
+       "dictId": "w-huoche",
+       "pinyin": "huǒchē",
+       "gloss": "train",
+       "tone": [
+        3,
+        1
+       ]
+      },
+      {
+       "t": "去",
+       "dictId": "w-qu",
+       "pinyin": "qù",
+       "gloss": "to go",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "。",
+       "tone": []
+      }
+     ],
+     "en": "The university is good; go by train.",
+     "audioId": "aud-hsk1-16-dlg-08",
+     "speaker": "李明"
+    }
+   ]
+  },
+  {
+   "id": "hsk1-16-blk-vocab",
+   "type": "vocab",
+   "titleEn": "New words",
+   "wordIds": [
+    "w-sheishu",
+    "w-nage",
+    "w-naxie",
+    "w-zenme",
+    "w-zenmeyang",
+    "w-wenti",
+    "w-wen",
+    "w-qingwen",
+    "w-zhidao"
+   ]
+  },
+  {
+   "id": "hsk1-16-blk-grammar",
+   "type": "grammar",
+   "titleEn": "Grammar: question words stay in place",
+   "grammarPointId": "g-question-words",
+   "explainEn": "Chinese question words do not jump to the front like English. They sit exactly where the answer would sit: 那是小王 → 那是谁？ (that is who); 坐火车去 → 怎么去？ (how go). 谁 shéi asks who (also read shuí in formal speech), 哪个 which one, 哪些 which ones, 怎么 how, 怎么样 how is it / how about. 请问 opens a polite question to staff; 麻烦问一下 is the softer, more conversational version. And instead of a flat 我不知道， soften it: 我不太清楚，你问小王 — not too sure, plus a helpful suggestion.",
+   "pattern": "谁 / 哪个 / 哪些 / 怎么 / 怎么样 in the answer's seat · 请问，…？",
+   "examples": [
+    {
+     "id": "hsk1-16-gr-01",
+     "zh": "请问，医院在哪里？",
+     "tokens": [
+      {
+       "t": "请问",
+       "dictId": "w-qingwen",
+       "pinyin": "qǐngwèn",
+       "gloss": "excuse me, may I ask",
+       "tone": [
+        3,
+        4
+       ]
+      },
+      {
+       "t": "，",
+       "tone": []
+      },
+      {
+       "t": "医院",
+       "dictId": "w-yiyuan",
+       "pinyin": "yīyuàn",
+       "gloss": "hospital",
+       "tone": [
+        1,
+        4
+       ]
+      },
+      {
+       "t": "在",
+       "dictId": "w-zai-2",
+       "pinyin": "zài",
+       "gloss": "at",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "哪里",
+       "dictId": "w-nali",
+       "pinyin": "nǎlǐ",
+       "gloss": "where (formal)",
+       "tone": [
+        3,
+        3
+       ]
+      },
+      {
+       "t": "？",
+       "tone": []
+      }
+     ],
+     "en": "Excuse me, where is the hospital?",
+     "audioId": "aud-hsk1-16-gr-01"
+    },
+    {
+     "id": "hsk1-16-gr-02",
+     "zh": "麻烦问一下，怎么去学校？",
+     "tokens": [
+      {
+       "t": "麻烦问一下",
+       "pinyin": "máfan wèn yíxià",
+       "gloss": "excuse me, may I ask (bonus word)",
+       "tone": [
+        2,
+        4,
+        2,
+        4,
+        0
+       ]
+      },
+      {
+       "t": "，",
+       "tone": []
+      },
+      {
+       "t": "怎么",
+       "dictId": "w-zenme",
+       "pinyin": "zěnme",
+       "gloss": "how",
+       "tone": [
+        3,
+        0
+       ]
+      },
+      {
+       "t": "去",
+       "dictId": "w-qu",
+       "pinyin": "qù",
+       "gloss": "to go",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "学校",
+       "dictId": "w-xuexiao",
+       "pinyin": "xuéxiào",
+       "gloss": "school",
+       "tone": [
+        2,
+        4
+       ]
+      },
+      {
+       "t": "？",
+       "tone": []
+      }
+     ],
+     "en": "Excuse me, how do I get to the school?",
+     "audioId": "aud-hsk1-16-gr-02"
+    },
+    {
+     "id": "hsk1-16-gr-03",
+     "zh": "我不知道，我不太清楚。",
+     "tokens": [
+      {
+       "t": "我",
+       "dictId": "w-wo",
+       "pinyin": "wǒ",
+       "gloss": "I",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "不",
+       "dictId": "w-bu",
+       "pinyin": "bù",
+       "gloss": "not (negation)",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "知道",
+       "dictId": "w-zhidao",
+       "pinyin": "zhīdào",
+       "gloss": "to know",
+       "tone": [
+        1,
+        4
+       ]
+      },
+      {
+       "t": "，",
+       "tone": []
+      },
+      {
+       "t": "我",
+       "dictId": "w-wo",
+       "pinyin": "wǒ",
+       "gloss": "I",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "不",
+       "dictId": "w-bu",
+       "pinyin": "bù",
+       "gloss": "not (negation)",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "太",
+       "dictId": "w-tai",
+       "pinyin": "tài",
+       "gloss": "too",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "清楚",
+       "pinyin": "qīngchu",
+       "gloss": "clear / sure (bonus word)",
+       "tone": [
+        1,
+        0
+       ]
+      },
+      {
+       "t": "。",
+       "tone": []
+      }
+     ],
+     "en": "I do not know; I am not too sure.",
+     "audioId": "aud-hsk1-16-gr-03"
+    }
+   ],
+   "items": [
+    {
+     "id": "hsk1-16-gr-d1",
+     "kind": "fill-blank",
+     "promptEn": "___ 是小王？(Which one is Xiao Wang?)",
+     "options": [
+      "哪个",
+      "谁",
+      "怎么"
+     ],
+     "answer": "哪个",
+     "dictId": "w-nage",
+     "explainEn": "Picking one from a group takes 哪个; 谁 asks who in general."
+    },
+    {
+     "id": "hsk1-16-gr-d2",
+     "kind": "choose-meaning",
+     "promptEn": "大学怎么样？ asks…",
+     "options": [
+      "What is the university like?",
+      "Where is the university?",
+      "How do I get to the university?"
+     ],
+     "answer": "What is the university like?",
+     "dictId": "w-zenmeyang"
+    }
+   ]
+  },
+  {
+   "id": "hsk1-16-blk-listening",
+   "type": "listening",
+   "titleEn": "Listening",
+   "items": [
+    {
+     "id": "hsk1-16-l1",
+     "kind": "choose-meaning",
+     "promptEn": "What is she asking?",
+     "options": [
+      "Where is Teacher Wang?",
+      "Who is Teacher Wang?",
+      "How is Teacher Wang?"
+     ],
+     "answer": "Where is Teacher Wang?",
+     "dictId": "w-qingwen",
+     "sentence": {
+      "id": "hsk1-16-ls-01",
+      "zh": "请问，王老师在哪里？",
+      "tokens": [
+       {
+        "t": "请问",
+        "dictId": "w-qingwen",
+        "pinyin": "qǐngwèn",
+        "gloss": "excuse me, may I ask",
+        "tone": [
+         3,
+         4
+        ]
+       },
+       {
+        "t": "，",
+        "tone": []
+       },
+       {
+        "t": "王",
+        "pinyin": "Wáng",
+        "gloss": "王 (name)",
+        "tone": [
+         2
+        ]
+       },
+       {
+        "t": "老师",
+        "dictId": "w-laoshi",
+        "pinyin": "lǎoshī",
+        "gloss": "teacher",
+        "tone": [
+         3,
+         1
+        ]
+       },
+       {
+        "t": "在",
+        "dictId": "w-zai-2",
+        "pinyin": "zài",
+        "gloss": "at",
+        "tone": [
+         4
+        ]
+       },
+       {
+        "t": "哪里",
+        "dictId": "w-nali",
+        "pinyin": "nǎlǐ",
+        "gloss": "where (formal)",
+        "tone": [
+         3,
+         3
+        ]
+       },
+       {
+        "t": "？",
+        "tone": []
+       }
+      ],
+      "en": "Excuse me, where is Teacher Wang?",
+      "audioId": "aud-hsk1-16-ls-01",
+      "speaker": "Anna"
+     }
+    },
+    {
+     "id": "hsk1-16-l2",
+     "kind": "choose-meaning",
+     "promptEn": "How do you get to the university?",
+     "options": [
+      "by train",
+      "by taxi",
+      "by plane"
+     ],
+     "answer": "by train",
+     "dictId": "w-zenme",
+     "sentence": {
+      "id": "hsk1-16-ls-02",
+      "zh": "坐火车去大学。",
+      "tokens": [
+       {
+        "t": "坐",
+        "dictId": "w-zuo",
+        "pinyin": "zuò",
+        "gloss": "to sit",
+        "tone": [
+         4
+        ]
+       },
+       {
+        "t": "火车",
+        "dictId": "w-huoche",
+        "pinyin": "huǒchē",
+        "gloss": "train",
+        "tone": [
+         3,
+         1
+        ]
+       },
+       {
+        "t": "去",
+        "dictId": "w-qu",
+        "pinyin": "qù",
+        "gloss": "to go",
+        "tone": [
+         4
+        ]
+       },
+       {
+        "t": "大学",
+        "dictId": "w-daxue",
+        "pinyin": "dàxué",
+        "gloss": "university",
+        "tone": [
+         4,
+         2
+        ]
+       },
+       {
+        "t": "。",
+        "tone": []
+       }
+      ],
+      "en": "Go to the university by train.",
+      "audioId": "aud-hsk1-16-ls-02",
+      "speaker": "李明"
+     }
+    },
+    {
+     "id": "hsk1-16-l3",
+     "kind": "choose-meaning",
+     "promptEn": "What did he say?",
+     "options": [
+      "I am not too sure",
+      "I know",
+      "Ask me"
+     ],
+     "answer": "I am not too sure",
+     "dictId": "w-zhidao",
+     "sentence": {
+      "id": "hsk1-16-ls-03",
+      "zh": "我不太清楚。",
+      "tokens": [
+       {
+        "t": "我",
+        "dictId": "w-wo",
+        "pinyin": "wǒ",
+        "gloss": "I",
+        "tone": [
+         3
+        ]
+       },
+       {
+        "t": "不",
+        "dictId": "w-bu",
+        "pinyin": "bù",
+        "gloss": "not (negation)",
+        "tone": [
+         4
+        ]
+       },
+       {
+        "t": "太",
+        "dictId": "w-tai",
+        "pinyin": "tài",
+        "gloss": "too",
+        "tone": [
+         4
+        ]
+       },
+       {
+        "t": "清楚",
+        "pinyin": "qīngchu",
+        "gloss": "clear / sure (bonus word)",
+        "tone": [
+         1,
+         0
+        ]
+       },
+       {
+        "t": "。",
+        "tone": []
+       }
+      ],
+      "en": "I am not too sure.",
+      "audioId": "aud-hsk1-16-ls-03",
+      "speaker": "李明"
+     }
+    }
+   ]
+  },
+  {
+   "id": "hsk1-16-blk-speaking",
+   "type": "speaking",
+   "titleEn": "Speaking: shadow and compare",
+   "sentenceIds": [
+    "hsk1-16-dlg-01",
+    "hsk1-16-dlg-07"
+   ]
+  },
+  {
+   "id": "hsk1-16-blk-roleplay",
+   "type": "roleplay",
+   "titleEn": "Roleplay: ask and soften",
+   "sceneEn": "A visitor asks you where the bookshop is — you are not sure. Then Li Ming asks which phone is yours.",
+   "startNodeId": "n1",
+   "nodes": [
+    {
+     "id": "n1",
+     "speaker": "npc",
+     "sentence": {
+      "id": "hsk1-16-rp-01",
+      "zh": "请问，书店在哪里？",
+      "tokens": [
+       {
+        "t": "请问",
+        "dictId": "w-qingwen",
+        "pinyin": "qǐngwèn",
+        "gloss": "excuse me, may I ask",
+        "tone": [
+         3,
+         4
+        ]
+       },
+       {
+        "t": "，",
+        "tone": []
+       },
+       {
+        "t": "书店",
+        "dictId": "w-shudian",
+        "pinyin": "shūdiàn",
+        "gloss": "bookstore",
+        "tone": [
+         1,
+         4
+        ]
+       },
+       {
+        "t": "在",
+        "dictId": "w-zai-2",
+        "pinyin": "zài",
+        "gloss": "at",
+        "tone": [
+         4
+        ]
+       },
+       {
+        "t": "哪里",
+        "dictId": "w-nali",
+        "pinyin": "nǎlǐ",
+        "gloss": "where (formal)",
+        "tone": [
+         3,
+         3
+        ]
+       },
+       {
+        "t": "？",
+        "tone": []
+       }
+      ],
+      "en": "Excuse me, where is the bookshop?",
+      "audioId": "aud-hsk1-16-rp-01",
+      "speaker": "李明"
+     },
+     "next": "n2"
+    },
+    {
+     "id": "n2",
+     "speaker": "learner",
+     "promptEn": "Say you are not too sure, and suggest asking Li Ming.",
+     "speakMode": "choice-then-record",
+     "choices": [
+      {
+       "id": "c1",
+       "correct": true,
+       "feedbackEn": "不太清楚 plus a suggestion. Helpful even without the answer.",
+       "next": "n3",
+       "sentence": {
+        "id": "hsk1-16-rp-02",
+        "zh": "我不太清楚，你问李明。",
+        "tokens": [
+         {
+          "t": "我",
+          "dictId": "w-wo",
+          "pinyin": "wǒ",
+          "gloss": "I",
+          "tone": [
+           3
+          ]
+         },
+         {
+          "t": "不",
+          "dictId": "w-bu",
+          "pinyin": "bù",
+          "gloss": "not (negation)",
+          "tone": [
+           4
+          ]
+         },
+         {
+          "t": "太",
+          "dictId": "w-tai",
+          "pinyin": "tài",
+          "gloss": "too",
+          "tone": [
+           4
+          ]
+         },
+         {
+          "t": "清楚",
+          "pinyin": "qīngchu",
+          "gloss": "clear / sure (bonus word)",
+          "tone": [
+           1,
+           0
+          ]
+         },
+         {
+          "t": "，",
+          "tone": []
+         },
+         {
+          "t": "你",
+          "dictId": "w-ni",
+          "pinyin": "nǐ",
+          "gloss": "you",
+          "tone": [
+           3
+          ]
+         },
+         {
+          "t": "问",
+          "dictId": "w-wen",
+          "pinyin": "wèn",
+          "gloss": "to ask",
+          "tone": [
+           4
+          ]
+         },
+         {
+          "t": "李明",
+          "pinyin": "Lǐ Míng",
+          "gloss": "李明 (name)",
+          "tone": [
+           3,
+           2
+          ]
+         },
+         {
+          "t": "。",
+          "tone": []
+         }
+        ],
+        "en": "I am not too sure — ask Li Ming.",
+        "audioId": "aud-hsk1-16-rp-02",
+        "speaker": "Anna"
+       }
+      },
+      {
+       "id": "c2",
+       "correct": false,
+       "feedbackEn": "书店是谁 asks who the bookshop is, as if it might introduce itself. 我不太清楚 is the softener you want.",
+       "next": "n2",
+       "sentence": {
+        "id": "hsk1-16-rp-03",
+        "zh": "我不知道书店是谁。",
+        "tokens": [
+         {
+          "t": "我",
+          "dictId": "w-wo",
+          "pinyin": "wǒ",
+          "gloss": "I",
+          "tone": [
+           3
+          ]
+         },
+         {
+          "t": "不",
+          "dictId": "w-bu",
+          "pinyin": "bù",
+          "gloss": "not (negation)",
+          "tone": [
+           4
+          ]
+         },
+         {
+          "t": "知道",
+          "dictId": "w-zhidao",
+          "pinyin": "zhīdào",
+          "gloss": "to know",
+          "tone": [
+           1,
+           4
+          ]
+         },
+         {
+          "t": "书店",
+          "dictId": "w-shudian",
+          "pinyin": "shūdiàn",
+          "gloss": "bookstore",
+          "tone": [
+           1,
+           4
+          ]
+         },
+         {
+          "t": "是",
+          "dictId": "w-shi-3",
+          "pinyin": "shì",
+          "gloss": "to be",
+          "tone": [
+           4
+          ]
+         },
+         {
+          "t": "谁",
+          "dictId": "w-sheishu",
+          "pinyin": "shéi/shuí",
+          "gloss": "who",
+          "tone": [
+           2
+          ]
+         },
+         {
+          "t": "。",
+          "tone": []
+         }
+        ],
+        "en": "(wrong question word)",
+        "audioId": "aud-hsk1-16-rp-03",
+        "speaker": "Anna"
+       }
+      }
+     ]
+    },
+    {
+     "id": "n3",
+     "speaker": "npc",
+     "sentence": {
+      "id": "hsk1-16-rp-04",
+      "zh": "哪个是你的手机？",
+      "tokens": [
+       {
+        "t": "哪个",
+        "dictId": "w-nage",
+        "pinyin": "nǎge",
+        "gloss": "which one",
+        "tone": [
+         3,
+         0
+        ]
+       },
+       {
+        "t": "是",
+        "dictId": "w-shi-3",
+        "pinyin": "shì",
+        "gloss": "to be",
+        "tone": [
+         4
+        ]
+       },
+       {
+        "t": "你",
+        "dictId": "w-ni",
+        "pinyin": "nǐ",
+        "gloss": "you",
+        "tone": [
+         3
+        ]
+       },
+       {
+        "t": "的",
+        "dictId": "w-de",
+        "pinyin": "de",
+        "gloss": "particle marking possession or attributes",
+        "tone": [
+         0
+        ]
+       },
+       {
+        "t": "手机",
+        "dictId": "w-shouji",
+        "pinyin": "shǒujī",
+        "gloss": "mobile phone",
+        "tone": [
+         3,
+         1
+        ]
+       },
+       {
+        "t": "？",
+        "tone": []
+       }
+      ],
+      "en": "Which one is your phone?",
+      "audioId": "aud-hsk1-16-rp-04",
+      "speaker": "李明"
+     },
+     "next": "n4"
+    },
+    {
+     "id": "n4",
+     "speaker": "learner",
+     "promptEn": "Say this is your phone.",
+     "speakMode": "choice-then-record",
+     "choices": [
+      {
+       "id": "c1",
+       "correct": true,
+       "feedbackEn": "这是我的手机 — pointing and claiming in one move.",
+       "next": "end",
+       "sentence": {
+        "id": "hsk1-16-rp-05",
+        "zh": "这是我的手机。",
+        "tokens": [
+         {
+          "t": "这",
+          "dictId": "w-zhe",
+          "pinyin": "zhè",
+          "gloss": "this",
+          "tone": [
+           4
+          ]
+         },
+         {
+          "t": "是",
+          "dictId": "w-shi-3",
+          "pinyin": "shì",
+          "gloss": "to be",
+          "tone": [
+           4
+          ]
+         },
+         {
+          "t": "我",
+          "dictId": "w-wo",
+          "pinyin": "wǒ",
+          "gloss": "I",
+          "tone": [
+           3
+          ]
+         },
+         {
+          "t": "的",
+          "dictId": "w-de",
+          "pinyin": "de",
+          "gloss": "particle marking possession or attributes",
+          "tone": [
+           0
+          ]
+         },
+         {
+          "t": "手机",
+          "dictId": "w-shouji",
+          "pinyin": "shǒujī",
+          "gloss": "mobile phone",
+          "tone": [
+           3,
+           1
+          ]
+         },
+         {
+          "t": "。",
+          "tone": []
+         }
+        ],
+        "en": "This is my phone.",
+        "audioId": "aud-hsk1-16-rp-05",
+        "speaker": "Anna"
+       }
+      },
+      {
+       "id": "c2",
+       "correct": false,
+       "feedbackEn": "谁是我的手机 asks who your phone is. Phones get 哪个, people get 谁.",
+       "next": "n4",
+       "sentence": {
+        "id": "hsk1-16-rp-06",
+        "zh": "谁是我的手机？",
+        "tokens": [
+         {
+          "t": "谁",
+          "dictId": "w-sheishu",
+          "pinyin": "shéi/shuí",
+          "gloss": "who",
+          "tone": [
+           2
+          ]
+         },
+         {
+          "t": "是",
+          "dictId": "w-shi-3",
+          "pinyin": "shì",
+          "gloss": "to be",
+          "tone": [
+           4
+          ]
+         },
+         {
+          "t": "我",
+          "dictId": "w-wo",
+          "pinyin": "wǒ",
+          "gloss": "I",
+          "tone": [
+           3
+          ]
+         },
+         {
+          "t": "的",
+          "dictId": "w-de",
+          "pinyin": "de",
+          "gloss": "particle marking possession or attributes",
+          "tone": [
+           0
+          ]
+         },
+         {
+          "t": "手机",
+          "dictId": "w-shouji",
+          "pinyin": "shǒujī",
+          "gloss": "mobile phone",
+          "tone": [
+           3,
+           1
+          ]
+         },
+         {
+          "t": "？",
+          "tone": []
+         }
+        ],
+        "en": "(wrong question word)",
+        "audioId": "aud-hsk1-16-rp-06",
+        "speaker": "Anna"
+       }
+      }
+     ]
+    },
+    {
+     "id": "end",
+     "speaker": "system",
+     "summaryEn": "You asked who/which/how questions and softened \"I don't know\" — 不太清楚, plus a suggestion."
+    }
+   ]
+  },
+  {
+   "id": "hsk1-16-blk-writing",
+   "type": "writing",
+   "titleEn": "Writing: stroke order (optional)",
+   "charIds": [
+    "谁",
+    "怎",
+    "问",
+    "知"
+   ],
+   "mode": "trace"
+  },
+  {
+   "id": "hsk1-16-blk-quiz",
+   "type": "quiz",
+   "titleEn": "Lesson check",
+   "items": [
+    {
+     "id": "hsk1-16-q1",
+     "kind": "choose-meaning",
+     "promptEn": "谁 means…",
+     "options": [
+      "who",
+      "which one",
+      "how"
+     ],
+     "answer": "who",
+     "dictId": "w-sheishu"
+    },
+    {
+     "id": "hsk1-16-q2",
+     "kind": "choose-pinyin",
+     "promptEn": "问题 (question / problem) is pronounced…",
+     "options": [
+      "wèntí",
+      "wéntí",
+      "wèndí"
+     ],
+     "answer": "wèntí",
+     "dictId": "w-wenti"
+    },
+    {
+     "id": "hsk1-16-q3",
+     "kind": "fill-blank",
+     "promptEn": "___ 去大学？(How do I get to the university?)",
+     "options": [
+      "怎么",
+      "谁",
+      "哪些"
+     ],
+     "answer": "怎么",
+     "dictId": "w-zenme"
+    },
+    {
+     "id": "hsk1-16-q4",
+     "kind": "choose-meaning",
+     "promptEn": "请问 is used to…",
+     "options": [
+      "open a polite question",
+      "say goodbye",
+      "ask the price"
+     ],
+     "answer": "open a polite question",
+     "dictId": "w-qingwen"
+    },
+    {
+     "id": "hsk1-16-q5",
+     "kind": "choose-meaning",
+     "promptEn": "知道 means…",
+     "options": [
+      "to know",
+      "to ask",
+      "to think"
+     ],
+     "answer": "to know",
+     "dictId": "w-zhidao"
+    }
+   ]
+  }
+ ]
+}

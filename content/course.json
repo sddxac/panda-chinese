@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "contentVersion": "2026-12-29-m1.3",
+ "contentVersion": "2026-12-29-m2-batch3",
  "standard": "HSK 3.0 (2025 syllabus), level 1: 300 words, 246 recognition characters",
  "stages": [
   {
@@ -68,137 +68,218 @@
     {
      "lessonId": "hsk1-04",
      "titleEn": "Where are you from?",
-     "status": "planned"
+     "status": "authored",
+     "file": "lessons/hsk1-04.json",
+     "titleZh": "你是哪国人？",
+     "canDoEn": "Say where you are from, and where people and things are."
     },
     {
      "lessonId": "hsk1-05",
      "titleEn": "Days & dates",
-     "status": "planned"
+     "status": "authored",
+     "file": "lessons/hsk1-05.json",
+     "titleZh": "今天星期几？",
+     "canDoEn": "Talk about days, dates and years, and say when things happen."
     },
     {
      "lessonId": "hsk1-06",
      "titleEn": "What time is it?",
-     "status": "planned"
+     "status": "authored",
+     "file": "lessons/hsk1-06.json",
+     "titleZh": "现在几点？",
+     "canDoEn": "Tell the time, and say when in the day things happen."
     },
     {
      "lessonId": "hsk1-07",
      "titleEn": "Food & drink basics",
-     "status": "planned"
+     "status": "authored",
+     "file": "lessons/hsk1-07.json",
+     "titleZh": "来一杯茶",
+     "canDoEn": "Order food and drink, and talk about what you eat at home."
     },
     {
      "lessonId": "hsk1-08",
      "titleEn": "Restaurant & shopping",
-     "status": "planned"
+     "status": "authored",
+     "file": "lessons/hsk1-08.json",
+     "titleZh": "这个多少钱？",
+     "canDoEn": "Ask prices, bargain politely, and talk about eating out."
     },
     {
      "lessonId": "hsk1-09",
      "titleEn": "Getting around",
-     "status": "planned"
+     "status": "authored",
+     "file": "lessons/hsk1-09.json",
+     "titleZh": "坐高铁去上海",
+     "canDoEn": "Talk about trips: going, coming back, and how you travel."
     },
     {
      "lessonId": "hsk1-10",
      "titleEn": "Places around town",
-     "status": "planned"
+     "status": "authored",
+     "file": "lessons/hsk1-10.json",
+     "titleZh": "学校和医院",
+     "canDoEn": "Describe rooms and places around town, and ask where things are."
     },
     {
      "lessonId": "hsk1-11",
      "titleEn": "People in your life",
-     "status": "planned"
+     "status": "authored",
+     "file": "lessons/hsk1-11.json",
+     "titleZh": "大家好",
+     "canDoEn": "Introduce people, and address teachers and guests politely."
     },
     {
      "lessonId": "hsk1-12",
      "titleEn": "Work & study",
-     "status": "planned"
+     "status": "authored",
+     "file": "lessons/hsk1-12.json",
+     "titleZh": "上班和上课",
+     "canDoEn": "Talk about work, classes and studying Chinese after work."
     },
     {
      "lessonId": "hsk1-13",
      "titleEn": "Likes, wants & can-do",
-     "status": "planned"
+     "status": "authored",
+     "file": "lessons/hsk1-13.json",
+     "titleZh": "我想去上海玩",
+     "canDoEn": "Say what you like, what you want to do, and what you can or cannot do."
     },
     {
      "lessonId": "hsk1-14",
      "titleEn": "Weather, health & rest",
-     "status": "planned"
+     "status": "authored",
+     "file": "lessons/hsk1-14.json",
+     "titleZh": "我生病了",
+     "canDoEn": "Talk about the weather, and say you are ill and going to see a doctor."
     },
     {
      "lessonId": "hsk1-15",
      "titleEn": "Home life",
-     "status": "planned"
+     "status": "authored",
+     "file": "lessons/hsk1-15.json",
+     "titleZh": "我家有猫",
+     "canDoEn": "Talk about home, children and pets, and say what you are doing."
     },
     {
      "lessonId": "hsk1-16",
      "titleEn": "Asking questions",
-     "status": "planned"
+     "status": "authored",
+     "file": "lessons/hsk1-16.json",
+     "titleZh": "哪个是小王？",
+     "canDoEn": "Ask who, which, how and how-about questions, and soften \"I don't know\"."
     },
     {
      "lessonId": "hsk1-17",
      "titleEn": "Saying no & small words",
-     "status": "planned"
+     "status": "authored",
+     "file": "lessons/hsk1-17.json",
+     "titleZh": "上海非常好",
+     "canDoEn": "Say no properly, mark finished actions, and make suggestions."
     },
     {
      "lessonId": "hsk1-18",
      "titleEn": "Describing things",
-     "status": "planned"
+     "status": "authored",
+     "file": "lessons/hsk1-18.json",
+     "titleZh": "我的新手机",
+     "canDoEn": "Describe things and people: big, small, new, busy, pretty, fun."
     },
     {
      "lessonId": "hsk1-19",
      "titleEn": "Polite phrases & phone calls",
-     "status": "planned"
+     "status": "authored",
+     "file": "lessons/hsk1-19.json",
+     "titleZh": "喂，你好",
+     "canDoEn": "Make a phone call, apologise at the right weight, and say goodbye."
     },
     {
      "lessonId": "hsk1-20",
      "titleEn": "Tech, film & music",
-     "status": "planned"
+     "status": "authored",
+     "file": "lessons/hsk1-20.json",
+     "titleZh": "你喜欢看电影吗？",
+     "canDoEn": "Talk about films, TV, music and computers, and say what you heard."
     },
     {
      "lessonId": "hsk1-21",
      "titleEn": "This, that & measure words",
-     "status": "planned"
+     "status": "authored",
+     "file": "lessons/hsk1-21.json",
+     "titleZh": "这本书多少钱？",
+     "canDoEn": "Count books, clothes and animals with the right measure words."
     },
     {
      "lessonId": "hsk1-22",
      "titleEn": "Position & direction",
-     "status": "planned"
+     "status": "authored",
+     "file": "lessons/hsk1-22.json",
+     "titleZh": "手机在哪里？",
+     "canDoEn": "Say where things are: on, under, in front, behind, inside and outside."
     },
     {
      "lessonId": "hsk1-23",
      "titleEn": "Daily routine & meals",
-     "status": "planned"
+     "status": "authored",
+     "file": "lessons/hsk1-23.json",
+     "titleZh": "早上六点起床",
+     "canDoEn": "Talk about your daily routine: getting up, meals, sleep and rest."
     },
     {
      "lessonId": "hsk1-24",
      "titleEn": "School life",
-     "status": "planned"
+     "status": "authored",
+     "file": "lessons/hsk1-24.json",
+     "titleZh": "我学中文",
+     "canDoEn": "Talk about school stages and learning Chinese characters."
     },
     {
      "lessonId": "hsk1-25",
      "titleEn": "He, she, they",
-     "status": "planned"
+     "status": "authored",
+     "file": "lessons/hsk1-25.json",
+     "titleZh": "他们是我的朋友",
+     "canDoEn": "Talk about other people: he, she, they, we, and male and female."
     },
     {
      "lessonId": "hsk1-26",
      "titleEn": "Supermarket & finding things",
-     "status": "planned"
+     "status": "authored",
+     "file": "lessons/hsk1-26.json",
+     "titleZh": "在超市买东西",
+     "canDoEn": "Shop in a supermarket, find things, and read prices."
     },
     {
      "lessonId": "hsk1-27",
      "titleEn": "And, also & giving",
-     "status": "planned"
+     "status": "authored",
+     "file": "lessons/hsk1-27.json",
+     "titleZh": "我和朋友去上海",
+     "canDoEn": "Connect people with 和 and 跟, give things, and say all, still and right."
     },
     {
      "lessonId": "hsk1-28",
      "titleEn": "A little, some, half",
-     "status": "planned"
+     "status": "authored",
+     "file": "lessons/hsk1-28.json",
+     "titleZh": "我有点儿累",
+     "canDoEn": "Say a bit, some and half, and soften requests with 一下."
     },
     {
      "lessonId": "hsk1-29",
      "titleEn": "Time words & ordinals",
-     "status": "planned"
+     "status": "authored",
+     "file": "lessons/hsk1-29.json",
+     "titleZh": "你什么时候去？",
+     "canDoEn": "Ask when, say ordinals and half past, and say what you are doing right now."
     },
     {
      "lessonId": "hsk1-30",
      "titleEn": "Here, there & survival review",
-     "status": "planned"
+     "status": "authored",
+     "file": "lessons/hsk1-30.json",
+     "titleZh": "我在这里",
+     "canDoEn": "Find people and places, travel alone, and put all thirty lessons to work."
     }
    ]
   }

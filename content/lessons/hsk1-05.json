@@ -1,0 +1,1754 @@
+{
+ "schemaVersion": 1,
+ "contentVersion": "2026-12-29-m2-batch3",
+ "lessonId": "hsk1-05",
+ "stage": "hsk1",
+ "order": 105,
+ "titleEn": "Days & dates",
+ "titleZh": "今天星期几？",
+ "canDoEn": "Talk about days, dates and years, and say when things happen.",
+ "newWordIds": [
+  "w-jintian",
+  "w-mingtian",
+  "w-zuotian",
+  "w-jinnian",
+  "w-mingnian",
+  "w-qunian",
+  "w-tian",
+  "w-nian",
+  "w-xingqi",
+  "w-hao-2",
+  "w-yue"
+ ],
+ "newCharIds": [
+  "今",
+  "天",
+  "明",
+  "昨",
+  "年",
+  "去",
+  "星",
+  "期",
+  "号",
+  "月"
+ ],
+ "grammarPointIds": [
+  "g-date-order"
+ ],
+ "cultureNote": "星期 is clear and safe, but daily speech often shortens it to 周: 下周见, see you next week. 礼拜 also appears, especially in older or northern speech. All three mean week.",
+ "blocks": [
+  {
+   "id": "hsk1-05-blk-dialogue",
+   "type": "dialogue",
+   "titleEn": "Dialogue: checking the calendar",
+   "sceneEn": "Anna and Li Ming look at the office calendar on Friday 5 December. Bonus word: 周末 zhōumò = weekend.",
+   "sentences": [
+    {
+     "id": "hsk1-05-dlg-01",
+     "zh": "今天是几月几号？",
+     "tokens": [
+      {
+       "t": "今天",
+       "dictId": "w-jintian",
+       "pinyin": "jīntiān",
+       "gloss": "today",
+       "tone": [
+        1,
+        1
+       ]
+      },
+      {
+       "t": "是",
+       "dictId": "w-shi-3",
+       "pinyin": "shì",
+       "gloss": "to be",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "几",
+       "dictId": "w-ji",
+       "pinyin": "jǐ",
+       "gloss": "how many",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "月",
+       "dictId": "w-yue",
+       "pinyin": "yuè",
+       "gloss": "month",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "几",
+       "dictId": "w-ji",
+       "pinyin": "jǐ",
+       "gloss": "how many",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "号",
+       "dictId": "w-hao-2",
+       "pinyin": "hào",
+       "gloss": "date (day of month)",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "？",
+       "tone": []
+      }
+     ],
+     "en": "What is the date today?",
+     "audioId": "aud-hsk1-05-dlg-01",
+     "speaker": "李明"
+    },
+    {
+     "id": "hsk1-05-dlg-02",
+     "zh": "今天是十二月五号，星期五。",
+     "tokens": [
+      {
+       "t": "今天",
+       "dictId": "w-jintian",
+       "pinyin": "jīntiān",
+       "gloss": "today",
+       "tone": [
+        1,
+        1
+       ]
+      },
+      {
+       "t": "是",
+       "dictId": "w-shi-3",
+       "pinyin": "shì",
+       "gloss": "to be",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "十",
+       "dictId": "w-shi",
+       "pinyin": "shí",
+       "gloss": "ten",
+       "tone": [
+        2
+       ]
+      },
+      {
+       "t": "二",
+       "dictId": "w-er",
+       "pinyin": "èr",
+       "gloss": "two",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "月",
+       "dictId": "w-yue",
+       "pinyin": "yuè",
+       "gloss": "month",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "五",
+       "dictId": "w-wu",
+       "pinyin": "wǔ",
+       "gloss": "five",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "号",
+       "dictId": "w-hao-2",
+       "pinyin": "hào",
+       "gloss": "date (day of month)",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "，",
+       "tone": []
+      },
+      {
+       "t": "星期",
+       "dictId": "w-xingqi",
+       "pinyin": "xīngqī",
+       "gloss": "week",
+       "tone": [
+        1,
+        1
+       ]
+      },
+      {
+       "t": "五",
+       "dictId": "w-wu",
+       "pinyin": "wǔ",
+       "gloss": "five",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "。",
+       "tone": []
+      }
+     ],
+     "en": "Today is 5 December, Friday.",
+     "audioId": "aud-hsk1-05-dlg-02",
+     "speaker": "Anna"
+    },
+    {
+     "id": "hsk1-05-dlg-03",
+     "zh": "明天呢？明天星期几？",
+     "tokens": [
+      {
+       "t": "明天",
+       "dictId": "w-mingtian",
+       "pinyin": "míngtiān",
+       "gloss": "tomorrow",
+       "tone": [
+        2,
+        1
+       ]
+      },
+      {
+       "t": "呢",
+       "dictId": "w-ne",
+       "pinyin": "ne",
+       "gloss": "particle for elliptical questions or ongoing action",
+       "tone": [
+        0
+       ]
+      },
+      {
+       "t": "？",
+       "tone": []
+      },
+      {
+       "t": "明天",
+       "dictId": "w-mingtian",
+       "pinyin": "míngtiān",
+       "gloss": "tomorrow",
+       "tone": [
+        2,
+        1
+       ]
+      },
+      {
+       "t": "星期",
+       "dictId": "w-xingqi",
+       "pinyin": "xīngqī",
+       "gloss": "week",
+       "tone": [
+        1,
+        1
+       ]
+      },
+      {
+       "t": "几",
+       "dictId": "w-ji",
+       "pinyin": "jǐ",
+       "gloss": "how many",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "？",
+       "tone": []
+      }
+     ],
+     "en": "And tomorrow? What day is tomorrow?",
+     "audioId": "aud-hsk1-05-dlg-03",
+     "speaker": "李明"
+    },
+    {
+     "id": "hsk1-05-dlg-04",
+     "zh": "明天星期六。昨天星期四。",
+     "tokens": [
+      {
+       "t": "明天",
+       "dictId": "w-mingtian",
+       "pinyin": "míngtiān",
+       "gloss": "tomorrow",
+       "tone": [
+        2,
+        1
+       ]
+      },
+      {
+       "t": "星期",
+       "dictId": "w-xingqi",
+       "pinyin": "xīngqī",
+       "gloss": "week",
+       "tone": [
+        1,
+        1
+       ]
+      },
+      {
+       "t": "六",
+       "dictId": "w-liu",
+       "pinyin": "liù",
+       "gloss": "six",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "。",
+       "tone": []
+      },
+      {
+       "t": "昨天",
+       "dictId": "w-zuotian",
+       "pinyin": "zuótiān",
+       "gloss": "yesterday",
+       "tone": [
+        2,
+        1
+       ]
+      },
+      {
+       "t": "星期",
+       "dictId": "w-xingqi",
+       "pinyin": "xīngqī",
+       "gloss": "week",
+       "tone": [
+        1,
+        1
+       ]
+      },
+      {
+       "t": "四",
+       "dictId": "w-si",
+       "pinyin": "sì",
+       "gloss": "four",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "。",
+       "tone": []
+      }
+     ],
+     "en": "Tomorrow is Saturday. Yesterday was Thursday.",
+     "audioId": "aud-hsk1-05-dlg-04",
+     "speaker": "Anna"
+    },
+    {
+     "id": "hsk1-05-dlg-05",
+     "zh": "你今年三十岁吗？",
+     "tokens": [
+      {
+       "t": "你",
+       "dictId": "w-ni",
+       "pinyin": "nǐ",
+       "gloss": "you",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "今年",
+       "dictId": "w-jinnian",
+       "pinyin": "jīnnián",
+       "gloss": "this year",
+       "tone": [
+        1,
+        2
+       ]
+      },
+      {
+       "t": "三",
+       "dictId": "w-san",
+       "pinyin": "sān",
+       "gloss": "three",
+       "tone": [
+        1
+       ]
+      },
+      {
+       "t": "十",
+       "dictId": "w-shi",
+       "pinyin": "shí",
+       "gloss": "ten",
+       "tone": [
+        2
+       ]
+      },
+      {
+       "t": "岁",
+       "dictId": "w-sui",
+       "pinyin": "suì",
+       "gloss": "year (of age)",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "吗",
+       "dictId": "w-ma",
+       "pinyin": "ma",
+       "gloss": "question particle",
+       "tone": [
+        0
+       ]
+      },
+      {
+       "t": "？",
+       "tone": []
+      }
+     ],
+     "en": "Are you thirty this year?",
+     "audioId": "aud-hsk1-05-dlg-05",
+     "speaker": "李明"
+    },
+    {
+     "id": "hsk1-05-dlg-06",
+     "zh": "是。我去年二十九岁，明年三十一岁。",
+     "tokens": [
+      {
+       "t": "是",
+       "dictId": "w-shi-3",
+       "pinyin": "shì",
+       "gloss": "to be",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "。",
+       "tone": []
+      },
+      {
+       "t": "我",
+       "dictId": "w-wo",
+       "pinyin": "wǒ",
+       "gloss": "I",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "去年",
+       "dictId": "w-qunian",
+       "pinyin": "qùnián",
+       "gloss": "last year",
+       "tone": [
+        4,
+        2
+       ]
+      },
+      {
+       "t": "二",
+       "dictId": "w-er",
+       "pinyin": "èr",
+       "gloss": "two",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "十",
+       "dictId": "w-shi",
+       "pinyin": "shí",
+       "gloss": "ten",
+       "tone": [
+        2
+       ]
+      },
+      {
+       "t": "九",
+       "dictId": "w-jiu",
+       "pinyin": "jiǔ",
+       "gloss": "nine",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "岁",
+       "dictId": "w-sui",
+       "pinyin": "suì",
+       "gloss": "year (of age)",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "，",
+       "tone": []
+      },
+      {
+       "t": "明年",
+       "dictId": "w-mingnian",
+       "pinyin": "míngnián",
+       "gloss": "next year",
+       "tone": [
+        2,
+        2
+       ]
+      },
+      {
+       "t": "三",
+       "dictId": "w-san",
+       "pinyin": "sān",
+       "gloss": "three",
+       "tone": [
+        1
+       ]
+      },
+      {
+       "t": "十",
+       "dictId": "w-shi",
+       "pinyin": "shí",
+       "gloss": "ten",
+       "tone": [
+        2
+       ]
+      },
+      {
+       "t": "一",
+       "dictId": "w-yi",
+       "pinyin": "yī",
+       "gloss": "one",
+       "tone": [
+        1
+       ]
+      },
+      {
+       "t": "岁",
+       "dictId": "w-sui",
+       "pinyin": "suì",
+       "gloss": "year (of age)",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "。",
+       "tone": []
+      }
+     ],
+     "en": "Yes. I was twenty-nine last year, and I will be thirty-one next year.",
+     "audioId": "aud-hsk1-05-dlg-06",
+     "speaker": "Anna"
+    },
+    {
+     "id": "hsk1-05-dlg-07",
+     "zh": "你在中国有几年？",
+     "tokens": [
+      {
+       "t": "你",
+       "dictId": "w-ni",
+       "pinyin": "nǐ",
+       "gloss": "you",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "在",
+       "dictId": "w-zai-2",
+       "pinyin": "zài",
+       "gloss": "at",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "中国",
+       "dictId": "w-zhongguo",
+       "pinyin": "Zhōngguó",
+       "gloss": "China",
+       "tone": [
+        1,
+        2
+       ]
+      },
+      {
+       "t": "有",
+       "dictId": "w-you",
+       "pinyin": "yǒu",
+       "gloss": "to have",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "几",
+       "dictId": "w-ji",
+       "pinyin": "jǐ",
+       "gloss": "how many",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "年",
+       "dictId": "w-nian",
+       "pinyin": "nián",
+       "gloss": "year",
+       "tone": [
+        2
+       ]
+      },
+      {
+       "t": "？",
+       "tone": []
+      }
+     ],
+     "en": "How many years have you been in China?",
+     "audioId": "aud-hsk1-05-dlg-07",
+     "speaker": "李明"
+    },
+    {
+     "id": "hsk1-05-dlg-08",
+     "zh": "一年。明天是周末，我很高兴。",
+     "tokens": [
+      {
+       "t": "一",
+       "dictId": "w-yi",
+       "pinyin": "yī",
+       "gloss": "one",
+       "tone": [
+        1
+       ],
+       "spokenPinyin": "yì",
+       "sandhiNote": "一 is yī alone, but before a 1st/2nd/3rd tone it is spoken yì: 一年 yì nián."
+      },
+      {
+       "t": "年",
+       "dictId": "w-nian",
+       "pinyin": "nián",
+       "gloss": "year",
+       "tone": [
+        2
+       ]
+      },
+      {
+       "t": "。",
+       "tone": []
+      },
+      {
+       "t": "明天",
+       "dictId": "w-mingtian",
+       "pinyin": "míngtiān",
+       "gloss": "tomorrow",
+       "tone": [
+        2,
+        1
+       ]
+      },
+      {
+       "t": "是",
+       "dictId": "w-shi-3",
+       "pinyin": "shì",
+       "gloss": "to be",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "周末",
+       "pinyin": "zhōumò",
+       "gloss": "weekend (bonus word)",
+       "tone": [
+        1,
+        4
+       ]
+      },
+      {
+       "t": "，",
+       "tone": []
+      },
+      {
+       "t": "我",
+       "dictId": "w-wo",
+       "pinyin": "wǒ",
+       "gloss": "I",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "很",
+       "dictId": "w-hen",
+       "pinyin": "hěn",
+       "gloss": "very",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "高兴",
+       "dictId": "w-gaoxing",
+       "pinyin": "gāoxìng",
+       "gloss": "happy",
+       "tone": [
+        1,
+        4
+       ]
+      },
+      {
+       "t": "。",
+       "tone": []
+      }
+     ],
+     "en": "One year. Tomorrow is the weekend — I am very happy.",
+     "audioId": "aud-hsk1-05-dlg-08",
+     "speaker": "Anna"
+    }
+   ]
+  },
+  {
+   "id": "hsk1-05-blk-vocab",
+   "type": "vocab",
+   "titleEn": "New words",
+   "wordIds": [
+    "w-jintian",
+    "w-mingtian",
+    "w-zuotian",
+    "w-jinnian",
+    "w-mingnian",
+    "w-qunian",
+    "w-tian",
+    "w-nian",
+    "w-xingqi",
+    "w-hao-2",
+    "w-yue"
+   ]
+  },
+  {
+   "id": "hsk1-05-blk-grammar",
+   "type": "grammar",
+   "titleEn": "Grammar: dates run big to small",
+   "grammarPointId": "g-date-order",
+   "explainEn": "Chinese dates go year → month → day, biggest first: 二零二六年十二月五号 (2026, December, 5th). Months are number + 月: 十二月 = December. Spoken dates use 号 for the day: 五号 = the 5th — 日 is for writing and 星期日. Weekdays are 星期 + number: 星期一 Monday … 星期 六 Saturday, and Sunday is 星期天 or 星期日 (both come in lesson 29). Ask with 几: 今天星期几？ (what day is it today), 几月几号？ (what date). 今年/明年/去年 slot in front of a sentence like a time stamp.",
+   "pattern": "year 年 + month 月 + day 号 · 星期 + number · 今天星期几？",
+   "examples": [
+    {
+     "id": "hsk1-05-gr-01",
+     "zh": "今天是二零二六年十二月五号。",
+     "tokens": [
+      {
+       "t": "今天",
+       "dictId": "w-jintian",
+       "pinyin": "jīntiān",
+       "gloss": "today",
+       "tone": [
+        1,
+        1
+       ]
+      },
+      {
+       "t": "是",
+       "dictId": "w-shi-3",
+       "pinyin": "shì",
+       "gloss": "to be",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "二",
+       "dictId": "w-er",
+       "pinyin": "èr",
+       "gloss": "two",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "零",
+       "dictId": "w-ling",
+       "pinyin": "líng",
+       "gloss": "zero",
+       "tone": [
+        2
+       ]
+      },
+      {
+       "t": "二",
+       "dictId": "w-er",
+       "pinyin": "èr",
+       "gloss": "two",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "六",
+       "dictId": "w-liu",
+       "pinyin": "liù",
+       "gloss": "six",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "年",
+       "dictId": "w-nian",
+       "pinyin": "nián",
+       "gloss": "year",
+       "tone": [
+        2
+       ]
+      },
+      {
+       "t": "十",
+       "dictId": "w-shi",
+       "pinyin": "shí",
+       "gloss": "ten",
+       "tone": [
+        2
+       ]
+      },
+      {
+       "t": "二",
+       "dictId": "w-er",
+       "pinyin": "èr",
+       "gloss": "two",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "月",
+       "dictId": "w-yue",
+       "pinyin": "yuè",
+       "gloss": "month",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "五",
+       "dictId": "w-wu",
+       "pinyin": "wǔ",
+       "gloss": "five",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "号",
+       "dictId": "w-hao-2",
+       "pinyin": "hào",
+       "gloss": "date (day of month)",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "。",
+       "tone": []
+      }
+     ],
+     "en": "Today is 5 December 2026. (years are read digit by digit)",
+     "audioId": "aud-hsk1-05-gr-01"
+    },
+    {
+     "id": "hsk1-05-gr-02",
+     "zh": "明天星期六。",
+     "tokens": [
+      {
+       "t": "明天",
+       "dictId": "w-mingtian",
+       "pinyin": "míngtiān",
+       "gloss": "tomorrow",
+       "tone": [
+        2,
+        1
+       ]
+      },
+      {
+       "t": "星期",
+       "dictId": "w-xingqi",
+       "pinyin": "xīngqī",
+       "gloss": "week",
+       "tone": [
+        1,
+        1
+       ]
+      },
+      {
+       "t": "六",
+       "dictId": "w-liu",
+       "pinyin": "liù",
+       "gloss": "six",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "。",
+       "tone": []
+      }
+     ],
+     "en": "Tomorrow is Saturday.",
+     "audioId": "aud-hsk1-05-gr-02"
+    },
+    {
+     "id": "hsk1-05-gr-03",
+     "zh": "一年有十二个月。",
+     "tokens": [
+      {
+       "t": "一",
+       "dictId": "w-yi",
+       "pinyin": "yī",
+       "gloss": "one",
+       "tone": [
+        1
+       ],
+       "spokenPinyin": "yì",
+       "sandhiNote": "一 before a 2nd tone is spoken yì."
+      },
+      {
+       "t": "年",
+       "dictId": "w-nian",
+       "pinyin": "nián",
+       "gloss": "year",
+       "tone": [
+        2
+       ]
+      },
+      {
+       "t": "有",
+       "dictId": "w-you",
+       "pinyin": "yǒu",
+       "gloss": "to have",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "十",
+       "dictId": "w-shi",
+       "pinyin": "shí",
+       "gloss": "ten",
+       "tone": [
+        2
+       ]
+      },
+      {
+       "t": "二",
+       "dictId": "w-er",
+       "pinyin": "èr",
+       "gloss": "two",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "个",
+       "dictId": "w-ge-2",
+       "pinyin": "gè",
+       "gloss": "general measure word",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "月",
+       "dictId": "w-yue",
+       "pinyin": "yuè",
+       "gloss": "month",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "。",
+       "tone": []
+      }
+     ],
+     "en": "A year has twelve months.",
+     "audioId": "aud-hsk1-05-gr-03"
+    }
+   ],
+   "items": [
+    {
+     "id": "hsk1-05-gr-d1",
+     "kind": "fill-blank",
+     "promptEn": "今天是十二月五 ___。",
+     "options": [
+      "号",
+      "月",
+      "年"
+     ],
+     "answer": "号",
+     "dictId": "w-hao-2",
+     "explainEn": "Spoken dates: number + 号 for the day of the month."
+    },
+    {
+     "id": "hsk1-05-gr-d2",
+     "kind": "fill-blank",
+     "promptEn": "明天 ___ 六。(Tomorrow is Saturday.)",
+     "options": [
+      "星期",
+      "今天",
+      "号"
+     ],
+     "answer": "星期",
+     "dictId": "w-xingqi"
+    }
+   ]
+  },
+  {
+   "id": "hsk1-05-blk-listening",
+   "type": "listening",
+   "titleEn": "Listening",
+   "items": [
+    {
+     "id": "hsk1-05-l1",
+     "kind": "choose-meaning",
+     "promptEn": "What day is it today?",
+     "options": [
+      "Friday",
+      "Saturday",
+      "Thursday"
+     ],
+     "answer": "Friday",
+     "dictId": "w-jintian",
+     "sentence": {
+      "id": "hsk1-05-ls-01",
+      "zh": "今天星期五。",
+      "tokens": [
+       {
+        "t": "今天",
+        "dictId": "w-jintian",
+        "pinyin": "jīntiān",
+        "gloss": "today",
+        "tone": [
+         1,
+         1
+        ]
+       },
+       {
+        "t": "星期",
+        "dictId": "w-xingqi",
+        "pinyin": "xīngqī",
+        "gloss": "week",
+        "tone": [
+         1,
+         1
+        ]
+       },
+       {
+        "t": "五",
+        "dictId": "w-wu",
+        "pinyin": "wǔ",
+        "gloss": "five",
+        "tone": [
+         3
+        ]
+       },
+       {
+        "t": "。",
+        "tone": []
+       }
+      ],
+      "en": "Today is Friday.",
+      "audioId": "aud-hsk1-05-ls-01",
+      "speaker": "Anna"
+     }
+    },
+    {
+     "id": "hsk1-05-l2",
+     "kind": "choose-meaning",
+     "promptEn": "What is the date tomorrow?",
+     "options": [
+      "6 December",
+      "12 June",
+      "5 December"
+     ],
+     "answer": "6 December",
+     "dictId": "w-mingtian",
+     "sentence": {
+      "id": "hsk1-05-ls-02",
+      "zh": "明天是十二月六号。",
+      "tokens": [
+       {
+        "t": "明天",
+        "dictId": "w-mingtian",
+        "pinyin": "míngtiān",
+        "gloss": "tomorrow",
+        "tone": [
+         2,
+         1
+        ]
+       },
+       {
+        "t": "是",
+        "dictId": "w-shi-3",
+        "pinyin": "shì",
+        "gloss": "to be",
+        "tone": [
+         4
+        ]
+       },
+       {
+        "t": "十",
+        "dictId": "w-shi",
+        "pinyin": "shí",
+        "gloss": "ten",
+        "tone": [
+         2
+        ]
+       },
+       {
+        "t": "二",
+        "dictId": "w-er",
+        "pinyin": "èr",
+        "gloss": "two",
+        "tone": [
+         4
+        ]
+       },
+       {
+        "t": "月",
+        "dictId": "w-yue",
+        "pinyin": "yuè",
+        "gloss": "month",
+        "tone": [
+         4
+        ]
+       },
+       {
+        "t": "六",
+        "dictId": "w-liu",
+        "pinyin": "liù",
+        "gloss": "six",
+        "tone": [
+         4
+        ]
+       },
+       {
+        "t": "号",
+        "dictId": "w-hao-2",
+        "pinyin": "hào",
+        "gloss": "date (day of month)",
+        "tone": [
+         4
+        ]
+       },
+       {
+        "t": "。",
+        "tone": []
+       }
+      ],
+      "en": "Tomorrow is 6 December.",
+      "audioId": "aud-hsk1-05-ls-02",
+      "speaker": "Anna"
+     }
+    },
+    {
+     "id": "hsk1-05-l3",
+     "kind": "choose-meaning",
+     "promptEn": "How old was she last year?",
+     "options": [
+      "twenty-nine",
+      "thirty",
+      "thirty-one"
+     ],
+     "answer": "twenty-nine",
+     "dictId": "w-qunian",
+     "sentence": {
+      "id": "hsk1-05-ls-03",
+      "zh": "我去年二十九岁。",
+      "tokens": [
+       {
+        "t": "我",
+        "dictId": "w-wo",
+        "pinyin": "wǒ",
+        "gloss": "I",
+        "tone": [
+         3
+        ]
+       },
+       {
+        "t": "去年",
+        "dictId": "w-qunian",
+        "pinyin": "qùnián",
+        "gloss": "last year",
+        "tone": [
+         4,
+         2
+        ]
+       },
+       {
+        "t": "二",
+        "dictId": "w-er",
+        "pinyin": "èr",
+        "gloss": "two",
+        "tone": [
+         4
+        ]
+       },
+       {
+        "t": "十",
+        "dictId": "w-shi",
+        "pinyin": "shí",
+        "gloss": "ten",
+        "tone": [
+         2
+        ]
+       },
+       {
+        "t": "九",
+        "dictId": "w-jiu",
+        "pinyin": "jiǔ",
+        "gloss": "nine",
+        "tone": [
+         3
+        ]
+       },
+       {
+        "t": "岁",
+        "dictId": "w-sui",
+        "pinyin": "suì",
+        "gloss": "year (of age)",
+        "tone": [
+         4
+        ]
+       },
+       {
+        "t": "。",
+        "tone": []
+       }
+      ],
+      "en": "I was twenty-nine last year.",
+      "audioId": "aud-hsk1-05-ls-03",
+      "speaker": "Anna"
+     }
+    }
+   ]
+  },
+  {
+   "id": "hsk1-05-blk-speaking",
+   "type": "speaking",
+   "titleEn": "Speaking: shadow and compare",
+   "sentenceIds": [
+    "hsk1-05-dlg-01",
+    "hsk1-05-dlg-02"
+   ]
+  },
+  {
+   "id": "hsk1-05-blk-roleplay",
+   "type": "roleplay",
+   "titleEn": "Roleplay: what day is it?",
+   "sceneEn": "Li Ming is checking the calendar with you. Today is Friday 5 December; tomorrow is Saturday 6 December.",
+   "startNodeId": "n1",
+   "nodes": [
+    {
+     "id": "n1",
+     "speaker": "npc",
+     "sentence": {
+      "id": "hsk1-05-rp-01",
+      "zh": "今天星期几？",
+      "tokens": [
+       {
+        "t": "今天",
+        "dictId": "w-jintian",
+        "pinyin": "jīntiān",
+        "gloss": "today",
+        "tone": [
+         1,
+         1
+        ]
+       },
+       {
+        "t": "星期",
+        "dictId": "w-xingqi",
+        "pinyin": "xīngqī",
+        "gloss": "week",
+        "tone": [
+         1,
+         1
+        ]
+       },
+       {
+        "t": "几",
+        "dictId": "w-ji",
+        "pinyin": "jǐ",
+        "gloss": "how many",
+        "tone": [
+         3
+        ]
+       },
+       {
+        "t": "？",
+        "tone": []
+       }
+      ],
+      "en": "What day is it today?",
+      "audioId": "aud-hsk1-05-rp-01",
+      "speaker": "李明"
+     },
+     "next": "n2"
+    },
+    {
+     "id": "n2",
+     "speaker": "learner",
+     "promptEn": "Say today is Friday.",
+     "speakMode": "choice-then-record",
+     "choices": [
+      {
+       "id": "c1",
+       "correct": true,
+       "feedbackEn": "今天星期 五 — weekday in one chunk.",
+       "next": "n3",
+       "sentence": {
+        "id": "hsk1-05-rp-02",
+        "zh": "今天星期五。",
+        "tokens": [
+         {
+          "t": "今天",
+          "dictId": "w-jintian",
+          "pinyin": "jīntiān",
+          "gloss": "today",
+          "tone": [
+           1,
+           1
+          ]
+         },
+         {
+          "t": "星期",
+          "dictId": "w-xingqi",
+          "pinyin": "xīngqī",
+          "gloss": "week",
+          "tone": [
+           1,
+           1
+          ]
+         },
+         {
+          "t": "五",
+          "dictId": "w-wu",
+          "pinyin": "wǔ",
+          "gloss": "five",
+          "tone": [
+           3
+          ]
+         },
+         {
+          "t": "。",
+          "tone": []
+         }
+        ],
+        "en": "Today is Friday.",
+        "audioId": "aud-hsk1-05-rp-02",
+        "speaker": "Anna"
+       }
+      },
+      {
+       "id": "c2",
+       "correct": false,
+       "feedbackEn": "星期 五号 mixes the weekday with the date word 号. Weekdays end at the number: 星期 五.",
+       "next": "n2",
+       "sentence": {
+        "id": "hsk1-05-rp-03",
+        "zh": "今天星期五号。",
+        "tokens": [
+         {
+          "t": "今天",
+          "dictId": "w-jintian",
+          "pinyin": "jīntiān",
+          "gloss": "today",
+          "tone": [
+           1,
+           1
+          ]
+         },
+         {
+          "t": "星期",
+          "dictId": "w-xingqi",
+          "pinyin": "xīngqī",
+          "gloss": "week",
+          "tone": [
+           1,
+           1
+          ]
+         },
+         {
+          "t": "五",
+          "dictId": "w-wu",
+          "pinyin": "wǔ",
+          "gloss": "five",
+          "tone": [
+           3
+          ]
+         },
+         {
+          "t": "号",
+          "dictId": "w-hao-2",
+          "pinyin": "hào",
+          "gloss": "date (day of month)",
+          "tone": [
+           4
+          ]
+         },
+         {
+          "t": "。",
+          "tone": []
+         }
+        ],
+        "en": "(extra 号)",
+        "audioId": "aud-hsk1-05-rp-03",
+        "speaker": "Anna"
+       }
+      }
+     ]
+    },
+    {
+     "id": "n3",
+     "speaker": "npc",
+     "sentence": {
+      "id": "hsk1-05-rp-04",
+      "zh": "明天是几月几号？",
+      "tokens": [
+       {
+        "t": "明天",
+        "dictId": "w-mingtian",
+        "pinyin": "míngtiān",
+        "gloss": "tomorrow",
+        "tone": [
+         2,
+         1
+        ]
+       },
+       {
+        "t": "是",
+        "dictId": "w-shi-3",
+        "pinyin": "shì",
+        "gloss": "to be",
+        "tone": [
+         4
+        ]
+       },
+       {
+        "t": "几",
+        "dictId": "w-ji",
+        "pinyin": "jǐ",
+        "gloss": "how many",
+        "tone": [
+         3
+        ]
+       },
+       {
+        "t": "月",
+        "dictId": "w-yue",
+        "pinyin": "yuè",
+        "gloss": "month",
+        "tone": [
+         4
+        ]
+       },
+       {
+        "t": "几",
+        "dictId": "w-ji",
+        "pinyin": "jǐ",
+        "gloss": "how many",
+        "tone": [
+         3
+        ]
+       },
+       {
+        "t": "号",
+        "dictId": "w-hao-2",
+        "pinyin": "hào",
+        "gloss": "date (day of month)",
+        "tone": [
+         4
+        ]
+       },
+       {
+        "t": "？",
+        "tone": []
+       }
+      ],
+      "en": "What is the date tomorrow?",
+      "audioId": "aud-hsk1-05-rp-04",
+      "speaker": "李明"
+     },
+     "next": "n4"
+    },
+    {
+     "id": "n4",
+     "speaker": "learner",
+     "promptEn": "Say tomorrow is 6 December.",
+     "speakMode": "choice-then-record",
+     "choices": [
+      {
+       "id": "c1",
+       "correct": true,
+       "feedbackEn": "Month first, then day: 十二月六号. Big to small, always.",
+       "next": "end",
+       "sentence": {
+        "id": "hsk1-05-rp-05",
+        "zh": "明天是十二月六号。",
+        "tokens": [
+         {
+          "t": "明天",
+          "dictId": "w-mingtian",
+          "pinyin": "míngtiān",
+          "gloss": "tomorrow",
+          "tone": [
+           2,
+           1
+          ]
+         },
+         {
+          "t": "是",
+          "dictId": "w-shi-3",
+          "pinyin": "shì",
+          "gloss": "to be",
+          "tone": [
+           4
+          ]
+         },
+         {
+          "t": "十",
+          "dictId": "w-shi",
+          "pinyin": "shí",
+          "gloss": "ten",
+          "tone": [
+           2
+          ]
+         },
+         {
+          "t": "二",
+          "dictId": "w-er",
+          "pinyin": "èr",
+          "gloss": "two",
+          "tone": [
+           4
+          ]
+         },
+         {
+          "t": "月",
+          "dictId": "w-yue",
+          "pinyin": "yuè",
+          "gloss": "month",
+          "tone": [
+           4
+          ]
+         },
+         {
+          "t": "六",
+          "dictId": "w-liu",
+          "pinyin": "liù",
+          "gloss": "six",
+          "tone": [
+           4
+          ]
+         },
+         {
+          "t": "号",
+          "dictId": "w-hao-2",
+          "pinyin": "hào",
+          "gloss": "date (day of month)",
+          "tone": [
+           4
+          ]
+         },
+         {
+          "t": "。",
+          "tone": []
+         }
+        ],
+        "en": "Tomorrow is 6 December.",
+        "audioId": "aud-hsk1-05-rp-05",
+        "speaker": "Anna"
+       }
+      },
+      {
+       "id": "c2",
+       "correct": false,
+       "feedbackEn": "六月十二号 is 12 June — you just moved tomorrow by six months. Chinese dates run month, then day.",
+       "next": "n4",
+       "sentence": {
+        "id": "hsk1-05-rp-06",
+        "zh": "明天是六月十二号。",
+        "tokens": [
+         {
+          "t": "明天",
+          "dictId": "w-mingtian",
+          "pinyin": "míngtiān",
+          "gloss": "tomorrow",
+          "tone": [
+           2,
+           1
+          ]
+         },
+         {
+          "t": "是",
+          "dictId": "w-shi-3",
+          "pinyin": "shì",
+          "gloss": "to be",
+          "tone": [
+           4
+          ]
+         },
+         {
+          "t": "六",
+          "dictId": "w-liu",
+          "pinyin": "liù",
+          "gloss": "six",
+          "tone": [
+           4
+          ]
+         },
+         {
+          "t": "月",
+          "dictId": "w-yue",
+          "pinyin": "yuè",
+          "gloss": "month",
+          "tone": [
+           4
+          ]
+         },
+         {
+          "t": "十",
+          "dictId": "w-shi",
+          "pinyin": "shí",
+          "gloss": "ten",
+          "tone": [
+           2
+          ]
+         },
+         {
+          "t": "二",
+          "dictId": "w-er",
+          "pinyin": "èr",
+          "gloss": "two",
+          "tone": [
+           4
+          ]
+         },
+         {
+          "t": "号",
+          "dictId": "w-hao-2",
+          "pinyin": "hào",
+          "gloss": "date (day of month)",
+          "tone": [
+           4
+          ]
+         },
+         {
+          "t": "。",
+          "tone": []
+         }
+        ],
+        "en": "(reversed date)",
+        "audioId": "aud-hsk1-05-rp-06",
+        "speaker": "Anna"
+       }
+      }
+     ]
+    },
+    {
+     "id": "end",
+     "speaker": "system",
+     "summaryEn": "You handled weekdays and dates — month before day, 号 for the spoken date."
+    }
+   ]
+  },
+  {
+   "id": "hsk1-05-blk-writing",
+   "type": "writing",
+   "titleEn": "Writing: stroke order (optional)",
+   "charIds": [
+    "今",
+    "明",
+    "昨",
+    "月"
+   ],
+   "mode": "trace"
+  },
+  {
+   "id": "hsk1-05-blk-quiz",
+   "type": "quiz",
+   "titleEn": "Lesson check",
+   "items": [
+    {
+     "id": "hsk1-05-q1",
+     "kind": "choose-meaning",
+     "promptEn": "星期 means…",
+     "options": [
+      "week",
+      "month",
+      "year"
+     ],
+     "answer": "week",
+     "dictId": "w-xingqi"
+    },
+    {
+     "id": "hsk1-05-q2",
+     "kind": "choose-meaning",
+     "promptEn": "In 五号, 号 means…",
+     "options": [
+      "day of the month (the 5th)",
+      "five o'clock",
+      "number five phone"
+     ],
+     "answer": "day of the month (the 5th)",
+     "dictId": "w-hao-2"
+    },
+    {
+     "id": "hsk1-05-q3",
+     "kind": "fill-blank",
+     "promptEn": "今天 ___ 几？(What day is it today?)",
+     "options": [
+      "星期",
+      "号",
+      "月"
+     ],
+     "answer": "星期",
+     "dictId": "w-xingqi"
+    },
+    {
+     "id": "hsk1-05-q4",
+     "kind": "choose-meaning",
+     "promptEn": "明年 means…",
+     "options": [
+      "next year",
+      "last year",
+      "this year"
+     ],
+     "answer": "next year",
+     "dictId": "w-mingnian"
+    },
+    {
+     "id": "hsk1-05-q5",
+     "kind": "choose-pinyin",
+     "promptEn": "昨天 (yesterday) is pronounced…",
+     "options": [
+      "zuótiān",
+      "zuòtiān",
+      "zhuótiān"
+     ],
+     "answer": "zuótiān",
+     "dictId": "w-zuotian"
+    }
+   ]
+  }
+ ]
+}

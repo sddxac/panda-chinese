@@ -1500,6 +1500,2166 @@
   "aud-w-zuofan": {
    "file": "audio/aud-w-zuofan.mp3",
    "durationSec": 1.89
+  },
+  "aud-hsk1-04-dlg-01": {
+   "file": "audio/aud-hsk1-04-dlg-01.mp3",
+   "durationSec": 2.76
+  },
+  "aud-hsk1-04-dlg-02": {
+   "file": "audio/aud-hsk1-04-dlg-02.mp3",
+   "durationSec": 2.76
+  },
+  "aud-hsk1-04-dlg-03": {
+   "file": "audio/aud-hsk1-04-dlg-03.mp3",
+   "durationSec": 1.99
+  },
+  "aud-hsk1-04-dlg-04": {
+   "file": "audio/aud-hsk1-04-dlg-04.mp3",
+   "durationSec": 1.89
+  },
+  "aud-hsk1-04-dlg-05": {
+   "file": "audio/aud-hsk1-04-dlg-05.mp3",
+   "durationSec": 3.81
+  },
+  "aud-hsk1-04-dlg-06": {
+   "file": "audio/aud-hsk1-04-dlg-06.mp3",
+   "durationSec": 2.97
+  },
+  "aud-hsk1-04-dlg-07": {
+   "file": "audio/aud-hsk1-04-dlg-07.mp3",
+   "durationSec": 2.18
+  },
+  "aud-hsk1-04-dlg-08": {
+   "file": "audio/aud-hsk1-04-dlg-08.mp3",
+   "durationSec": 3.02
+  },
+  "aud-hsk1-04-rp-01": {
+   "file": "audio/aud-hsk1-04-rp-01.mp3",
+   "durationSec": 2.76
+  },
+  "aud-hsk1-04-rp-02": {
+   "file": "audio/aud-hsk1-04-rp-02.mp3",
+   "durationSec": 1.89
+  },
+  "aud-hsk1-04-rp-03": {
+   "file": "audio/aud-hsk1-04-rp-03.mp3",
+   "durationSec": 1.89
+  },
+  "aud-hsk1-04-rp-04": {
+   "file": "audio/aud-hsk1-04-rp-04.mp3",
+   "durationSec": 2.04
+  },
+  "aud-hsk1-04-rp-05": {
+   "file": "audio/aud-hsk1-04-rp-05.mp3",
+   "durationSec": 1.89
+  },
+  "aud-hsk1-04-rp-06": {
+   "file": "audio/aud-hsk1-04-rp-06.mp3",
+   "durationSec": 1.89
+  },
+  "aud-hsk1-04-gr-01": {
+   "file": "audio/aud-hsk1-04-gr-01.mp3",
+   "durationSec": 1.89
+  },
+  "aud-hsk1-04-gr-02": {
+   "file": "audio/aud-hsk1-04-gr-02.mp3",
+   "durationSec": 2.06
+  },
+  "aud-hsk1-04-gr-03": {
+   "file": "audio/aud-hsk1-04-gr-03.mp3",
+   "durationSec": 1.89
+  },
+  "aud-hsk1-04-ls-01": {
+   "file": "audio/aud-hsk1-04-ls-01.mp3",
+   "durationSec": 1.99
+  },
+  "aud-hsk1-04-ls-02": {
+   "file": "audio/aud-hsk1-04-ls-02.mp3",
+   "durationSec": 1.89
+  },
+  "aud-hsk1-04-ls-03": {
+   "file": "audio/aud-hsk1-04-ls-03.mp3",
+   "durationSec": 1.89
+  },
+  "aud-hsk1-05-dlg-01": {
+   "file": "audio/aud-hsk1-05-dlg-01.mp3",
+   "durationSec": 2.3
+  },
+  "aud-hsk1-05-dlg-02": {
+   "file": "audio/aud-hsk1-05-dlg-02.mp3",
+   "durationSec": 3.14
+  },
+  "aud-hsk1-05-dlg-03": {
+   "file": "audio/aud-hsk1-05-dlg-03.mp3",
+   "durationSec": 3.41
+  },
+  "aud-hsk1-05-dlg-04": {
+   "file": "audio/aud-hsk1-05-dlg-04.mp3",
+   "durationSec": 3.5
+  },
+  "aud-hsk1-05-dlg-05": {
+   "file": "audio/aud-hsk1-05-dlg-05.mp3",
+   "durationSec": 2.33
+  },
+  "aud-hsk1-05-dlg-06": {
+   "file": "audio/aud-hsk1-05-dlg-06.mp3",
+   "durationSec": 4.56
+  },
+  "aud-hsk1-05-dlg-07": {
+   "file": "audio/aud-hsk1-05-dlg-07.mp3",
+   "durationSec": 2.37
+  },
+  "aud-hsk1-05-dlg-08": {
+   "file": "audio/aud-hsk1-05-dlg-08.mp3",
+   "durationSec": 3.91
+  },
+  "aud-hsk1-05-rp-01": {
+   "file": "audio/aud-hsk1-05-rp-01.mp3",
+   "durationSec": 2.18
+  },
+  "aud-hsk1-05-rp-02": {
+   "file": "audio/aud-hsk1-05-rp-02.mp3",
+   "durationSec": 1.89
+  },
+  "aud-hsk1-05-rp-03": {
+   "file": "audio/aud-hsk1-05-rp-03.mp3",
+   "durationSec": 1.99
+  },
+  "aud-hsk1-05-rp-04": {
+   "file": "audio/aud-hsk1-05-rp-04.mp3",
+   "durationSec": 2.28
+  },
+  "aud-hsk1-05-rp-05": {
+   "file": "audio/aud-hsk1-05-rp-05.mp3",
+   "durationSec": 2.35
+  },
+  "aud-hsk1-05-rp-06": {
+   "file": "audio/aud-hsk1-05-rp-06.mp3",
+   "durationSec": 2.3
+  },
+  "aud-hsk1-05-gr-01": {
+   "file": "audio/aud-hsk1-05-gr-01.mp3",
+   "durationSec": 3.29
+  },
+  "aud-hsk1-05-gr-02": {
+   "file": "audio/aud-hsk1-05-gr-02.mp3",
+   "durationSec": 1.89
+  },
+  "aud-hsk1-05-gr-03": {
+   "file": "audio/aud-hsk1-05-gr-03.mp3",
+   "durationSec": 2.01
+  },
+  "aud-hsk1-05-ls-01": {
+   "file": "audio/aud-hsk1-05-ls-01.mp3",
+   "durationSec": 1.89
+  },
+  "aud-hsk1-05-ls-02": {
+   "file": "audio/aud-hsk1-05-ls-02.mp3",
+   "durationSec": 2.35
+  },
+  "aud-hsk1-05-ls-03": {
+   "file": "audio/aud-hsk1-05-ls-03.mp3",
+   "durationSec": 2.13
+  },
+  "aud-hsk1-06-dlg-01": {
+   "file": "audio/aud-hsk1-06-dlg-01.mp3",
+   "durationSec": 1.89
+  },
+  "aud-hsk1-06-dlg-02": {
+   "file": "audio/aud-hsk1-06-dlg-02.mp3",
+   "durationSec": 2.61
+  },
+  "aud-hsk1-06-dlg-03": {
+   "file": "audio/aud-hsk1-06-dlg-03.mp3",
+   "durationSec": 1.97
+  },
+  "aud-hsk1-06-dlg-04": {
+   "file": "audio/aud-hsk1-06-dlg-04.mp3",
+   "durationSec": 5.49
+  },
+  "aud-hsk1-06-dlg-05": {
+   "file": "audio/aud-hsk1-06-dlg-05.mp3",
+   "durationSec": 4.08
+  },
+  "aud-hsk1-06-dlg-06": {
+   "file": "audio/aud-hsk1-06-dlg-06.mp3",
+   "durationSec": 4.89
+  },
+  "aud-hsk1-06-dlg-07": {
+   "file": "audio/aud-hsk1-06-dlg-07.mp3",
+   "durationSec": 3.14
+  },
+  "aud-hsk1-06-dlg-08": {
+   "file": "audio/aud-hsk1-06-dlg-08.mp3",
+   "durationSec": 4.7
+  },
+  "aud-hsk1-06-rp-01": {
+   "file": "audio/aud-hsk1-06-rp-01.mp3",
+   "durationSec": 1.94
+  },
+  "aud-hsk1-06-rp-02": {
+   "file": "audio/aud-hsk1-06-rp-02.mp3",
+   "durationSec": 2.35
+  },
+  "aud-hsk1-06-rp-03": {
+   "file": "audio/aud-hsk1-06-rp-03.mp3",
+   "durationSec": 2.4
+  },
+  "aud-hsk1-06-rp-04": {
+   "file": "audio/aud-hsk1-06-rp-04.mp3",
+   "durationSec": 2.28
+  },
+  "aud-hsk1-06-rp-05": {
+   "file": "audio/aud-hsk1-06-rp-05.mp3",
+   "durationSec": 2.59
+  },
+  "aud-hsk1-06-rp-06": {
+   "file": "audio/aud-hsk1-06-rp-06.mp3",
+   "durationSec": 2.23
+  },
+  "aud-hsk1-06-gr-01": {
+   "file": "audio/aud-hsk1-06-gr-01.mp3",
+   "durationSec": 2.23
+  },
+  "aud-hsk1-06-gr-02": {
+   "file": "audio/aud-hsk1-06-gr-02.mp3",
+   "durationSec": 1.89
+  },
+  "aud-hsk1-06-gr-03": {
+   "file": "audio/aud-hsk1-06-gr-03.mp3",
+   "durationSec": 2.37
+  },
+  "aud-hsk1-06-ls-01": {
+   "file": "audio/aud-hsk1-06-ls-01.mp3",
+   "durationSec": 2.61
+  },
+  "aud-hsk1-06-ls-02": {
+   "file": "audio/aud-hsk1-06-ls-02.mp3",
+   "durationSec": 2.47
+  },
+  "aud-hsk1-06-ls-03": {
+   "file": "audio/aud-hsk1-06-ls-03.mp3",
+   "durationSec": 2.59
+  },
+  "aud-hsk1-07-dlg-01": {
+   "file": "audio/aud-hsk1-07-dlg-01.mp3",
+   "durationSec": 3.05
+  },
+  "aud-hsk1-07-dlg-02": {
+   "file": "audio/aud-hsk1-07-dlg-02.mp3",
+   "durationSec": 3.5
+  },
+  "aud-hsk1-07-dlg-03": {
+   "file": "audio/aud-hsk1-07-dlg-03.mp3",
+   "durationSec": 3.43
+  },
+  "aud-hsk1-07-dlg-04": {
+   "file": "audio/aud-hsk1-07-dlg-04.mp3",
+   "durationSec": 2.81
+  },
+  "aud-hsk1-07-dlg-05": {
+   "file": "audio/aud-hsk1-07-dlg-05.mp3",
+   "durationSec": 2.52
+  },
+  "aud-hsk1-07-dlg-06": {
+   "file": "audio/aud-hsk1-07-dlg-06.mp3",
+   "durationSec": 3.26
+  },
+  "aud-hsk1-07-dlg-07": {
+   "file": "audio/aud-hsk1-07-dlg-07.mp3",
+   "durationSec": 2.25
+  },
+  "aud-hsk1-07-dlg-08": {
+   "file": "audio/aud-hsk1-07-dlg-08.mp3",
+   "durationSec": 4.32
+  },
+  "aud-hsk1-07-rp-01": {
+   "file": "audio/aud-hsk1-07-rp-01.mp3",
+   "durationSec": 1.89
+  },
+  "aud-hsk1-07-rp-02": {
+   "file": "audio/aud-hsk1-07-rp-02.mp3",
+   "durationSec": 2.57
+  },
+  "aud-hsk1-07-rp-03": {
+   "file": "audio/aud-hsk1-07-rp-03.mp3",
+   "durationSec": 2.35
+  },
+  "aud-hsk1-07-rp-04": {
+   "file": "audio/aud-hsk1-07-rp-04.mp3",
+   "durationSec": 2.25
+  },
+  "aud-hsk1-07-rp-05": {
+   "file": "audio/aud-hsk1-07-rp-05.mp3",
+   "durationSec": 2.9
+  },
+  "aud-hsk1-07-rp-06": {
+   "file": "audio/aud-hsk1-07-rp-06.mp3",
+   "durationSec": 1.89
+  },
+  "aud-hsk1-07-gr-01": {
+   "file": "audio/aud-hsk1-07-gr-01.mp3",
+   "durationSec": 1.89
+  },
+  "aud-hsk1-07-gr-02": {
+   "file": "audio/aud-hsk1-07-gr-02.mp3",
+   "durationSec": 2.3
+  },
+  "aud-hsk1-07-gr-03": {
+   "file": "audio/aud-hsk1-07-gr-03.mp3",
+   "durationSec": 1.89
+  },
+  "aud-hsk1-07-ls-01": {
+   "file": "audio/aud-hsk1-07-ls-01.mp3",
+   "durationSec": 1.89
+  },
+  "aud-hsk1-07-ls-02": {
+   "file": "audio/aud-hsk1-07-ls-02.mp3",
+   "durationSec": 1.89
+  },
+  "aud-hsk1-07-ls-03": {
+   "file": "audio/aud-hsk1-07-ls-03.mp3",
+   "durationSec": 2.04
+  },
+  "aud-hsk1-08-dlg-01": {
+   "file": "audio/aud-hsk1-08-dlg-01.mp3",
+   "durationSec": 2.06
+  },
+  "aud-hsk1-08-dlg-02": {
+   "file": "audio/aud-hsk1-08-dlg-02.mp3",
+   "durationSec": 1.89
+  },
+  "aud-hsk1-08-dlg-03": {
+   "file": "audio/aud-hsk1-08-dlg-03.mp3",
+   "durationSec": 3.48
+  },
+  "aud-hsk1-08-dlg-04": {
+   "file": "audio/aud-hsk1-08-dlg-04.mp3",
+   "durationSec": 3.12
+  },
+  "aud-hsk1-08-dlg-05": {
+   "file": "audio/aud-hsk1-08-dlg-05.mp3",
+   "durationSec": 2.66
+  },
+  "aud-hsk1-08-dlg-06": {
+   "file": "audio/aud-hsk1-08-dlg-06.mp3",
+   "durationSec": 5.28
+  },
+  "aud-hsk1-08-dlg-07": {
+   "file": "audio/aud-hsk1-08-dlg-07.mp3",
+   "durationSec": 1.92
+  },
+  "aud-hsk1-08-dlg-08": {
+   "file": "audio/aud-hsk1-08-dlg-08.mp3",
+   "durationSec": 4.97
+  },
+  "aud-hsk1-08-rp-01": {
+   "file": "audio/aud-hsk1-08-rp-01.mp3",
+   "durationSec": 1.89
+  },
+  "aud-hsk1-08-rp-02": {
+   "file": "audio/aud-hsk1-08-rp-02.mp3",
+   "durationSec": 2.78
+  },
+  "aud-hsk1-08-rp-03": {
+   "file": "audio/aud-hsk1-08-rp-03.mp3",
+   "durationSec": 2.81
+  },
+  "aud-hsk1-08-rp-04": {
+   "file": "audio/aud-hsk1-08-rp-04.mp3",
+   "durationSec": 2.83
+  },
+  "aud-hsk1-08-rp-05": {
+   "file": "audio/aud-hsk1-08-rp-05.mp3",
+   "durationSec": 3.45
+  },
+  "aud-hsk1-08-rp-06": {
+   "file": "audio/aud-hsk1-08-rp-06.mp3",
+   "durationSec": 2.4
+  },
+  "aud-hsk1-08-gr-01": {
+   "file": "audio/aud-hsk1-08-gr-01.mp3",
+   "durationSec": 1.89
+  },
+  "aud-hsk1-08-gr-02": {
+   "file": "audio/aud-hsk1-08-gr-02.mp3",
+   "durationSec": 1.89
+  },
+  "aud-hsk1-08-gr-03": {
+   "file": "audio/aud-hsk1-08-gr-03.mp3",
+   "durationSec": 2.52
+  },
+  "aud-hsk1-08-ls-01": {
+   "file": "audio/aud-hsk1-08-ls-01.mp3",
+   "durationSec": 2.18
+  },
+  "aud-hsk1-08-ls-02": {
+   "file": "audio/aud-hsk1-08-ls-02.mp3",
+   "durationSec": 2.88
+  },
+  "aud-hsk1-08-ls-03": {
+   "file": "audio/aud-hsk1-08-ls-03.mp3",
+   "durationSec": 2.66
+  },
+  "aud-hsk1-09-dlg-01": {
+   "file": "audio/aud-hsk1-09-dlg-01.mp3",
+   "durationSec": 2.83
+  },
+  "aud-hsk1-09-dlg-02": {
+   "file": "audio/aud-hsk1-09-dlg-02.mp3",
+   "durationSec": 2.88
+  },
+  "aud-hsk1-09-dlg-03": {
+   "file": "audio/aud-hsk1-09-dlg-03.mp3",
+   "durationSec": 3.12
+  },
+  "aud-hsk1-09-dlg-04": {
+   "file": "audio/aud-hsk1-09-dlg-04.mp3",
+   "durationSec": 2.04
+  },
+  "aud-hsk1-09-dlg-05": {
+   "file": "audio/aud-hsk1-09-dlg-05.mp3",
+   "durationSec": 5.52
+  },
+  "aud-hsk1-09-dlg-06": {
+   "file": "audio/aud-hsk1-09-dlg-06.mp3",
+   "durationSec": 2.47
+  },
+  "aud-hsk1-09-dlg-07": {
+   "file": "audio/aud-hsk1-09-dlg-07.mp3",
+   "durationSec": 4.87
+  },
+  "aud-hsk1-09-dlg-08": {
+   "file": "audio/aud-hsk1-09-dlg-08.mp3",
+   "durationSec": 2.71
+  },
+  "aud-hsk1-09-rp-01": {
+   "file": "audio/aud-hsk1-09-rp-01.mp3",
+   "durationSec": 3.29
+  },
+  "aud-hsk1-09-rp-02": {
+   "file": "audio/aud-hsk1-09-rp-02.mp3",
+   "durationSec": 3.21
+  },
+  "aud-hsk1-09-rp-03": {
+   "file": "audio/aud-hsk1-09-rp-03.mp3",
+   "durationSec": 3.05
+  },
+  "aud-hsk1-09-rp-04": {
+   "file": "audio/aud-hsk1-09-rp-04.mp3",
+   "durationSec": 3.05
+  },
+  "aud-hsk1-09-rp-05": {
+   "file": "audio/aud-hsk1-09-rp-05.mp3",
+   "durationSec": 3.05
+  },
+  "aud-hsk1-09-rp-06": {
+   "file": "audio/aud-hsk1-09-rp-06.mp3",
+   "durationSec": 2.37
+  },
+  "aud-hsk1-09-gr-01": {
+   "file": "audio/aud-hsk1-09-gr-01.mp3",
+   "durationSec": 2.13
+  },
+  "aud-hsk1-09-gr-02": {
+   "file": "audio/aud-hsk1-09-gr-02.mp3",
+   "durationSec": 1.89
+  },
+  "aud-hsk1-09-gr-03": {
+   "file": "audio/aud-hsk1-09-gr-03.mp3",
+   "durationSec": 1.89
+  },
+  "aud-hsk1-09-ls-01": {
+   "file": "audio/aud-hsk1-09-ls-01.mp3",
+   "durationSec": 2.49
+  },
+  "aud-hsk1-09-ls-02": {
+   "file": "audio/aud-hsk1-09-ls-02.mp3",
+   "durationSec": 3.12
+  },
+  "aud-hsk1-09-ls-03": {
+   "file": "audio/aud-hsk1-09-ls-03.mp3",
+   "durationSec": 2.16
+  },
+  "aud-hsk1-10-dlg-01": {
+   "file": "audio/aud-hsk1-10-dlg-01.mp3",
+   "durationSec": 2.21
+  },
+  "aud-hsk1-10-dlg-02": {
+   "file": "audio/aud-hsk1-10-dlg-02.mp3",
+   "durationSec": 3.45
+  },
+  "aud-hsk1-10-dlg-03": {
+   "file": "audio/aud-hsk1-10-dlg-03.mp3",
+   "durationSec": 2.04
+  },
+  "aud-hsk1-10-dlg-04": {
+   "file": "audio/aud-hsk1-10-dlg-04.mp3",
+   "durationSec": 3.24
+  },
+  "aud-hsk1-10-dlg-05": {
+   "file": "audio/aud-hsk1-10-dlg-05.mp3",
+   "durationSec": 3.19
+  },
+  "aud-hsk1-10-dlg-06": {
+   "file": "audio/aud-hsk1-10-dlg-06.mp3",
+   "durationSec": 1.89
+  },
+  "aud-hsk1-10-dlg-07": {
+   "file": "audio/aud-hsk1-10-dlg-07.mp3",
+   "durationSec": 2.57
+  },
+  "aud-hsk1-10-dlg-08": {
+   "file": "audio/aud-hsk1-10-dlg-08.mp3",
+   "durationSec": 3.65
+  },
+  "aud-hsk1-10-rp-01": {
+   "file": "audio/aud-hsk1-10-rp-01.mp3",
+   "durationSec": 2.21
+  },
+  "aud-hsk1-10-rp-02": {
+   "file": "audio/aud-hsk1-10-rp-02.mp3",
+   "durationSec": 3.45
+  },
+  "aud-hsk1-10-rp-03": {
+   "file": "audio/aud-hsk1-10-rp-03.mp3",
+   "durationSec": 3.0
+  },
+  "aud-hsk1-10-rp-04": {
+   "file": "audio/aud-hsk1-10-rp-04.mp3",
+   "durationSec": 1.99
+  },
+  "aud-hsk1-10-rp-05": {
+   "file": "audio/aud-hsk1-10-rp-05.mp3",
+   "durationSec": 2.06
+  },
+  "aud-hsk1-10-rp-06": {
+   "file": "audio/aud-hsk1-10-rp-06.mp3",
+   "durationSec": 1.99
+  },
+  "aud-hsk1-10-gr-01": {
+   "file": "audio/aud-hsk1-10-gr-01.mp3",
+   "durationSec": 1.92
+  },
+  "aud-hsk1-10-gr-02": {
+   "file": "audio/aud-hsk1-10-gr-02.mp3",
+   "durationSec": 2.06
+  },
+  "aud-hsk1-10-gr-03": {
+   "file": "audio/aud-hsk1-10-gr-03.mp3",
+   "durationSec": 2.16
+  },
+  "aud-hsk1-10-ls-01": {
+   "file": "audio/aud-hsk1-10-ls-01.mp3",
+   "durationSec": 2.42
+  },
+  "aud-hsk1-10-ls-02": {
+   "file": "audio/aud-hsk1-10-ls-02.mp3",
+   "durationSec": 2.06
+  },
+  "aud-hsk1-10-ls-03": {
+   "file": "audio/aud-hsk1-10-ls-03.mp3",
+   "durationSec": 2.06
+  },
+  "aud-hsk1-11-dlg-01": {
+   "file": "audio/aud-hsk1-11-dlg-01.mp3",
+   "durationSec": 3.36
+  },
+  "aud-hsk1-11-dlg-02": {
+   "file": "audio/aud-hsk1-11-dlg-02.mp3",
+   "durationSec": 2.25
+  },
+  "aud-hsk1-11-dlg-03": {
+   "file": "audio/aud-hsk1-11-dlg-03.mp3",
+   "durationSec": 3.38
+  },
+  "aud-hsk1-11-dlg-04": {
+   "file": "audio/aud-hsk1-11-dlg-04.mp3",
+   "durationSec": 2.01
+  },
+  "aud-hsk1-11-dlg-05": {
+   "file": "audio/aud-hsk1-11-dlg-05.mp3",
+   "durationSec": 5.52
+  },
+  "aud-hsk1-11-dlg-06": {
+   "file": "audio/aud-hsk1-11-dlg-06.mp3",
+   "durationSec": 3.31
+  },
+  "aud-hsk1-11-dlg-07": {
+   "file": "audio/aud-hsk1-11-dlg-07.mp3",
+   "durationSec": 3.07
+  },
+  "aud-hsk1-11-dlg-08": {
+   "file": "audio/aud-hsk1-11-dlg-08.mp3",
+   "durationSec": 2.88
+  },
+  "aud-hsk1-11-rp-01": {
+   "file": "audio/aud-hsk1-11-rp-01.mp3",
+   "durationSec": 2.61
+  },
+  "aud-hsk1-11-rp-02": {
+   "file": "audio/aud-hsk1-11-rp-02.mp3",
+   "durationSec": 2.01
+  },
+  "aud-hsk1-11-rp-03": {
+   "file": "audio/aud-hsk1-11-rp-03.mp3",
+   "durationSec": 2.28
+  },
+  "aud-hsk1-11-rp-04": {
+   "file": "audio/aud-hsk1-11-rp-04.mp3",
+   "durationSec": 3.41
+  },
+  "aud-hsk1-11-rp-05": {
+   "file": "audio/aud-hsk1-11-rp-05.mp3",
+   "durationSec": 2.11
+  },
+  "aud-hsk1-11-rp-06": {
+   "file": "audio/aud-hsk1-11-rp-06.mp3",
+   "durationSec": 2.21
+  },
+  "aud-hsk1-11-gr-01": {
+   "file": "audio/aud-hsk1-11-gr-01.mp3",
+   "durationSec": 2.01
+  },
+  "aud-hsk1-11-gr-02": {
+   "file": "audio/aud-hsk1-11-gr-02.mp3",
+   "durationSec": 2.21
+  },
+  "aud-hsk1-11-gr-03": {
+   "file": "audio/aud-hsk1-11-gr-03.mp3",
+   "durationSec": 1.89
+  },
+  "aud-hsk1-11-ls-01": {
+   "file": "audio/aud-hsk1-11-ls-01.mp3",
+   "durationSec": 3.36
+  },
+  "aud-hsk1-11-ls-02": {
+   "file": "audio/aud-hsk1-11-ls-02.mp3",
+   "durationSec": 2.01
+  },
+  "aud-hsk1-11-ls-03": {
+   "file": "audio/aud-hsk1-11-ls-03.mp3",
+   "durationSec": 2.23
+  },
+  "aud-hsk1-12-dlg-01": {
+   "file": "audio/aud-hsk1-12-dlg-01.mp3",
+   "durationSec": 2.35
+  },
+  "aud-hsk1-12-dlg-02": {
+   "file": "audio/aud-hsk1-12-dlg-02.mp3",
+   "durationSec": 4.15
+  },
+  "aud-hsk1-12-dlg-03": {
+   "file": "audio/aud-hsk1-12-dlg-03.mp3",
+   "durationSec": 2.23
+  },
+  "aud-hsk1-12-dlg-04": {
+   "file": "audio/aud-hsk1-12-dlg-04.mp3",
+   "durationSec": 2.85
+  },
+  "aud-hsk1-12-dlg-05": {
+   "file": "audio/aud-hsk1-12-dlg-05.mp3",
+   "durationSec": 2.09
+  },
+  "aud-hsk1-12-dlg-06": {
+   "file": "audio/aud-hsk1-12-dlg-06.mp3",
+   "durationSec": 3.6
+  },
+  "aud-hsk1-12-dlg-07": {
+   "file": "audio/aud-hsk1-12-dlg-07.mp3",
+   "durationSec": 2.16
+  },
+  "aud-hsk1-12-dlg-08": {
+   "file": "audio/aud-hsk1-12-dlg-08.mp3",
+   "durationSec": 5.49
+  },
+  "aud-hsk1-12-rp-01": {
+   "file": "audio/aud-hsk1-12-rp-01.mp3",
+   "durationSec": 2.06
+  },
+  "aud-hsk1-12-rp-02": {
+   "file": "audio/aud-hsk1-12-rp-02.mp3",
+   "durationSec": 3.19
+  },
+  "aud-hsk1-12-rp-03": {
+   "file": "audio/aud-hsk1-12-rp-03.mp3",
+   "durationSec": 2.83
+  },
+  "aud-hsk1-12-rp-04": {
+   "file": "audio/aud-hsk1-12-rp-04.mp3",
+   "durationSec": 2.09
+  },
+  "aud-hsk1-12-rp-05": {
+   "file": "audio/aud-hsk1-12-rp-05.mp3",
+   "durationSec": 3.21
+  },
+  "aud-hsk1-12-rp-06": {
+   "file": "audio/aud-hsk1-12-rp-06.mp3",
+   "durationSec": 2.16
+  },
+  "aud-hsk1-12-gr-01": {
+   "file": "audio/aud-hsk1-12-gr-01.mp3",
+   "durationSec": 1.89
+  },
+  "aud-hsk1-12-gr-02": {
+   "file": "audio/aud-hsk1-12-gr-02.mp3",
+   "durationSec": 1.89
+  },
+  "aud-hsk1-12-gr-03": {
+   "file": "audio/aud-hsk1-12-gr-03.mp3",
+   "durationSec": 1.89
+  },
+  "aud-hsk1-12-ls-01": {
+   "file": "audio/aud-hsk1-12-ls-01.mp3",
+   "durationSec": 1.89
+  },
+  "aud-hsk1-12-ls-02": {
+   "file": "audio/aud-hsk1-12-ls-02.mp3",
+   "durationSec": 2.25
+  },
+  "aud-hsk1-12-ls-03": {
+   "file": "audio/aud-hsk1-12-ls-03.mp3",
+   "durationSec": 3.09
+  },
+  "aud-hsk1-13-dlg-01": {
+   "file": "audio/aud-hsk1-13-dlg-01.mp3",
+   "durationSec": 3.07
+  },
+  "aud-hsk1-13-dlg-02": {
+   "file": "audio/aud-hsk1-13-dlg-02.mp3",
+   "durationSec": 3.14
+  },
+  "aud-hsk1-13-dlg-03": {
+   "file": "audio/aud-hsk1-13-dlg-03.mp3",
+   "durationSec": 3.91
+  },
+  "aud-hsk1-13-dlg-04": {
+   "file": "audio/aud-hsk1-13-dlg-04.mp3",
+   "durationSec": 3.57
+  },
+  "aud-hsk1-13-dlg-05": {
+   "file": "audio/aud-hsk1-13-dlg-05.mp3",
+   "durationSec": 3.31
+  },
+  "aud-hsk1-13-dlg-06": {
+   "file": "audio/aud-hsk1-13-dlg-06.mp3",
+   "durationSec": 4.68
+  },
+  "aud-hsk1-13-dlg-07": {
+   "file": "audio/aud-hsk1-13-dlg-07.mp3",
+   "durationSec": 4.39
+  },
+  "aud-hsk1-13-dlg-08": {
+   "file": "audio/aud-hsk1-13-dlg-08.mp3",
+   "durationSec": 1.99
+  },
+  "aud-hsk1-13-rp-01": {
+   "file": "audio/aud-hsk1-13-rp-01.mp3",
+   "durationSec": 2.25
+  },
+  "aud-hsk1-13-rp-02": {
+   "file": "audio/aud-hsk1-13-rp-02.mp3",
+   "durationSec": 1.92
+  },
+  "aud-hsk1-13-rp-03": {
+   "file": "audio/aud-hsk1-13-rp-03.mp3",
+   "durationSec": 1.94
+  },
+  "aud-hsk1-13-rp-04": {
+   "file": "audio/aud-hsk1-13-rp-04.mp3",
+   "durationSec": 2.13
+  },
+  "aud-hsk1-13-rp-05": {
+   "file": "audio/aud-hsk1-13-rp-05.mp3",
+   "durationSec": 4.15
+  },
+  "aud-hsk1-13-rp-06": {
+   "file": "audio/aud-hsk1-13-rp-06.mp3",
+   "durationSec": 1.89
+  },
+  "aud-hsk1-13-gr-01": {
+   "file": "audio/aud-hsk1-13-gr-01.mp3",
+   "durationSec": 1.89
+  },
+  "aud-hsk1-13-gr-02": {
+   "file": "audio/aud-hsk1-13-gr-02.mp3",
+   "durationSec": 1.89
+  },
+  "aud-hsk1-13-gr-03": {
+   "file": "audio/aud-hsk1-13-gr-03.mp3",
+   "durationSec": 2.09
+  },
+  "aud-hsk1-13-ls-01": {
+   "file": "audio/aud-hsk1-13-ls-01.mp3",
+   "durationSec": 1.92
+  },
+  "aud-hsk1-13-ls-02": {
+   "file": "audio/aud-hsk1-13-ls-02.mp3",
+   "durationSec": 1.89
+  },
+  "aud-hsk1-13-ls-03": {
+   "file": "audio/aud-hsk1-13-ls-03.mp3",
+   "durationSec": 1.89
+  },
+  "aud-hsk1-14-dlg-01": {
+   "file": "audio/aud-hsk1-14-dlg-01.mp3",
+   "durationSec": 2.97
+  },
+  "aud-hsk1-14-dlg-02": {
+   "file": "audio/aud-hsk1-14-dlg-02.mp3",
+   "durationSec": 1.89
+  },
+  "aud-hsk1-14-dlg-03": {
+   "file": "audio/aud-hsk1-14-dlg-03.mp3",
+   "durationSec": 4.01
+  },
+  "aud-hsk1-14-dlg-04": {
+   "file": "audio/aud-hsk1-14-dlg-04.mp3",
+   "durationSec": 2.73
+  },
+  "aud-hsk1-14-dlg-05": {
+   "file": "audio/aud-hsk1-14-dlg-05.mp3",
+   "durationSec": 3.91
+  },
+  "aud-hsk1-14-dlg-06": {
+   "file": "audio/aud-hsk1-14-dlg-06.mp3",
+   "durationSec": 2.21
+  },
+  "aud-hsk1-14-dlg-07": {
+   "file": "audio/aud-hsk1-14-dlg-07.mp3",
+   "durationSec": 3.93
+  },
+  "aud-hsk1-14-dlg-08": {
+   "file": "audio/aud-hsk1-14-dlg-08.mp3",
+   "durationSec": 3.6
+  },
+  "aud-hsk1-14-rp-01": {
+   "file": "audio/aud-hsk1-14-rp-01.mp3",
+   "durationSec": 1.89
+  },
+  "aud-hsk1-14-rp-02": {
+   "file": "audio/aud-hsk1-14-rp-02.mp3",
+   "durationSec": 2.73
+  },
+  "aud-hsk1-14-rp-03": {
+   "file": "audio/aud-hsk1-14-rp-03.mp3",
+   "durationSec": 1.89
+  },
+  "aud-hsk1-14-rp-04": {
+   "file": "audio/aud-hsk1-14-rp-04.mp3",
+   "durationSec": 2.42
+  },
+  "aud-hsk1-14-rp-05": {
+   "file": "audio/aud-hsk1-14-rp-05.mp3",
+   "durationSec": 2.76
+  },
+  "aud-hsk1-14-rp-06": {
+   "file": "audio/aud-hsk1-14-rp-06.mp3",
+   "durationSec": 2.04
+  },
+  "aud-hsk1-14-gr-01": {
+   "file": "audio/aud-hsk1-14-gr-01.mp3",
+   "durationSec": 1.99
+  },
+  "aud-hsk1-14-gr-02": {
+   "file": "audio/aud-hsk1-14-gr-02.mp3",
+   "durationSec": 2.66
+  },
+  "aud-hsk1-14-gr-03": {
+   "file": "audio/aud-hsk1-14-gr-03.mp3",
+   "durationSec": 2.73
+  },
+  "aud-hsk1-14-ls-01": {
+   "file": "audio/aud-hsk1-14-ls-01.mp3",
+   "durationSec": 2.97
+  },
+  "aud-hsk1-14-ls-02": {
+   "file": "audio/aud-hsk1-14-ls-02.mp3",
+   "durationSec": 1.97
+  },
+  "aud-hsk1-14-ls-03": {
+   "file": "audio/aud-hsk1-14-ls-03.mp3",
+   "durationSec": 2.21
+  },
+  "aud-hsk1-15-dlg-01": {
+   "file": "audio/aud-hsk1-15-dlg-01.mp3",
+   "durationSec": 2.93
+  },
+  "aud-hsk1-15-dlg-02": {
+   "file": "audio/aud-hsk1-15-dlg-02.mp3",
+   "durationSec": 3.74
+  },
+  "aud-hsk1-15-dlg-03": {
+   "file": "audio/aud-hsk1-15-dlg-03.mp3",
+   "durationSec": 3.26
+  },
+  "aud-hsk1-15-dlg-04": {
+   "file": "audio/aud-hsk1-15-dlg-04.mp3",
+   "durationSec": 2.06
+  },
+  "aud-hsk1-15-dlg-05": {
+   "file": "audio/aud-hsk1-15-dlg-05.mp3",
+   "durationSec": 1.89
+  },
+  "aud-hsk1-15-dlg-06": {
+   "file": "audio/aud-hsk1-15-dlg-06.mp3",
+   "durationSec": 4.58
+  },
+  "aud-hsk1-15-dlg-07": {
+   "file": "audio/aud-hsk1-15-dlg-07.mp3",
+   "durationSec": 5.13
+  },
+  "aud-hsk1-15-dlg-08": {
+   "file": "audio/aud-hsk1-15-dlg-08.mp3",
+   "durationSec": 3.43
+  },
+  "aud-hsk1-15-rp-01": {
+   "file": "audio/aud-hsk1-15-rp-01.mp3",
+   "durationSec": 2.04
+  },
+  "aud-hsk1-15-rp-02": {
+   "file": "audio/aud-hsk1-15-rp-02.mp3",
+   "durationSec": 1.89
+  },
+  "aud-hsk1-15-rp-03": {
+   "file": "audio/aud-hsk1-15-rp-03.mp3",
+   "durationSec": 1.89
+  },
+  "aud-hsk1-15-rp-04": {
+   "file": "audio/aud-hsk1-15-rp-04.mp3",
+   "durationSec": 2.4
+  },
+  "aud-hsk1-15-rp-05": {
+   "file": "audio/aud-hsk1-15-rp-05.mp3",
+   "durationSec": 2.47
+  },
+  "aud-hsk1-15-rp-06": {
+   "file": "audio/aud-hsk1-15-rp-06.mp3",
+   "durationSec": 1.89
+  },
+  "aud-hsk1-15-gr-01": {
+   "file": "audio/aud-hsk1-15-gr-01.mp3",
+   "durationSec": 1.89
+  },
+  "aud-hsk1-15-gr-02": {
+   "file": "audio/aud-hsk1-15-gr-02.mp3",
+   "durationSec": 2.25
+  },
+  "aud-hsk1-15-gr-03": {
+   "file": "audio/aud-hsk1-15-gr-03.mp3",
+   "durationSec": 1.94
+  },
+  "aud-hsk1-15-ls-01": {
+   "file": "audio/aud-hsk1-15-ls-01.mp3",
+   "durationSec": 2.35
+  },
+  "aud-hsk1-15-ls-02": {
+   "file": "audio/aud-hsk1-15-ls-02.mp3",
+   "durationSec": 1.89
+  },
+  "aud-hsk1-15-ls-03": {
+   "file": "audio/aud-hsk1-15-ls-03.mp3",
+   "durationSec": 2.13
+  },
+  "aud-hsk1-16-dlg-01": {
+   "file": "audio/aud-hsk1-16-dlg-01.mp3",
+   "durationSec": 2.59
+  },
+  "aud-hsk1-16-dlg-02": {
+   "file": "audio/aud-hsk1-16-dlg-02.mp3",
+   "durationSec": 4.46
+  },
+  "aud-hsk1-16-dlg-03": {
+   "file": "audio/aud-hsk1-16-dlg-03.mp3",
+   "durationSec": 3.21
+  },
+  "aud-hsk1-16-dlg-04": {
+   "file": "audio/aud-hsk1-16-dlg-04.mp3",
+   "durationSec": 3.26
+  },
+  "aud-hsk1-16-dlg-05": {
+   "file": "audio/aud-hsk1-16-dlg-05.mp3",
+   "durationSec": 2.85
+  },
+  "aud-hsk1-16-dlg-06": {
+   "file": "audio/aud-hsk1-16-dlg-06.mp3",
+   "durationSec": 2.52
+  },
+  "aud-hsk1-16-dlg-07": {
+   "file": "audio/aud-hsk1-16-dlg-07.mp3",
+   "durationSec": 3.21
+  },
+  "aud-hsk1-16-dlg-08": {
+   "file": "audio/aud-hsk1-16-dlg-08.mp3",
+   "durationSec": 2.76
+  },
+  "aud-hsk1-16-rp-01": {
+   "file": "audio/aud-hsk1-16-rp-01.mp3",
+   "durationSec": 2.81
+  },
+  "aud-hsk1-16-rp-02": {
+   "file": "audio/aud-hsk1-16-rp-02.mp3",
+   "durationSec": 2.66
+  },
+  "aud-hsk1-16-rp-03": {
+   "file": "audio/aud-hsk1-16-rp-03.mp3",
+   "durationSec": 2.25
+  },
+  "aud-hsk1-16-rp-04": {
+   "file": "audio/aud-hsk1-16-rp-04.mp3",
+   "durationSec": 2.13
+  },
+  "aud-hsk1-16-rp-05": {
+   "file": "audio/aud-hsk1-16-rp-05.mp3",
+   "durationSec": 1.89
+  },
+  "aud-hsk1-16-rp-06": {
+   "file": "audio/aud-hsk1-16-rp-06.mp3",
+   "durationSec": 1.99
+  },
+  "aud-hsk1-16-gr-01": {
+   "file": "audio/aud-hsk1-16-gr-01.mp3",
+   "durationSec": 2.4
+  },
+  "aud-hsk1-16-gr-02": {
+   "file": "audio/aud-hsk1-16-gr-02.mp3",
+   "durationSec": 2.73
+  },
+  "aud-hsk1-16-gr-03": {
+   "file": "audio/aud-hsk1-16-gr-03.mp3",
+   "durationSec": 2.69
+  },
+  "aud-hsk1-16-ls-01": {
+   "file": "audio/aud-hsk1-16-ls-01.mp3",
+   "durationSec": 2.59
+  },
+  "aud-hsk1-16-ls-02": {
+   "file": "audio/aud-hsk1-16-ls-02.mp3",
+   "durationSec": 2.35
+  },
+  "aud-hsk1-16-ls-03": {
+   "file": "audio/aud-hsk1-16-ls-03.mp3",
+   "durationSec": 2.04
+  },
+  "aud-hsk1-17-dlg-01": {
+   "file": "audio/aud-hsk1-17-dlg-01.mp3",
+   "durationSec": 2.81
+  },
+  "aud-hsk1-17-dlg-02": {
+   "file": "audio/aud-hsk1-17-dlg-02.mp3",
+   "durationSec": 2.52
+  },
+  "aud-hsk1-17-dlg-03": {
+   "file": "audio/aud-hsk1-17-dlg-03.mp3",
+   "durationSec": 2.04
+  },
+  "aud-hsk1-17-dlg-04": {
+   "file": "audio/aud-hsk1-17-dlg-04.mp3",
+   "durationSec": 3.45
+  },
+  "aud-hsk1-17-dlg-05": {
+   "file": "audio/aud-hsk1-17-dlg-05.mp3",
+   "durationSec": 1.99
+  },
+  "aud-hsk1-17-dlg-06": {
+   "file": "audio/aud-hsk1-17-dlg-06.mp3",
+   "durationSec": 2.23
+  },
+  "aud-hsk1-17-dlg-07": {
+   "file": "audio/aud-hsk1-17-dlg-07.mp3",
+   "durationSec": 2.4
+  },
+  "aud-hsk1-17-dlg-08": {
+   "file": "audio/aud-hsk1-17-dlg-08.mp3",
+   "durationSec": 5.4
+  },
+  "aud-hsk1-17-rp-01": {
+   "file": "audio/aud-hsk1-17-rp-01.mp3",
+   "durationSec": 2.04
+  },
+  "aud-hsk1-17-rp-02": {
+   "file": "audio/aud-hsk1-17-rp-02.mp3",
+   "durationSec": 2.42
+  },
+  "aud-hsk1-17-rp-03": {
+   "file": "audio/aud-hsk1-17-rp-03.mp3",
+   "durationSec": 1.89
+  },
+  "aud-hsk1-17-rp-04": {
+   "file": "audio/aud-hsk1-17-rp-04.mp3",
+   "durationSec": 2.25
+  },
+  "aud-hsk1-17-rp-05": {
+   "file": "audio/aud-hsk1-17-rp-05.mp3",
+   "durationSec": 2.09
+  },
+  "aud-hsk1-17-rp-06": {
+   "file": "audio/aud-hsk1-17-rp-06.mp3",
+   "durationSec": 1.89
+  },
+  "aud-hsk1-17-gr-01": {
+   "file": "audio/aud-hsk1-17-gr-01.mp3",
+   "durationSec": 1.89
+  },
+  "aud-hsk1-17-gr-02": {
+   "file": "audio/aud-hsk1-17-gr-02.mp3",
+   "durationSec": 1.89
+  },
+  "aud-hsk1-17-gr-03": {
+   "file": "audio/aud-hsk1-17-gr-03.mp3",
+   "durationSec": 2.06
+  },
+  "aud-hsk1-17-ls-01": {
+   "file": "audio/aud-hsk1-17-ls-01.mp3",
+   "durationSec": 2.33
+  },
+  "aud-hsk1-17-ls-02": {
+   "file": "audio/aud-hsk1-17-ls-02.mp3",
+   "durationSec": 1.89
+  },
+  "aud-hsk1-17-ls-03": {
+   "file": "audio/aud-hsk1-17-ls-03.mp3",
+   "durationSec": 2.11
+  },
+  "aud-hsk1-18-dlg-01": {
+   "file": "audio/aud-hsk1-18-dlg-01.mp3",
+   "durationSec": 2.18
+  },
+  "aud-hsk1-18-dlg-02": {
+   "file": "audio/aud-hsk1-18-dlg-02.mp3",
+   "durationSec": 2.49
+  },
+  "aud-hsk1-18-dlg-03": {
+   "file": "audio/aud-hsk1-18-dlg-03.mp3",
+   "durationSec": 2.13
+  },
+  "aud-hsk1-18-dlg-04": {
+   "file": "audio/aud-hsk1-18-dlg-04.mp3",
+   "durationSec": 2.4
+  },
+  "aud-hsk1-18-dlg-05": {
+   "file": "audio/aud-hsk1-18-dlg-05.mp3",
+   "durationSec": 2.06
+  },
+  "aud-hsk1-18-dlg-06": {
+   "file": "audio/aud-hsk1-18-dlg-06.mp3",
+   "durationSec": 4.85
+  },
+  "aud-hsk1-18-dlg-07": {
+   "file": "audio/aud-hsk1-18-dlg-07.mp3",
+   "durationSec": 3.21
+  },
+  "aud-hsk1-18-dlg-08": {
+   "file": "audio/aud-hsk1-18-dlg-08.mp3",
+   "durationSec": 3.17
+  },
+  "aud-hsk1-18-rp-01": {
+   "file": "audio/aud-hsk1-18-rp-01.mp3",
+   "durationSec": 2.13
+  },
+  "aud-hsk1-18-rp-02": {
+   "file": "audio/aud-hsk1-18-rp-02.mp3",
+   "durationSec": 2.4
+  },
+  "aud-hsk1-18-rp-03": {
+   "file": "audio/aud-hsk1-18-rp-03.mp3",
+   "durationSec": 1.89
+  },
+  "aud-hsk1-18-rp-04": {
+   "file": "audio/aud-hsk1-18-rp-04.mp3",
+   "durationSec": 1.89
+  },
+  "aud-hsk1-18-rp-05": {
+   "file": "audio/aud-hsk1-18-rp-05.mp3",
+   "durationSec": 2.66
+  },
+  "aud-hsk1-18-rp-06": {
+   "file": "audio/aud-hsk1-18-rp-06.mp3",
+   "durationSec": 2.28
+  },
+  "aud-hsk1-18-gr-01": {
+   "file": "audio/aud-hsk1-18-gr-01.mp3",
+   "durationSec": 1.89
+  },
+  "aud-hsk1-18-gr-02": {
+   "file": "audio/aud-hsk1-18-gr-02.mp3",
+   "durationSec": 1.89
+  },
+  "aud-hsk1-18-gr-03": {
+   "file": "audio/aud-hsk1-18-gr-03.mp3",
+   "durationSec": 1.89
+  },
+  "aud-hsk1-18-ls-01": {
+   "file": "audio/aud-hsk1-18-ls-01.mp3",
+   "durationSec": 2.28
+  },
+  "aud-hsk1-18-ls-02": {
+   "file": "audio/aud-hsk1-18-ls-02.mp3",
+   "durationSec": 2.78
+  },
+  "aud-hsk1-18-ls-03": {
+   "file": "audio/aud-hsk1-18-ls-03.mp3",
+   "durationSec": 2.9
+  },
+  "aud-hsk1-19-dlg-01": {
+   "file": "audio/aud-hsk1-19-dlg-01.mp3",
+   "durationSec": 3.14
+  },
+  "aud-hsk1-19-dlg-02": {
+   "file": "audio/aud-hsk1-19-dlg-02.mp3",
+   "durationSec": 4.7
+  },
+  "aud-hsk1-19-dlg-03": {
+   "file": "audio/aud-hsk1-19-dlg-03.mp3",
+   "durationSec": 3.79
+  },
+  "aud-hsk1-19-dlg-04": {
+   "file": "audio/aud-hsk1-19-dlg-04.mp3",
+   "durationSec": 2.95
+  },
+  "aud-hsk1-19-dlg-05": {
+   "file": "audio/aud-hsk1-19-dlg-05.mp3",
+   "durationSec": 4.44
+  },
+  "aud-hsk1-19-dlg-06": {
+   "file": "audio/aud-hsk1-19-dlg-06.mp3",
+   "durationSec": 3.77
+  },
+  "aud-hsk1-19-dlg-07": {
+   "file": "audio/aud-hsk1-19-dlg-07.mp3",
+   "durationSec": 5.33
+  },
+  "aud-hsk1-19-dlg-08": {
+   "file": "audio/aud-hsk1-19-dlg-08.mp3",
+   "durationSec": 3.84
+  },
+  "aud-hsk1-19-rp-01": {
+   "file": "audio/aud-hsk1-19-rp-01.mp3",
+   "durationSec": 2.18
+  },
+  "aud-hsk1-19-rp-02": {
+   "file": "audio/aud-hsk1-19-rp-02.mp3",
+   "durationSec": 4.7
+  },
+  "aud-hsk1-19-rp-03": {
+   "file": "audio/aud-hsk1-19-rp-03.mp3",
+   "durationSec": 2.3
+  },
+  "aud-hsk1-19-rp-04": {
+   "file": "audio/aud-hsk1-19-rp-04.mp3",
+   "durationSec": 3.09
+  },
+  "aud-hsk1-19-rp-05": {
+   "file": "audio/aud-hsk1-19-rp-05.mp3",
+   "durationSec": 4.22
+  },
+  "aud-hsk1-19-rp-06": {
+   "file": "audio/aud-hsk1-19-rp-06.mp3",
+   "durationSec": 1.89
+  },
+  "aud-hsk1-19-gr-01": {
+   "file": "audio/aud-hsk1-19-gr-01.mp3",
+   "durationSec": 1.89
+  },
+  "aud-hsk1-19-gr-02": {
+   "file": "audio/aud-hsk1-19-gr-02.mp3",
+   "durationSec": 2.47
+  },
+  "aud-hsk1-19-gr-03": {
+   "file": "audio/aud-hsk1-19-gr-03.mp3",
+   "durationSec": 2.09
+  },
+  "aud-hsk1-19-ls-01": {
+   "file": "audio/aud-hsk1-19-ls-01.mp3",
+   "durationSec": 3.14
+  },
+  "aud-hsk1-19-ls-02": {
+   "file": "audio/aud-hsk1-19-ls-02.mp3",
+   "durationSec": 2.59
+  },
+  "aud-hsk1-19-ls-03": {
+   "file": "audio/aud-hsk1-19-ls-03.mp3",
+   "durationSec": 2.33
+  },
+  "aud-hsk1-20-dlg-01": {
+   "file": "audio/aud-hsk1-20-dlg-01.mp3",
+   "durationSec": 2.3
+  },
+  "aud-hsk1-20-dlg-02": {
+   "file": "audio/aud-hsk1-20-dlg-02.mp3",
+   "durationSec": 4.29
+  },
+  "aud-hsk1-20-dlg-03": {
+   "file": "audio/aud-hsk1-20-dlg-03.mp3",
+   "durationSec": 3.24
+  },
+  "aud-hsk1-20-dlg-04": {
+   "file": "audio/aud-hsk1-20-dlg-04.mp3",
+   "durationSec": 1.89
+  },
+  "aud-hsk1-20-dlg-05": {
+   "file": "audio/aud-hsk1-20-dlg-05.mp3",
+   "durationSec": 3.19
+  },
+  "aud-hsk1-20-dlg-06": {
+   "file": "audio/aud-hsk1-20-dlg-06.mp3",
+   "durationSec": 2.3
+  },
+  "aud-hsk1-20-dlg-07": {
+   "file": "audio/aud-hsk1-20-dlg-07.mp3",
+   "durationSec": 4.73
+  },
+  "aud-hsk1-20-dlg-08": {
+   "file": "audio/aud-hsk1-20-dlg-08.mp3",
+   "durationSec": 3.45
+  },
+  "aud-hsk1-20-rp-01": {
+   "file": "audio/aud-hsk1-20-rp-01.mp3",
+   "durationSec": 2.3
+  },
+  "aud-hsk1-20-rp-02": {
+   "file": "audio/aud-hsk1-20-rp-02.mp3",
+   "durationSec": 2.95
+  },
+  "aud-hsk1-20-rp-03": {
+   "file": "audio/aud-hsk1-20-rp-03.mp3",
+   "durationSec": 2.23
+  },
+  "aud-hsk1-20-rp-04": {
+   "file": "audio/aud-hsk1-20-rp-04.mp3",
+   "durationSec": 2.21
+  },
+  "aud-hsk1-20-rp-05": {
+   "file": "audio/aud-hsk1-20-rp-05.mp3",
+   "durationSec": 2.95
+  },
+  "aud-hsk1-20-rp-06": {
+   "file": "audio/aud-hsk1-20-rp-06.mp3",
+   "durationSec": 1.89
+  },
+  "aud-hsk1-20-gr-01": {
+   "file": "audio/aud-hsk1-20-gr-01.mp3",
+   "durationSec": 1.89
+  },
+  "aud-hsk1-20-gr-02": {
+   "file": "audio/aud-hsk1-20-gr-02.mp3",
+   "durationSec": 1.89
+  },
+  "aud-hsk1-20-gr-03": {
+   "file": "audio/aud-hsk1-20-gr-03.mp3",
+   "durationSec": 1.89
+  },
+  "aud-hsk1-20-ls-01": {
+   "file": "audio/aud-hsk1-20-ls-01.mp3",
+   "durationSec": 3.09
+  },
+  "aud-hsk1-20-ls-02": {
+   "file": "audio/aud-hsk1-20-ls-02.mp3",
+   "durationSec": 2.3
+  },
+  "aud-hsk1-20-ls-03": {
+   "file": "audio/aud-hsk1-20-ls-03.mp3",
+   "durationSec": 1.89
+  },
+  "aud-hsk1-21-dlg-01": {
+   "file": "audio/aud-hsk1-21-dlg-01.mp3",
+   "durationSec": 2.69
+  },
+  "aud-hsk1-21-dlg-02": {
+   "file": "audio/aud-hsk1-21-dlg-02.mp3",
+   "durationSec": 3.53
+  },
+  "aud-hsk1-21-dlg-03": {
+   "file": "audio/aud-hsk1-21-dlg-03.mp3",
+   "durationSec": 3.55
+  },
+  "aud-hsk1-21-dlg-04": {
+   "file": "audio/aud-hsk1-21-dlg-04.mp3",
+   "durationSec": 4.49
+  },
+  "aud-hsk1-21-dlg-05": {
+   "file": "audio/aud-hsk1-21-dlg-05.mp3",
+   "durationSec": 1.89
+  },
+  "aud-hsk1-21-dlg-06": {
+   "file": "audio/aud-hsk1-21-dlg-06.mp3",
+   "durationSec": 3.05
+  },
+  "aud-hsk1-21-dlg-07": {
+   "file": "audio/aud-hsk1-21-dlg-07.mp3",
+   "durationSec": 3.02
+  },
+  "aud-hsk1-21-dlg-08": {
+   "file": "audio/aud-hsk1-21-dlg-08.mp3",
+   "durationSec": 4.49
+  },
+  "aud-hsk1-21-rp-01": {
+   "file": "audio/aud-hsk1-21-rp-01.mp3",
+   "durationSec": 2.35
+  },
+  "aud-hsk1-21-rp-02": {
+   "file": "audio/aud-hsk1-21-rp-02.mp3",
+   "durationSec": 3.24
+  },
+  "aud-hsk1-21-rp-03": {
+   "file": "audio/aud-hsk1-21-rp-03.mp3",
+   "durationSec": 1.97
+  },
+  "aud-hsk1-21-rp-04": {
+   "file": "audio/aud-hsk1-21-rp-04.mp3",
+   "durationSec": 2.13
+  },
+  "aud-hsk1-21-rp-05": {
+   "file": "audio/aud-hsk1-21-rp-05.mp3",
+   "durationSec": 3.02
+  },
+  "aud-hsk1-21-rp-06": {
+   "file": "audio/aud-hsk1-21-rp-06.mp3",
+   "durationSec": 1.89
+  },
+  "aud-hsk1-21-gr-01": {
+   "file": "audio/aud-hsk1-21-gr-01.mp3",
+   "durationSec": 1.89
+  },
+  "aud-hsk1-21-gr-02": {
+   "file": "audio/aud-hsk1-21-gr-02.mp3",
+   "durationSec": 2.06
+  },
+  "aud-hsk1-21-gr-03": {
+   "file": "audio/aud-hsk1-21-gr-03.mp3",
+   "durationSec": 1.89
+  },
+  "aud-hsk1-21-ls-01": {
+   "file": "audio/aud-hsk1-21-ls-01.mp3",
+   "durationSec": 2.13
+  },
+  "aud-hsk1-21-ls-02": {
+   "file": "audio/aud-hsk1-21-ls-02.mp3",
+   "durationSec": 3.02
+  },
+  "aud-hsk1-21-ls-03": {
+   "file": "audio/aud-hsk1-21-ls-03.mp3",
+   "durationSec": 2.37
+  },
+  "aud-hsk1-22-dlg-01": {
+   "file": "audio/aud-hsk1-22-dlg-01.mp3",
+   "durationSec": 2.01
+  },
+  "aud-hsk1-22-dlg-02": {
+   "file": "audio/aud-hsk1-22-dlg-02.mp3",
+   "durationSec": 3.91
+  },
+  "aud-hsk1-22-dlg-03": {
+   "file": "audio/aud-hsk1-22-dlg-03.mp3",
+   "durationSec": 2.28
+  },
+  "aud-hsk1-22-dlg-04": {
+   "file": "audio/aud-hsk1-22-dlg-04.mp3",
+   "durationSec": 2.45
+  },
+  "aud-hsk1-22-dlg-05": {
+   "file": "audio/aud-hsk1-22-dlg-05.mp3",
+   "durationSec": 5.33
+  },
+  "aud-hsk1-22-dlg-06": {
+   "file": "audio/aud-hsk1-22-dlg-06.mp3",
+   "durationSec": 2.11
+  },
+  "aud-hsk1-22-dlg-07": {
+   "file": "audio/aud-hsk1-22-dlg-07.mp3",
+   "durationSec": 3.19
+  },
+  "aud-hsk1-22-dlg-08": {
+   "file": "audio/aud-hsk1-22-dlg-08.mp3",
+   "durationSec": 5.01
+  },
+  "aud-hsk1-22-rp-01": {
+   "file": "audio/aud-hsk1-22-rp-01.mp3",
+   "durationSec": 2.33
+  },
+  "aud-hsk1-22-rp-02": {
+   "file": "audio/aud-hsk1-22-rp-02.mp3",
+   "durationSec": 2.28
+  },
+  "aud-hsk1-22-rp-03": {
+   "file": "audio/aud-hsk1-22-rp-03.mp3",
+   "durationSec": 2.25
+  },
+  "aud-hsk1-22-rp-04": {
+   "file": "audio/aud-hsk1-22-rp-04.mp3",
+   "durationSec": 1.89
+  },
+  "aud-hsk1-22-rp-05": {
+   "file": "audio/aud-hsk1-22-rp-05.mp3",
+   "durationSec": 2.06
+  },
+  "aud-hsk1-22-rp-06": {
+   "file": "audio/aud-hsk1-22-rp-06.mp3",
+   "durationSec": 2.11
+  },
+  "aud-hsk1-22-gr-01": {
+   "file": "audio/aud-hsk1-22-gr-01.mp3",
+   "durationSec": 1.92
+  },
+  "aud-hsk1-22-gr-02": {
+   "file": "audio/aud-hsk1-22-gr-02.mp3",
+   "durationSec": 1.92
+  },
+  "aud-hsk1-22-gr-03": {
+   "file": "audio/aud-hsk1-22-gr-03.mp3",
+   "durationSec": 1.89
+  },
+  "aud-hsk1-22-ls-01": {
+   "file": "audio/aud-hsk1-22-ls-01.mp3",
+   "durationSec": 2.45
+  },
+  "aud-hsk1-22-ls-02": {
+   "file": "audio/aud-hsk1-22-ls-02.mp3",
+   "durationSec": 2.11
+  },
+  "aud-hsk1-22-ls-03": {
+   "file": "audio/aud-hsk1-22-ls-03.mp3",
+   "durationSec": 2.95
+  },
+  "aud-hsk1-23-dlg-01": {
+   "file": "audio/aud-hsk1-23-dlg-01.mp3",
+   "durationSec": 3.6
+  },
+  "aud-hsk1-23-dlg-02": {
+   "file": "audio/aud-hsk1-23-dlg-02.mp3",
+   "durationSec": 3.89
+  },
+  "aud-hsk1-23-dlg-03": {
+   "file": "audio/aud-hsk1-23-dlg-03.mp3",
+   "durationSec": 2.13
+  },
+  "aud-hsk1-23-dlg-04": {
+   "file": "audio/aud-hsk1-23-dlg-04.mp3",
+   "durationSec": 2.47
+  },
+  "aud-hsk1-23-dlg-05": {
+   "file": "audio/aud-hsk1-23-dlg-05.mp3",
+   "durationSec": 3.26
+  },
+  "aud-hsk1-23-dlg-06": {
+   "file": "audio/aud-hsk1-23-dlg-06.mp3",
+   "durationSec": 2.3
+  },
+  "aud-hsk1-23-dlg-07": {
+   "file": "audio/aud-hsk1-23-dlg-07.mp3",
+   "durationSec": 3.67
+  },
+  "aud-hsk1-23-dlg-08": {
+   "file": "audio/aud-hsk1-23-dlg-08.mp3",
+   "durationSec": 6.6
+  },
+  "aud-hsk1-23-rp-01": {
+   "file": "audio/aud-hsk1-23-rp-01.mp3",
+   "durationSec": 2.09
+  },
+  "aud-hsk1-23-rp-02": {
+   "file": "audio/aud-hsk1-23-rp-02.mp3",
+   "durationSec": 2.16
+  },
+  "aud-hsk1-23-rp-03": {
+   "file": "audio/aud-hsk1-23-rp-03.mp3",
+   "durationSec": 2.23
+  },
+  "aud-hsk1-23-rp-04": {
+   "file": "audio/aud-hsk1-23-rp-04.mp3",
+   "durationSec": 2.16
+  },
+  "aud-hsk1-23-rp-05": {
+   "file": "audio/aud-hsk1-23-rp-05.mp3",
+   "durationSec": 3.07
+  },
+  "aud-hsk1-23-rp-06": {
+   "file": "audio/aud-hsk1-23-rp-06.mp3",
+   "durationSec": 1.89
+  },
+  "aud-hsk1-23-gr-01": {
+   "file": "audio/aud-hsk1-23-gr-01.mp3",
+   "durationSec": 3.0
+  },
+  "aud-hsk1-23-gr-02": {
+   "file": "audio/aud-hsk1-23-gr-02.mp3",
+   "durationSec": 2.16
+  },
+  "aud-hsk1-23-gr-03": {
+   "file": "audio/aud-hsk1-23-gr-03.mp3",
+   "durationSec": 2.73
+  },
+  "aud-hsk1-23-ls-01": {
+   "file": "audio/aud-hsk1-23-ls-01.mp3",
+   "durationSec": 2.16
+  },
+  "aud-hsk1-23-ls-02": {
+   "file": "audio/aud-hsk1-23-ls-02.mp3",
+   "durationSec": 3.26
+  },
+  "aud-hsk1-23-ls-03": {
+   "file": "audio/aud-hsk1-23-ls-03.mp3",
+   "durationSec": 2.13
+  },
+  "aud-hsk1-24-dlg-01": {
+   "file": "audio/aud-hsk1-24-dlg-01.mp3",
+   "durationSec": 3.55
+  },
+  "aud-hsk1-24-dlg-02": {
+   "file": "audio/aud-hsk1-24-dlg-02.mp3",
+   "durationSec": 3.81
+  },
+  "aud-hsk1-24-dlg-03": {
+   "file": "audio/aud-hsk1-24-dlg-03.mp3",
+   "durationSec": 2.69
+  },
+  "aud-hsk1-24-dlg-04": {
+   "file": "audio/aud-hsk1-24-dlg-04.mp3",
+   "durationSec": 2.69
+  },
+  "aud-hsk1-24-dlg-05": {
+   "file": "audio/aud-hsk1-24-dlg-05.mp3",
+   "durationSec": 4.77
+  },
+  "aud-hsk1-24-dlg-06": {
+   "file": "audio/aud-hsk1-24-dlg-06.mp3",
+   "durationSec": 4.27
+  },
+  "aud-hsk1-24-dlg-07": {
+   "file": "audio/aud-hsk1-24-dlg-07.mp3",
+   "durationSec": 2.37
+  },
+  "aud-hsk1-24-dlg-08": {
+   "file": "audio/aud-hsk1-24-dlg-08.mp3",
+   "durationSec": 3.74
+  },
+  "aud-hsk1-24-rp-01": {
+   "file": "audio/aud-hsk1-24-rp-01.mp3",
+   "durationSec": 1.89
+  },
+  "aud-hsk1-24-rp-02": {
+   "file": "audio/aud-hsk1-24-rp-02.mp3",
+   "durationSec": 2.73
+  },
+  "aud-hsk1-24-rp-03": {
+   "file": "audio/aud-hsk1-24-rp-03.mp3",
+   "durationSec": 1.89
+  },
+  "aud-hsk1-24-rp-04": {
+   "file": "audio/aud-hsk1-24-rp-04.mp3",
+   "durationSec": 2.37
+  },
+  "aud-hsk1-24-rp-05": {
+   "file": "audio/aud-hsk1-24-rp-05.mp3",
+   "durationSec": 2.06
+  },
+  "aud-hsk1-24-rp-06": {
+   "file": "audio/aud-hsk1-24-rp-06.mp3",
+   "durationSec": 2.06
+  },
+  "aud-hsk1-24-gr-01": {
+   "file": "audio/aud-hsk1-24-gr-01.mp3",
+   "durationSec": 2.09
+  },
+  "aud-hsk1-24-gr-02": {
+   "file": "audio/aud-hsk1-24-gr-02.mp3",
+   "durationSec": 1.89
+  },
+  "aud-hsk1-24-gr-03": {
+   "file": "audio/aud-hsk1-24-gr-03.mp3",
+   "durationSec": 2.23
+  },
+  "aud-hsk1-24-ls-01": {
+   "file": "audio/aud-hsk1-24-ls-01.mp3",
+   "durationSec": 2.49
+  },
+  "aud-hsk1-24-ls-02": {
+   "file": "audio/aud-hsk1-24-ls-02.mp3",
+   "durationSec": 2.06
+  },
+  "aud-hsk1-24-ls-03": {
+   "file": "audio/aud-hsk1-24-ls-03.mp3",
+   "durationSec": 3.48
+  },
+  "aud-hsk1-25-dlg-01": {
+   "file": "audio/aud-hsk1-25-dlg-01.mp3",
+   "durationSec": 2.11
+  },
+  "aud-hsk1-25-dlg-02": {
+   "file": "audio/aud-hsk1-25-dlg-02.mp3",
+   "durationSec": 3.62
+  },
+  "aud-hsk1-25-dlg-03": {
+   "file": "audio/aud-hsk1-25-dlg-03.mp3",
+   "durationSec": 2.54
+  },
+  "aud-hsk1-25-dlg-04": {
+   "file": "audio/aud-hsk1-25-dlg-04.mp3",
+   "durationSec": 4.73
+  },
+  "aud-hsk1-25-dlg-05": {
+   "file": "audio/aud-hsk1-25-dlg-05.mp3",
+   "durationSec": 1.89
+  },
+  "aud-hsk1-25-dlg-06": {
+   "file": "audio/aud-hsk1-25-dlg-06.mp3",
+   "durationSec": 4.2
+  },
+  "aud-hsk1-25-dlg-07": {
+   "file": "audio/aud-hsk1-25-dlg-07.mp3",
+   "durationSec": 1.89
+  },
+  "aud-hsk1-25-dlg-08": {
+   "file": "audio/aud-hsk1-25-dlg-08.mp3",
+   "durationSec": 4.01
+  },
+  "aud-hsk1-25-rp-01": {
+   "file": "audio/aud-hsk1-25-rp-01.mp3",
+   "durationSec": 1.89
+  },
+  "aud-hsk1-25-rp-02": {
+   "file": "audio/aud-hsk1-25-rp-02.mp3",
+   "durationSec": 2.81
+  },
+  "aud-hsk1-25-rp-03": {
+   "file": "audio/aud-hsk1-25-rp-03.mp3",
+   "durationSec": 1.89
+  },
+  "aud-hsk1-25-rp-04": {
+   "file": "audio/aud-hsk1-25-rp-04.mp3",
+   "durationSec": 2.35
+  },
+  "aud-hsk1-25-rp-05": {
+   "file": "audio/aud-hsk1-25-rp-05.mp3",
+   "durationSec": 2.45
+  },
+  "aud-hsk1-25-rp-06": {
+   "file": "audio/aud-hsk1-25-rp-06.mp3",
+   "durationSec": 2.37
+  },
+  "aud-hsk1-25-gr-01": {
+   "file": "audio/aud-hsk1-25-gr-01.mp3",
+   "durationSec": 2.95
+  },
+  "aud-hsk1-25-gr-02": {
+   "file": "audio/aud-hsk1-25-gr-02.mp3",
+   "durationSec": 2.52
+  },
+  "aud-hsk1-25-gr-03": {
+   "file": "audio/aud-hsk1-25-gr-03.mp3",
+   "durationSec": 3.12
+  },
+  "aud-hsk1-25-ls-01": {
+   "file": "audio/aud-hsk1-25-ls-01.mp3",
+   "durationSec": 3.26
+  },
+  "aud-hsk1-25-ls-02": {
+   "file": "audio/aud-hsk1-25-ls-02.mp3",
+   "durationSec": 2.52
+  },
+  "aud-hsk1-25-ls-03": {
+   "file": "audio/aud-hsk1-25-ls-03.mp3",
+   "durationSec": 2.88
+  },
+  "aud-hsk1-26-dlg-01": {
+   "file": "audio/aud-hsk1-26-dlg-01.mp3",
+   "durationSec": 3.86
+  },
+  "aud-hsk1-26-dlg-02": {
+   "file": "audio/aud-hsk1-26-dlg-02.mp3",
+   "durationSec": 2.9
+  },
+  "aud-hsk1-26-dlg-03": {
+   "file": "audio/aud-hsk1-26-dlg-03.mp3",
+   "durationSec": 4.15
+  },
+  "aud-hsk1-26-dlg-04": {
+   "file": "audio/aud-hsk1-26-dlg-04.mp3",
+   "durationSec": 3.55
+  },
+  "aud-hsk1-26-dlg-05": {
+   "file": "audio/aud-hsk1-26-dlg-05.mp3",
+   "durationSec": 4.25
+  },
+  "aud-hsk1-26-dlg-06": {
+   "file": "audio/aud-hsk1-26-dlg-06.mp3",
+   "durationSec": 3.36
+  },
+  "aud-hsk1-26-dlg-07": {
+   "file": "audio/aud-hsk1-26-dlg-07.mp3",
+   "durationSec": 3.55
+  },
+  "aud-hsk1-26-dlg-08": {
+   "file": "audio/aud-hsk1-26-dlg-08.mp3",
+   "durationSec": 2.9
+  },
+  "aud-hsk1-26-rp-01": {
+   "file": "audio/aud-hsk1-26-rp-01.mp3",
+   "durationSec": 1.97
+  },
+  "aud-hsk1-26-rp-02": {
+   "file": "audio/aud-hsk1-26-rp-02.mp3",
+   "durationSec": 2.9
+  },
+  "aud-hsk1-26-rp-03": {
+   "file": "audio/aud-hsk1-26-rp-03.mp3",
+   "durationSec": 1.89
+  },
+  "aud-hsk1-26-rp-04": {
+   "file": "audio/aud-hsk1-26-rp-04.mp3",
+   "durationSec": 2.13
+  },
+  "aud-hsk1-26-rp-05": {
+   "file": "audio/aud-hsk1-26-rp-05.mp3",
+   "durationSec": 1.89
+  },
+  "aud-hsk1-26-rp-06": {
+   "file": "audio/aud-hsk1-26-rp-06.mp3",
+   "durationSec": 1.89
+  },
+  "aud-hsk1-26-gr-01": {
+   "file": "audio/aud-hsk1-26-gr-01.mp3",
+   "durationSec": 2.16
+  },
+  "aud-hsk1-26-gr-02": {
+   "file": "audio/aud-hsk1-26-gr-02.mp3",
+   "durationSec": 2.01
+  },
+  "aud-hsk1-26-gr-03": {
+   "file": "audio/aud-hsk1-26-gr-03.mp3",
+   "durationSec": 2.73
+  },
+  "aud-hsk1-26-ls-01": {
+   "file": "audio/aud-hsk1-26-ls-01.mp3",
+   "durationSec": 2.35
+  },
+  "aud-hsk1-26-ls-02": {
+   "file": "audio/aud-hsk1-26-ls-02.mp3",
+   "durationSec": 1.89
+  },
+  "aud-hsk1-26-ls-03": {
+   "file": "audio/aud-hsk1-26-ls-03.mp3",
+   "durationSec": 3.17
+  },
+  "aud-hsk1-27-dlg-01": {
+   "file": "audio/aud-hsk1-27-dlg-01.mp3",
+   "durationSec": 2.52
+  },
+  "aud-hsk1-27-dlg-02": {
+   "file": "audio/aud-hsk1-27-dlg-02.mp3",
+   "durationSec": 4.97
+  },
+  "aud-hsk1-27-dlg-03": {
+   "file": "audio/aud-hsk1-27-dlg-03.mp3",
+   "durationSec": 2.4
+  },
+  "aud-hsk1-27-dlg-04": {
+   "file": "audio/aud-hsk1-27-dlg-04.mp3",
+   "durationSec": 2.16
+  },
+  "aud-hsk1-27-dlg-05": {
+   "file": "audio/aud-hsk1-27-dlg-05.mp3",
+   "durationSec": 2.3
+  },
+  "aud-hsk1-27-dlg-06": {
+   "file": "audio/aud-hsk1-27-dlg-06.mp3",
+   "durationSec": 3.86
+  },
+  "aud-hsk1-27-dlg-07": {
+   "file": "audio/aud-hsk1-27-dlg-07.mp3",
+   "durationSec": 2.35
+  },
+  "aud-hsk1-27-dlg-08": {
+   "file": "audio/aud-hsk1-27-dlg-08.mp3",
+   "durationSec": 2.73
+  },
+  "aud-hsk1-27-rp-01": {
+   "file": "audio/aud-hsk1-27-rp-01.mp3",
+   "durationSec": 1.92
+  },
+  "aud-hsk1-27-rp-02": {
+   "file": "audio/aud-hsk1-27-rp-02.mp3",
+   "durationSec": 2.85
+  },
+  "aud-hsk1-27-rp-03": {
+   "file": "audio/aud-hsk1-27-rp-03.mp3",
+   "durationSec": 2.04
+  },
+  "aud-hsk1-27-rp-04": {
+   "file": "audio/aud-hsk1-27-rp-04.mp3",
+   "durationSec": 2.13
+  },
+  "aud-hsk1-27-rp-05": {
+   "file": "audio/aud-hsk1-27-rp-05.mp3",
+   "durationSec": 2.85
+  },
+  "aud-hsk1-27-rp-06": {
+   "file": "audio/aud-hsk1-27-rp-06.mp3",
+   "durationSec": 2.06
+  },
+  "aud-hsk1-27-gr-01": {
+   "file": "audio/aud-hsk1-27-gr-01.mp3",
+   "durationSec": 2.06
+  },
+  "aud-hsk1-27-gr-02": {
+   "file": "audio/aud-hsk1-27-gr-02.mp3",
+   "durationSec": 1.89
+  },
+  "aud-hsk1-27-gr-03": {
+   "file": "audio/aud-hsk1-27-gr-03.mp3",
+   "durationSec": 1.89
+  },
+  "aud-hsk1-27-ls-01": {
+   "file": "audio/aud-hsk1-27-ls-01.mp3",
+   "durationSec": 2.25
+  },
+  "aud-hsk1-27-ls-02": {
+   "file": "audio/aud-hsk1-27-ls-02.mp3",
+   "durationSec": 1.89
+  },
+  "aud-hsk1-27-ls-03": {
+   "file": "audio/aud-hsk1-27-ls-03.mp3",
+   "durationSec": 2.3
+  },
+  "aud-hsk1-28-dlg-01": {
+   "file": "audio/aud-hsk1-28-dlg-01.mp3",
+   "durationSec": 2.69
+  },
+  "aud-hsk1-28-dlg-02": {
+   "file": "audio/aud-hsk1-28-dlg-02.mp3",
+   "durationSec": 3.17
+  },
+  "aud-hsk1-28-dlg-03": {
+   "file": "audio/aud-hsk1-28-dlg-03.mp3",
+   "durationSec": 2.9
+  },
+  "aud-hsk1-28-dlg-04": {
+   "file": "audio/aud-hsk1-28-dlg-04.mp3",
+   "durationSec": 4.03
+  },
+  "aud-hsk1-28-dlg-05": {
+   "file": "audio/aud-hsk1-28-dlg-05.mp3",
+   "durationSec": 3.98
+  },
+  "aud-hsk1-28-dlg-06": {
+   "file": "audio/aud-hsk1-28-dlg-06.mp3",
+   "durationSec": 2.81
+  },
+  "aud-hsk1-28-dlg-07": {
+   "file": "audio/aud-hsk1-28-dlg-07.mp3",
+   "durationSec": 3.19
+  },
+  "aud-hsk1-28-dlg-08": {
+   "file": "audio/aud-hsk1-28-dlg-08.mp3",
+   "durationSec": 3.48
+  },
+  "aud-hsk1-28-rp-01": {
+   "file": "audio/aud-hsk1-28-rp-01.mp3",
+   "durationSec": 1.89
+  },
+  "aud-hsk1-28-rp-02": {
+   "file": "audio/aud-hsk1-28-rp-02.mp3",
+   "durationSec": 2.61
+  },
+  "aud-hsk1-28-rp-03": {
+   "file": "audio/aud-hsk1-28-rp-03.mp3",
+   "durationSec": 1.89
+  },
+  "aud-hsk1-28-rp-04": {
+   "file": "audio/aud-hsk1-28-rp-04.mp3",
+   "durationSec": 2.21
+  },
+  "aud-hsk1-28-rp-05": {
+   "file": "audio/aud-hsk1-28-rp-05.mp3",
+   "durationSec": 2.4
+  },
+  "aud-hsk1-28-rp-06": {
+   "file": "audio/aud-hsk1-28-rp-06.mp3",
+   "durationSec": 1.92
+  },
+  "aud-hsk1-28-gr-01": {
+   "file": "audio/aud-hsk1-28-gr-01.mp3",
+   "durationSec": 2.61
+  },
+  "aud-hsk1-28-gr-02": {
+   "file": "audio/aud-hsk1-28-gr-02.mp3",
+   "durationSec": 2.13
+  },
+  "aud-hsk1-28-gr-03": {
+   "file": "audio/aud-hsk1-28-gr-03.mp3",
+   "durationSec": 3.65
+  },
+  "aud-hsk1-28-ls-01": {
+   "file": "audio/aud-hsk1-28-ls-01.mp3",
+   "durationSec": 2.61
+  },
+  "aud-hsk1-28-ls-02": {
+   "file": "audio/aud-hsk1-28-ls-02.mp3",
+   "durationSec": 2.81
+  },
+  "aud-hsk1-28-ls-03": {
+   "file": "audio/aud-hsk1-28-ls-03.mp3",
+   "durationSec": 3.09
+  },
+  "aud-hsk1-29-dlg-01": {
+   "file": "audio/aud-hsk1-29-dlg-01.mp3",
+   "durationSec": 2.52
+  },
+  "aud-hsk1-29-dlg-02": {
+   "file": "audio/aud-hsk1-29-dlg-02.mp3",
+   "durationSec": 4.05
+  },
+  "aud-hsk1-29-dlg-03": {
+   "file": "audio/aud-hsk1-29-dlg-03.mp3",
+   "durationSec": 2.04
+  },
+  "aud-hsk1-29-dlg-04": {
+   "file": "audio/aud-hsk1-29-dlg-04.mp3",
+   "durationSec": 2.09
+  },
+  "aud-hsk1-29-dlg-05": {
+   "file": "audio/aud-hsk1-29-dlg-05.mp3",
+   "durationSec": 2.28
+  },
+  "aud-hsk1-29-dlg-06": {
+   "file": "audio/aud-hsk1-29-dlg-06.mp3",
+   "durationSec": 4.27
+  },
+  "aud-hsk1-29-dlg-07": {
+   "file": "audio/aud-hsk1-29-dlg-07.mp3",
+   "durationSec": 2.78
+  },
+  "aud-hsk1-29-dlg-08": {
+   "file": "audio/aud-hsk1-29-dlg-08.mp3",
+   "durationSec": 2.64
+  },
+  "aud-hsk1-29-rp-01": {
+   "file": "audio/aud-hsk1-29-rp-01.mp3",
+   "durationSec": 2.18
+  },
+  "aud-hsk1-29-rp-02": {
+   "file": "audio/aud-hsk1-29-rp-02.mp3",
+   "durationSec": 2.66
+  },
+  "aud-hsk1-29-rp-03": {
+   "file": "audio/aud-hsk1-29-rp-03.mp3",
+   "durationSec": 2.66
+  },
+  "aud-hsk1-29-rp-04": {
+   "file": "audio/aud-hsk1-29-rp-04.mp3",
+   "durationSec": 2.06
+  },
+  "aud-hsk1-29-rp-05": {
+   "file": "audio/aud-hsk1-29-rp-05.mp3",
+   "durationSec": 1.89
+  },
+  "aud-hsk1-29-rp-06": {
+   "file": "audio/aud-hsk1-29-rp-06.mp3",
+   "durationSec": 1.89
+  },
+  "aud-hsk1-29-gr-01": {
+   "file": "audio/aud-hsk1-29-gr-01.mp3",
+   "durationSec": 2.09
+  },
+  "aud-hsk1-29-gr-02": {
+   "file": "audio/aud-hsk1-29-gr-02.mp3",
+   "durationSec": 1.89
+  },
+  "aud-hsk1-29-gr-03": {
+   "file": "audio/aud-hsk1-29-gr-03.mp3",
+   "durationSec": 2.35
+  },
+  "aud-hsk1-29-ls-01": {
+   "file": "audio/aud-hsk1-29-ls-01.mp3",
+   "durationSec": 1.99
+  },
+  "aud-hsk1-29-ls-02": {
+   "file": "audio/aud-hsk1-29-ls-02.mp3",
+   "durationSec": 3.07
+  },
+  "aud-hsk1-29-ls-03": {
+   "file": "audio/aud-hsk1-29-ls-03.mp3",
+   "durationSec": 4.27
+  },
+  "aud-hsk1-30-dlg-01": {
+   "file": "audio/aud-hsk1-30-dlg-01.mp3",
+   "durationSec": 2.49
+  },
+  "aud-hsk1-30-dlg-02": {
+   "file": "audio/aud-hsk1-30-dlg-02.mp3",
+   "durationSec": 3.65
+  },
+  "aud-hsk1-30-dlg-03": {
+   "file": "audio/aud-hsk1-30-dlg-03.mp3",
+   "durationSec": 3.31
+  },
+  "aud-hsk1-30-dlg-04": {
+   "file": "audio/aud-hsk1-30-dlg-04.mp3",
+   "durationSec": 4.05
+  },
+  "aud-hsk1-30-dlg-05": {
+   "file": "audio/aud-hsk1-30-dlg-05.mp3",
+   "durationSec": 3.5
+  },
+  "aud-hsk1-30-dlg-06": {
+   "file": "audio/aud-hsk1-30-dlg-06.mp3",
+   "durationSec": 3.91
+  },
+  "aud-hsk1-30-dlg-07": {
+   "file": "audio/aud-hsk1-30-dlg-07.mp3",
+   "durationSec": 4.46
+  },
+  "aud-hsk1-30-dlg-08": {
+   "file": "audio/aud-hsk1-30-dlg-08.mp3",
+   "durationSec": 4.05
+  },
+  "aud-hsk1-30-rp-01": {
+   "file": "audio/aud-hsk1-30-rp-01.mp3",
+   "durationSec": 1.89
+  },
+  "aud-hsk1-30-rp-02": {
+   "file": "audio/aud-hsk1-30-rp-02.mp3",
+   "durationSec": 3.65
+  },
+  "aud-hsk1-30-rp-03": {
+   "file": "audio/aud-hsk1-30-rp-03.mp3",
+   "durationSec": 2.28
+  },
+  "aud-hsk1-30-rp-04": {
+   "file": "audio/aud-hsk1-30-rp-04.mp3",
+   "durationSec": 2.16
+  },
+  "aud-hsk1-30-rp-05": {
+   "file": "audio/aud-hsk1-30-rp-05.mp3",
+   "durationSec": 3.93
+  },
+  "aud-hsk1-30-rp-06": {
+   "file": "audio/aud-hsk1-30-rp-06.mp3",
+   "durationSec": 2.25
+  },
+  "aud-hsk1-30-gr-01": {
+   "file": "audio/aud-hsk1-30-gr-01.mp3",
+   "durationSec": 2.3
+  },
+  "aud-hsk1-30-gr-02": {
+   "file": "audio/aud-hsk1-30-gr-02.mp3",
+   "durationSec": 2.13
+  },
+  "aud-hsk1-30-gr-03": {
+   "file": "audio/aud-hsk1-30-gr-03.mp3",
+   "durationSec": 2.3
+  },
+  "aud-hsk1-30-ls-01": {
+   "file": "audio/aud-hsk1-30-ls-01.mp3",
+   "durationSec": 3.65
+  },
+  "aud-hsk1-30-ls-02": {
+   "file": "audio/aud-hsk1-30-ls-02.mp3",
+   "durationSec": 3.31
+  },
+  "aud-hsk1-30-ls-03": {
+   "file": "audio/aud-hsk1-30-ls-03.mp3",
+   "durationSec": 2.9
   }
  }
 }

@@ -1,0 +1,1869 @@
+{
+ "schemaVersion": 1,
+ "contentVersion": "2026-12-29-m2-batch3",
+ "lessonId": "hsk1-23",
+ "stage": "hsk1",
+ "order": 123,
+ "titleEn": "Daily routine & meals",
+ "titleZh": "早上六点起床",
+ "canDoEn": "Talk about your daily routine: getting up, meals, sleep and rest.",
+ "newWordIds": [
+  "w-zao",
+  "w-zaofan",
+  "w-wufan",
+  "w-wanfan",
+  "w-wan-2",
+  "w-qichuang",
+  "w-shui-2",
+  "w-shuijiao",
+  "w-xiuxi"
+ ],
+ "newCharIds": [
+  "早",
+  "饭",
+  "午",
+  "晚",
+  "起",
+  "床",
+  "睡",
+  "觉",
+  "休",
+  "息"
+ ],
+ "grammarPointIds": [
+  "g-daily-routine"
+ ],
+ "cultureNote": "早上好 is polite but textbook-like among colleagues. A quick 早 or 早啊 with a nod is the normal office greeting. Save the full form for formal or first meetings.",
+ "blocks": [
+  {
+   "id": "hsk1-23-blk-dialogue",
+   "type": "dialogue",
+   "titleEn": "Dialogue: morning routines",
+   "sceneEn": "Monday morning in the office. Anna and Li Ming compare routines. Bonus words: 早餐 zǎocān = breakfast (the menu word), 咖啡 kāfēi = coffee.",
+   "sentences": [
+    {
+     "id": "hsk1-23-dlg-01",
+     "zh": "早！你今天起床很早。",
+     "tokens": [
+      {
+       "t": "早",
+       "dictId": "w-zao",
+       "pinyin": "zǎo",
+       "gloss": "early",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "！",
+       "tone": []
+      },
+      {
+       "t": "你",
+       "dictId": "w-ni",
+       "pinyin": "nǐ",
+       "gloss": "you",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "今天",
+       "dictId": "w-jintian",
+       "pinyin": "jīntiān",
+       "gloss": "today",
+       "tone": [
+        1,
+        1
+       ]
+      },
+      {
+       "t": "起床",
+       "dictId": "w-qichuang",
+       "pinyin": "qǐchuáng",
+       "gloss": "to get up",
+       "tone": [
+        3,
+        2
+       ]
+      },
+      {
+       "t": "很",
+       "dictId": "w-hen",
+       "pinyin": "hěn",
+       "gloss": "very",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "早",
+       "dictId": "w-zao",
+       "pinyin": "zǎo",
+       "gloss": "early",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "。",
+       "tone": []
+      }
+     ],
+     "en": "Morning! You got up very early today.",
+     "audioId": "aud-hsk1-23-dlg-01",
+     "speaker": "李明"
+    },
+    {
+     "id": "hsk1-23-dlg-02",
+     "zh": "我早上六点起床。七点吃早饭。",
+     "tokens": [
+      {
+       "t": "我",
+       "dictId": "w-wo",
+       "pinyin": "wǒ",
+       "gloss": "I",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "早上",
+       "dictId": "w-zaoshang",
+       "pinyin": "zǎoshang",
+       "gloss": "early morning",
+       "tone": [
+        3,
+        0
+       ]
+      },
+      {
+       "t": "六",
+       "dictId": "w-liu",
+       "pinyin": "liù",
+       "gloss": "six",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "点",
+       "dictId": "w-dian",
+       "pinyin": "diǎn",
+       "gloss": "o'clock (hour)",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "起床",
+       "dictId": "w-qichuang",
+       "pinyin": "qǐchuáng",
+       "gloss": "to get up",
+       "tone": [
+        3,
+        2
+       ]
+      },
+      {
+       "t": "。",
+       "tone": []
+      },
+      {
+       "t": "七",
+       "dictId": "w-qi",
+       "pinyin": "qī",
+       "gloss": "seven",
+       "tone": [
+        1
+       ]
+      },
+      {
+       "t": "点",
+       "dictId": "w-dian",
+       "pinyin": "diǎn",
+       "gloss": "o'clock (hour)",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "吃",
+       "dictId": "w-chi",
+       "pinyin": "chī",
+       "gloss": "to eat",
+       "tone": [
+        1
+       ]
+      },
+      {
+       "t": "早饭",
+       "dictId": "w-zaofan",
+       "pinyin": "zǎofàn",
+       "gloss": "breakfast",
+       "tone": [
+        3,
+        4
+       ]
+      },
+      {
+       "t": "。",
+       "tone": []
+      }
+     ],
+     "en": "I get up at six in the morning. I eat breakfast at seven.",
+     "audioId": "aud-hsk1-23-dlg-02",
+     "speaker": "Anna"
+    },
+    {
+     "id": "hsk1-23-dlg-03",
+     "zh": "你早饭吃什么？",
+     "tokens": [
+      {
+       "t": "你",
+       "dictId": "w-ni",
+       "pinyin": "nǐ",
+       "gloss": "you",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "早饭",
+       "dictId": "w-zaofan",
+       "pinyin": "zǎofàn",
+       "gloss": "breakfast",
+       "tone": [
+        3,
+        4
+       ]
+      },
+      {
+       "t": "吃",
+       "dictId": "w-chi",
+       "pinyin": "chī",
+       "gloss": "to eat",
+       "tone": [
+        1
+       ]
+      },
+      {
+       "t": "什么",
+       "dictId": "w-shenme",
+       "pinyin": "shénme",
+       "gloss": "what",
+       "tone": [
+        2,
+        0
+       ]
+      },
+      {
+       "t": "？",
+       "tone": []
+      }
+     ],
+     "en": "What do you eat for breakfast?",
+     "audioId": "aud-hsk1-23-dlg-03",
+     "speaker": "李明"
+    },
+    {
+     "id": "hsk1-23-dlg-04",
+     "zh": "我吃面包，喝咖啡。",
+     "tokens": [
+      {
+       "t": "我",
+       "dictId": "w-wo",
+       "pinyin": "wǒ",
+       "gloss": "I",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "吃",
+       "dictId": "w-chi",
+       "pinyin": "chī",
+       "gloss": "to eat",
+       "tone": [
+        1
+       ]
+      },
+      {
+       "t": "面包",
+       "dictId": "w-mianbao",
+       "pinyin": "miànbāo",
+       "gloss": "bread",
+       "tone": [
+        4,
+        1
+       ]
+      },
+      {
+       "t": "，",
+       "tone": []
+      },
+      {
+       "t": "喝",
+       "dictId": "w-he",
+       "pinyin": "hē",
+       "gloss": "to drink",
+       "tone": [
+        1
+       ]
+      },
+      {
+       "t": "咖啡",
+       "pinyin": "kāfēi",
+       "gloss": "coffee (bonus word)",
+       "tone": [
+        1,
+        1
+       ]
+      },
+      {
+       "t": "。",
+       "tone": []
+      }
+     ],
+     "en": "I eat bread and drink coffee.",
+     "audioId": "aud-hsk1-23-dlg-04",
+     "speaker": "Anna"
+    },
+    {
+     "id": "hsk1-23-dlg-05",
+     "zh": "我早上不吃早餐，中午吃午饭。",
+     "tokens": [
+      {
+       "t": "我",
+       "dictId": "w-wo",
+       "pinyin": "wǒ",
+       "gloss": "I",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "早上",
+       "dictId": "w-zaoshang",
+       "pinyin": "zǎoshang",
+       "gloss": "early morning",
+       "tone": [
+        3,
+        0
+       ]
+      },
+      {
+       "t": "不",
+       "dictId": "w-bu",
+       "pinyin": "bù",
+       "gloss": "not (negation)",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "吃",
+       "dictId": "w-chi",
+       "pinyin": "chī",
+       "gloss": "to eat",
+       "tone": [
+        1
+       ]
+      },
+      {
+       "t": "早餐",
+       "pinyin": "zǎocān",
+       "gloss": "breakfast (menu word) (bonus word)",
+       "tone": [
+        3,
+        1
+       ]
+      },
+      {
+       "t": "，",
+       "tone": []
+      },
+      {
+       "t": "中午",
+       "dictId": "w-zhongwu",
+       "pinyin": "zhōngwǔ",
+       "gloss": "noon",
+       "tone": [
+        1,
+        3
+       ]
+      },
+      {
+       "t": "吃",
+       "dictId": "w-chi",
+       "pinyin": "chī",
+       "gloss": "to eat",
+       "tone": [
+        1
+       ]
+      },
+      {
+       "t": "午饭",
+       "dictId": "w-wufan",
+       "pinyin": "wǔfàn",
+       "gloss": "lunch",
+       "tone": [
+        3,
+        4
+       ]
+      },
+      {
+       "t": "。",
+       "tone": []
+      }
+     ],
+     "en": "I do not eat breakfast in the morning; I eat lunch at noon.",
+     "audioId": "aud-hsk1-23-dlg-05",
+     "speaker": "李明"
+    },
+    {
+     "id": "hsk1-23-dlg-06",
+     "zh": "你晚上几点吃晚饭？",
+     "tokens": [
+      {
+       "t": "你",
+       "dictId": "w-ni",
+       "pinyin": "nǐ",
+       "gloss": "you",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "晚上",
+       "dictId": "w-wanshang",
+       "pinyin": "wǎnshang",
+       "gloss": "evening",
+       "tone": [
+        3,
+        0
+       ]
+      },
+      {
+       "t": "几",
+       "dictId": "w-ji",
+       "pinyin": "jǐ",
+       "gloss": "how many",
+       "tone": [
+        3
+       ],
+       "spokenPinyin": "jí",
+       "sandhiNote": "Two 3rd tones in a row: the first is spoken as a 2nd tone — 几点 jí diǎn."
+      },
+      {
+       "t": "点",
+       "dictId": "w-dian",
+       "pinyin": "diǎn",
+       "gloss": "o'clock (hour)",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "吃",
+       "dictId": "w-chi",
+       "pinyin": "chī",
+       "gloss": "to eat",
+       "tone": [
+        1
+       ]
+      },
+      {
+       "t": "晚饭",
+       "dictId": "w-wanfan",
+       "pinyin": "wǎnfàn",
+       "gloss": "dinner",
+       "tone": [
+        3,
+        4
+       ]
+      },
+      {
+       "t": "？",
+       "tone": []
+      }
+     ],
+     "en": "What time do you eat dinner in the evening?",
+     "audioId": "aud-hsk1-23-dlg-06",
+     "speaker": "Anna"
+    },
+    {
+     "id": "hsk1-23-dlg-07",
+     "zh": "我晚上七点吃晚饭，十一点去睡了。",
+     "tokens": [
+      {
+       "t": "我",
+       "dictId": "w-wo",
+       "pinyin": "wǒ",
+       "gloss": "I",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "晚上",
+       "dictId": "w-wanshang",
+       "pinyin": "wǎnshang",
+       "gloss": "evening",
+       "tone": [
+        3,
+        0
+       ]
+      },
+      {
+       "t": "七",
+       "dictId": "w-qi",
+       "pinyin": "qī",
+       "gloss": "seven",
+       "tone": [
+        1
+       ]
+      },
+      {
+       "t": "点",
+       "dictId": "w-dian",
+       "pinyin": "diǎn",
+       "gloss": "o'clock (hour)",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "吃",
+       "dictId": "w-chi",
+       "pinyin": "chī",
+       "gloss": "to eat",
+       "tone": [
+        1
+       ]
+      },
+      {
+       "t": "晚饭",
+       "dictId": "w-wanfan",
+       "pinyin": "wǎnfàn",
+       "gloss": "dinner",
+       "tone": [
+        3,
+        4
+       ]
+      },
+      {
+       "t": "，",
+       "tone": []
+      },
+      {
+       "t": "十",
+       "dictId": "w-shi",
+       "pinyin": "shí",
+       "gloss": "ten",
+       "tone": [
+        2
+       ]
+      },
+      {
+       "t": "一",
+       "dictId": "w-yi",
+       "pinyin": "yī",
+       "gloss": "one",
+       "tone": [
+        1
+       ]
+      },
+      {
+       "t": "点",
+       "dictId": "w-dian",
+       "pinyin": "diǎn",
+       "gloss": "o'clock (hour)",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "去",
+       "dictId": "w-qu",
+       "pinyin": "qù",
+       "gloss": "to go",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "睡",
+       "dictId": "w-shui-2",
+       "pinyin": "shuì",
+       "gloss": "to sleep",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "了",
+       "dictId": "w-le",
+       "pinyin": "le",
+       "gloss": "particle marking completion or a new situation",
+       "tone": [
+        0
+       ]
+      },
+      {
+       "t": "。",
+       "tone": []
+      }
+     ],
+     "en": "I eat dinner at seven in the evening, and go to bed at eleven.",
+     "audioId": "aud-hsk1-23-dlg-07",
+     "speaker": "李明"
+    },
+    {
+     "id": "hsk1-23-dlg-08",
+     "zh": "十一点很晚！我十点睡觉，睡八个小时。星期六我休息。",
+     "tokens": [
+      {
+       "t": "十",
+       "dictId": "w-shi",
+       "pinyin": "shí",
+       "gloss": "ten",
+       "tone": [
+        2
+       ]
+      },
+      {
+       "t": "一",
+       "dictId": "w-yi",
+       "pinyin": "yī",
+       "gloss": "one",
+       "tone": [
+        1
+       ]
+      },
+      {
+       "t": "点",
+       "dictId": "w-dian",
+       "pinyin": "diǎn",
+       "gloss": "o'clock (hour)",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "很",
+       "dictId": "w-hen",
+       "pinyin": "hěn",
+       "gloss": "very",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "晚",
+       "dictId": "w-wan-2",
+       "pinyin": "wǎn",
+       "gloss": "late",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "！",
+       "tone": []
+      },
+      {
+       "t": "我",
+       "dictId": "w-wo",
+       "pinyin": "wǒ",
+       "gloss": "I",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "十",
+       "dictId": "w-shi",
+       "pinyin": "shí",
+       "gloss": "ten",
+       "tone": [
+        2
+       ]
+      },
+      {
+       "t": "点",
+       "dictId": "w-dian",
+       "pinyin": "diǎn",
+       "gloss": "o'clock (hour)",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "睡觉",
+       "dictId": "w-shuijiao",
+       "pinyin": "shuìjiào",
+       "gloss": "to sleep",
+       "tone": [
+        4,
+        4
+       ]
+      },
+      {
+       "t": "，",
+       "tone": []
+      },
+      {
+       "t": "睡",
+       "dictId": "w-shui-2",
+       "pinyin": "shuì",
+       "gloss": "to sleep",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "八",
+       "dictId": "w-ba",
+       "pinyin": "bā",
+       "gloss": "eight",
+       "tone": [
+        1
+       ]
+      },
+      {
+       "t": "个",
+       "dictId": "w-ge-2",
+       "pinyin": "gè",
+       "gloss": "general measure word",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "小时",
+       "dictId": "w-xiaoshi",
+       "pinyin": "xiǎoshí",
+       "gloss": "hour",
+       "tone": [
+        3,
+        2
+       ]
+      },
+      {
+       "t": "。",
+       "tone": []
+      },
+      {
+       "t": "星期",
+       "dictId": "w-xingqi",
+       "pinyin": "xīngqī",
+       "gloss": "week",
+       "tone": [
+        1,
+        1
+       ]
+      },
+      {
+       "t": "六",
+       "dictId": "w-liu",
+       "pinyin": "liù",
+       "gloss": "six",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "我",
+       "dictId": "w-wo",
+       "pinyin": "wǒ",
+       "gloss": "I",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "休息",
+       "dictId": "w-xiuxi",
+       "pinyin": "xiūxi",
+       "gloss": "to rest",
+       "tone": [
+        1,
+        0
+       ]
+      },
+      {
+       "t": "。",
+       "tone": []
+      }
+     ],
+     "en": "Eleven is very late! I go to bed at ten and sleep eight hours. On Saturdays I rest.",
+     "audioId": "aud-hsk1-23-dlg-08",
+     "speaker": "Anna"
+    }
+   ]
+  },
+  {
+   "id": "hsk1-23-blk-vocab",
+   "type": "vocab",
+   "titleEn": "New words",
+   "wordIds": [
+    "w-zao",
+    "w-zaofan",
+    "w-wufan",
+    "w-wanfan",
+    "w-wan-2",
+    "w-qichuang",
+    "w-shui-2",
+    "w-shuijiao",
+    "w-xiuxi"
+   ]
+  },
+  {
+   "id": "hsk1-23-blk-grammar",
+   "type": "grammar",
+   "titleEn": "Grammar: your day, in time order",
+   "grammarPointId": "g-daily-routine",
+   "explainEn": "Routines run time first, then action: 我早上六点起床 (morning, six o'clock, get up). 早 zǎo alone is both the greeting (morning!) and early: 起床很早. Its partner 晚 wǎn is late: 十一点很晚. Meals are 早饭/午饭/晚饭; menus and hotels write 早餐 for breakfast. 睡觉 shuìjiào names the activity (sleep), while announcing bedtime people say 我去睡了 (I am going to bed now) — 我要睡觉 sounds like a child protesting. 睡 alone takes a duration: 睡八个小时. 休息 xiūxi is to rest or take a break.",
+   "pattern": "time + 起床/吃早饭/吃午饭/吃晚饭/睡觉 · 我去睡了 (announcing bedtime)",
+   "examples": [
+    {
+     "id": "hsk1-23-gr-01",
+     "zh": "我六点起床，七点吃早饭。",
+     "tokens": [
+      {
+       "t": "我",
+       "dictId": "w-wo",
+       "pinyin": "wǒ",
+       "gloss": "I",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "六",
+       "dictId": "w-liu",
+       "pinyin": "liù",
+       "gloss": "six",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "点",
+       "dictId": "w-dian",
+       "pinyin": "diǎn",
+       "gloss": "o'clock (hour)",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "起床",
+       "dictId": "w-qichuang",
+       "pinyin": "qǐchuáng",
+       "gloss": "to get up",
+       "tone": [
+        3,
+        2
+       ]
+      },
+      {
+       "t": "，",
+       "tone": []
+      },
+      {
+       "t": "七",
+       "dictId": "w-qi",
+       "pinyin": "qī",
+       "gloss": "seven",
+       "tone": [
+        1
+       ]
+      },
+      {
+       "t": "点",
+       "dictId": "w-dian",
+       "pinyin": "diǎn",
+       "gloss": "o'clock (hour)",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "吃",
+       "dictId": "w-chi",
+       "pinyin": "chī",
+       "gloss": "to eat",
+       "tone": [
+        1
+       ]
+      },
+      {
+       "t": "早饭",
+       "dictId": "w-zaofan",
+       "pinyin": "zǎofàn",
+       "gloss": "breakfast",
+       "tone": [
+        3,
+        4
+       ]
+      },
+      {
+       "t": "。",
+       "tone": []
+      }
+     ],
+     "en": "I get up at six and eat breakfast at seven.",
+     "audioId": "aud-hsk1-23-gr-01"
+    },
+    {
+     "id": "hsk1-23-gr-02",
+     "zh": "我晚上十点睡觉。",
+     "tokens": [
+      {
+       "t": "我",
+       "dictId": "w-wo",
+       "pinyin": "wǒ",
+       "gloss": "I",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "晚上",
+       "dictId": "w-wanshang",
+       "pinyin": "wǎnshang",
+       "gloss": "evening",
+       "tone": [
+        3,
+        0
+       ]
+      },
+      {
+       "t": "十",
+       "dictId": "w-shi",
+       "pinyin": "shí",
+       "gloss": "ten",
+       "tone": [
+        2
+       ]
+      },
+      {
+       "t": "点",
+       "dictId": "w-dian",
+       "pinyin": "diǎn",
+       "gloss": "o'clock (hour)",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "睡觉",
+       "dictId": "w-shuijiao",
+       "pinyin": "shuìjiào",
+       "gloss": "to sleep",
+       "tone": [
+        4,
+        4
+       ]
+      },
+      {
+       "t": "。",
+       "tone": []
+      }
+     ],
+     "en": "I go to bed at ten in the evening.",
+     "audioId": "aud-hsk1-23-gr-02"
+    },
+    {
+     "id": "hsk1-23-gr-03",
+     "zh": "星期六我休息，不上班。",
+     "tokens": [
+      {
+       "t": "星期",
+       "dictId": "w-xingqi",
+       "pinyin": "xīngqī",
+       "gloss": "week",
+       "tone": [
+        1,
+        1
+       ]
+      },
+      {
+       "t": "六",
+       "dictId": "w-liu",
+       "pinyin": "liù",
+       "gloss": "six",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "我",
+       "dictId": "w-wo",
+       "pinyin": "wǒ",
+       "gloss": "I",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "休息",
+       "dictId": "w-xiuxi",
+       "pinyin": "xiūxi",
+       "gloss": "to rest",
+       "tone": [
+        1,
+        0
+       ]
+      },
+      {
+       "t": "，",
+       "tone": []
+      },
+      {
+       "t": "不",
+       "dictId": "w-bu",
+       "pinyin": "bù",
+       "gloss": "not (negation)",
+       "tone": [
+        4
+       ],
+       "spokenPinyin": "bú",
+       "sandhiNote": "不 is bù, but before a 4th tone it is spoken bú."
+      },
+      {
+       "t": "上班",
+       "dictId": "w-shangban",
+       "pinyin": "shàngbān",
+       "gloss": "to go to work",
+       "tone": [
+        4,
+        1
+       ]
+      },
+      {
+       "t": "。",
+       "tone": []
+      }
+     ],
+     "en": "On Saturdays I rest and do not go to work.",
+     "audioId": "aud-hsk1-23-gr-03"
+    }
+   ],
+   "items": [
+    {
+     "id": "hsk1-23-gr-d1",
+     "kind": "fill-blank",
+     "promptEn": "我晚上十点 ___。(go to bed)",
+     "options": [
+      "睡觉",
+      "起床",
+      "早饭"
+     ],
+     "answer": "睡觉",
+     "dictId": "w-shuijiao"
+    },
+    {
+     "id": "hsk1-23-gr-d2",
+     "kind": "choose-meaning",
+     "promptEn": "A colleague says 早！ in the morning. It means…",
+     "options": [
+      "Morning!",
+      "Too early!",
+      "Breakfast!"
+     ],
+     "answer": "Morning!",
+     "dictId": "w-zao",
+     "explainEn": "Among colleagues, 早 alone is the normal greeting."
+    }
+   ]
+  },
+  {
+   "id": "hsk1-23-blk-listening",
+   "type": "listening",
+   "titleEn": "Listening",
+   "items": [
+    {
+     "id": "hsk1-23-l1",
+     "kind": "choose-meaning",
+     "promptEn": "When does she get up?",
+     "options": [
+      "six in the morning",
+      "seven in the morning",
+      "ten in the evening"
+     ],
+     "answer": "six in the morning",
+     "dictId": "w-qichuang",
+     "sentence": {
+      "id": "hsk1-23-ls-01",
+      "zh": "我早上六点起床。",
+      "tokens": [
+       {
+        "t": "我",
+        "dictId": "w-wo",
+        "pinyin": "wǒ",
+        "gloss": "I",
+        "tone": [
+         3
+        ]
+       },
+       {
+        "t": "早上",
+        "dictId": "w-zaoshang",
+        "pinyin": "zǎoshang",
+        "gloss": "early morning",
+        "tone": [
+         3,
+         0
+        ]
+       },
+       {
+        "t": "六",
+        "dictId": "w-liu",
+        "pinyin": "liù",
+        "gloss": "six",
+        "tone": [
+         4
+        ]
+       },
+       {
+        "t": "点",
+        "dictId": "w-dian",
+        "pinyin": "diǎn",
+        "gloss": "o'clock (hour)",
+        "tone": [
+         3
+        ]
+       },
+       {
+        "t": "起床",
+        "dictId": "w-qichuang",
+        "pinyin": "qǐchuáng",
+        "gloss": "to get up",
+        "tone": [
+         3,
+         2
+        ]
+       },
+       {
+        "t": "。",
+        "tone": []
+       }
+      ],
+      "en": "I get up at six in the morning.",
+      "audioId": "aud-hsk1-23-ls-01",
+      "speaker": "Anna"
+     }
+    },
+    {
+     "id": "hsk1-23-l2",
+     "kind": "choose-meaning",
+     "promptEn": "What does he eat?",
+     "options": [
+      "no breakfast, lunch at noon",
+      "bread and coffee",
+      "dinner at seven"
+     ],
+     "answer": "no breakfast, lunch at noon",
+     "dictId": "w-wufan",
+     "sentence": {
+      "id": "hsk1-23-ls-02",
+      "zh": "我早上不吃早饭，中午吃午饭。",
+      "tokens": [
+       {
+        "t": "我",
+        "dictId": "w-wo",
+        "pinyin": "wǒ",
+        "gloss": "I",
+        "tone": [
+         3
+        ]
+       },
+       {
+        "t": "早上",
+        "dictId": "w-zaoshang",
+        "pinyin": "zǎoshang",
+        "gloss": "early morning",
+        "tone": [
+         3,
+         0
+        ]
+       },
+       {
+        "t": "不",
+        "dictId": "w-bu",
+        "pinyin": "bù",
+        "gloss": "not (negation)",
+        "tone": [
+         4
+        ]
+       },
+       {
+        "t": "吃",
+        "dictId": "w-chi",
+        "pinyin": "chī",
+        "gloss": "to eat",
+        "tone": [
+         1
+        ]
+       },
+       {
+        "t": "早饭",
+        "dictId": "w-zaofan",
+        "pinyin": "zǎofàn",
+        "gloss": "breakfast",
+        "tone": [
+         3,
+         4
+        ]
+       },
+       {
+        "t": "，",
+        "tone": []
+       },
+       {
+        "t": "中午",
+        "dictId": "w-zhongwu",
+        "pinyin": "zhōngwǔ",
+        "gloss": "noon",
+        "tone": [
+         1,
+         3
+        ]
+       },
+       {
+        "t": "吃",
+        "dictId": "w-chi",
+        "pinyin": "chī",
+        "gloss": "to eat",
+        "tone": [
+         1
+        ]
+       },
+       {
+        "t": "午饭",
+        "dictId": "w-wufan",
+        "pinyin": "wǔfàn",
+        "gloss": "lunch",
+        "tone": [
+         3,
+         4
+        ]
+       },
+       {
+        "t": "。",
+        "tone": []
+       }
+      ],
+      "en": "I do not eat breakfast in the morning; I eat lunch at noon.",
+      "audioId": "aud-hsk1-23-ls-02",
+      "speaker": "李明"
+     }
+    },
+    {
+     "id": "hsk1-23-l3",
+     "kind": "choose-meaning",
+     "promptEn": "When does he go to bed?",
+     "options": [
+      "eleven, very late",
+      "ten, eight hours",
+      "seven in the evening"
+     ],
+     "answer": "eleven, very late",
+     "dictId": "w-wan-2",
+     "sentence": {
+      "id": "hsk1-23-ls-03",
+      "zh": "我十一点去睡了。",
+      "tokens": [
+       {
+        "t": "我",
+        "dictId": "w-wo",
+        "pinyin": "wǒ",
+        "gloss": "I",
+        "tone": [
+         3
+        ]
+       },
+       {
+        "t": "十",
+        "dictId": "w-shi",
+        "pinyin": "shí",
+        "gloss": "ten",
+        "tone": [
+         2
+        ]
+       },
+       {
+        "t": "一",
+        "dictId": "w-yi",
+        "pinyin": "yī",
+        "gloss": "one",
+        "tone": [
+         1
+        ]
+       },
+       {
+        "t": "点",
+        "dictId": "w-dian",
+        "pinyin": "diǎn",
+        "gloss": "o'clock (hour)",
+        "tone": [
+         3
+        ]
+       },
+       {
+        "t": "去",
+        "dictId": "w-qu",
+        "pinyin": "qù",
+        "gloss": "to go",
+        "tone": [
+         4
+        ]
+       },
+       {
+        "t": "睡",
+        "dictId": "w-shui-2",
+        "pinyin": "shuì",
+        "gloss": "to sleep",
+        "tone": [
+         4
+        ]
+       },
+       {
+        "t": "了",
+        "dictId": "w-le",
+        "pinyin": "le",
+        "gloss": "particle marking completion or a new situation",
+        "tone": [
+         0
+        ]
+       },
+       {
+        "t": "。",
+        "tone": []
+       }
+      ],
+      "en": "I go to bed at eleven.",
+      "audioId": "aud-hsk1-23-ls-03",
+      "speaker": "李明"
+     }
+    }
+   ]
+  },
+  {
+   "id": "hsk1-23-blk-speaking",
+   "type": "speaking",
+   "titleEn": "Speaking: shadow and compare",
+   "sentenceIds": [
+    "hsk1-23-dlg-02",
+    "hsk1-23-dlg-08"
+   ]
+  },
+  {
+   "id": "hsk1-23-blk-roleplay",
+   "type": "roleplay",
+   "titleEn": "Roleplay: your routine",
+   "sceneEn": "Li Ming asks about your day. You get up at six and go to bed at ten.",
+   "startNodeId": "n1",
+   "nodes": [
+    {
+     "id": "n1",
+     "speaker": "npc",
+     "sentence": {
+      "id": "hsk1-23-rp-01",
+      "zh": "你几点起床？",
+      "tokens": [
+       {
+        "t": "你",
+        "dictId": "w-ni",
+        "pinyin": "nǐ",
+        "gloss": "you",
+        "tone": [
+         3
+        ]
+       },
+       {
+        "t": "几",
+        "dictId": "w-ji",
+        "pinyin": "jǐ",
+        "gloss": "how many",
+        "tone": [
+         3
+        ]
+       },
+       {
+        "t": "点",
+        "dictId": "w-dian",
+        "pinyin": "diǎn",
+        "gloss": "o'clock (hour)",
+        "tone": [
+         3
+        ]
+       },
+       {
+        "t": "起床",
+        "dictId": "w-qichuang",
+        "pinyin": "qǐchuáng",
+        "gloss": "to get up",
+        "tone": [
+         3,
+         2
+        ]
+       },
+       {
+        "t": "？",
+        "tone": []
+       }
+      ],
+      "en": "What time do you get up?",
+      "audioId": "aud-hsk1-23-rp-01",
+      "speaker": "李明"
+     },
+     "next": "n2"
+    },
+    {
+     "id": "n2",
+     "speaker": "learner",
+     "promptEn": "Say you get up at six in the morning.",
+     "speakMode": "choice-then-record",
+     "choices": [
+      {
+       "id": "c1",
+       "correct": true,
+       "feedbackEn": "Time first, then action. A routine you can set a clock by.",
+       "next": "n3",
+       "sentence": {
+        "id": "hsk1-23-rp-02",
+        "zh": "我早上六点起床。",
+        "tokens": [
+         {
+          "t": "我",
+          "dictId": "w-wo",
+          "pinyin": "wǒ",
+          "gloss": "I",
+          "tone": [
+           3
+          ]
+         },
+         {
+          "t": "早上",
+          "dictId": "w-zaoshang",
+          "pinyin": "zǎoshang",
+          "gloss": "early morning",
+          "tone": [
+           3,
+           0
+          ]
+         },
+         {
+          "t": "六",
+          "dictId": "w-liu",
+          "pinyin": "liù",
+          "gloss": "six",
+          "tone": [
+           4
+          ]
+         },
+         {
+          "t": "点",
+          "dictId": "w-dian",
+          "pinyin": "diǎn",
+          "gloss": "o'clock (hour)",
+          "tone": [
+           3
+          ]
+         },
+         {
+          "t": "起床",
+          "dictId": "w-qichuang",
+          "pinyin": "qǐchuáng",
+          "gloss": "to get up",
+          "tone": [
+           3,
+           2
+          ]
+         },
+         {
+          "t": "。",
+          "tone": []
+         }
+        ],
+        "en": "I get up at six in the morning.",
+        "audioId": "aud-hsk1-23-rp-02",
+        "speaker": "Anna"
+       }
+      },
+      {
+       "id": "c2",
+       "correct": false,
+       "feedbackEn": "我起床早上六点 gets up before the morning arrives. Chinese runs time first: 早上六点起床.",
+       "next": "n2",
+       "sentence": {
+        "id": "hsk1-23-rp-03",
+        "zh": "我起床早上六点。",
+        "tokens": [
+         {
+          "t": "我",
+          "dictId": "w-wo",
+          "pinyin": "wǒ",
+          "gloss": "I",
+          "tone": [
+           3
+          ]
+         },
+         {
+          "t": "起床",
+          "dictId": "w-qichuang",
+          "pinyin": "qǐchuáng",
+          "gloss": "to get up",
+          "tone": [
+           3,
+           2
+          ]
+         },
+         {
+          "t": "早上",
+          "dictId": "w-zaoshang",
+          "pinyin": "zǎoshang",
+          "gloss": "early morning",
+          "tone": [
+           3,
+           0
+          ]
+         },
+         {
+          "t": "六",
+          "dictId": "w-liu",
+          "pinyin": "liù",
+          "gloss": "six",
+          "tone": [
+           4
+          ]
+         },
+         {
+          "t": "点",
+          "dictId": "w-dian",
+          "pinyin": "diǎn",
+          "gloss": "o'clock (hour)",
+          "tone": [
+           3
+          ]
+         },
+         {
+          "t": "。",
+          "tone": []
+         }
+        ],
+        "en": "(word order error)",
+        "audioId": "aud-hsk1-23-rp-03",
+        "speaker": "Anna"
+       }
+      }
+     ]
+    },
+    {
+     "id": "n3",
+     "speaker": "npc",
+     "sentence": {
+      "id": "hsk1-23-rp-04",
+      "zh": "你几点睡觉？",
+      "tokens": [
+       {
+        "t": "你",
+        "dictId": "w-ni",
+        "pinyin": "nǐ",
+        "gloss": "you",
+        "tone": [
+         3
+        ]
+       },
+       {
+        "t": "几",
+        "dictId": "w-ji",
+        "pinyin": "jǐ",
+        "gloss": "how many",
+        "tone": [
+         3
+        ]
+       },
+       {
+        "t": "点",
+        "dictId": "w-dian",
+        "pinyin": "diǎn",
+        "gloss": "o'clock (hour)",
+        "tone": [
+         3
+        ]
+       },
+       {
+        "t": "睡觉",
+        "dictId": "w-shuijiao",
+        "pinyin": "shuìjiào",
+        "gloss": "to sleep",
+        "tone": [
+         4,
+         4
+        ]
+       },
+       {
+        "t": "？",
+        "tone": []
+       }
+      ],
+      "en": "What time do you go to bed?",
+      "audioId": "aud-hsk1-23-rp-04",
+      "speaker": "李明"
+     },
+     "next": "n4"
+    },
+    {
+     "id": "n4",
+     "speaker": "learner",
+     "promptEn": "Say you go to bed at ten and sleep eight hours.",
+     "speakMode": "choice-then-record",
+     "choices": [
+      {
+       "id": "c1",
+       "correct": true,
+       "feedbackEn": "睡觉 for bedtime, 睡 plus duration for the eight hours. Perfect.",
+       "next": "end",
+       "sentence": {
+        "id": "hsk1-23-rp-05",
+        "zh": "我十点睡觉，睡八个小时。",
+        "tokens": [
+         {
+          "t": "我",
+          "dictId": "w-wo",
+          "pinyin": "wǒ",
+          "gloss": "I",
+          "tone": [
+           3
+          ]
+         },
+         {
+          "t": "十",
+          "dictId": "w-shi",
+          "pinyin": "shí",
+          "gloss": "ten",
+          "tone": [
+           2
+          ]
+         },
+         {
+          "t": "点",
+          "dictId": "w-dian",
+          "pinyin": "diǎn",
+          "gloss": "o'clock (hour)",
+          "tone": [
+           3
+          ]
+         },
+         {
+          "t": "睡觉",
+          "dictId": "w-shuijiao",
+          "pinyin": "shuìjiào",
+          "gloss": "to sleep",
+          "tone": [
+           4,
+           4
+          ]
+         },
+         {
+          "t": "，",
+          "tone": []
+         },
+         {
+          "t": "睡",
+          "dictId": "w-shui-2",
+          "pinyin": "shuì",
+          "gloss": "to sleep",
+          "tone": [
+           4
+          ]
+         },
+         {
+          "t": "八",
+          "dictId": "w-ba",
+          "pinyin": "bā",
+          "gloss": "eight",
+          "tone": [
+           1
+          ]
+         },
+         {
+          "t": "个",
+          "dictId": "w-ge-2",
+          "pinyin": "gè",
+          "gloss": "general measure word",
+          "tone": [
+           4
+          ]
+         },
+         {
+          "t": "小时",
+          "dictId": "w-xiaoshi",
+          "pinyin": "xiǎoshí",
+          "gloss": "hour",
+          "tone": [
+           3,
+           2
+          ]
+         },
+         {
+          "t": "。",
+          "tone": []
+         }
+        ],
+        "en": "I go to bed at ten and sleep eight hours.",
+        "audioId": "aud-hsk1-23-rp-05",
+        "speaker": "Anna"
+       }
+      },
+      {
+       "id": "c2",
+       "correct": false,
+       "feedbackEn": "我睡觉十点 sleeps the ten o clock itself. Time before action: 十点睡觉.",
+       "next": "n4",
+       "sentence": {
+        "id": "hsk1-23-rp-06",
+        "zh": "我睡觉十点。",
+        "tokens": [
+         {
+          "t": "我",
+          "dictId": "w-wo",
+          "pinyin": "wǒ",
+          "gloss": "I",
+          "tone": [
+           3
+          ]
+         },
+         {
+          "t": "睡觉",
+          "dictId": "w-shuijiao",
+          "pinyin": "shuìjiào",
+          "gloss": "to sleep",
+          "tone": [
+           4,
+           4
+          ]
+         },
+         {
+          "t": "十",
+          "dictId": "w-shi",
+          "pinyin": "shí",
+          "gloss": "ten",
+          "tone": [
+           2
+          ]
+         },
+         {
+          "t": "点",
+          "dictId": "w-dian",
+          "pinyin": "diǎn",
+          "gloss": "o'clock (hour)",
+          "tone": [
+           3
+          ]
+         },
+         {
+          "t": "。",
+          "tone": []
+         }
+        ],
+        "en": "(word order error)",
+        "audioId": "aud-hsk1-23-rp-06",
+        "speaker": "Anna"
+       }
+      }
+     ]
+    },
+    {
+     "id": "end",
+     "speaker": "system",
+     "summaryEn": "You described your whole day — up at six, meals, bed at ten."
+    }
+   ]
+  },
+  {
+   "id": "hsk1-23-blk-writing",
+   "type": "writing",
+   "titleEn": "Writing: stroke order (optional)",
+   "charIds": [
+    "早",
+    "晚",
+    "睡",
+    "休"
+   ],
+   "mode": "trace"
+  },
+  {
+   "id": "hsk1-23-blk-quiz",
+   "type": "quiz",
+   "titleEn": "Lesson check",
+   "items": [
+    {
+     "id": "hsk1-23-q1",
+     "kind": "choose-meaning",
+     "promptEn": "起床 means…",
+     "options": [
+      "to get up",
+      "to go to bed",
+      "to rest"
+     ],
+     "answer": "to get up",
+     "dictId": "w-qichuang"
+    },
+    {
+     "id": "hsk1-23-q2",
+     "kind": "choose-meaning",
+     "promptEn": "午饭 means…",
+     "options": [
+      "lunch",
+      "breakfast",
+      "dinner"
+     ],
+     "answer": "lunch",
+     "dictId": "w-wufan"
+    },
+    {
+     "id": "hsk1-23-q3",
+     "kind": "fill-blank",
+     "promptEn": "我七点吃 ___。(breakfast)",
+     "options": [
+      "早饭",
+      "晚饭",
+      "睡觉"
+     ],
+     "answer": "早饭",
+     "dictId": "w-zaofan"
+    },
+    {
+     "id": "hsk1-23-q4",
+     "kind": "choose-pinyin",
+     "promptEn": "休息 (to rest) is pronounced…",
+     "options": [
+      "xiūxi",
+      "xiùxi",
+      "shūxi"
+     ],
+     "answer": "xiūxi",
+     "dictId": "w-xiuxi"
+    },
+    {
+     "id": "hsk1-23-q5",
+     "kind": "choose-meaning",
+     "promptEn": "十一点很晚 means…",
+     "options": [
+      "Eleven is very late",
+      "Eleven is very early",
+      "I sleep at eleven"
+     ],
+     "answer": "Eleven is very late",
+     "dictId": "w-wan-2"
+    }
+   ]
+  }
+ ]
+}

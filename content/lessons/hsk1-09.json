@@ -1,0 +1,1810 @@
+{
+ "schemaVersion": 1,
+ "contentVersion": "2026-12-29-m2-batch3",
+ "lessonId": "hsk1-09",
+ "stage": "hsk1",
+ "order": 109,
+ "titleEn": "Getting around",
+ "titleZh": "坐高铁去上海",
+ "canDoEn": "Talk about trips: going, coming back, and how you travel.",
+ "newWordIds": [
+  "w-qu",
+  "w-lai",
+  "w-hui",
+  "w-zuo",
+  "w-che",
+  "w-chuzuche",
+  "w-huoche",
+  "w-feiji",
+  "w-kaiche",
+  "w-dao"
+ ],
+ "newCharIds": [
+  "去",
+  "来",
+  "回",
+  "坐",
+  "车",
+  "出",
+  "租",
+  "火",
+  "飞",
+  "机",
+  "开",
+  "到"
+ ],
+ "grammarPointIds": [
+  "g-qu-lai"
+ ],
+ "cultureNote": "出租车 names the vehicle, but daily plans use the verb 打车, to hail a ride, usually by app. 网约车 is the ride-hailing car itself. People rarely flag taxis at the kerb now.",
+ "blocks": [
+  {
+   "id": "hsk1-09-blk-dialogue",
+   "type": "dialogue",
+   "titleEn": "Dialogue: a day trip to Shanghai",
+   "sceneEn": "Anna and Li Ming plan tomorrow's day trip. Bonus words: 高铁 gāotiě = high-speed rail, 打车 dǎ chē = hail a ride / take a taxi.",
+   "sentences": [
+    {
+     "id": "hsk1-09-dlg-01",
+     "zh": "明天我们去上海，好吗？",
+     "tokens": [
+      {
+       "t": "明天",
+       "dictId": "w-mingtian",
+       "pinyin": "míngtiān",
+       "gloss": "tomorrow",
+       "tone": [
+        2,
+        1
+       ]
+      },
+      {
+       "t": "我们",
+       "dictId": "w-women",
+       "pinyin": "wǒmen",
+       "gloss": "we",
+       "tone": [
+        3,
+        0
+       ]
+      },
+      {
+       "t": "去",
+       "dictId": "w-qu",
+       "pinyin": "qù",
+       "gloss": "to go",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "上海",
+       "pinyin": "Shànghǎi",
+       "gloss": "上海 (name)",
+       "tone": [
+        4,
+        3
+       ]
+      },
+      {
+       "t": "，",
+       "tone": []
+      },
+      {
+       "t": "好",
+       "dictId": "w-hao",
+       "pinyin": "hǎo",
+       "gloss": "good",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "吗",
+       "dictId": "w-ma",
+       "pinyin": "ma",
+       "gloss": "question particle",
+       "tone": [
+        0
+       ]
+      },
+      {
+       "t": "？",
+       "tone": []
+      }
+     ],
+     "en": "Shall we go to Shanghai tomorrow?",
+     "audioId": "aud-hsk1-09-dlg-01",
+     "speaker": "李明"
+    },
+    {
+     "id": "hsk1-09-dlg-02",
+     "zh": "好。我们坐高铁去吗？",
+     "tokens": [
+      {
+       "t": "好",
+       "dictId": "w-hao",
+       "pinyin": "hǎo",
+       "gloss": "good",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "。",
+       "tone": []
+      },
+      {
+       "t": "我们",
+       "dictId": "w-women",
+       "pinyin": "wǒmen",
+       "gloss": "we",
+       "tone": [
+        3,
+        0
+       ]
+      },
+      {
+       "t": "坐",
+       "dictId": "w-zuo",
+       "pinyin": "zuò",
+       "gloss": "to sit",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "高铁",
+       "pinyin": "gāotiě",
+       "gloss": "high-speed rail (bonus word)",
+       "tone": [
+        1,
+        3
+       ]
+      },
+      {
+       "t": "去",
+       "dictId": "w-qu",
+       "pinyin": "qù",
+       "gloss": "to go",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "吗",
+       "dictId": "w-ma",
+       "pinyin": "ma",
+       "gloss": "question particle",
+       "tone": [
+        0
+       ]
+      },
+      {
+       "t": "？",
+       "tone": []
+      }
+     ],
+     "en": "OK. Are we going by high-speed rail?",
+     "audioId": "aud-hsk1-09-dlg-02",
+     "speaker": "Anna"
+    },
+    {
+     "id": "hsk1-09-dlg-03",
+     "zh": "坐高铁去，两个小时到。",
+     "tokens": [
+      {
+       "t": "坐",
+       "dictId": "w-zuo",
+       "pinyin": "zuò",
+       "gloss": "to sit",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "高铁",
+       "pinyin": "gāotiě",
+       "gloss": "high-speed rail (bonus word)",
+       "tone": [
+        1,
+        3
+       ]
+      },
+      {
+       "t": "去",
+       "dictId": "w-qu",
+       "pinyin": "qù",
+       "gloss": "to go",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "，",
+       "tone": []
+      },
+      {
+       "t": "两",
+       "dictId": "w-liang",
+       "pinyin": "liǎng",
+       "gloss": "two (for quantities)",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "个",
+       "dictId": "w-ge-2",
+       "pinyin": "gè",
+       "gloss": "general measure word",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "小时",
+       "dictId": "w-xiaoshi",
+       "pinyin": "xiǎoshí",
+       "gloss": "hour",
+       "tone": [
+        3,
+        2
+       ]
+      },
+      {
+       "t": "到",
+       "dictId": "w-dao",
+       "pinyin": "dào",
+       "gloss": "to arrive",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "。",
+       "tone": []
+      }
+     ],
+     "en": "By high-speed rail — two hours to get there.",
+     "audioId": "aud-hsk1-09-dlg-03",
+     "speaker": "李明"
+    },
+    {
+     "id": "hsk1-09-dlg-04",
+     "zh": "我们几点到上海？",
+     "tokens": [
+      {
+       "t": "我们",
+       "dictId": "w-women",
+       "pinyin": "wǒmen",
+       "gloss": "we",
+       "tone": [
+        3,
+        0
+       ]
+      },
+      {
+       "t": "几",
+       "dictId": "w-ji",
+       "pinyin": "jǐ",
+       "gloss": "how many",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "点",
+       "dictId": "w-dian",
+       "pinyin": "diǎn",
+       "gloss": "o'clock (hour)",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "到",
+       "dictId": "w-dao",
+       "pinyin": "dào",
+       "gloss": "to arrive",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "上海",
+       "pinyin": "Shànghǎi",
+       "gloss": "上海 (name)",
+       "tone": [
+        4,
+        3
+       ]
+      },
+      {
+       "t": "？",
+       "tone": []
+      }
+     ],
+     "en": "What time do we arrive in Shanghai?",
+     "audioId": "aud-hsk1-09-dlg-04",
+     "speaker": "Anna"
+    },
+    {
+     "id": "hsk1-09-dlg-05",
+     "zh": "上午十点到。明天早上七点，我们打车去坐高铁。",
+     "tokens": [
+      {
+       "t": "上午",
+       "dictId": "w-shangwu",
+       "pinyin": "shàngwǔ",
+       "gloss": "morning (before noon)",
+       "tone": [
+        4,
+        3
+       ]
+      },
+      {
+       "t": "十",
+       "dictId": "w-shi",
+       "pinyin": "shí",
+       "gloss": "ten",
+       "tone": [
+        2
+       ]
+      },
+      {
+       "t": "点",
+       "dictId": "w-dian",
+       "pinyin": "diǎn",
+       "gloss": "o'clock (hour)",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "到",
+       "dictId": "w-dao",
+       "pinyin": "dào",
+       "gloss": "to arrive",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "。",
+       "tone": []
+      },
+      {
+       "t": "明天",
+       "dictId": "w-mingtian",
+       "pinyin": "míngtiān",
+       "gloss": "tomorrow",
+       "tone": [
+        2,
+        1
+       ]
+      },
+      {
+       "t": "早上",
+       "dictId": "w-zaoshang",
+       "pinyin": "zǎoshang",
+       "gloss": "early morning",
+       "tone": [
+        3,
+        0
+       ]
+      },
+      {
+       "t": "七",
+       "dictId": "w-qi",
+       "pinyin": "qī",
+       "gloss": "seven",
+       "tone": [
+        1
+       ]
+      },
+      {
+       "t": "点",
+       "dictId": "w-dian",
+       "pinyin": "diǎn",
+       "gloss": "o'clock (hour)",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "，",
+       "tone": []
+      },
+      {
+       "t": "我们",
+       "dictId": "w-women",
+       "pinyin": "wǒmen",
+       "gloss": "we",
+       "tone": [
+        3,
+        0
+       ]
+      },
+      {
+       "t": "打车",
+       "pinyin": "dǎ chē",
+       "gloss": "hail a ride / take a taxi (bonus word)",
+       "tone": [
+        3,
+        1
+       ]
+      },
+      {
+       "t": "去",
+       "dictId": "w-qu",
+       "pinyin": "qù",
+       "gloss": "to go",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "坐",
+       "dictId": "w-zuo",
+       "pinyin": "zuò",
+       "gloss": "to sit",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "高铁",
+       "pinyin": "gāotiě",
+       "gloss": "high-speed rail (bonus word)",
+       "tone": [
+        1,
+        3
+       ]
+      },
+      {
+       "t": "。",
+       "tone": []
+      }
+     ],
+     "en": "We arrive at ten in the morning. Tomorrow at seven we take a taxi to the high-speed train.",
+     "audioId": "aud-hsk1-09-dlg-05",
+     "speaker": "李明"
+    },
+    {
+     "id": "hsk1-09-dlg-06",
+     "zh": "好。你开车吗？",
+     "tokens": [
+      {
+       "t": "好",
+       "dictId": "w-hao",
+       "pinyin": "hǎo",
+       "gloss": "good",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "。",
+       "tone": []
+      },
+      {
+       "t": "你",
+       "dictId": "w-ni",
+       "pinyin": "nǐ",
+       "gloss": "you",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "开车",
+       "dictId": "w-kaiche",
+       "pinyin": "kāichē",
+       "gloss": "to drive a car",
+       "tone": [
+        1,
+        1
+       ]
+      },
+      {
+       "t": "吗",
+       "dictId": "w-ma",
+       "pinyin": "ma",
+       "gloss": "question particle",
+       "tone": [
+        0
+       ]
+      },
+      {
+       "t": "？",
+       "tone": []
+      }
+     ],
+     "en": "OK. Are you driving?",
+     "audioId": "aud-hsk1-09-dlg-06",
+     "speaker": "Anna"
+    },
+    {
+     "id": "hsk1-09-dlg-07",
+     "zh": "我不开车，我们坐出租车。晚上我们坐飞机回来。",
+     "tokens": [
+      {
+       "t": "我",
+       "dictId": "w-wo",
+       "pinyin": "wǒ",
+       "gloss": "I",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "不",
+       "dictId": "w-bu",
+       "pinyin": "bù",
+       "gloss": "not (negation)",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "开车",
+       "dictId": "w-kaiche",
+       "pinyin": "kāichē",
+       "gloss": "to drive a car",
+       "tone": [
+        1,
+        1
+       ]
+      },
+      {
+       "t": "，",
+       "tone": []
+      },
+      {
+       "t": "我们",
+       "dictId": "w-women",
+       "pinyin": "wǒmen",
+       "gloss": "we",
+       "tone": [
+        3,
+        0
+       ]
+      },
+      {
+       "t": "坐",
+       "dictId": "w-zuo",
+       "pinyin": "zuò",
+       "gloss": "to sit",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "出租车",
+       "dictId": "w-chuzuche",
+       "pinyin": "chūzūchē",
+       "gloss": "taxi",
+       "tone": [
+        1,
+        1,
+        1
+       ]
+      },
+      {
+       "t": "。",
+       "tone": []
+      },
+      {
+       "t": "晚上",
+       "dictId": "w-wanshang",
+       "pinyin": "wǎnshang",
+       "gloss": "evening",
+       "tone": [
+        3,
+        0
+       ]
+      },
+      {
+       "t": "我们",
+       "dictId": "w-women",
+       "pinyin": "wǒmen",
+       "gloss": "we",
+       "tone": [
+        3,
+        0
+       ]
+      },
+      {
+       "t": "坐",
+       "dictId": "w-zuo",
+       "pinyin": "zuò",
+       "gloss": "to sit",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "飞机",
+       "dictId": "w-feiji",
+       "pinyin": "fēijī",
+       "gloss": "airplane",
+       "tone": [
+        1,
+        1
+       ]
+      },
+      {
+       "t": "回",
+       "dictId": "w-hui",
+       "pinyin": "huí",
+       "gloss": "to return",
+       "tone": [
+        2
+       ]
+      },
+      {
+       "t": "来",
+       "dictId": "w-lai",
+       "pinyin": "lái",
+       "gloss": "to come",
+       "tone": [
+        2
+       ]
+      },
+      {
+       "t": "。",
+       "tone": []
+      }
+     ],
+     "en": "I am not driving; we take a taxi. In the evening we fly back.",
+     "audioId": "aud-hsk1-09-dlg-07",
+     "speaker": "李明"
+    },
+    {
+     "id": "hsk1-09-dlg-08",
+     "zh": "好，晚上九点到北京。",
+     "tokens": [
+      {
+       "t": "好",
+       "dictId": "w-hao",
+       "pinyin": "hǎo",
+       "gloss": "good",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "，",
+       "tone": []
+      },
+      {
+       "t": "晚上",
+       "dictId": "w-wanshang",
+       "pinyin": "wǎnshang",
+       "gloss": "evening",
+       "tone": [
+        3,
+        0
+       ]
+      },
+      {
+       "t": "九",
+       "dictId": "w-jiu",
+       "pinyin": "jiǔ",
+       "gloss": "nine",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "点",
+       "dictId": "w-dian",
+       "pinyin": "diǎn",
+       "gloss": "o'clock (hour)",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "到",
+       "dictId": "w-dao",
+       "pinyin": "dào",
+       "gloss": "to arrive",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "北京",
+       "pinyin": "Běijīng",
+       "gloss": "北京 (name)",
+       "tone": [
+        3,
+        1
+       ]
+      },
+      {
+       "t": "。",
+       "tone": []
+      }
+     ],
+     "en": "OK — back in Beijing at nine in the evening.",
+     "audioId": "aud-hsk1-09-dlg-08",
+     "speaker": "Anna"
+    }
+   ]
+  },
+  {
+   "id": "hsk1-09-blk-vocab",
+   "type": "vocab",
+   "titleEn": "New words",
+   "wordIds": [
+    "w-qu",
+    "w-lai",
+    "w-hui",
+    "w-zuo",
+    "w-che",
+    "w-chuzuche",
+    "w-huoche",
+    "w-feiji",
+    "w-kaiche",
+    "w-dao"
+   ]
+  },
+  {
+   "id": "hsk1-09-blk-grammar",
+   "type": "grammar",
+   "titleEn": "Grammar: 去/来/回 and 坐 + vehicle",
+   "grammarPointId": "g-qu-lai",
+   "explainEn": "去 qù is go (away from here), 来 lái is come (towards here), 回 huí is go back: 回来 = come back, 回家 = go home. For transport, 坐 zuò (sit) + vehicle covers almost everything: 坐火车 (train), 坐飞机 (plane), 坐出租车 (taxi) — you sit in all of them. 开车 is to drive yourself. 到 dào is arrive: 上午十点到 = arrive at ten. Daily plans use the verbs 打车 (hail a ride) and 高铁 (high-speed rail) more than the textbook vehicle names.",
+   "pattern": "去/来/回 + place · 坐 + vehicle · time + 到",
+   "examples": [
+    {
+     "id": "hsk1-09-gr-01",
+     "zh": "我坐火车去上海。",
+     "tokens": [
+      {
+       "t": "我",
+       "dictId": "w-wo",
+       "pinyin": "wǒ",
+       "gloss": "I",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "坐",
+       "dictId": "w-zuo",
+       "pinyin": "zuò",
+       "gloss": "to sit",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "火车",
+       "dictId": "w-huoche",
+       "pinyin": "huǒchē",
+       "gloss": "train",
+       "tone": [
+        3,
+        1
+       ]
+      },
+      {
+       "t": "去",
+       "dictId": "w-qu",
+       "pinyin": "qù",
+       "gloss": "to go",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "上海",
+       "pinyin": "Shànghǎi",
+       "gloss": "上海 (name)",
+       "tone": [
+        4,
+        3
+       ]
+      },
+      {
+       "t": "。",
+       "tone": []
+      }
+     ],
+     "en": "I am taking the train to Shanghai.",
+     "audioId": "aud-hsk1-09-gr-01"
+    },
+    {
+     "id": "hsk1-09-gr-02",
+     "zh": "李明开车来。",
+     "tokens": [
+      {
+       "t": "李明",
+       "pinyin": "Lǐ Míng",
+       "gloss": "李明 (name)",
+       "tone": [
+        3,
+        2
+       ]
+      },
+      {
+       "t": "开车",
+       "dictId": "w-kaiche",
+       "pinyin": "kāichē",
+       "gloss": "to drive a car",
+       "tone": [
+        1,
+        1
+       ]
+      },
+      {
+       "t": "来",
+       "dictId": "w-lai",
+       "pinyin": "lái",
+       "gloss": "to come",
+       "tone": [
+        2
+       ]
+      },
+      {
+       "t": "。",
+       "tone": []
+      }
+     ],
+     "en": "Li Ming is driving here.",
+     "audioId": "aud-hsk1-09-gr-02"
+    },
+    {
+     "id": "hsk1-09-gr-03",
+     "zh": "我们晚上回来。",
+     "tokens": [
+      {
+       "t": "我们",
+       "dictId": "w-women",
+       "pinyin": "wǒmen",
+       "gloss": "we",
+       "tone": [
+        3,
+        0
+       ]
+      },
+      {
+       "t": "晚上",
+       "dictId": "w-wanshang",
+       "pinyin": "wǎnshang",
+       "gloss": "evening",
+       "tone": [
+        3,
+        0
+       ]
+      },
+      {
+       "t": "回",
+       "dictId": "w-hui",
+       "pinyin": "huí",
+       "gloss": "to return",
+       "tone": [
+        2
+       ]
+      },
+      {
+       "t": "来",
+       "dictId": "w-lai",
+       "pinyin": "lái",
+       "gloss": "to come",
+       "tone": [
+        2
+       ]
+      },
+      {
+       "t": "。",
+       "tone": []
+      }
+     ],
+     "en": "We come back in the evening.",
+     "audioId": "aud-hsk1-09-gr-03"
+    }
+   ],
+   "items": [
+    {
+     "id": "hsk1-09-gr-d1",
+     "kind": "fill-blank",
+     "promptEn": "我们坐 ___ 去上海。(We take the train to Shanghai.)",
+     "options": [
+      "火车",
+      "飞机",
+      "茶"
+     ],
+     "answer": "火车",
+     "dictId": "w-huoche"
+    },
+    {
+     "id": "hsk1-09-gr-d2",
+     "kind": "fill-blank",
+     "promptEn": "晚上我们坐飞机回 ___。",
+     "options": [
+      "来",
+      "去",
+      "到"
+     ],
+     "answer": "来",
+     "dictId": "w-lai",
+     "explainEn": "回来 = come back, towards where you are speaking."
+    }
+   ]
+  },
+  {
+   "id": "hsk1-09-blk-listening",
+   "type": "listening",
+   "titleEn": "Listening",
+   "items": [
+    {
+     "id": "hsk1-09-l1",
+     "kind": "choose-meaning",
+     "promptEn": "How are they travelling?",
+     "options": [
+      "by high-speed rail",
+      "by plane",
+      "by taxi"
+     ],
+     "answer": "by high-speed rail",
+     "dictId": "w-zuo",
+     "sentence": {
+      "id": "hsk1-09-ls-01",
+      "zh": "我们坐高铁去上海。",
+      "tokens": [
+       {
+        "t": "我们",
+        "dictId": "w-women",
+        "pinyin": "wǒmen",
+        "gloss": "we",
+        "tone": [
+         3,
+         0
+        ]
+       },
+       {
+        "t": "坐",
+        "dictId": "w-zuo",
+        "pinyin": "zuò",
+        "gloss": "to sit",
+        "tone": [
+         4
+        ]
+       },
+       {
+        "t": "高铁",
+        "pinyin": "gāotiě",
+        "gloss": "high-speed rail (bonus word)",
+        "tone": [
+         1,
+         3
+        ]
+       },
+       {
+        "t": "去",
+        "dictId": "w-qu",
+        "pinyin": "qù",
+        "gloss": "to go",
+        "tone": [
+         4
+        ]
+       },
+       {
+        "t": "上海",
+        "pinyin": "Shànghǎi",
+        "gloss": "上海 (name)",
+        "tone": [
+         4,
+         3
+        ]
+       },
+       {
+        "t": "。",
+        "tone": []
+       }
+      ],
+      "en": "We take high-speed rail to Shanghai.",
+      "audioId": "aud-hsk1-09-ls-01",
+      "speaker": "李明"
+     }
+    },
+    {
+     "id": "hsk1-09-l2",
+     "kind": "choose-meaning",
+     "promptEn": "When do they take a taxi?",
+     "options": [
+      "seven tomorrow morning",
+      "ten tomorrow morning",
+      "nine in the evening"
+     ],
+     "answer": "seven tomorrow morning",
+     "dictId": "w-chuzuche",
+     "sentence": {
+      "id": "hsk1-09-ls-02",
+      "zh": "明天早上七点，我们打车。",
+      "tokens": [
+       {
+        "t": "明天",
+        "dictId": "w-mingtian",
+        "pinyin": "míngtiān",
+        "gloss": "tomorrow",
+        "tone": [
+         2,
+         1
+        ]
+       },
+       {
+        "t": "早上",
+        "dictId": "w-zaoshang",
+        "pinyin": "zǎoshang",
+        "gloss": "early morning",
+        "tone": [
+         3,
+         0
+        ]
+       },
+       {
+        "t": "七",
+        "dictId": "w-qi",
+        "pinyin": "qī",
+        "gloss": "seven",
+        "tone": [
+         1
+        ]
+       },
+       {
+        "t": "点",
+        "dictId": "w-dian",
+        "pinyin": "diǎn",
+        "gloss": "o'clock (hour)",
+        "tone": [
+         3
+        ]
+       },
+       {
+        "t": "，",
+        "tone": []
+       },
+       {
+        "t": "我们",
+        "dictId": "w-women",
+        "pinyin": "wǒmen",
+        "gloss": "we",
+        "tone": [
+         3,
+         0
+        ]
+       },
+       {
+        "t": "打车",
+        "pinyin": "dǎ chē",
+        "gloss": "hail a ride / take a taxi (bonus word)",
+        "tone": [
+         3,
+         1
+        ]
+       },
+       {
+        "t": "。",
+        "tone": []
+       }
+      ],
+      "en": "Tomorrow at seven in the morning, we take a taxi.",
+      "audioId": "aud-hsk1-09-ls-02",
+      "speaker": "李明"
+     }
+    },
+    {
+     "id": "hsk1-09-l3",
+     "kind": "choose-meaning",
+     "promptEn": "When does the plane arrive?",
+     "options": [
+      "nine in the evening",
+      "ten in the morning",
+      "seven in the morning"
+     ],
+     "answer": "nine in the evening",
+     "dictId": "w-feiji",
+     "sentence": {
+      "id": "hsk1-09-ls-03",
+      "zh": "飞机晚上九点到。",
+      "tokens": [
+       {
+        "t": "飞机",
+        "dictId": "w-feiji",
+        "pinyin": "fēijī",
+        "gloss": "airplane",
+        "tone": [
+         1,
+         1
+        ]
+       },
+       {
+        "t": "晚上",
+        "dictId": "w-wanshang",
+        "pinyin": "wǎnshang",
+        "gloss": "evening",
+        "tone": [
+         3,
+         0
+        ]
+       },
+       {
+        "t": "九",
+        "dictId": "w-jiu",
+        "pinyin": "jiǔ",
+        "gloss": "nine",
+        "tone": [
+         3
+        ]
+       },
+       {
+        "t": "点",
+        "dictId": "w-dian",
+        "pinyin": "diǎn",
+        "gloss": "o'clock (hour)",
+        "tone": [
+         3
+        ]
+       },
+       {
+        "t": "到",
+        "dictId": "w-dao",
+        "pinyin": "dào",
+        "gloss": "to arrive",
+        "tone": [
+         4
+        ]
+       },
+       {
+        "t": "。",
+        "tone": []
+       }
+      ],
+      "en": "The plane arrives at nine in the evening.",
+      "audioId": "aud-hsk1-09-ls-03",
+      "speaker": "Anna"
+     }
+    }
+   ]
+  },
+  {
+   "id": "hsk1-09-blk-speaking",
+   "type": "speaking",
+   "titleEn": "Speaking: shadow and compare",
+   "sentenceIds": [
+    "hsk1-09-dlg-02",
+    "hsk1-09-dlg-05"
+   ]
+  },
+  {
+   "id": "hsk1-09-blk-roleplay",
+   "type": "roleplay",
+   "titleEn": "Roleplay: plan the trip",
+   "sceneEn": "Li Ming suggests Shanghai tomorrow by high-speed rail, flying back in the evening. You agree to both.",
+   "startNodeId": "n1",
+   "nodes": [
+    {
+     "id": "n1",
+     "speaker": "npc",
+     "sentence": {
+      "id": "hsk1-09-rp-01",
+      "zh": "明天我们坐高铁去上海，好吗？",
+      "tokens": [
+       {
+        "t": "明天",
+        "dictId": "w-mingtian",
+        "pinyin": "míngtiān",
+        "gloss": "tomorrow",
+        "tone": [
+         2,
+         1
+        ]
+       },
+       {
+        "t": "我们",
+        "dictId": "w-women",
+        "pinyin": "wǒmen",
+        "gloss": "we",
+        "tone": [
+         3,
+         0
+        ]
+       },
+       {
+        "t": "坐",
+        "dictId": "w-zuo",
+        "pinyin": "zuò",
+        "gloss": "to sit",
+        "tone": [
+         4
+        ]
+       },
+       {
+        "t": "高铁",
+        "pinyin": "gāotiě",
+        "gloss": "high-speed rail (bonus word)",
+        "tone": [
+         1,
+         3
+        ]
+       },
+       {
+        "t": "去",
+        "dictId": "w-qu",
+        "pinyin": "qù",
+        "gloss": "to go",
+        "tone": [
+         4
+        ]
+       },
+       {
+        "t": "上海",
+        "pinyin": "Shànghǎi",
+        "gloss": "上海 (name)",
+        "tone": [
+         4,
+         3
+        ]
+       },
+       {
+        "t": "，",
+        "tone": []
+       },
+       {
+        "t": "好",
+        "dictId": "w-hao",
+        "pinyin": "hǎo",
+        "gloss": "good",
+        "tone": [
+         3
+        ]
+       },
+       {
+        "t": "吗",
+        "dictId": "w-ma",
+        "pinyin": "ma",
+        "gloss": "question particle",
+        "tone": [
+         0
+        ]
+       },
+       {
+        "t": "？",
+        "tone": []
+       }
+      ],
+      "en": "Shall we take high-speed rail to Shanghai tomorrow?",
+      "audioId": "aud-hsk1-09-rp-01",
+      "speaker": "李明"
+     },
+     "next": "n2"
+    },
+    {
+     "id": "n2",
+     "speaker": "learner",
+     "promptEn": "Agree, and say you will take a taxi to the train.",
+     "speakMode": "choice-then-record",
+     "choices": [
+      {
+       "id": "c1",
+       "correct": true,
+       "feedbackEn": "打车去坐高铁 — exactly how people actually say it.",
+       "next": "n3",
+       "sentence": {
+        "id": "hsk1-09-rp-02",
+        "zh": "好。我们打车去坐高铁。",
+        "tokens": [
+         {
+          "t": "好",
+          "dictId": "w-hao",
+          "pinyin": "hǎo",
+          "gloss": "good",
+          "tone": [
+           3
+          ]
+         },
+         {
+          "t": "。",
+          "tone": []
+         },
+         {
+          "t": "我们",
+          "dictId": "w-women",
+          "pinyin": "wǒmen",
+          "gloss": "we",
+          "tone": [
+           3,
+           0
+          ]
+         },
+         {
+          "t": "打车",
+          "pinyin": "dǎ chē",
+          "gloss": "hail a ride / take a taxi (bonus word)",
+          "tone": [
+           3,
+           1
+          ]
+         },
+         {
+          "t": "去",
+          "dictId": "w-qu",
+          "pinyin": "qù",
+          "gloss": "to go",
+          "tone": [
+           4
+          ]
+         },
+         {
+          "t": "坐",
+          "dictId": "w-zuo",
+          "pinyin": "zuò",
+          "gloss": "to sit",
+          "tone": [
+           4
+          ]
+         },
+         {
+          "t": "高铁",
+          "pinyin": "gāotiě",
+          "gloss": "high-speed rail (bonus word)",
+          "tone": [
+           1,
+           3
+          ]
+         },
+         {
+          "t": "。",
+          "tone": []
+         }
+        ],
+        "en": "OK. We take a taxi to the high-speed train.",
+        "audioId": "aud-hsk1-09-rp-02",
+        "speaker": "Anna"
+       }
+      },
+      {
+       "id": "c2",
+       "correct": false,
+       "feedbackEn": "坐车上海去 parks Shanghai in the middle of the sentence. Destination last: 坐高铁去上海.",
+       "next": "n2",
+       "sentence": {
+        "id": "hsk1-09-rp-03",
+        "zh": "好。我们坐车上海去。",
+        "tokens": [
+         {
+          "t": "好",
+          "dictId": "w-hao",
+          "pinyin": "hǎo",
+          "gloss": "good",
+          "tone": [
+           3
+          ]
+         },
+         {
+          "t": "。",
+          "tone": []
+         },
+         {
+          "t": "我们",
+          "dictId": "w-women",
+          "pinyin": "wǒmen",
+          "gloss": "we",
+          "tone": [
+           3,
+           0
+          ]
+         },
+         {
+          "t": "坐",
+          "dictId": "w-zuo",
+          "pinyin": "zuò",
+          "gloss": "to sit",
+          "tone": [
+           4
+          ]
+         },
+         {
+          "t": "车",
+          "dictId": "w-che",
+          "pinyin": "chē",
+          "gloss": "vehicle",
+          "tone": [
+           1
+          ]
+         },
+         {
+          "t": "上海",
+          "pinyin": "Shànghǎi",
+          "gloss": "上海 (name)",
+          "tone": [
+           4,
+           3
+          ]
+         },
+         {
+          "t": "去",
+          "dictId": "w-qu",
+          "pinyin": "qù",
+          "gloss": "to go",
+          "tone": [
+           4
+          ]
+         },
+         {
+          "t": "。",
+          "tone": []
+         }
+        ],
+        "en": "(word order error)",
+        "audioId": "aud-hsk1-09-rp-03",
+        "speaker": "Anna"
+       }
+      }
+     ]
+    },
+    {
+     "id": "n3",
+     "speaker": "npc",
+     "sentence": {
+      "id": "hsk1-09-rp-04",
+      "zh": "晚上我们坐飞机回来，好吗？",
+      "tokens": [
+       {
+        "t": "晚上",
+        "dictId": "w-wanshang",
+        "pinyin": "wǎnshang",
+        "gloss": "evening",
+        "tone": [
+         3,
+         0
+        ]
+       },
+       {
+        "t": "我们",
+        "dictId": "w-women",
+        "pinyin": "wǒmen",
+        "gloss": "we",
+        "tone": [
+         3,
+         0
+        ]
+       },
+       {
+        "t": "坐",
+        "dictId": "w-zuo",
+        "pinyin": "zuò",
+        "gloss": "to sit",
+        "tone": [
+         4
+        ]
+       },
+       {
+        "t": "飞机",
+        "dictId": "w-feiji",
+        "pinyin": "fēijī",
+        "gloss": "airplane",
+        "tone": [
+         1,
+         1
+        ]
+       },
+       {
+        "t": "回",
+        "dictId": "w-hui",
+        "pinyin": "huí",
+        "gloss": "to return",
+        "tone": [
+         2
+        ]
+       },
+       {
+        "t": "来",
+        "dictId": "w-lai",
+        "pinyin": "lái",
+        "gloss": "to come",
+        "tone": [
+         2
+        ]
+       },
+       {
+        "t": "，",
+        "tone": []
+       },
+       {
+        "t": "好",
+        "dictId": "w-hao",
+        "pinyin": "hǎo",
+        "gloss": "good",
+        "tone": [
+         3
+        ]
+       },
+       {
+        "t": "吗",
+        "dictId": "w-ma",
+        "pinyin": "ma",
+        "gloss": "question particle",
+        "tone": [
+         0
+        ]
+       },
+       {
+        "t": "？",
+        "tone": []
+       }
+      ],
+      "en": "Shall we fly back in the evening?",
+      "audioId": "aud-hsk1-09-rp-04",
+      "speaker": "李明"
+     },
+     "next": "n4"
+    },
+    {
+     "id": "n4",
+     "speaker": "learner",
+     "promptEn": "Agree, and say the plane arrives in Beijing at nine.",
+     "speakMode": "choice-then-record",
+     "choices": [
+      {
+       "id": "c1",
+       "correct": true,
+       "feedbackEn": "坐飞机回来, 九点到. Trip planned.",
+       "next": "end",
+       "sentence": {
+        "id": "hsk1-09-rp-05",
+        "zh": "好，飞机晚上九点到北京。",
+        "tokens": [
+         {
+          "t": "好",
+          "dictId": "w-hao",
+          "pinyin": "hǎo",
+          "gloss": "good",
+          "tone": [
+           3
+          ]
+         },
+         {
+          "t": "，",
+          "tone": []
+         },
+         {
+          "t": "飞机",
+          "dictId": "w-feiji",
+          "pinyin": "fēijī",
+          "gloss": "airplane",
+          "tone": [
+           1,
+           1
+          ]
+         },
+         {
+          "t": "晚上",
+          "dictId": "w-wanshang",
+          "pinyin": "wǎnshang",
+          "gloss": "evening",
+          "tone": [
+           3,
+           0
+          ]
+         },
+         {
+          "t": "九",
+          "dictId": "w-jiu",
+          "pinyin": "jiǔ",
+          "gloss": "nine",
+          "tone": [
+           3
+          ]
+         },
+         {
+          "t": "点",
+          "dictId": "w-dian",
+          "pinyin": "diǎn",
+          "gloss": "o'clock (hour)",
+          "tone": [
+           3
+          ]
+         },
+         {
+          "t": "到",
+          "dictId": "w-dao",
+          "pinyin": "dào",
+          "gloss": "to arrive",
+          "tone": [
+           4
+          ]
+         },
+         {
+          "t": "北京",
+          "pinyin": "Běijīng",
+          "gloss": "北京 (name)",
+          "tone": [
+           3,
+           1
+          ]
+         },
+         {
+          "t": "。",
+          "tone": []
+         }
+        ],
+        "en": "OK, the plane arrives in Beijing at nine in the evening.",
+        "audioId": "aud-hsk1-09-rp-05",
+        "speaker": "Anna"
+       }
+      },
+      {
+       "id": "c2",
+       "correct": false,
+       "feedbackEn": "我回来飞机坐 sounds like the plane is sitting on you. 坐飞机回来: sit, plane, come back.",
+       "next": "n4",
+       "sentence": {
+        "id": "hsk1-09-rp-06",
+        "zh": "好，我回来飞机坐。",
+        "tokens": [
+         {
+          "t": "好",
+          "dictId": "w-hao",
+          "pinyin": "hǎo",
+          "gloss": "good",
+          "tone": [
+           3
+          ]
+         },
+         {
+          "t": "，",
+          "tone": []
+         },
+         {
+          "t": "我",
+          "dictId": "w-wo",
+          "pinyin": "wǒ",
+          "gloss": "I",
+          "tone": [
+           3
+          ]
+         },
+         {
+          "t": "回",
+          "dictId": "w-hui",
+          "pinyin": "huí",
+          "gloss": "to return",
+          "tone": [
+           2
+          ]
+         },
+         {
+          "t": "来",
+          "dictId": "w-lai",
+          "pinyin": "lái",
+          "gloss": "to come",
+          "tone": [
+           2
+          ]
+         },
+         {
+          "t": "飞机",
+          "dictId": "w-feiji",
+          "pinyin": "fēijī",
+          "gloss": "airplane",
+          "tone": [
+           1,
+           1
+          ]
+         },
+         {
+          "t": "坐",
+          "dictId": "w-zuo",
+          "pinyin": "zuò",
+          "gloss": "to sit",
+          "tone": [
+           4
+          ]
+         },
+         {
+          "t": "。",
+          "tone": []
+         }
+        ],
+        "en": "(word order error)",
+        "audioId": "aud-hsk1-09-rp-06",
+        "speaker": "Anna"
+       }
+      }
+     ]
+    },
+    {
+     "id": "end",
+     "speaker": "system",
+     "summaryEn": "You planned a whole day trip — 高铁 there, 飞机 back, 打车 to the station."
+    }
+   ]
+  },
+  {
+   "id": "hsk1-09-blk-writing",
+   "type": "writing",
+   "titleEn": "Writing: stroke order (optional)",
+   "charIds": [
+    "去",
+    "来",
+    "车",
+    "到"
+   ],
+   "mode": "trace"
+  },
+  {
+   "id": "hsk1-09-blk-quiz",
+   "type": "quiz",
+   "titleEn": "Lesson check",
+   "items": [
+    {
+     "id": "hsk1-09-q1",
+     "kind": "choose-meaning",
+     "promptEn": "飞机 means…",
+     "options": [
+      "airplane",
+      "train",
+      "taxi"
+     ],
+     "answer": "airplane",
+     "dictId": "w-feiji"
+    },
+    {
+     "id": "hsk1-09-q2",
+     "kind": "choose-pinyin",
+     "promptEn": "出租车 (taxi) is pronounced…",
+     "options": [
+      "chūzūchē",
+      "chūzúchē",
+      "qūzūchē"
+     ],
+     "answer": "chūzūchē",
+     "dictId": "w-chuzuche"
+    },
+    {
+     "id": "hsk1-09-q3",
+     "kind": "fill-blank",
+     "promptEn": "我们坐 ___ 去上海。",
+     "options": [
+      "火车",
+      "茶",
+      "房间"
+     ],
+     "answer": "火车",
+     "dictId": "w-huoche"
+    },
+    {
+     "id": "hsk1-09-q4",
+     "kind": "choose-meaning",
+     "promptEn": "到 means…",
+     "options": [
+      "to arrive / reach",
+      "to drive",
+      "to come back"
+     ],
+     "answer": "to arrive / reach",
+     "dictId": "w-dao"
+    },
+    {
+     "id": "hsk1-09-q5",
+     "kind": "choose-meaning",
+     "promptEn": "开车 means…",
+     "options": [
+      "to drive a car",
+      "to take a taxi",
+      "to open a car door"
+     ],
+     "answer": "to drive a car",
+     "dictId": "w-kaiche"
+    }
+   ]
+  }
+ ]
+}

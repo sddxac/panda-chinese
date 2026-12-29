@@ -1,0 +1,1621 @@
+{
+ "schemaVersion": 1,
+ "contentVersion": "2026-12-29-m2-batch3",
+ "lessonId": "hsk1-27",
+ "stage": "hsk1",
+ "order": 127,
+ "titleEn": "And, also & giving",
+ "titleZh": "我和朋友去上海",
+ "canDoEn": "Connect people with 和 and 跟, give things, and say all, still and right.",
+ "newWordIds": [
+  "w-he-2",
+  "w-dui",
+  "w-shi-2",
+  "w-jian",
+  "w-gei",
+  "w-hai",
+  "w-dou"
+ ],
+ "newCharIds": [
+  "和",
+  "对",
+  "事",
+  "见",
+  "给",
+  "还",
+  "都"
+ ],
+ "grammarPointIds": [
+  "g-he-gei"
+ ],
+ "cultureNote": "和 connects nouns and appears in writing. For with a person, speech prefers 跟: 我跟你说, 跟朋友去. Using 和 everywhere is correct but slightly bookish.",
+ "blocks": [
+  {
+   "id": "hsk1-27-blk-dialogue",
+   "type": "dialogue",
+   "titleEn": "Dialogue: plans and favours",
+   "sceneEn": "In the office, Anna asks Li Ming for help and talks about a Shanghai trip. Bonus words: 跟 gēn = with (a person), 帮忙 bāngmáng = to help.",
+   "sentences": [
+    {
+     "id": "hsk1-27-dlg-01",
+     "zh": "Anna，你有事吗？",
+     "tokens": [
+      {
+       "t": "Anna",
+       "pinyin": "Anna",
+       "gloss": "Anna (name)",
+       "tone": [
+        0,
+        0,
+        0,
+        0
+       ]
+      },
+      {
+       "t": "，",
+       "tone": []
+      },
+      {
+       "t": "你",
+       "dictId": "w-ni",
+       "pinyin": "nǐ",
+       "gloss": "you",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "有",
+       "dictId": "w-you",
+       "pinyin": "yǒu",
+       "gloss": "to have",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "事",
+       "dictId": "w-shi-2",
+       "pinyin": "shì",
+       "gloss": "matter",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "吗",
+       "dictId": "w-ma",
+       "pinyin": "ma",
+       "gloss": "question particle",
+       "tone": [
+        0
+       ]
+      },
+      {
+       "t": "？",
+       "tone": []
+      }
+     ],
+     "en": "Anna, is something up? (lit. Do you have a matter?)",
+     "audioId": "aud-hsk1-27-dlg-01",
+     "speaker": "李明"
+    },
+    {
+     "id": "hsk1-27-dlg-02",
+     "zh": "有事。你能帮忙吗？我想给妈妈打电话。",
+     "tokens": [
+      {
+       "t": "有",
+       "dictId": "w-you",
+       "pinyin": "yǒu",
+       "gloss": "to have",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "事",
+       "dictId": "w-shi-2",
+       "pinyin": "shì",
+       "gloss": "matter",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "。",
+       "tone": []
+      },
+      {
+       "t": "你",
+       "dictId": "w-ni",
+       "pinyin": "nǐ",
+       "gloss": "you",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "能",
+       "dictId": "w-neng",
+       "pinyin": "néng",
+       "gloss": "can",
+       "tone": [
+        2
+       ]
+      },
+      {
+       "t": "帮忙",
+       "pinyin": "bāngmáng",
+       "gloss": "to help (bonus word)",
+       "tone": [
+        1,
+        2
+       ]
+      },
+      {
+       "t": "吗",
+       "dictId": "w-ma",
+       "pinyin": "ma",
+       "gloss": "question particle",
+       "tone": [
+        0
+       ]
+      },
+      {
+       "t": "？",
+       "tone": []
+      },
+      {
+       "t": "我",
+       "dictId": "w-wo",
+       "pinyin": "wǒ",
+       "gloss": "I",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "想",
+       "dictId": "w-xiang",
+       "pinyin": "xiǎng",
+       "gloss": "to want",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "给",
+       "dictId": "w-gei",
+       "pinyin": "gěi",
+       "gloss": "to give",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "妈妈",
+       "dictId": "w-mama",
+       "pinyin": "māma",
+       "gloss": "mother",
+       "tone": [
+        1,
+        0
+       ]
+      },
+      {
+       "t": "打电话",
+       "dictId": "w-dadianhua",
+       "pinyin": "dǎ diànhuà",
+       "gloss": "to make a phone call",
+       "tone": [
+        3,
+        4,
+        4
+       ]
+      },
+      {
+       "t": "。",
+       "tone": []
+      }
+     ],
+     "en": "Yes. Can you help? I want to call my mum.",
+     "audioId": "aud-hsk1-27-dlg-02",
+     "speaker": "Anna"
+    },
+    {
+     "id": "hsk1-27-dlg-03",
+     "zh": "你妈妈和爸爸在家吗？",
+     "tokens": [
+      {
+       "t": "你",
+       "dictId": "w-ni",
+       "pinyin": "nǐ",
+       "gloss": "you",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "妈妈",
+       "dictId": "w-mama",
+       "pinyin": "māma",
+       "gloss": "mother",
+       "tone": [
+        1,
+        0
+       ]
+      },
+      {
+       "t": "和",
+       "dictId": "w-he-2",
+       "pinyin": "hé",
+       "gloss": "and",
+       "tone": [
+        2
+       ]
+      },
+      {
+       "t": "爸爸",
+       "dictId": "w-baba",
+       "pinyin": "bàba",
+       "gloss": "father",
+       "tone": [
+        4,
+        0
+       ]
+      },
+      {
+       "t": "在",
+       "dictId": "w-zai-2",
+       "pinyin": "zài",
+       "gloss": "at",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "家",
+       "dictId": "w-jia",
+       "pinyin": "jiā",
+       "gloss": "home",
+       "tone": [
+        1
+       ]
+      },
+      {
+       "t": "吗",
+       "dictId": "w-ma",
+       "pinyin": "ma",
+       "gloss": "question particle",
+       "tone": [
+        0
+       ]
+      },
+      {
+       "t": "？",
+       "tone": []
+      }
+     ],
+     "en": "Are your mum and dad at home?",
+     "audioId": "aud-hsk1-27-dlg-03",
+     "speaker": "李明"
+    },
+    {
+     "id": "hsk1-27-dlg-04",
+     "zh": "对，他们都在家。",
+     "tokens": [
+      {
+       "t": "对",
+       "dictId": "w-dui",
+       "pinyin": "duì",
+       "gloss": "right",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "，",
+       "tone": []
+      },
+      {
+       "t": "他们",
+       "dictId": "w-tamen",
+       "pinyin": "tāmen",
+       "gloss": "they",
+       "tone": [
+        1,
+        0
+       ]
+      },
+      {
+       "t": "都",
+       "dictId": "w-dou",
+       "pinyin": "dōu",
+       "gloss": "all",
+       "tone": [
+        1
+       ]
+      },
+      {
+       "t": "在",
+       "dictId": "w-zai-2",
+       "pinyin": "zài",
+       "gloss": "at",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "家",
+       "dictId": "w-jia",
+       "pinyin": "jiā",
+       "gloss": "home",
+       "tone": [
+        1
+       ]
+      },
+      {
+       "t": "。",
+       "tone": []
+      }
+     ],
+     "en": "Right, they are both at home.",
+     "audioId": "aud-hsk1-27-dlg-04",
+     "speaker": "Anna"
+    },
+    {
+     "id": "hsk1-27-dlg-05",
+     "zh": "你还想去上海吗？",
+     "tokens": [
+      {
+       "t": "你",
+       "dictId": "w-ni",
+       "pinyin": "nǐ",
+       "gloss": "you",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "还",
+       "dictId": "w-hai",
+       "pinyin": "hái",
+       "gloss": "still",
+       "tone": [
+        2
+       ]
+      },
+      {
+       "t": "想",
+       "dictId": "w-xiang",
+       "pinyin": "xiǎng",
+       "gloss": "to want",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "去",
+       "dictId": "w-qu",
+       "pinyin": "qù",
+       "gloss": "to go",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "上海",
+       "pinyin": "Shànghǎi",
+       "gloss": "上海 (name)",
+       "tone": [
+        4,
+        3
+       ]
+      },
+      {
+       "t": "吗",
+       "dictId": "w-ma",
+       "pinyin": "ma",
+       "gloss": "question particle",
+       "tone": [
+        0
+       ]
+      },
+      {
+       "t": "？",
+       "tone": []
+      }
+     ],
+     "en": "Do you still want to go to Shanghai?",
+     "audioId": "aud-hsk1-27-dlg-05",
+     "speaker": "李明"
+    },
+    {
+     "id": "hsk1-27-dlg-06",
+     "zh": "想。我跟朋友去，也见我哥哥。",
+     "tokens": [
+      {
+       "t": "想",
+       "dictId": "w-xiang",
+       "pinyin": "xiǎng",
+       "gloss": "to want",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "。",
+       "tone": []
+      },
+      {
+       "t": "我",
+       "dictId": "w-wo",
+       "pinyin": "wǒ",
+       "gloss": "I",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "跟",
+       "pinyin": "gēn",
+       "gloss": "with (a person) (bonus word)",
+       "tone": [
+        1
+       ]
+      },
+      {
+       "t": "朋友",
+       "dictId": "w-pengyou",
+       "pinyin": "péngyou",
+       "gloss": "friend",
+       "tone": [
+        2,
+        0
+       ]
+      },
+      {
+       "t": "去",
+       "dictId": "w-qu",
+       "pinyin": "qù",
+       "gloss": "to go",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "，",
+       "tone": []
+      },
+      {
+       "t": "也",
+       "dictId": "w-ye",
+       "pinyin": "yě",
+       "gloss": "also",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "见",
+       "dictId": "w-jian",
+       "pinyin": "jiàn",
+       "gloss": "to see",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "我",
+       "dictId": "w-wo",
+       "pinyin": "wǒ",
+       "gloss": "I",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "哥哥",
+       "dictId": "w-gege",
+       "pinyin": "gēge",
+       "gloss": "older brother",
+       "tone": [
+        1,
+        0
+       ]
+      },
+      {
+       "t": "。",
+       "tone": []
+      }
+     ],
+     "en": "Yes. I am going with a friend, and seeing my older brother too.",
+     "audioId": "aud-hsk1-27-dlg-06",
+     "speaker": "Anna"
+    },
+    {
+     "id": "hsk1-27-dlg-07",
+     "zh": "你哥哥也在上海吗？",
+     "tokens": [
+      {
+       "t": "你",
+       "dictId": "w-ni",
+       "pinyin": "nǐ",
+       "gloss": "you",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "哥哥",
+       "dictId": "w-gege",
+       "pinyin": "gēge",
+       "gloss": "older brother",
+       "tone": [
+        1,
+        0
+       ]
+      },
+      {
+       "t": "也",
+       "dictId": "w-ye",
+       "pinyin": "yě",
+       "gloss": "also",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "在",
+       "dictId": "w-zai-2",
+       "pinyin": "zài",
+       "gloss": "at",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "上海",
+       "pinyin": "Shànghǎi",
+       "gloss": "上海 (name)",
+       "tone": [
+        4,
+        3
+       ]
+      },
+      {
+       "t": "吗",
+       "dictId": "w-ma",
+       "pinyin": "ma",
+       "gloss": "question particle",
+       "tone": [
+        0
+       ]
+      },
+      {
+       "t": "？",
+       "tone": []
+      }
+     ],
+     "en": "Is your brother in Shanghai too?",
+     "audioId": "aud-hsk1-27-dlg-07",
+     "speaker": "李明"
+    },
+    {
+     "id": "hsk1-27-dlg-08",
+     "zh": "在。我们都很高兴。",
+     "tokens": [
+      {
+       "t": "在",
+       "dictId": "w-zai-2",
+       "pinyin": "zài",
+       "gloss": "at",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "。",
+       "tone": []
+      },
+      {
+       "t": "我们",
+       "dictId": "w-women",
+       "pinyin": "wǒmen",
+       "gloss": "we",
+       "tone": [
+        3,
+        0
+       ]
+      },
+      {
+       "t": "都",
+       "dictId": "w-dou",
+       "pinyin": "dōu",
+       "gloss": "all",
+       "tone": [
+        1
+       ]
+      },
+      {
+       "t": "很",
+       "dictId": "w-hen",
+       "pinyin": "hěn",
+       "gloss": "very",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "高兴",
+       "dictId": "w-gaoxing",
+       "pinyin": "gāoxìng",
+       "gloss": "happy",
+       "tone": [
+        1,
+        4
+       ]
+      },
+      {
+       "t": "。",
+       "tone": []
+      }
+     ],
+     "en": "Yes. We are all very happy.",
+     "audioId": "aud-hsk1-27-dlg-08",
+     "speaker": "Anna"
+    }
+   ]
+  },
+  {
+   "id": "hsk1-27-blk-vocab",
+   "type": "vocab",
+   "titleEn": "New words",
+   "wordIds": [
+    "w-he-2",
+    "w-dui",
+    "w-shi-2",
+    "w-jian",
+    "w-gei",
+    "w-hai",
+    "w-dou"
+   ]
+  },
+  {
+   "id": "hsk1-27-blk-grammar",
+   "type": "grammar",
+   "titleEn": "Grammar: 和, 跟, 给, 还, 都 — small words, big jobs",
+   "grammarPointId": "g-he-gei",
+   "explainEn": "和 hé connects nouns: 妈妈和爸爸, 我和朋友. It does not connect whole sentences like English and. For with a person in speech, 跟 gēn is more common: 我跟朋友去上海. 给 gěi gives: 给妈妈打电话 (call mum, lit. give mum a phone call), 请给我水 (please give me water). 还 hái is still or also: 你还想去吗 (do you still want to go). 都 dōu (all, both) sits before the verb or adjective, never before the subject: 他们都在家, 我们都很高兴. 对 duì is right or correct, and 见 jiàn is to meet or see a person: 见我哥哥. 事 shì is a matter: 有事 (something is up), 没事 (no problem).",
+   "pattern": "noun + 和 + noun · 跟 + person + verb · 给 + person + thing · subject + 都 + verb",
+   "examples": [
+    {
+     "id": "hsk1-27-gr-01",
+     "zh": "我和朋友去上海。",
+     "tokens": [
+      {
+       "t": "我",
+       "dictId": "w-wo",
+       "pinyin": "wǒ",
+       "gloss": "I",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "和",
+       "dictId": "w-he-2",
+       "pinyin": "hé",
+       "gloss": "and",
+       "tone": [
+        2
+       ]
+      },
+      {
+       "t": "朋友",
+       "dictId": "w-pengyou",
+       "pinyin": "péngyou",
+       "gloss": "friend",
+       "tone": [
+        2,
+        0
+       ]
+      },
+      {
+       "t": "去",
+       "dictId": "w-qu",
+       "pinyin": "qù",
+       "gloss": "to go",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "上海",
+       "pinyin": "Shànghǎi",
+       "gloss": "上海 (name)",
+       "tone": [
+        4,
+        3
+       ]
+      },
+      {
+       "t": "。",
+       "tone": []
+      }
+     ],
+     "en": "My friend and I are going to Shanghai.",
+     "audioId": "aud-hsk1-27-gr-01"
+    },
+    {
+     "id": "hsk1-27-gr-02",
+     "zh": "请给我水。",
+     "tokens": [
+      {
+       "t": "请",
+       "dictId": "w-qing",
+       "pinyin": "qǐng",
+       "gloss": "please",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "给",
+       "dictId": "w-gei",
+       "pinyin": "gěi",
+       "gloss": "to give",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "我",
+       "dictId": "w-wo",
+       "pinyin": "wǒ",
+       "gloss": "I",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "水",
+       "dictId": "w-shui",
+       "pinyin": "shuǐ",
+       "gloss": "water",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "。",
+       "tone": []
+      }
+     ],
+     "en": "Please give me some water.",
+     "audioId": "aud-hsk1-27-gr-02"
+    },
+    {
+     "id": "hsk1-27-gr-03",
+     "zh": "他们都来了。",
+     "tokens": [
+      {
+       "t": "他们",
+       "dictId": "w-tamen",
+       "pinyin": "tāmen",
+       "gloss": "they",
+       "tone": [
+        1,
+        0
+       ]
+      },
+      {
+       "t": "都",
+       "dictId": "w-dou",
+       "pinyin": "dōu",
+       "gloss": "all",
+       "tone": [
+        1
+       ]
+      },
+      {
+       "t": "来",
+       "dictId": "w-lai",
+       "pinyin": "lái",
+       "gloss": "to come",
+       "tone": [
+        2
+       ]
+      },
+      {
+       "t": "了",
+       "dictId": "w-le",
+       "pinyin": "le",
+       "gloss": "particle marking completion or a new situation",
+       "tone": [
+        0
+       ]
+      },
+      {
+       "t": "。",
+       "tone": []
+      }
+     ],
+     "en": "They have all come.",
+     "audioId": "aud-hsk1-27-gr-03"
+    }
+   ],
+   "items": [
+    {
+     "id": "hsk1-27-gr-d1",
+     "kind": "fill-blank",
+     "promptEn": "我们 ___ 很高兴。(We are all happy.)",
+     "options": [
+      "都",
+      "和",
+      "给"
+     ],
+     "answer": "都",
+     "dictId": "w-dou",
+     "explainEn": "都 goes before the adjective, after the subject."
+    },
+    {
+     "id": "hsk1-27-gr-d2",
+     "kind": "choose-meaning",
+     "promptEn": "你有事吗？ asks…",
+     "options": [
+      "Is something up?",
+      "Are you busy tomorrow?",
+      "Do you have a job?"
+     ],
+     "answer": "Is something up?",
+     "dictId": "w-shi-2"
+    }
+   ]
+  },
+  {
+   "id": "hsk1-27-blk-listening",
+   "type": "listening",
+   "titleEn": "Listening",
+   "items": [
+    {
+     "id": "hsk1-27-l1",
+     "kind": "choose-meaning",
+     "promptEn": "What does she want to do?",
+     "options": [
+      "call her mum",
+      "go to Shanghai",
+      "help Li Ming"
+     ],
+     "answer": "call her mum",
+     "dictId": "w-gei",
+     "sentence": {
+      "id": "hsk1-27-ls-01",
+      "zh": "我想给妈妈打电话。",
+      "tokens": [
+       {
+        "t": "我",
+        "dictId": "w-wo",
+        "pinyin": "wǒ",
+        "gloss": "I",
+        "tone": [
+         3
+        ]
+       },
+       {
+        "t": "想",
+        "dictId": "w-xiang",
+        "pinyin": "xiǎng",
+        "gloss": "to want",
+        "tone": [
+         3
+        ]
+       },
+       {
+        "t": "给",
+        "dictId": "w-gei",
+        "pinyin": "gěi",
+        "gloss": "to give",
+        "tone": [
+         3
+        ]
+       },
+       {
+        "t": "妈妈",
+        "dictId": "w-mama",
+        "pinyin": "māma",
+        "gloss": "mother",
+        "tone": [
+         1,
+         0
+        ]
+       },
+       {
+        "t": "打电话",
+        "dictId": "w-dadianhua",
+        "pinyin": "dǎ diànhuà",
+        "gloss": "to make a phone call",
+        "tone": [
+         3,
+         4,
+         4
+        ]
+       },
+       {
+        "t": "。",
+        "tone": []
+       }
+      ],
+      "en": "I want to call my mum.",
+      "audioId": "aud-hsk1-27-ls-01",
+      "speaker": "Anna"
+     }
+    },
+    {
+     "id": "hsk1-27-l2",
+     "kind": "choose-meaning",
+     "promptEn": "Where are her parents?",
+     "options": [
+      "both at home",
+      "both in Shanghai",
+      "both at work"
+     ],
+     "answer": "both at home",
+     "dictId": "w-dou",
+     "sentence": {
+      "id": "hsk1-27-ls-02",
+      "zh": "他们都在家。",
+      "tokens": [
+       {
+        "t": "他们",
+        "dictId": "w-tamen",
+        "pinyin": "tāmen",
+        "gloss": "they",
+        "tone": [
+         1,
+         0
+        ]
+       },
+       {
+        "t": "都",
+        "dictId": "w-dou",
+        "pinyin": "dōu",
+        "gloss": "all",
+        "tone": [
+         1
+        ]
+       },
+       {
+        "t": "在",
+        "dictId": "w-zai-2",
+        "pinyin": "zài",
+        "gloss": "at",
+        "tone": [
+         4
+        ]
+       },
+       {
+        "t": "家",
+        "dictId": "w-jia",
+        "pinyin": "jiā",
+        "gloss": "home",
+        "tone": [
+         1
+        ]
+       },
+       {
+        "t": "。",
+        "tone": []
+       }
+      ],
+      "en": "They are both at home.",
+      "audioId": "aud-hsk1-27-ls-02",
+      "speaker": "Anna"
+     }
+    },
+    {
+     "id": "hsk1-27-l3",
+     "kind": "choose-meaning",
+     "promptEn": "What is he asking?",
+     "options": [
+      "Do you still want to go to Shanghai?",
+      "Do you want to go home?",
+      "Is your brother happy?"
+     ],
+     "answer": "Do you still want to go to Shanghai?",
+     "dictId": "w-hai",
+     "sentence": {
+      "id": "hsk1-27-ls-03",
+      "zh": "你还想去上海吗？",
+      "tokens": [
+       {
+        "t": "你",
+        "dictId": "w-ni",
+        "pinyin": "nǐ",
+        "gloss": "you",
+        "tone": [
+         3
+        ]
+       },
+       {
+        "t": "还",
+        "dictId": "w-hai",
+        "pinyin": "hái",
+        "gloss": "still",
+        "tone": [
+         2
+        ]
+       },
+       {
+        "t": "想",
+        "dictId": "w-xiang",
+        "pinyin": "xiǎng",
+        "gloss": "to want",
+        "tone": [
+         3
+        ]
+       },
+       {
+        "t": "去",
+        "dictId": "w-qu",
+        "pinyin": "qù",
+        "gloss": "to go",
+        "tone": [
+         4
+        ]
+       },
+       {
+        "t": "上海",
+        "pinyin": "Shànghǎi",
+        "gloss": "上海 (name)",
+        "tone": [
+         4,
+         3
+        ]
+       },
+       {
+        "t": "吗",
+        "dictId": "w-ma",
+        "pinyin": "ma",
+        "gloss": "question particle",
+        "tone": [
+         0
+        ]
+       },
+       {
+        "t": "？",
+        "tone": []
+       }
+      ],
+      "en": "Do you still want to go to Shanghai?",
+      "audioId": "aud-hsk1-27-ls-03",
+      "speaker": "李明"
+     }
+    }
+   ]
+  },
+  {
+   "id": "hsk1-27-blk-speaking",
+   "type": "speaking",
+   "titleEn": "Speaking: shadow and compare",
+   "sentenceIds": [
+    "hsk1-27-dlg-02",
+    "hsk1-27-dlg-06"
+   ]
+  },
+  {
+   "id": "hsk1-27-blk-roleplay",
+   "type": "roleplay",
+   "titleEn": "Roleplay: ask for help, make plans",
+   "sceneEn": "You are Anna. Something is up, you need help, and you are going to Shanghai with a friend to see your brother.",
+   "startNodeId": "n1",
+   "nodes": [
+    {
+     "id": "n1",
+     "speaker": "npc",
+     "sentence": {
+      "id": "hsk1-27-rp-01",
+      "zh": "你有事吗？",
+      "tokens": [
+       {
+        "t": "你",
+        "dictId": "w-ni",
+        "pinyin": "nǐ",
+        "gloss": "you",
+        "tone": [
+         3
+        ]
+       },
+       {
+        "t": "有",
+        "dictId": "w-you",
+        "pinyin": "yǒu",
+        "gloss": "to have",
+        "tone": [
+         3
+        ]
+       },
+       {
+        "t": "事",
+        "dictId": "w-shi-2",
+        "pinyin": "shì",
+        "gloss": "matter",
+        "tone": [
+         4
+        ]
+       },
+       {
+        "t": "吗",
+        "dictId": "w-ma",
+        "pinyin": "ma",
+        "gloss": "question particle",
+        "tone": [
+         0
+        ]
+       },
+       {
+        "t": "？",
+        "tone": []
+       }
+      ],
+      "en": "Is something up?",
+      "audioId": "aud-hsk1-27-rp-01",
+      "speaker": "李明"
+     },
+     "next": "n2"
+    },
+    {
+     "id": "n2",
+     "speaker": "learner",
+     "promptEn": "Say yes, and ask if he can help.",
+     "speakMode": "choice-then-record",
+     "choices": [
+      {
+       "id": "c1",
+       "correct": true,
+       "feedbackEn": "有事, then the ask. Direct and polite.",
+       "next": "n3",
+       "sentence": {
+        "id": "hsk1-27-rp-02",
+        "zh": "有事。你能帮忙吗？",
+        "tokens": [
+         {
+          "t": "有",
+          "dictId": "w-you",
+          "pinyin": "yǒu",
+          "gloss": "to have",
+          "tone": [
+           3
+          ]
+         },
+         {
+          "t": "事",
+          "dictId": "w-shi-2",
+          "pinyin": "shì",
+          "gloss": "matter",
+          "tone": [
+           4
+          ]
+         },
+         {
+          "t": "。",
+          "tone": []
+         },
+         {
+          "t": "你",
+          "dictId": "w-ni",
+          "pinyin": "nǐ",
+          "gloss": "you",
+          "tone": [
+           3
+          ]
+         },
+         {
+          "t": "能",
+          "dictId": "w-neng",
+          "pinyin": "néng",
+          "gloss": "can",
+          "tone": [
+           2
+          ]
+         },
+         {
+          "t": "帮忙",
+          "pinyin": "bāngmáng",
+          "gloss": "to help (bonus word)",
+          "tone": [
+           1,
+           2
+          ]
+         },
+         {
+          "t": "吗",
+          "dictId": "w-ma",
+          "pinyin": "ma",
+          "gloss": "question particle",
+          "tone": [
+           0
+          ]
+         },
+         {
+          "t": "？",
+          "tone": []
+         }
+        ],
+        "en": "Yes. Can you help?",
+        "audioId": "aud-hsk1-27-rp-02",
+        "speaker": "Anna"
+       }
+      },
+      {
+       "id": "c2",
+       "correct": false,
+       "feedbackEn": "没事，有事 — no problem, big problem. Pick one; Li Ming cannot help a riddle.",
+       "next": "n2",
+       "sentence": {
+        "id": "hsk1-27-rp-03",
+        "zh": "没事，有事。",
+        "tokens": [
+         {
+          "t": "没事",
+          "dictId": "w-meishi",
+          "pinyin": "méishì",
+          "gloss": "it's nothing",
+          "tone": [
+           2,
+           4
+          ]
+         },
+         {
+          "t": "，",
+          "tone": []
+         },
+         {
+          "t": "有",
+          "dictId": "w-you",
+          "pinyin": "yǒu",
+          "gloss": "to have",
+          "tone": [
+           3
+          ]
+         },
+         {
+          "t": "事",
+          "dictId": "w-shi-2",
+          "pinyin": "shì",
+          "gloss": "matter",
+          "tone": [
+           4
+          ]
+         },
+         {
+          "t": "。",
+          "tone": []
+         }
+        ],
+        "en": "(contradiction)",
+        "audioId": "aud-hsk1-27-rp-03",
+        "speaker": "Anna"
+       }
+      }
+     ]
+    },
+    {
+     "id": "n3",
+     "speaker": "npc",
+     "sentence": {
+      "id": "hsk1-27-rp-04",
+      "zh": "你跟谁去上海？",
+      "tokens": [
+       {
+        "t": "你",
+        "dictId": "w-ni",
+        "pinyin": "nǐ",
+        "gloss": "you",
+        "tone": [
+         3
+        ]
+       },
+       {
+        "t": "跟",
+        "pinyin": "gēn",
+        "gloss": "with (a person) (bonus word)",
+        "tone": [
+         1
+        ]
+       },
+       {
+        "t": "谁",
+        "dictId": "w-sheishu",
+        "pinyin": "shéi/shuí",
+        "gloss": "who",
+        "tone": [
+         2
+        ]
+       },
+       {
+        "t": "去",
+        "dictId": "w-qu",
+        "pinyin": "qù",
+        "gloss": "to go",
+        "tone": [
+         4
+        ]
+       },
+       {
+        "t": "上海",
+        "pinyin": "Shànghǎi",
+        "gloss": "上海 (name)",
+        "tone": [
+         4,
+         3
+        ]
+       },
+       {
+        "t": "？",
+        "tone": []
+       }
+      ],
+      "en": "Who are you going to Shanghai with?",
+      "audioId": "aud-hsk1-27-rp-04",
+      "speaker": "李明"
+     },
+     "next": "n4"
+    },
+    {
+     "id": "n4",
+     "speaker": "learner",
+     "promptEn": "Say you are going with a friend, and seeing your brother too.",
+     "speakMode": "choice-then-record",
+     "choices": [
+      {
+       "id": "c1",
+       "correct": true,
+       "feedbackEn": "跟朋友去, then the plan. Trip and family, one sentence each.",
+       "next": "end",
+       "sentence": {
+        "id": "hsk1-27-rp-05",
+        "zh": "我跟朋友去，也见我哥哥。",
+        "tokens": [
+         {
+          "t": "我",
+          "dictId": "w-wo",
+          "pinyin": "wǒ",
+          "gloss": "I",
+          "tone": [
+           3
+          ]
+         },
+         {
+          "t": "跟",
+          "pinyin": "gēn",
+          "gloss": "with (a person) (bonus word)",
+          "tone": [
+           1
+          ]
+         },
+         {
+          "t": "朋友",
+          "dictId": "w-pengyou",
+          "pinyin": "péngyou",
+          "gloss": "friend",
+          "tone": [
+           2,
+           0
+          ]
+         },
+         {
+          "t": "去",
+          "dictId": "w-qu",
+          "pinyin": "qù",
+          "gloss": "to go",
+          "tone": [
+           4
+          ]
+         },
+         {
+          "t": "，",
+          "tone": []
+         },
+         {
+          "t": "也",
+          "dictId": "w-ye",
+          "pinyin": "yě",
+          "gloss": "also",
+          "tone": [
+           3
+          ]
+         },
+         {
+          "t": "见",
+          "dictId": "w-jian",
+          "pinyin": "jiàn",
+          "gloss": "to see",
+          "tone": [
+           4
+          ]
+         },
+         {
+          "t": "我",
+          "dictId": "w-wo",
+          "pinyin": "wǒ",
+          "gloss": "I",
+          "tone": [
+           3
+          ]
+         },
+         {
+          "t": "哥哥",
+          "dictId": "w-gege",
+          "pinyin": "gēge",
+          "gloss": "older brother",
+          "tone": [
+           1,
+           0
+          ]
+         },
+         {
+          "t": "。",
+          "tone": []
+         }
+        ],
+        "en": "I am going with a friend, and seeing my older brother too.",
+        "audioId": "aud-hsk1-27-rp-05",
+        "speaker": "Anna"
+       }
+      },
+      {
+       "id": "c2",
+       "correct": false,
+       "feedbackEn": "我去跟朋友上海 goes, withs a friend, then Shanghai. 跟朋友 comes before the going: 我跟朋友去上海.",
+       "next": "n4",
+       "sentence": {
+        "id": "hsk1-27-rp-06",
+        "zh": "我去跟朋友上海。",
+        "tokens": [
+         {
+          "t": "我",
+          "dictId": "w-wo",
+          "pinyin": "wǒ",
+          "gloss": "I",
+          "tone": [
+           3
+          ]
+         },
+         {
+          "t": "去",
+          "dictId": "w-qu",
+          "pinyin": "qù",
+          "gloss": "to go",
+          "tone": [
+           4
+          ]
+         },
+         {
+          "t": "跟",
+          "pinyin": "gēn",
+          "gloss": "with (a person) (bonus word)",
+          "tone": [
+           1
+          ]
+         },
+         {
+          "t": "朋友",
+          "dictId": "w-pengyou",
+          "pinyin": "péngyou",
+          "gloss": "friend",
+          "tone": [
+           2,
+           0
+          ]
+         },
+         {
+          "t": "上海",
+          "pinyin": "Shànghǎi",
+          "gloss": "上海 (name)",
+          "tone": [
+           4,
+           3
+          ]
+         },
+         {
+          "t": "。",
+          "tone": []
+         }
+        ],
+        "en": "(word order error)",
+        "audioId": "aud-hsk1-27-rp-06",
+        "speaker": "Anna"
+       }
+      }
+     ]
+    },
+    {
+     "id": "end",
+     "speaker": "system",
+     "summaryEn": "You asked for help and made plans — 和, 跟, 给, 还, 都 all doing their jobs."
+    }
+   ]
+  },
+  {
+   "id": "hsk1-27-blk-writing",
+   "type": "writing",
+   "titleEn": "Writing: stroke order (optional)",
+   "charIds": [
+    "和",
+    "对",
+    "给",
+    "都"
+   ],
+   "mode": "trace"
+  },
+  {
+   "id": "hsk1-27-blk-quiz",
+   "type": "quiz",
+   "titleEn": "Lesson check",
+   "items": [
+    {
+     "id": "hsk1-27-q1",
+     "kind": "choose-meaning",
+     "promptEn": "妈妈和爸爸 means…",
+     "options": [
+      "mum and dad",
+      "mum with dad",
+      "mum or dad"
+     ],
+     "answer": "mum and dad",
+     "dictId": "w-he-2"
+    },
+    {
+     "id": "hsk1-27-q2",
+     "kind": "choose-meaning",
+     "promptEn": "对！ as a reply means…",
+     "options": [
+      "Right!",
+      "Sorry!",
+      "Really?"
+     ],
+     "answer": "Right!",
+     "dictId": "w-dui"
+    },
+    {
+     "id": "hsk1-27-q3",
+     "kind": "fill-blank",
+     "promptEn": "请 ___ 我水。(Please give me water.)",
+     "options": [
+      "给",
+      "和",
+      "都"
+     ],
+     "answer": "给",
+     "dictId": "w-gei"
+    },
+    {
+     "id": "hsk1-27-q4",
+     "kind": "choose-meaning",
+     "promptEn": "你还想去吗？ asks…",
+     "options": [
+      "Do you still want to go?",
+      "Do you want to go again?",
+      "Where do you want to go?"
+     ],
+     "answer": "Do you still want to go?",
+     "dictId": "w-hai"
+    },
+    {
+     "id": "hsk1-27-q5",
+     "kind": "fill-blank",
+     "promptEn": "他们 ___ 在家。(They are all at home.)",
+     "options": [
+      "都",
+      "还",
+      "见"
+     ],
+     "answer": "都",
+     "dictId": "w-dou"
+    }
+   ]
+  }
+ ]
+}

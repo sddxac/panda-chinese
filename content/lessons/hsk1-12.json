@@ -1,0 +1,1705 @@
+{
+ "schemaVersion": 1,
+ "contentVersion": "2026-12-29-m2-batch3",
+ "lessonId": "hsk1-12",
+ "stage": "hsk1",
+ "order": 112,
+ "titleEn": "Work & study",
+ "titleZh": "上班和上课",
+ "canDoEn": "Talk about work, classes and studying Chinese after work.",
+ "newWordIds": [
+  "w-gongzuo",
+  "w-gongsi",
+  "w-shangban",
+  "w-xiaban",
+  "w-shangxue",
+  "w-shangke",
+  "w-xiake",
+  "w-xuexi",
+  "w-ke",
+  "w-xie-2"
+ ],
+ "newCharIds": [
+  "工",
+  "作",
+  "公",
+  "司",
+  "上",
+  "班",
+  "下",
+  "学",
+  "课",
+  "习",
+  "写"
+ ],
+ "grammarPointIds": [
+  "g-shang-xia"
+ ],
+ "cultureNote": "学习 is broad and slightly formal. For a subject, people say 学中文; for reading at home, 看书. 我在学习 sounds like a report, while 我在学中文 sounds like life.",
+ "blocks": [
+  {
+   "id": "hsk1-12-blk-dialogue",
+   "type": "dialogue",
+   "titleEn": "Dialogue: work by day, Chinese by night",
+   "sceneEn": "Anna works at a company by day and takes an evening Chinese class. Bonus word: 加班 jiābān = work overtime.",
+   "sentences": [
+    {
+     "id": "hsk1-12-dlg-01",
+     "zh": "你在公司工作吗？",
+     "tokens": [
+      {
+       "t": "你",
+       "dictId": "w-ni",
+       "pinyin": "nǐ",
+       "gloss": "you",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "在",
+       "dictId": "w-zai-2",
+       "pinyin": "zài",
+       "gloss": "at",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "公司",
+       "dictId": "w-gongsi",
+       "pinyin": "gōngsī",
+       "gloss": "company",
+       "tone": [
+        1,
+        1
+       ]
+      },
+      {
+       "t": "工作",
+       "dictId": "w-gongzuo",
+       "pinyin": "gōngzuò",
+       "gloss": "work",
+       "tone": [
+        1,
+        4
+       ]
+      },
+      {
+       "t": "吗",
+       "dictId": "w-ma",
+       "pinyin": "ma",
+       "gloss": "question particle",
+       "tone": [
+        0
+       ]
+      },
+      {
+       "t": "？",
+       "tone": []
+      }
+     ],
+     "en": "Do you work at a company?",
+     "audioId": "aud-hsk1-12-dlg-01",
+     "speaker": "李明"
+    },
+    {
+     "id": "hsk1-12-dlg-02",
+     "zh": "是。我早上九点上班，六点下班。",
+     "tokens": [
+      {
+       "t": "是",
+       "dictId": "w-shi-3",
+       "pinyin": "shì",
+       "gloss": "to be",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "。",
+       "tone": []
+      },
+      {
+       "t": "我",
+       "dictId": "w-wo",
+       "pinyin": "wǒ",
+       "gloss": "I",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "早上",
+       "dictId": "w-zaoshang",
+       "pinyin": "zǎoshang",
+       "gloss": "early morning",
+       "tone": [
+        3,
+        0
+       ]
+      },
+      {
+       "t": "九",
+       "dictId": "w-jiu",
+       "pinyin": "jiǔ",
+       "gloss": "nine",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "点",
+       "dictId": "w-dian",
+       "pinyin": "diǎn",
+       "gloss": "o'clock (hour)",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "上班",
+       "dictId": "w-shangban",
+       "pinyin": "shàngbān",
+       "gloss": "to go to work",
+       "tone": [
+        4,
+        1
+       ]
+      },
+      {
+       "t": "，",
+       "tone": []
+      },
+      {
+       "t": "六",
+       "dictId": "w-liu",
+       "pinyin": "liù",
+       "gloss": "six",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "点",
+       "dictId": "w-dian",
+       "pinyin": "diǎn",
+       "gloss": "o'clock (hour)",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "下班",
+       "dictId": "w-xiaban",
+       "pinyin": "xiàbān",
+       "gloss": "to finish work",
+       "tone": [
+        4,
+        1
+       ]
+      },
+      {
+       "t": "。",
+       "tone": []
+      }
+     ],
+     "en": "Yes. I start work at nine in the morning and finish at six.",
+     "audioId": "aud-hsk1-12-dlg-02",
+     "speaker": "Anna"
+    },
+    {
+     "id": "hsk1-12-dlg-03",
+     "zh": "你晚上上课吗？",
+     "tokens": [
+      {
+       "t": "你",
+       "dictId": "w-ni",
+       "pinyin": "nǐ",
+       "gloss": "you",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "晚上",
+       "dictId": "w-wanshang",
+       "pinyin": "wǎnshang",
+       "gloss": "evening",
+       "tone": [
+        3,
+        0
+       ]
+      },
+      {
+       "t": "上课",
+       "dictId": "w-shangke",
+       "pinyin": "shàngkè",
+       "gloss": "to have class",
+       "tone": [
+        4,
+        4
+       ]
+      },
+      {
+       "t": "吗",
+       "dictId": "w-ma",
+       "pinyin": "ma",
+       "gloss": "question particle",
+       "tone": [
+        0
+       ]
+      },
+      {
+       "t": "？",
+       "tone": []
+      }
+     ],
+     "en": "Do you have class in the evening?",
+     "audioId": "aud-hsk1-12-dlg-03",
+     "speaker": "李明"
+    },
+    {
+     "id": "hsk1-12-dlg-04",
+     "zh": "是，我在大学上中文课。",
+     "tokens": [
+      {
+       "t": "是",
+       "dictId": "w-shi-3",
+       "pinyin": "shì",
+       "gloss": "to be",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "，",
+       "tone": []
+      },
+      {
+       "t": "我",
+       "dictId": "w-wo",
+       "pinyin": "wǒ",
+       "gloss": "I",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "在",
+       "dictId": "w-zai-2",
+       "pinyin": "zài",
+       "gloss": "at",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "大学",
+       "dictId": "w-daxue",
+       "pinyin": "dàxué",
+       "gloss": "university",
+       "tone": [
+        4,
+        2
+       ]
+      },
+      {
+       "t": "上",
+       "dictId": "w-shang",
+       "pinyin": "shàng",
+       "gloss": "on",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "中文",
+       "dictId": "w-zhongwen",
+       "pinyin": "Zhōngwén",
+       "gloss": "Chinese (the language, written)",
+       "tone": [
+        1,
+        2
+       ]
+      },
+      {
+       "t": "课",
+       "dictId": "w-ke",
+       "pinyin": "kè",
+       "gloss": "class",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "。",
+       "tone": []
+      }
+     ],
+     "en": "Yes, I take a Chinese class at the university.",
+     "audioId": "aud-hsk1-12-dlg-04",
+     "speaker": "Anna"
+    },
+    {
+     "id": "hsk1-12-dlg-05",
+     "zh": "你学中文吗？",
+     "tokens": [
+      {
+       "t": "你",
+       "dictId": "w-ni",
+       "pinyin": "nǐ",
+       "gloss": "you",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "学",
+       "dictId": "w-xue",
+       "pinyin": "xué",
+       "gloss": "to learn",
+       "tone": [
+        2
+       ]
+      },
+      {
+       "t": "中文",
+       "dictId": "w-zhongwen",
+       "pinyin": "Zhōngwén",
+       "gloss": "Chinese (the language, written)",
+       "tone": [
+        1,
+        2
+       ]
+      },
+      {
+       "t": "吗",
+       "dictId": "w-ma",
+       "pinyin": "ma",
+       "gloss": "question particle",
+       "tone": [
+        0
+       ]
+      },
+      {
+       "t": "？",
+       "tone": []
+      }
+     ],
+     "en": "Are you learning Chinese? (preview: 学 in lesson 24 — 学中文 is the everyday way to say it)",
+     "audioId": "aud-hsk1-12-dlg-05",
+     "speaker": "李明"
+    },
+    {
+     "id": "hsk1-12-dlg-06",
+     "zh": "是，我学中文，也学习写汉字。",
+     "tokens": [
+      {
+       "t": "是",
+       "dictId": "w-shi-3",
+       "pinyin": "shì",
+       "gloss": "to be",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "，",
+       "tone": []
+      },
+      {
+       "t": "我",
+       "dictId": "w-wo",
+       "pinyin": "wǒ",
+       "gloss": "I",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "学",
+       "dictId": "w-xue",
+       "pinyin": "xué",
+       "gloss": "to learn",
+       "tone": [
+        2
+       ]
+      },
+      {
+       "t": "中文",
+       "dictId": "w-zhongwen",
+       "pinyin": "Zhōngwén",
+       "gloss": "Chinese (the language, written)",
+       "tone": [
+        1,
+        2
+       ]
+      },
+      {
+       "t": "，",
+       "tone": []
+      },
+      {
+       "t": "也",
+       "dictId": "w-ye",
+       "pinyin": "yě",
+       "gloss": "also",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "学习",
+       "dictId": "w-xuexi",
+       "pinyin": "xuéxí",
+       "gloss": "to study",
+       "tone": [
+        2,
+        2
+       ]
+      },
+      {
+       "t": "写",
+       "dictId": "w-xie-2",
+       "pinyin": "xiě",
+       "gloss": "to write",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "汉字",
+       "dictId": "w-hanzi",
+       "pinyin": "Hànzì",
+       "gloss": "Chinese character",
+       "tone": [
+        4,
+        4
+       ]
+      },
+      {
+       "t": "。",
+       "tone": []
+      }
+     ],
+     "en": "Yes, I learn Chinese, and I also study writing characters. (preview: 汉字 in lesson 24)",
+     "audioId": "aud-hsk1-12-dlg-06",
+     "speaker": "Anna"
+    },
+    {
+     "id": "hsk1-12-dlg-07",
+     "zh": "你今天加班吗？",
+     "tokens": [
+      {
+       "t": "你",
+       "dictId": "w-ni",
+       "pinyin": "nǐ",
+       "gloss": "you",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "今天",
+       "dictId": "w-jintian",
+       "pinyin": "jīntiān",
+       "gloss": "today",
+       "tone": [
+        1,
+        1
+       ]
+      },
+      {
+       "t": "加班",
+       "pinyin": "jiābān",
+       "gloss": "work overtime (bonus word)",
+       "tone": [
+        1,
+        1
+       ]
+      },
+      {
+       "t": "吗",
+       "dictId": "w-ma",
+       "pinyin": "ma",
+       "gloss": "question particle",
+       "tone": [
+        0
+       ]
+      },
+      {
+       "t": "？",
+       "tone": []
+      }
+     ],
+     "en": "Are you working overtime today?",
+     "audioId": "aud-hsk1-12-dlg-07",
+     "speaker": "李明"
+    },
+    {
+     "id": "hsk1-12-dlg-08",
+     "zh": "不加班，我六点下班。明天我不上班，我在家学习。",
+     "tokens": [
+      {
+       "t": "不",
+       "dictId": "w-bu",
+       "pinyin": "bù",
+       "gloss": "not (negation)",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "加班",
+       "pinyin": "jiābān",
+       "gloss": "work overtime (bonus word)",
+       "tone": [
+        1,
+        1
+       ]
+      },
+      {
+       "t": "，",
+       "tone": []
+      },
+      {
+       "t": "我",
+       "dictId": "w-wo",
+       "pinyin": "wǒ",
+       "gloss": "I",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "六",
+       "dictId": "w-liu",
+       "pinyin": "liù",
+       "gloss": "six",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "点",
+       "dictId": "w-dian",
+       "pinyin": "diǎn",
+       "gloss": "o'clock (hour)",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "下班",
+       "dictId": "w-xiaban",
+       "pinyin": "xiàbān",
+       "gloss": "to finish work",
+       "tone": [
+        4,
+        1
+       ]
+      },
+      {
+       "t": "。",
+       "tone": []
+      },
+      {
+       "t": "明天",
+       "dictId": "w-mingtian",
+       "pinyin": "míngtiān",
+       "gloss": "tomorrow",
+       "tone": [
+        2,
+        1
+       ]
+      },
+      {
+       "t": "我",
+       "dictId": "w-wo",
+       "pinyin": "wǒ",
+       "gloss": "I",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "不",
+       "dictId": "w-bu",
+       "pinyin": "bù",
+       "gloss": "not (negation)",
+       "tone": [
+        4
+       ],
+       "spokenPinyin": "bú",
+       "sandhiNote": "不 before a 4th tone is spoken bú: 不上班 bú shàngbān."
+      },
+      {
+       "t": "上班",
+       "dictId": "w-shangban",
+       "pinyin": "shàngbān",
+       "gloss": "to go to work",
+       "tone": [
+        4,
+        1
+       ]
+      },
+      {
+       "t": "，",
+       "tone": []
+      },
+      {
+       "t": "我",
+       "dictId": "w-wo",
+       "pinyin": "wǒ",
+       "gloss": "I",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "在",
+       "dictId": "w-zai-2",
+       "pinyin": "zài",
+       "gloss": "at",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "家",
+       "dictId": "w-jia",
+       "pinyin": "jiā",
+       "gloss": "home",
+       "tone": [
+        1
+       ]
+      },
+      {
+       "t": "学习",
+       "dictId": "w-xuexi",
+       "pinyin": "xuéxí",
+       "gloss": "to study",
+       "tone": [
+        2,
+        2
+       ]
+      },
+      {
+       "t": "。",
+       "tone": []
+      }
+     ],
+     "en": "No overtime — I finish at six. Tomorrow I do not work; I study at home.",
+     "audioId": "aud-hsk1-12-dlg-08",
+     "speaker": "Anna"
+    }
+   ]
+  },
+  {
+   "id": "hsk1-12-blk-vocab",
+   "type": "vocab",
+   "titleEn": "New words",
+   "wordIds": [
+    "w-gongzuo",
+    "w-gongsi",
+    "w-shangban",
+    "w-xiaban",
+    "w-shangxue",
+    "w-shangke",
+    "w-xiake",
+    "w-xuexi",
+    "w-ke",
+    "w-xie-2"
+   ]
+  },
+  {
+   "id": "hsk1-12-blk-grammar",
+   "type": "grammar",
+   "titleEn": "Grammar: 上/下 pairs, and 学习 vs 学",
+   "grammarPointId": "g-shang-xia",
+   "explainEn": "Work and school run on 上 (start/go to) and 下 (finish) pairs: 上班/下班 (start/finish work), 上课/下课 (class starts/ends), 上学 (go to school). 我九点上班，六点下班 is a complete working day in one breath. For studying, 学习 is the broad, slightly formal verb; with a subject, everyday speech uses 学: 学中文 (learn Chinese). 我在学习 sounds like a progress report; 我在学中文 sounds like your actual evening.",
+   "pattern": "上班/下班 · 上课/下课 · 学 + subject (学中文)",
+   "examples": [
+    {
+     "id": "hsk1-12-gr-01",
+     "zh": "我们九点下课。",
+     "tokens": [
+      {
+       "t": "我们",
+       "dictId": "w-women",
+       "pinyin": "wǒmen",
+       "gloss": "we",
+       "tone": [
+        3,
+        0
+       ]
+      },
+      {
+       "t": "九",
+       "dictId": "w-jiu",
+       "pinyin": "jiǔ",
+       "gloss": "nine",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "点",
+       "dictId": "w-dian",
+       "pinyin": "diǎn",
+       "gloss": "o'clock (hour)",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "下课",
+       "dictId": "w-xiake",
+       "pinyin": "xiàkè",
+       "gloss": "to finish class",
+       "tone": [
+        4,
+        4
+       ]
+      },
+      {
+       "t": "。",
+       "tone": []
+      }
+     ],
+     "en": "Our class finishes at nine.",
+     "audioId": "aud-hsk1-12-gr-01"
+    },
+    {
+     "id": "hsk1-12-gr-02",
+     "zh": "我妹妹上学。",
+     "tokens": [
+      {
+       "t": "我",
+       "dictId": "w-wo",
+       "pinyin": "wǒ",
+       "gloss": "I",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "妹妹",
+       "dictId": "w-meimei",
+       "pinyin": "mèimei",
+       "gloss": "younger sister",
+       "tone": [
+        4,
+        0
+       ]
+      },
+      {
+       "t": "上学",
+       "dictId": "w-shangxue",
+       "pinyin": "shàngxué",
+       "gloss": "to go to school",
+       "tone": [
+        4,
+        2
+       ]
+      },
+      {
+       "t": "。",
+       "tone": []
+      }
+     ],
+     "en": "My younger sister goes to school.",
+     "audioId": "aud-hsk1-12-gr-02"
+    },
+    {
+     "id": "hsk1-12-gr-03",
+     "zh": "我学中文。",
+     "tokens": [
+      {
+       "t": "我",
+       "dictId": "w-wo",
+       "pinyin": "wǒ",
+       "gloss": "I",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "学",
+       "dictId": "w-xue",
+       "pinyin": "xué",
+       "gloss": "to learn",
+       "tone": [
+        2
+       ]
+      },
+      {
+       "t": "中文",
+       "dictId": "w-zhongwen",
+       "pinyin": "Zhōngwén",
+       "gloss": "Chinese (the language, written)",
+       "tone": [
+        1,
+        2
+       ]
+      },
+      {
+       "t": "。",
+       "tone": []
+      }
+     ],
+     "en": "I learn Chinese. (everyday way to say it)",
+     "audioId": "aud-hsk1-12-gr-03"
+    }
+   ],
+   "items": [
+    {
+     "id": "hsk1-12-gr-d1",
+     "kind": "fill-blank",
+     "promptEn": "我晚上 ___ 中文课。(I take a Chinese class in the evening.)",
+     "options": [
+      "上",
+      "下",
+      "写"
+     ],
+     "answer": "上",
+     "dictId": "w-shangke",
+     "explainEn": "上课 = attend class; 下课 = class ends."
+    },
+    {
+     "id": "hsk1-12-gr-d2",
+     "kind": "choose-meaning",
+     "promptEn": "我六点下班 means…",
+     "options": [
+      "I finish work at six",
+      "I start work at six",
+      "My class ends at six"
+     ],
+     "answer": "I finish work at six",
+     "dictId": "w-xiaban"
+    }
+   ]
+  },
+  {
+   "id": "hsk1-12-blk-listening",
+   "type": "listening",
+   "titleEn": "Listening",
+   "items": [
+    {
+     "id": "hsk1-12-l1",
+     "kind": "choose-meaning",
+     "promptEn": "When does she finish work?",
+     "options": [
+      "six",
+      "nine",
+      "in the evening"
+     ],
+     "answer": "six",
+     "dictId": "w-xiaban",
+     "sentence": {
+      "id": "hsk1-12-ls-01",
+      "zh": "我六点下班。",
+      "tokens": [
+       {
+        "t": "我",
+        "dictId": "w-wo",
+        "pinyin": "wǒ",
+        "gloss": "I",
+        "tone": [
+         3
+        ]
+       },
+       {
+        "t": "六",
+        "dictId": "w-liu",
+        "pinyin": "liù",
+        "gloss": "six",
+        "tone": [
+         4
+        ]
+       },
+       {
+        "t": "点",
+        "dictId": "w-dian",
+        "pinyin": "diǎn",
+        "gloss": "o'clock (hour)",
+        "tone": [
+         3
+        ]
+       },
+       {
+        "t": "下班",
+        "dictId": "w-xiaban",
+        "pinyin": "xiàbān",
+        "gloss": "to finish work",
+        "tone": [
+         4,
+         1
+        ]
+       },
+       {
+        "t": "。",
+        "tone": []
+       }
+      ],
+      "en": "I finish work at six.",
+      "audioId": "aud-hsk1-12-ls-01",
+      "speaker": "Anna"
+     }
+    },
+    {
+     "id": "hsk1-12-l2",
+     "kind": "choose-meaning",
+     "promptEn": "Where does she take her Chinese class?",
+     "options": [
+      "at the university",
+      "at her company",
+      "at home"
+     ],
+     "answer": "at the university",
+     "dictId": "w-ke",
+     "sentence": {
+      "id": "hsk1-12-ls-02",
+      "zh": "我在大学上中文课。",
+      "tokens": [
+       {
+        "t": "我",
+        "dictId": "w-wo",
+        "pinyin": "wǒ",
+        "gloss": "I",
+        "tone": [
+         3
+        ]
+       },
+       {
+        "t": "在",
+        "dictId": "w-zai-2",
+        "pinyin": "zài",
+        "gloss": "at",
+        "tone": [
+         4
+        ]
+       },
+       {
+        "t": "大学",
+        "dictId": "w-daxue",
+        "pinyin": "dàxué",
+        "gloss": "university",
+        "tone": [
+         4,
+         2
+        ]
+       },
+       {
+        "t": "上",
+        "dictId": "w-shang",
+        "pinyin": "shàng",
+        "gloss": "on",
+        "tone": [
+         4
+        ]
+       },
+       {
+        "t": "中文",
+        "dictId": "w-zhongwen",
+        "pinyin": "Zhōngwén",
+        "gloss": "Chinese (the language, written)",
+        "tone": [
+         1,
+         2
+        ]
+       },
+       {
+        "t": "课",
+        "dictId": "w-ke",
+        "pinyin": "kè",
+        "gloss": "class",
+        "tone": [
+         4
+        ]
+       },
+       {
+        "t": "。",
+        "tone": []
+       }
+      ],
+      "en": "I take a Chinese class at the university.",
+      "audioId": "aud-hsk1-12-ls-02",
+      "speaker": "Anna"
+     }
+    },
+    {
+     "id": "hsk1-12-l3",
+     "kind": "choose-meaning",
+     "promptEn": "What does she do tomorrow?",
+     "options": [
+      "does not work, studies at home",
+      "works overtime",
+      "has class all day"
+     ],
+     "answer": "does not work, studies at home",
+     "dictId": "w-xuexi",
+     "sentence": {
+      "id": "hsk1-12-ls-03",
+      "zh": "明天我不上班，我在家学习。",
+      "tokens": [
+       {
+        "t": "明天",
+        "dictId": "w-mingtian",
+        "pinyin": "míngtiān",
+        "gloss": "tomorrow",
+        "tone": [
+         2,
+         1
+        ]
+       },
+       {
+        "t": "我",
+        "dictId": "w-wo",
+        "pinyin": "wǒ",
+        "gloss": "I",
+        "tone": [
+         3
+        ]
+       },
+       {
+        "t": "不",
+        "dictId": "w-bu",
+        "pinyin": "bù",
+        "gloss": "not (negation)",
+        "tone": [
+         4
+        ],
+        "spokenPinyin": "bú",
+        "sandhiNote": "不 before a 4th tone is spoken bú."
+       },
+       {
+        "t": "上班",
+        "dictId": "w-shangban",
+        "pinyin": "shàngbān",
+        "gloss": "to go to work",
+        "tone": [
+         4,
+         1
+        ]
+       },
+       {
+        "t": "，",
+        "tone": []
+       },
+       {
+        "t": "我",
+        "dictId": "w-wo",
+        "pinyin": "wǒ",
+        "gloss": "I",
+        "tone": [
+         3
+        ]
+       },
+       {
+        "t": "在",
+        "dictId": "w-zai-2",
+        "pinyin": "zài",
+        "gloss": "at",
+        "tone": [
+         4
+        ]
+       },
+       {
+        "t": "家",
+        "dictId": "w-jia",
+        "pinyin": "jiā",
+        "gloss": "home",
+        "tone": [
+         1
+        ]
+       },
+       {
+        "t": "学习",
+        "dictId": "w-xuexi",
+        "pinyin": "xuéxí",
+        "gloss": "to study",
+        "tone": [
+         2,
+         2
+        ]
+       },
+       {
+        "t": "。",
+        "tone": []
+       }
+      ],
+      "en": "Tomorrow I do not work; I study at home.",
+      "audioId": "aud-hsk1-12-ls-03",
+      "speaker": "Anna"
+     }
+    }
+   ]
+  },
+  {
+   "id": "hsk1-12-blk-speaking",
+   "type": "speaking",
+   "titleEn": "Speaking: shadow and compare",
+   "sentenceIds": [
+    "hsk1-12-dlg-02",
+    "hsk1-12-dlg-04"
+   ]
+  },
+  {
+   "id": "hsk1-12-blk-roleplay",
+   "type": "roleplay",
+   "titleEn": "Roleplay: your working day",
+   "sceneEn": "Li Ming asks about your day. You finish work at six, take an evening Chinese class, and write characters.",
+   "startNodeId": "n1",
+   "nodes": [
+    {
+     "id": "n1",
+     "speaker": "npc",
+     "sentence": {
+      "id": "hsk1-12-rp-01",
+      "zh": "你几点下班？",
+      "tokens": [
+       {
+        "t": "你",
+        "dictId": "w-ni",
+        "pinyin": "nǐ",
+        "gloss": "you",
+        "tone": [
+         3
+        ]
+       },
+       {
+        "t": "几",
+        "dictId": "w-ji",
+        "pinyin": "jǐ",
+        "gloss": "how many",
+        "tone": [
+         3
+        ]
+       },
+       {
+        "t": "点",
+        "dictId": "w-dian",
+        "pinyin": "diǎn",
+        "gloss": "o'clock (hour)",
+        "tone": [
+         3
+        ]
+       },
+       {
+        "t": "下班",
+        "dictId": "w-xiaban",
+        "pinyin": "xiàbān",
+        "gloss": "to finish work",
+        "tone": [
+         4,
+         1
+        ]
+       },
+       {
+        "t": "？",
+        "tone": []
+       }
+      ],
+      "en": "What time do you finish work?",
+      "audioId": "aud-hsk1-12-rp-01",
+      "speaker": "李明"
+     },
+     "next": "n2"
+    },
+    {
+     "id": "n2",
+     "speaker": "learner",
+     "promptEn": "Say you finish at six and take a Chinese class in the evening.",
+     "speakMode": "choice-then-record",
+     "choices": [
+      {
+       "id": "c1",
+       "correct": true,
+       "feedbackEn": "下班 then 上课 — a full adult day in one sentence.",
+       "next": "n3",
+       "sentence": {
+        "id": "hsk1-12-rp-02",
+        "zh": "我六点下班，晚上上中文课。",
+        "tokens": [
+         {
+          "t": "我",
+          "dictId": "w-wo",
+          "pinyin": "wǒ",
+          "gloss": "I",
+          "tone": [
+           3
+          ]
+         },
+         {
+          "t": "六",
+          "dictId": "w-liu",
+          "pinyin": "liù",
+          "gloss": "six",
+          "tone": [
+           4
+          ]
+         },
+         {
+          "t": "点",
+          "dictId": "w-dian",
+          "pinyin": "diǎn",
+          "gloss": "o'clock (hour)",
+          "tone": [
+           3
+          ]
+         },
+         {
+          "t": "下班",
+          "dictId": "w-xiaban",
+          "pinyin": "xiàbān",
+          "gloss": "to finish work",
+          "tone": [
+           4,
+           1
+          ]
+         },
+         {
+          "t": "，",
+          "tone": []
+         },
+         {
+          "t": "晚上",
+          "dictId": "w-wanshang",
+          "pinyin": "wǎnshang",
+          "gloss": "evening",
+          "tone": [
+           3,
+           0
+          ]
+         },
+         {
+          "t": "上",
+          "dictId": "w-shang",
+          "pinyin": "shàng",
+          "gloss": "on",
+          "tone": [
+           4
+          ]
+         },
+         {
+          "t": "中文",
+          "dictId": "w-zhongwen",
+          "pinyin": "Zhōngwén",
+          "gloss": "Chinese (the language, written)",
+          "tone": [
+           1,
+           2
+          ]
+         },
+         {
+          "t": "课",
+          "dictId": "w-ke",
+          "pinyin": "kè",
+          "gloss": "class",
+          "tone": [
+           4
+          ]
+         },
+         {
+          "t": "。",
+          "tone": []
+         }
+        ],
+        "en": "I finish work at six, and take a Chinese class in the evening.",
+        "audioId": "aud-hsk1-12-rp-02",
+        "speaker": "Anna"
+       }
+      },
+      {
+       "id": "c2",
+       "correct": false,
+       "feedbackEn": "六点上班 starts your workday at six in the evening. 上班 starts, 下班 finishes — your evenings thank you for the difference.",
+       "next": "n2",
+       "sentence": {
+        "id": "hsk1-12-rp-03",
+        "zh": "我六点上班，晚上下课。",
+        "tokens": [
+         {
+          "t": "我",
+          "dictId": "w-wo",
+          "pinyin": "wǒ",
+          "gloss": "I",
+          "tone": [
+           3
+          ]
+         },
+         {
+          "t": "六",
+          "dictId": "w-liu",
+          "pinyin": "liù",
+          "gloss": "six",
+          "tone": [
+           4
+          ]
+         },
+         {
+          "t": "点",
+          "dictId": "w-dian",
+          "pinyin": "diǎn",
+          "gloss": "o'clock (hour)",
+          "tone": [
+           3
+          ]
+         },
+         {
+          "t": "上班",
+          "dictId": "w-shangban",
+          "pinyin": "shàngbān",
+          "gloss": "to go to work",
+          "tone": [
+           4,
+           1
+          ]
+         },
+         {
+          "t": "，",
+          "tone": []
+         },
+         {
+          "t": "晚上",
+          "dictId": "w-wanshang",
+          "pinyin": "wǎnshang",
+          "gloss": "evening",
+          "tone": [
+           3,
+           0
+          ]
+         },
+         {
+          "t": "下课",
+          "dictId": "w-xiake",
+          "pinyin": "xiàkè",
+          "gloss": "to finish class",
+          "tone": [
+           4,
+           4
+          ]
+         },
+         {
+          "t": "。",
+          "tone": []
+         }
+        ],
+        "en": "(start/finish swapped)",
+        "audioId": "aud-hsk1-12-rp-03",
+        "speaker": "Anna"
+       }
+      }
+     ]
+    },
+    {
+     "id": "n3",
+     "speaker": "npc",
+     "sentence": {
+      "id": "hsk1-12-rp-04",
+      "zh": "你学中文吗？",
+      "tokens": [
+       {
+        "t": "你",
+        "dictId": "w-ni",
+        "pinyin": "nǐ",
+        "gloss": "you",
+        "tone": [
+         3
+        ]
+       },
+       {
+        "t": "学",
+        "dictId": "w-xue",
+        "pinyin": "xué",
+        "gloss": "to learn",
+        "tone": [
+         2
+        ]
+       },
+       {
+        "t": "中文",
+        "dictId": "w-zhongwen",
+        "pinyin": "Zhōngwén",
+        "gloss": "Chinese (the language, written)",
+        "tone": [
+         1,
+         2
+        ]
+       },
+       {
+        "t": "吗",
+        "dictId": "w-ma",
+        "pinyin": "ma",
+        "gloss": "question particle",
+        "tone": [
+         0
+        ]
+       },
+       {
+        "t": "？",
+        "tone": []
+       }
+      ],
+      "en": "Are you learning Chinese?",
+      "audioId": "aud-hsk1-12-rp-04",
+      "speaker": "李明"
+     },
+     "next": "n4"
+    },
+    {
+     "id": "n4",
+     "speaker": "learner",
+     "promptEn": "Say yes, and that you also write characters.",
+     "speakMode": "choice-then-record",
+     "choices": [
+      {
+       "id": "c1",
+       "correct": true,
+       "feedbackEn": "学中文, the everyday form. Your teacher approves.",
+       "next": "end",
+       "sentence": {
+        "id": "hsk1-12-rp-05",
+        "zh": "是，我学中文，也写汉字。",
+        "tokens": [
+         {
+          "t": "是",
+          "dictId": "w-shi-3",
+          "pinyin": "shì",
+          "gloss": "to be",
+          "tone": [
+           4
+          ]
+         },
+         {
+          "t": "，",
+          "tone": []
+         },
+         {
+          "t": "我",
+          "dictId": "w-wo",
+          "pinyin": "wǒ",
+          "gloss": "I",
+          "tone": [
+           3
+          ]
+         },
+         {
+          "t": "学",
+          "dictId": "w-xue",
+          "pinyin": "xué",
+          "gloss": "to learn",
+          "tone": [
+           2
+          ]
+         },
+         {
+          "t": "中文",
+          "dictId": "w-zhongwen",
+          "pinyin": "Zhōngwén",
+          "gloss": "Chinese (the language, written)",
+          "tone": [
+           1,
+           2
+          ]
+         },
+         {
+          "t": "，",
+          "tone": []
+         },
+         {
+          "t": "也",
+          "dictId": "w-ye",
+          "pinyin": "yě",
+          "gloss": "also",
+          "tone": [
+           3
+          ]
+         },
+         {
+          "t": "写",
+          "dictId": "w-xie-2",
+          "pinyin": "xiě",
+          "gloss": "to write",
+          "tone": [
+           3
+          ]
+         },
+         {
+          "t": "汉字",
+          "dictId": "w-hanzi",
+          "pinyin": "Hànzì",
+          "gloss": "Chinese character",
+          "tone": [
+           4,
+           4
+          ]
+         },
+         {
+          "t": "。",
+          "tone": []
+         }
+        ],
+        "en": "Yes, I learn Chinese, and I also write characters.",
+        "audioId": "aud-hsk1-12-rp-05",
+        "speaker": "Anna"
+       }
+      },
+      {
+       "id": "c2",
+       "correct": false,
+       "feedbackEn": "学习中文课写 is four good words in a traffic jam. 我学中文，也写汉字 keeps them moving.",
+       "next": "n4",
+       "sentence": {
+        "id": "hsk1-12-rp-06",
+        "zh": "我学习中文课写。",
+        "tokens": [
+         {
+          "t": "我",
+          "dictId": "w-wo",
+          "pinyin": "wǒ",
+          "gloss": "I",
+          "tone": [
+           3
+          ]
+         },
+         {
+          "t": "学习",
+          "dictId": "w-xuexi",
+          "pinyin": "xuéxí",
+          "gloss": "to study",
+          "tone": [
+           2,
+           2
+          ]
+         },
+         {
+          "t": "中文",
+          "dictId": "w-zhongwen",
+          "pinyin": "Zhōngwén",
+          "gloss": "Chinese (the language, written)",
+          "tone": [
+           1,
+           2
+          ]
+         },
+         {
+          "t": "课",
+          "dictId": "w-ke",
+          "pinyin": "kè",
+          "gloss": "class",
+          "tone": [
+           4
+          ]
+         },
+         {
+          "t": "写",
+          "dictId": "w-xie-2",
+          "pinyin": "xiě",
+          "gloss": "to write",
+          "tone": [
+           3
+          ]
+         },
+         {
+          "t": "。",
+          "tone": []
+         }
+        ],
+        "en": "(word salad)",
+        "audioId": "aud-hsk1-12-rp-06",
+        "speaker": "Anna"
+       }
+      }
+     ]
+    },
+    {
+     "id": "end",
+     "speaker": "system",
+     "summaryEn": "You described work and study — 上班/下班, 上课, and 学中文 like a local."
+    }
+   ]
+  },
+  {
+   "id": "hsk1-12-blk-writing",
+   "type": "writing",
+   "titleEn": "Writing: stroke order (optional)",
+   "charIds": [
+    "工",
+    "作",
+    "习",
+    "课"
+   ],
+   "mode": "trace"
+  },
+  {
+   "id": "hsk1-12-blk-quiz",
+   "type": "quiz",
+   "titleEn": "Lesson check",
+   "items": [
+    {
+     "id": "hsk1-12-q1",
+     "kind": "choose-meaning",
+     "promptEn": "工作 means…",
+     "options": [
+      "work / job",
+      "company",
+      "class"
+     ],
+     "answer": "work / job",
+     "dictId": "w-gongzuo"
+    },
+    {
+     "id": "hsk1-12-q2",
+     "kind": "choose-pinyin",
+     "promptEn": "公司 (company) is pronounced…",
+     "options": [
+      "gōngsī",
+      "gōngshī",
+      "gòngsī"
+     ],
+     "answer": "gōngsī",
+     "dictId": "w-gongsi"
+    },
+    {
+     "id": "hsk1-12-q3",
+     "kind": "fill-blank",
+     "promptEn": "我晚上 ___ 中文课。",
+     "options": [
+      "上",
+      "下",
+      "写"
+     ],
+     "answer": "上",
+     "dictId": "w-shangke"
+    },
+    {
+     "id": "hsk1-12-q4",
+     "kind": "choose-meaning",
+     "promptEn": "下班 means…",
+     "options": [
+      "finish work",
+      "start work",
+      "class ends"
+     ],
+     "answer": "finish work",
+     "dictId": "w-xiaban"
+    },
+    {
+     "id": "hsk1-12-q5",
+     "kind": "choose-meaning",
+     "promptEn": "写 means…",
+     "options": [
+      "to write",
+      "to study",
+      "to work"
+     ],
+     "answer": "to write",
+     "dictId": "w-xie-2"
+    }
+   ]
+  }
+ ]
+}

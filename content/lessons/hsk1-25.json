@@ -1,0 +1,1832 @@
+{
+ "schemaVersion": 1,
+ "contentVersion": "2026-12-29-m2-batch3",
+ "lessonId": "hsk1-25",
+ "stage": "hsk1",
+ "order": 125,
+ "titleEn": "He, she, they",
+ "titleZh": "他们是我的朋友",
+ "canDoEn": "Talk about other people: he, she, they, we, and male and female.",
+ "newWordIds": [
+  "w-ta",
+  "w-ta-3",
+  "w-ta-2",
+  "w-tamen",
+  "w-tamen-3",
+  "w-tamen-2",
+  "w-women",
+  "w-nan",
+  "w-nv",
+  "w-men"
+ ],
+ "newCharIds": [
+  "他",
+  "她",
+  "它",
+  "们",
+  "我",
+  "男",
+  "女"
+ ],
+ "grammarPointIds": [
+  "g-pronouns"
+ ],
+ "cultureNote": "我们 may or may not include the listener. 咱们 always includes them, so 咱们走吧 warmly means let's go together. It is especially common in northern speech and team talk.",
+ "blocks": [
+  {
+   "id": "hsk1-25-blk-dialogue",
+   "type": "dialogue",
+   "titleEn": "Dialogue: who is who in the photo?",
+   "sceneEn": "Li Ming shows Anna a photo of his university friends. Bonus words: 咱们 zánmen = we (including you), 对象 duìxiàng = partner.",
+   "sentences": [
+    {
+     "id": "hsk1-25-dlg-01",
+     "zh": "这是你的朋友们吗？",
+     "tokens": [
+      {
+       "t": "这",
+       "dictId": "w-zhe",
+       "pinyin": "zhè",
+       "gloss": "this",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "是",
+       "dictId": "w-shi-3",
+       "pinyin": "shì",
+       "gloss": "to be",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "你",
+       "dictId": "w-ni",
+       "pinyin": "nǐ",
+       "gloss": "you",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "的",
+       "dictId": "w-de",
+       "pinyin": "de",
+       "gloss": "particle marking possession or attributes",
+       "tone": [
+        0
+       ]
+      },
+      {
+       "t": "朋友",
+       "dictId": "w-pengyou",
+       "pinyin": "péngyou",
+       "gloss": "friend",
+       "tone": [
+        2,
+        0
+       ]
+      },
+      {
+       "t": "们",
+       "dictId": "w-men",
+       "pinyin": "men",
+       "gloss": "plural suffix for people",
+       "tone": [
+        0
+       ]
+      },
+      {
+       "t": "吗",
+       "dictId": "w-ma",
+       "pinyin": "ma",
+       "gloss": "question particle",
+       "tone": [
+        0
+       ]
+      },
+      {
+       "t": "？",
+       "tone": []
+      }
+     ],
+     "en": "Are these your friends?",
+     "audioId": "aud-hsk1-25-dlg-01",
+     "speaker": "Anna"
+    },
+    {
+     "id": "hsk1-25-dlg-02",
+     "zh": "是。他们是我的大学同学。",
+     "tokens": [
+      {
+       "t": "是",
+       "dictId": "w-shi-3",
+       "pinyin": "shì",
+       "gloss": "to be",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "。",
+       "tone": []
+      },
+      {
+       "t": "他们",
+       "dictId": "w-tamen",
+       "pinyin": "tāmen",
+       "gloss": "they",
+       "tone": [
+        1,
+        0
+       ]
+      },
+      {
+       "t": "是",
+       "dictId": "w-shi-3",
+       "pinyin": "shì",
+       "gloss": "to be",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "我",
+       "dictId": "w-wo",
+       "pinyin": "wǒ",
+       "gloss": "I",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "的",
+       "dictId": "w-de",
+       "pinyin": "de",
+       "gloss": "particle marking possession or attributes",
+       "tone": [
+        0
+       ]
+      },
+      {
+       "t": "大学",
+       "dictId": "w-daxue",
+       "pinyin": "dàxué",
+       "gloss": "university",
+       "tone": [
+        4,
+        2
+       ]
+      },
+      {
+       "t": "同学",
+       "dictId": "w-tongxue",
+       "pinyin": "tóngxué",
+       "gloss": "classmate",
+       "tone": [
+        2,
+        2
+       ]
+      },
+      {
+       "t": "。",
+       "tone": []
+      }
+     ],
+     "en": "Yes. They are my university classmates.",
+     "audioId": "aud-hsk1-25-dlg-02",
+     "speaker": "李明"
+    },
+    {
+     "id": "hsk1-25-dlg-03",
+     "zh": "她是谁？他呢？",
+     "tokens": [
+      {
+       "t": "她",
+       "dictId": "w-ta-3",
+       "pinyin": "tā",
+       "gloss": "she",
+       "tone": [
+        1
+       ]
+      },
+      {
+       "t": "是",
+       "dictId": "w-shi-3",
+       "pinyin": "shì",
+       "gloss": "to be",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "谁",
+       "dictId": "w-sheishu",
+       "pinyin": "shéi/shuí",
+       "gloss": "who",
+       "tone": [
+        2
+       ]
+      },
+      {
+       "t": "？",
+       "tone": []
+      },
+      {
+       "t": "他",
+       "dictId": "w-ta",
+       "pinyin": "tā",
+       "gloss": "he",
+       "tone": [
+        1
+       ]
+      },
+      {
+       "t": "呢",
+       "dictId": "w-ne",
+       "pinyin": "ne",
+       "gloss": "particle for elliptical questions or ongoing action",
+       "tone": [
+        0
+       ]
+      },
+      {
+       "t": "？",
+       "tone": []
+      }
+     ],
+     "en": "Who is she? And him?",
+     "audioId": "aud-hsk1-25-dlg-03",
+     "speaker": "Anna"
+    },
+    {
+     "id": "hsk1-25-dlg-04",
+     "zh": "她是我对象，是女老师。他是男老师。",
+     "tokens": [
+      {
+       "t": "她",
+       "dictId": "w-ta-3",
+       "pinyin": "tā",
+       "gloss": "she",
+       "tone": [
+        1
+       ]
+      },
+      {
+       "t": "是",
+       "dictId": "w-shi-3",
+       "pinyin": "shì",
+       "gloss": "to be",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "我",
+       "dictId": "w-wo",
+       "pinyin": "wǒ",
+       "gloss": "I",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "对象",
+       "pinyin": "duìxiàng",
+       "gloss": "partner (bonus word)",
+       "tone": [
+        4,
+        4
+       ]
+      },
+      {
+       "t": "，",
+       "tone": []
+      },
+      {
+       "t": "是",
+       "dictId": "w-shi-3",
+       "pinyin": "shì",
+       "gloss": "to be",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "女",
+       "dictId": "w-nv",
+       "pinyin": "nǚ",
+       "gloss": "female",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "老师",
+       "dictId": "w-laoshi",
+       "pinyin": "lǎoshī",
+       "gloss": "teacher",
+       "tone": [
+        3,
+        1
+       ]
+      },
+      {
+       "t": "。",
+       "tone": []
+      },
+      {
+       "t": "他",
+       "dictId": "w-ta",
+       "pinyin": "tā",
+       "gloss": "he",
+       "tone": [
+        1
+       ]
+      },
+      {
+       "t": "是",
+       "dictId": "w-shi-3",
+       "pinyin": "shì",
+       "gloss": "to be",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "男",
+       "dictId": "w-nan",
+       "pinyin": "nán",
+       "gloss": "male",
+       "tone": [
+        2
+       ]
+      },
+      {
+       "t": "老师",
+       "dictId": "w-laoshi",
+       "pinyin": "lǎoshī",
+       "gloss": "teacher",
+       "tone": [
+        3,
+        1
+       ]
+      },
+      {
+       "t": "。",
+       "tone": []
+      }
+     ],
+     "en": "She is my partner; she is a teacher. He is a teacher too. (lit. female teacher / male teacher)",
+     "audioId": "aud-hsk1-25-dlg-04",
+     "speaker": "李明"
+    },
+    {
+     "id": "hsk1-25-dlg-05",
+     "zh": "她们呢？",
+     "tokens": [
+      {
+       "t": "她们",
+       "dictId": "w-tamen-3",
+       "pinyin": "tāmen",
+       "gloss": "they (for women)",
+       "tone": [
+        1,
+        0
+       ]
+      },
+      {
+       "t": "呢",
+       "dictId": "w-ne",
+       "pinyin": "ne",
+       "gloss": "particle for elliptical questions or ongoing action",
+       "tone": [
+        0
+       ]
+      },
+      {
+       "t": "？",
+       "tone": []
+      }
+     ],
+     "en": "And them? (the women)",
+     "audioId": "aud-hsk1-25-dlg-05",
+     "speaker": "Anna"
+    },
+    {
+     "id": "hsk1-25-dlg-06",
+     "zh": "她们是我的朋友。我们星期六去上海玩。",
+     "tokens": [
+      {
+       "t": "她们",
+       "dictId": "w-tamen-3",
+       "pinyin": "tāmen",
+       "gloss": "they (for women)",
+       "tone": [
+        1,
+        0
+       ]
+      },
+      {
+       "t": "是",
+       "dictId": "w-shi-3",
+       "pinyin": "shì",
+       "gloss": "to be",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "我",
+       "dictId": "w-wo",
+       "pinyin": "wǒ",
+       "gloss": "I",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "的",
+       "dictId": "w-de",
+       "pinyin": "de",
+       "gloss": "particle marking possession or attributes",
+       "tone": [
+        0
+       ]
+      },
+      {
+       "t": "朋友",
+       "dictId": "w-pengyou",
+       "pinyin": "péngyou",
+       "gloss": "friend",
+       "tone": [
+        2,
+        0
+       ]
+      },
+      {
+       "t": "。",
+       "tone": []
+      },
+      {
+       "t": "我们",
+       "dictId": "w-women",
+       "pinyin": "wǒmen",
+       "gloss": "we",
+       "tone": [
+        3,
+        0
+       ]
+      },
+      {
+       "t": "星期",
+       "dictId": "w-xingqi",
+       "pinyin": "xīngqī",
+       "gloss": "week",
+       "tone": [
+        1,
+        1
+       ]
+      },
+      {
+       "t": "六",
+       "dictId": "w-liu",
+       "pinyin": "liù",
+       "gloss": "six",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "去",
+       "dictId": "w-qu",
+       "pinyin": "qù",
+       "gloss": "to go",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "上海",
+       "pinyin": "Shànghǎi",
+       "gloss": "上海 (name)",
+       "tone": [
+        4,
+        3
+       ]
+      },
+      {
+       "t": "玩",
+       "dictId": "w-wan",
+       "pinyin": "wán",
+       "gloss": "to play",
+       "tone": [
+        2
+       ]
+      },
+      {
+       "t": "。",
+       "tone": []
+      }
+     ],
+     "en": "They are my friends. We are going to Shanghai on Saturday to have fun.",
+     "audioId": "aud-hsk1-25-dlg-06",
+     "speaker": "李明"
+    },
+    {
+     "id": "hsk1-25-dlg-07",
+     "zh": "咱们也去吗？",
+     "tokens": [
+      {
+       "t": "咱们",
+       "pinyin": "zánmen",
+       "gloss": "we (including you) (bonus word)",
+       "tone": [
+        2,
+        0
+       ]
+      },
+      {
+       "t": "也",
+       "dictId": "w-ye",
+       "pinyin": "yě",
+       "gloss": "also",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "去",
+       "dictId": "w-qu",
+       "pinyin": "qù",
+       "gloss": "to go",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "吗",
+       "dictId": "w-ma",
+       "pinyin": "ma",
+       "gloss": "question particle",
+       "tone": [
+        0
+       ]
+      },
+      {
+       "t": "？",
+       "tone": []
+      }
+     ],
+     "en": "Are we going too? (you and me)",
+     "audioId": "aud-hsk1-25-dlg-07",
+     "speaker": "Anna"
+    },
+    {
+     "id": "hsk1-25-dlg-08",
+     "zh": "去！我有两只猫，它们是朋友。",
+     "tokens": [
+      {
+       "t": "去",
+       "dictId": "w-qu",
+       "pinyin": "qù",
+       "gloss": "to go",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "！",
+       "tone": []
+      },
+      {
+       "t": "我",
+       "dictId": "w-wo",
+       "pinyin": "wǒ",
+       "gloss": "I",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "有",
+       "dictId": "w-you",
+       "pinyin": "yǒu",
+       "gloss": "to have",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "两",
+       "dictId": "w-liang",
+       "pinyin": "liǎng",
+       "gloss": "two (for quantities)",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "只",
+       "dictId": "w-zhi",
+       "pinyin": "zhī",
+       "gloss": "measure for animals and one of a pair",
+       "tone": [
+        1
+       ]
+      },
+      {
+       "t": "猫",
+       "dictId": "w-mao",
+       "pinyin": "māo",
+       "gloss": "cat",
+       "tone": [
+        1
+       ]
+      },
+      {
+       "t": "，",
+       "tone": []
+      },
+      {
+       "t": "它们",
+       "dictId": "w-tamen-2",
+       "pinyin": "tāmen",
+       "gloss": "they (for things and animals)",
+       "tone": [
+        1,
+        0
+       ]
+      },
+      {
+       "t": "是",
+       "dictId": "w-shi-3",
+       "pinyin": "shì",
+       "gloss": "to be",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "朋友",
+       "dictId": "w-pengyou",
+       "pinyin": "péngyou",
+       "gloss": "friend",
+       "tone": [
+        2,
+        0
+       ]
+      },
+      {
+       "t": "。",
+       "tone": []
+      }
+     ],
+     "en": "Yes! I have two cats; they are friends.",
+     "audioId": "aud-hsk1-25-dlg-08",
+     "speaker": "李明"
+    }
+   ]
+  },
+  {
+   "id": "hsk1-25-blk-vocab",
+   "type": "vocab",
+   "titleEn": "New words",
+   "wordIds": [
+    "w-ta",
+    "w-ta-3",
+    "w-ta-2",
+    "w-tamen",
+    "w-tamen-3",
+    "w-tamen-2",
+    "w-women",
+    "w-nan",
+    "w-nv",
+    "w-men"
+   ]
+  },
+  {
+   "id": "hsk1-25-blk-grammar",
+   "type": "grammar",
+   "titleEn": "Grammar: 他 / 她 / 它 all sound like tā",
+   "grammarPointId": "g-pronouns",
+   "explainEn": "Spoken Chinese has one tā for he, she and it; writing splits it into 他 (he), 她 (she) and 它 (it, for things and animals). Add 们 men for plurals of people: 他们 (they, men or mixed), 她们 (they, women), 我们 (we), 朋友们 (friends). 它们 is the exception for groups of animals or things. 男 nán (male) and 女 nǚ (female) go before nouns: 男老师, 女老师, 男朋友, 女朋友. 我们 may or may not include the listener; 咱们 always does — 咱们走吧 is a warm let us go together.",
+   "pattern": "他/她/它 tā · + 们 = plural · 男/女 + noun · 我们 vs 咱们",
+   "examples": [
+    {
+     "id": "hsk1-25-gr-01",
+     "zh": "她是女老师，他是男老师。",
+     "tokens": [
+      {
+       "t": "她",
+       "dictId": "w-ta-3",
+       "pinyin": "tā",
+       "gloss": "she",
+       "tone": [
+        1
+       ]
+      },
+      {
+       "t": "是",
+       "dictId": "w-shi-3",
+       "pinyin": "shì",
+       "gloss": "to be",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "女",
+       "dictId": "w-nv",
+       "pinyin": "nǚ",
+       "gloss": "female",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "老师",
+       "dictId": "w-laoshi",
+       "pinyin": "lǎoshī",
+       "gloss": "teacher",
+       "tone": [
+        3,
+        1
+       ]
+      },
+      {
+       "t": "，",
+       "tone": []
+      },
+      {
+       "t": "他",
+       "dictId": "w-ta",
+       "pinyin": "tā",
+       "gloss": "he",
+       "tone": [
+        1
+       ]
+      },
+      {
+       "t": "是",
+       "dictId": "w-shi-3",
+       "pinyin": "shì",
+       "gloss": "to be",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "男",
+       "dictId": "w-nan",
+       "pinyin": "nán",
+       "gloss": "male",
+       "tone": [
+        2
+       ]
+      },
+      {
+       "t": "老师",
+       "dictId": "w-laoshi",
+       "pinyin": "lǎoshī",
+       "gloss": "teacher",
+       "tone": [
+        3,
+        1
+       ]
+      },
+      {
+       "t": "。",
+       "tone": []
+      }
+     ],
+     "en": "She is a teacher; he is a teacher. (lit. female/male teacher)",
+     "audioId": "aud-hsk1-25-gr-01"
+    },
+    {
+     "id": "hsk1-25-gr-02",
+     "zh": "它是我的猫，它很小。",
+     "tokens": [
+      {
+       "t": "它",
+       "dictId": "w-ta-2",
+       "pinyin": "tā",
+       "gloss": "it (for things and animals)",
+       "tone": [
+        1
+       ]
+      },
+      {
+       "t": "是",
+       "dictId": "w-shi-3",
+       "pinyin": "shì",
+       "gloss": "to be",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "我",
+       "dictId": "w-wo",
+       "pinyin": "wǒ",
+       "gloss": "I",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "的",
+       "dictId": "w-de",
+       "pinyin": "de",
+       "gloss": "particle marking possession or attributes",
+       "tone": [
+        0
+       ]
+      },
+      {
+       "t": "猫",
+       "dictId": "w-mao",
+       "pinyin": "māo",
+       "gloss": "cat",
+       "tone": [
+        1
+       ]
+      },
+      {
+       "t": "，",
+       "tone": []
+      },
+      {
+       "t": "它",
+       "dictId": "w-ta-2",
+       "pinyin": "tā",
+       "gloss": "it (for things and animals)",
+       "tone": [
+        1
+       ]
+      },
+      {
+       "t": "很",
+       "dictId": "w-hen",
+       "pinyin": "hěn",
+       "gloss": "very",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "小",
+       "dictId": "w-xiao",
+       "pinyin": "xiǎo",
+       "gloss": "small",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "。",
+       "tone": []
+      }
+     ],
+     "en": "It is my cat; it is very small.",
+     "audioId": "aud-hsk1-25-gr-02"
+    },
+    {
+     "id": "hsk1-25-gr-03",
+     "zh": "我们是朋友，咱们星期六去玩。",
+     "tokens": [
+      {
+       "t": "我们",
+       "dictId": "w-women",
+       "pinyin": "wǒmen",
+       "gloss": "we",
+       "tone": [
+        3,
+        0
+       ]
+      },
+      {
+       "t": "是",
+       "dictId": "w-shi-3",
+       "pinyin": "shì",
+       "gloss": "to be",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "朋友",
+       "dictId": "w-pengyou",
+       "pinyin": "péngyou",
+       "gloss": "friend",
+       "tone": [
+        2,
+        0
+       ]
+      },
+      {
+       "t": "，",
+       "tone": []
+      },
+      {
+       "t": "咱们",
+       "pinyin": "zánmen",
+       "gloss": "we (including you) (bonus word)",
+       "tone": [
+        2,
+        0
+       ]
+      },
+      {
+       "t": "星期",
+       "dictId": "w-xingqi",
+       "pinyin": "xīngqī",
+       "gloss": "week",
+       "tone": [
+        1,
+        1
+       ]
+      },
+      {
+       "t": "六",
+       "dictId": "w-liu",
+       "pinyin": "liù",
+       "gloss": "six",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "去",
+       "dictId": "w-qu",
+       "pinyin": "qù",
+       "gloss": "to go",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "玩",
+       "dictId": "w-wan",
+       "pinyin": "wán",
+       "gloss": "to play",
+       "tone": [
+        2
+       ]
+      },
+      {
+       "t": "。",
+       "tone": []
+      }
+     ],
+     "en": "We are friends; let us go out on Saturday.",
+     "audioId": "aud-hsk1-25-gr-03"
+    }
+   ],
+   "items": [
+    {
+     "id": "hsk1-25-gr-d1",
+     "kind": "fill-blank",
+     "promptEn": "___ 是我的猫。(It is my cat.)",
+     "options": [
+      "它",
+      "他",
+      "她"
+     ],
+     "answer": "它",
+     "dictId": "w-ta-2",
+     "explainEn": "Animals and things take 它; people take 他 or 她."
+    },
+    {
+     "id": "hsk1-25-gr-d2",
+     "kind": "choose-meaning",
+     "promptEn": "她们 means…",
+     "options": [
+      "they (women)",
+      "they (men or mixed)",
+      "we"
+     ],
+     "answer": "they (women)",
+     "dictId": "w-tamen-3"
+    }
+   ]
+  },
+  {
+   "id": "hsk1-25-blk-listening",
+   "type": "listening",
+   "titleEn": "Listening",
+   "items": [
+    {
+     "id": "hsk1-25-l1",
+     "kind": "choose-meaning",
+     "promptEn": "Who are they?",
+     "options": [
+      "she is a teacher, he is a teacher",
+      "she is his sister, he is his brother",
+      "they are students"
+     ],
+     "answer": "she is a teacher, he is a teacher",
+     "dictId": "w-nv",
+     "sentence": {
+      "id": "hsk1-25-ls-01",
+      "zh": "她是女老师，他是男老师。",
+      "tokens": [
+       {
+        "t": "她",
+        "dictId": "w-ta-3",
+        "pinyin": "tā",
+        "gloss": "she",
+        "tone": [
+         1
+        ]
+       },
+       {
+        "t": "是",
+        "dictId": "w-shi-3",
+        "pinyin": "shì",
+        "gloss": "to be",
+        "tone": [
+         4
+        ]
+       },
+       {
+        "t": "女",
+        "dictId": "w-nv",
+        "pinyin": "nǚ",
+        "gloss": "female",
+        "tone": [
+         3
+        ]
+       },
+       {
+        "t": "老师",
+        "dictId": "w-laoshi",
+        "pinyin": "lǎoshī",
+        "gloss": "teacher",
+        "tone": [
+         3,
+         1
+        ]
+       },
+       {
+        "t": "，",
+        "tone": []
+       },
+       {
+        "t": "他",
+        "dictId": "w-ta",
+        "pinyin": "tā",
+        "gloss": "he",
+        "tone": [
+         1
+        ]
+       },
+       {
+        "t": "是",
+        "dictId": "w-shi-3",
+        "pinyin": "shì",
+        "gloss": "to be",
+        "tone": [
+         4
+        ]
+       },
+       {
+        "t": "男",
+        "dictId": "w-nan",
+        "pinyin": "nán",
+        "gloss": "male",
+        "tone": [
+         2
+        ]
+       },
+       {
+        "t": "老师",
+        "dictId": "w-laoshi",
+        "pinyin": "lǎoshī",
+        "gloss": "teacher",
+        "tone": [
+         3,
+         1
+        ]
+       },
+       {
+        "t": "。",
+        "tone": []
+       }
+      ],
+      "en": "She is a teacher; he is a teacher.",
+      "audioId": "aud-hsk1-25-ls-01",
+      "speaker": "李明"
+     }
+    },
+    {
+     "id": "hsk1-25-l2",
+     "kind": "choose-meaning",
+     "promptEn": "What are they doing on Saturday?",
+     "options": [
+      "going to Shanghai to have fun",
+      "studying Chinese",
+      "looking at photos"
+     ],
+     "answer": "going to Shanghai to have fun",
+     "dictId": "w-women",
+     "sentence": {
+      "id": "hsk1-25-ls-02",
+      "zh": "我们星期六去上海玩。",
+      "tokens": [
+       {
+        "t": "我们",
+        "dictId": "w-women",
+        "pinyin": "wǒmen",
+        "gloss": "we",
+        "tone": [
+         3,
+         0
+        ]
+       },
+       {
+        "t": "星期",
+        "dictId": "w-xingqi",
+        "pinyin": "xīngqī",
+        "gloss": "week",
+        "tone": [
+         1,
+         1
+        ]
+       },
+       {
+        "t": "六",
+        "dictId": "w-liu",
+        "pinyin": "liù",
+        "gloss": "six",
+        "tone": [
+         4
+        ]
+       },
+       {
+        "t": "去",
+        "dictId": "w-qu",
+        "pinyin": "qù",
+        "gloss": "to go",
+        "tone": [
+         4
+        ]
+       },
+       {
+        "t": "上海",
+        "pinyin": "Shànghǎi",
+        "gloss": "上海 (name)",
+        "tone": [
+         4,
+         3
+        ]
+       },
+       {
+        "t": "玩",
+        "dictId": "w-wan",
+        "pinyin": "wán",
+        "gloss": "to play",
+        "tone": [
+         2
+        ]
+       },
+       {
+        "t": "。",
+        "tone": []
+       }
+      ],
+      "en": "We are going to Shanghai on Saturday to have fun.",
+      "audioId": "aud-hsk1-25-ls-02",
+      "speaker": "李明"
+     }
+    },
+    {
+     "id": "hsk1-25-l3",
+     "kind": "choose-meaning",
+     "promptEn": "How many cats does he have?",
+     "options": [
+      "two, and they are friends",
+      "one small cat",
+      "no cats"
+     ],
+     "answer": "two, and they are friends",
+     "dictId": "w-tamen-2",
+     "sentence": {
+      "id": "hsk1-25-ls-03",
+      "zh": "我有两只猫，它们是朋友。",
+      "tokens": [
+       {
+        "t": "我",
+        "dictId": "w-wo",
+        "pinyin": "wǒ",
+        "gloss": "I",
+        "tone": [
+         3
+        ]
+       },
+       {
+        "t": "有",
+        "dictId": "w-you",
+        "pinyin": "yǒu",
+        "gloss": "to have",
+        "tone": [
+         3
+        ]
+       },
+       {
+        "t": "两",
+        "dictId": "w-liang",
+        "pinyin": "liǎng",
+        "gloss": "two (for quantities)",
+        "tone": [
+         3
+        ]
+       },
+       {
+        "t": "只",
+        "dictId": "w-zhi",
+        "pinyin": "zhī",
+        "gloss": "measure for animals and one of a pair",
+        "tone": [
+         1
+        ]
+       },
+       {
+        "t": "猫",
+        "dictId": "w-mao",
+        "pinyin": "māo",
+        "gloss": "cat",
+        "tone": [
+         1
+        ]
+       },
+       {
+        "t": "，",
+        "tone": []
+       },
+       {
+        "t": "它们",
+        "dictId": "w-tamen-2",
+        "pinyin": "tāmen",
+        "gloss": "they (for things and animals)",
+        "tone": [
+         1,
+         0
+        ]
+       },
+       {
+        "t": "是",
+        "dictId": "w-shi-3",
+        "pinyin": "shì",
+        "gloss": "to be",
+        "tone": [
+         4
+        ]
+       },
+       {
+        "t": "朋友",
+        "dictId": "w-pengyou",
+        "pinyin": "péngyou",
+        "gloss": "friend",
+        "tone": [
+         2,
+         0
+        ]
+       },
+       {
+        "t": "。",
+        "tone": []
+       }
+      ],
+      "en": "I have two cats; they are friends.",
+      "audioId": "aud-hsk1-25-ls-03",
+      "speaker": "李明"
+     }
+    }
+   ]
+  },
+  {
+   "id": "hsk1-25-blk-speaking",
+   "type": "speaking",
+   "titleEn": "Speaking: shadow and compare",
+   "sentenceIds": [
+    "hsk1-25-dlg-04",
+    "hsk1-25-dlg-06"
+   ]
+  },
+  {
+   "id": "hsk1-25-blk-roleplay",
+   "type": "roleplay",
+   "titleEn": "Roleplay: who is she?",
+   "sceneEn": "You are Anna looking at the photo. His partner is a teacher; on Saturday you all go to Shanghai.",
+   "startNodeId": "n1",
+   "nodes": [
+    {
+     "id": "n1",
+     "speaker": "npc",
+     "sentence": {
+      "id": "hsk1-25-rp-01",
+      "zh": "她是谁？",
+      "tokens": [
+       {
+        "t": "她",
+        "dictId": "w-ta-3",
+        "pinyin": "tā",
+        "gloss": "she",
+        "tone": [
+         1
+        ]
+       },
+       {
+        "t": "是",
+        "dictId": "w-shi-3",
+        "pinyin": "shì",
+        "gloss": "to be",
+        "tone": [
+         4
+        ]
+       },
+       {
+        "t": "谁",
+        "dictId": "w-sheishu",
+        "pinyin": "shéi/shuí",
+        "gloss": "who",
+        "tone": [
+         2
+        ]
+       },
+       {
+        "t": "？",
+        "tone": []
+       }
+      ],
+      "en": "Who is she?",
+      "audioId": "aud-hsk1-25-rp-01",
+      "speaker": "李明"
+     },
+     "next": "n2"
+    },
+    {
+     "id": "n2",
+     "speaker": "learner",
+     "promptEn": "Say she is his partner and a teacher.",
+     "speakMode": "choice-then-record",
+     "choices": [
+      {
+       "id": "c1",
+       "correct": true,
+       "feedbackEn": "她 with the female radical, 对象 for partner. Written Chinese approves.",
+       "next": "n3",
+       "sentence": {
+        "id": "hsk1-25-rp-02",
+        "zh": "她是你对象，是女老师。",
+        "tokens": [
+         {
+          "t": "她",
+          "dictId": "w-ta-3",
+          "pinyin": "tā",
+          "gloss": "she",
+          "tone": [
+           1
+          ]
+         },
+         {
+          "t": "是",
+          "dictId": "w-shi-3",
+          "pinyin": "shì",
+          "gloss": "to be",
+          "tone": [
+           4
+          ]
+         },
+         {
+          "t": "你",
+          "dictId": "w-ni",
+          "pinyin": "nǐ",
+          "gloss": "you",
+          "tone": [
+           3
+          ]
+         },
+         {
+          "t": "对象",
+          "pinyin": "duìxiàng",
+          "gloss": "partner (bonus word)",
+          "tone": [
+           4,
+           4
+          ]
+         },
+         {
+          "t": "，",
+          "tone": []
+         },
+         {
+          "t": "是",
+          "dictId": "w-shi-3",
+          "pinyin": "shì",
+          "gloss": "to be",
+          "tone": [
+           4
+          ]
+         },
+         {
+          "t": "女",
+          "dictId": "w-nv",
+          "pinyin": "nǚ",
+          "gloss": "female",
+          "tone": [
+           3
+          ]
+         },
+         {
+          "t": "老师",
+          "dictId": "w-laoshi",
+          "pinyin": "lǎoshī",
+          "gloss": "teacher",
+          "tone": [
+           3,
+           1
+          ]
+         },
+         {
+          "t": "。",
+          "tone": []
+         }
+        ],
+        "en": "She is your partner; she is a teacher.",
+        "audioId": "aud-hsk1-25-rp-02",
+        "speaker": "Anna"
+       }
+      },
+      {
+       "id": "c2",
+       "correct": false,
+       "feedbackEn": "Spoken, nobody would notice — tā is tā. Written, 他 turns his girlfriend into a man. She is 她.",
+       "next": "n2",
+       "sentence": {
+        "id": "hsk1-25-rp-03",
+        "zh": "他是你对象。",
+        "tokens": [
+         {
+          "t": "他",
+          "dictId": "w-ta",
+          "pinyin": "tā",
+          "gloss": "he",
+          "tone": [
+           1
+          ]
+         },
+         {
+          "t": "是",
+          "dictId": "w-shi-3",
+          "pinyin": "shì",
+          "gloss": "to be",
+          "tone": [
+           4
+          ]
+         },
+         {
+          "t": "你",
+          "dictId": "w-ni",
+          "pinyin": "nǐ",
+          "gloss": "you",
+          "tone": [
+           3
+          ]
+         },
+         {
+          "t": "对象",
+          "pinyin": "duìxiàng",
+          "gloss": "partner (bonus word)",
+          "tone": [
+           4,
+           4
+          ]
+         },
+         {
+          "t": "。",
+          "tone": []
+         }
+        ],
+        "en": "(wrong written pronoun)",
+        "audioId": "aud-hsk1-25-rp-03",
+        "speaker": "Anna"
+       }
+      }
+     ]
+    },
+    {
+     "id": "n3",
+     "speaker": "npc",
+     "sentence": {
+      "id": "hsk1-25-rp-04",
+      "zh": "你们星期六去哪里？",
+      "tokens": [
+       {
+        "t": "你们",
+        "dictId": "w-nimen",
+        "pinyin": "nǐmen",
+        "gloss": "you (plural)",
+        "tone": [
+         3,
+         0
+        ]
+       },
+       {
+        "t": "星期",
+        "dictId": "w-xingqi",
+        "pinyin": "xīngqī",
+        "gloss": "week",
+        "tone": [
+         1,
+         1
+        ]
+       },
+       {
+        "t": "六",
+        "dictId": "w-liu",
+        "pinyin": "liù",
+        "gloss": "six",
+        "tone": [
+         4
+        ]
+       },
+       {
+        "t": "去",
+        "dictId": "w-qu",
+        "pinyin": "qù",
+        "gloss": "to go",
+        "tone": [
+         4
+        ]
+       },
+       {
+        "t": "哪里",
+        "dictId": "w-nali",
+        "pinyin": "nǎlǐ",
+        "gloss": "where (formal)",
+        "tone": [
+         3,
+         3
+        ]
+       },
+       {
+        "t": "？",
+        "tone": []
+       }
+      ],
+      "en": "Where are you all going on Saturday?",
+      "audioId": "aud-hsk1-25-rp-04",
+      "speaker": "李明"
+     },
+     "next": "n4"
+    },
+    {
+     "id": "n4",
+     "speaker": "learner",
+     "promptEn": "Say you are going to Shanghai to have fun.",
+     "speakMode": "choice-then-record",
+     "choices": [
+      {
+       "id": "c1",
+       "correct": true,
+       "feedbackEn": "Time before the trip: 星期六去上海玩. Weekend sorted.",
+       "next": "end",
+       "sentence": {
+        "id": "hsk1-25-rp-05",
+        "zh": "我们星期六去上海玩。",
+        "tokens": [
+         {
+          "t": "我们",
+          "dictId": "w-women",
+          "pinyin": "wǒmen",
+          "gloss": "we",
+          "tone": [
+           3,
+           0
+          ]
+         },
+         {
+          "t": "星期",
+          "dictId": "w-xingqi",
+          "pinyin": "xīngqī",
+          "gloss": "week",
+          "tone": [
+           1,
+           1
+          ]
+         },
+         {
+          "t": "六",
+          "dictId": "w-liu",
+          "pinyin": "liù",
+          "gloss": "six",
+          "tone": [
+           4
+          ]
+         },
+         {
+          "t": "去",
+          "dictId": "w-qu",
+          "pinyin": "qù",
+          "gloss": "to go",
+          "tone": [
+           4
+          ]
+         },
+         {
+          "t": "上海",
+          "pinyin": "Shànghǎi",
+          "gloss": "上海 (name)",
+          "tone": [
+           4,
+           3
+          ]
+         },
+         {
+          "t": "玩",
+          "dictId": "w-wan",
+          "pinyin": "wán",
+          "gloss": "to play",
+          "tone": [
+           2
+          ]
+         },
+         {
+          "t": "。",
+          "tone": []
+         }
+        ],
+        "en": "We are going to Shanghai on Saturday to have fun.",
+        "audioId": "aud-hsk1-25-rp-05",
+        "speaker": "Anna"
+       }
+      },
+      {
+       "id": "c2",
+       "correct": false,
+       "feedbackEn": "去上海玩星期六 tacks Saturday on the end, English-style. Time comes before the action.",
+       "next": "n4",
+       "sentence": {
+        "id": "hsk1-25-rp-06",
+        "zh": "我们去上海玩星期六。",
+        "tokens": [
+         {
+          "t": "我们",
+          "dictId": "w-women",
+          "pinyin": "wǒmen",
+          "gloss": "we",
+          "tone": [
+           3,
+           0
+          ]
+         },
+         {
+          "t": "去",
+          "dictId": "w-qu",
+          "pinyin": "qù",
+          "gloss": "to go",
+          "tone": [
+           4
+          ]
+         },
+         {
+          "t": "上海",
+          "pinyin": "Shànghǎi",
+          "gloss": "上海 (name)",
+          "tone": [
+           4,
+           3
+          ]
+         },
+         {
+          "t": "玩",
+          "dictId": "w-wan",
+          "pinyin": "wán",
+          "gloss": "to play",
+          "tone": [
+           2
+          ]
+         },
+         {
+          "t": "星期",
+          "dictId": "w-xingqi",
+          "pinyin": "xīngqī",
+          "gloss": "week",
+          "tone": [
+           1,
+           1
+          ]
+         },
+         {
+          "t": "六",
+          "dictId": "w-liu",
+          "pinyin": "liù",
+          "gloss": "six",
+          "tone": [
+           4
+          ]
+         },
+         {
+          "t": "。",
+          "tone": []
+         }
+        ],
+        "en": "(word order error)",
+        "audioId": "aud-hsk1-25-rp-06",
+        "speaker": "Anna"
+       }
+      }
+     ]
+    },
+    {
+     "id": "end",
+     "speaker": "system",
+     "summaryEn": "You sorted he, she, they and we — one sound, three written forms."
+    }
+   ]
+  },
+  {
+   "id": "hsk1-25-blk-writing",
+   "type": "writing",
+   "titleEn": "Writing: stroke order (optional)",
+   "charIds": [
+    "他",
+    "她",
+    "男",
+    "女"
+   ],
+   "mode": "trace"
+  },
+  {
+   "id": "hsk1-25-blk-quiz",
+   "type": "quiz",
+   "titleEn": "Lesson check",
+   "items": [
+    {
+     "id": "hsk1-25-q1",
+     "kind": "choose-meaning",
+     "promptEn": "他 means…",
+     "options": [
+      "he / him",
+      "she / her",
+      "it"
+     ],
+     "answer": "he / him",
+     "dictId": "w-ta"
+    },
+    {
+     "id": "hsk1-25-q2",
+     "kind": "choose-meaning",
+     "promptEn": "她 means…",
+     "options": [
+      "she / her",
+      "he / him",
+      "they"
+     ],
+     "answer": "she / her",
+     "dictId": "w-ta-3"
+    },
+    {
+     "id": "hsk1-25-q3",
+     "kind": "fill-blank",
+     "promptEn": "___ 是我的朋友。(They, the women)",
+     "options": [
+      "她们",
+      "他们",
+      "我们"
+     ],
+     "answer": "她们",
+     "dictId": "w-tamen-3"
+    },
+    {
+     "id": "hsk1-25-q4",
+     "kind": "choose-pinyin",
+     "promptEn": "我们 (we) is pronounced…",
+     "options": [
+      "wǒmen",
+      "wǒmēn",
+      "wòmén"
+     ],
+     "answer": "wǒmen",
+     "dictId": "w-women"
+    },
+    {
+     "id": "hsk1-25-q5",
+     "kind": "choose-meaning",
+     "promptEn": "们 in 朋友们 does what?",
+     "options": [
+      "makes it plural (friends)",
+      "makes it polite",
+      "means female"
+     ],
+     "answer": "makes it plural (friends)",
+     "dictId": "w-men"
+    }
+   ]
+  }
+ ]
+}

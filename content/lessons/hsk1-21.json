@@ -1,0 +1,2008 @@
+{
+ "schemaVersion": 1,
+ "contentVersion": "2026-12-29-m2-batch3",
+ "lessonId": "hsk1-21",
+ "stage": "hsk1",
+ "order": 121,
+ "titleEn": "This, that & measure words",
+ "titleZh": "这本书多少钱？",
+ "canDoEn": "Count books, clothes and animals with the right measure words.",
+ "newWordIds": [
+  "w-zhege",
+  "w-nage-2",
+  "w-zhexie",
+  "w-naxie-2",
+  "w-ben",
+  "w-jian-2",
+  "w-zhi",
+  "w-liang",
+  "w-xie",
+  "w-bai"
+ ],
+ "newCharIds": [
+  "这",
+  "个",
+  "那",
+  "些",
+  "本",
+  "件",
+  "只",
+  "两",
+  "百"
+ ],
+ "grammarPointIds": [
+  "g-measure-words"
+ ],
+ "cultureNote": "个 is the emergency measure word and usually understood. Native speech prefers specific ones: 本 for books, 件 for clothes, 只 for animals. Learning a few pairs instantly sounds more precise.",
+ "blocks": [
+  {
+   "id": "hsk1-21-blk-dialogue",
+   "type": "dialogue",
+   "titleEn": "Dialogue: bookshop and clothes",
+   "sceneEn": "Anna is shopping with Li Ming: books first, then clothes. Bonus phrase: 怎么卖 zěnme mài = how much is this (market-style asking).",
+   "sentences": [
+    {
+     "id": "hsk1-21-dlg-01",
+     "zh": "请问，这本书多少钱？",
+     "tokens": [
+      {
+       "t": "请问",
+       "dictId": "w-qingwen",
+       "pinyin": "qǐngwèn",
+       "gloss": "excuse me, may I ask",
+       "tone": [
+        3,
+        4
+       ]
+      },
+      {
+       "t": "，",
+       "tone": []
+      },
+      {
+       "t": "这",
+       "dictId": "w-zhe",
+       "pinyin": "zhè",
+       "gloss": "this",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "本",
+       "dictId": "w-ben",
+       "pinyin": "běn",
+       "gloss": "measure word for books and notebooks",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "书",
+       "dictId": "w-shu",
+       "pinyin": "shū",
+       "gloss": "book",
+       "tone": [
+        1
+       ]
+      },
+      {
+       "t": "多少",
+       "dictId": "w-duoshao",
+       "pinyin": "duōshao",
+       "gloss": "how many",
+       "tone": [
+        1,
+        0
+       ]
+      },
+      {
+       "t": "钱",
+       "dictId": "w-qian-3",
+       "pinyin": "qián",
+       "gloss": "money",
+       "tone": [
+        2
+       ]
+      },
+      {
+       "t": "？",
+       "tone": []
+      }
+     ],
+     "en": "Excuse me, how much is this book? (preview: 书 in lesson 24)",
+     "audioId": "aud-hsk1-21-dlg-01",
+     "speaker": "Anna"
+    },
+    {
+     "id": "hsk1-21-dlg-02",
+     "zh": "这本书一百块，那本书五十块。",
+     "tokens": [
+      {
+       "t": "这",
+       "dictId": "w-zhe",
+       "pinyin": "zhè",
+       "gloss": "this",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "本",
+       "dictId": "w-ben",
+       "pinyin": "běn",
+       "gloss": "measure word for books and notebooks",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "书",
+       "dictId": "w-shu",
+       "pinyin": "shū",
+       "gloss": "book",
+       "tone": [
+        1
+       ]
+      },
+      {
+       "t": "一",
+       "dictId": "w-yi",
+       "pinyin": "yī",
+       "gloss": "one",
+       "tone": [
+        1
+       ],
+       "spokenPinyin": "yì",
+       "sandhiNote": "一 before a 3rd tone is spoken yì: 一百 yì bǎi."
+      },
+      {
+       "t": "百",
+       "dictId": "w-bai",
+       "pinyin": "bǎi",
+       "gloss": "hundred",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "块",
+       "dictId": "w-kuai",
+       "pinyin": "kuài",
+       "gloss": "yuan (colloquial money unit)",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "，",
+       "tone": []
+      },
+      {
+       "t": "那",
+       "dictId": "w-na-2",
+       "pinyin": "nà",
+       "gloss": "that",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "本",
+       "dictId": "w-ben",
+       "pinyin": "běn",
+       "gloss": "measure word for books and notebooks",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "书",
+       "dictId": "w-shu",
+       "pinyin": "shū",
+       "gloss": "book",
+       "tone": [
+        1
+       ]
+      },
+      {
+       "t": "五",
+       "dictId": "w-wu",
+       "pinyin": "wǔ",
+       "gloss": "five",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "十",
+       "dictId": "w-shi",
+       "pinyin": "shí",
+       "gloss": "ten",
+       "tone": [
+        2
+       ]
+      },
+      {
+       "t": "块",
+       "dictId": "w-kuai",
+       "pinyin": "kuài",
+       "gloss": "yuan (colloquial money unit)",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "。",
+       "tone": []
+      }
+     ],
+     "en": "This book is a hundred yuan; that book is fifty.",
+     "audioId": "aud-hsk1-21-dlg-02",
+     "speaker": "李明"
+    },
+    {
+     "id": "hsk1-21-dlg-03",
+     "zh": "这些书很便宜。那些衣服呢？",
+     "tokens": [
+      {
+       "t": "这些",
+       "dictId": "w-zhexie",
+       "pinyin": "zhèxiē",
+       "gloss": "these",
+       "tone": [
+        4,
+        1
+       ]
+      },
+      {
+       "t": "书",
+       "dictId": "w-shu",
+       "pinyin": "shū",
+       "gloss": "book",
+       "tone": [
+        1
+       ]
+      },
+      {
+       "t": "很",
+       "dictId": "w-hen",
+       "pinyin": "hěn",
+       "gloss": "very",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "便宜",
+       "dictId": "w-pianyi",
+       "pinyin": "piányi",
+       "gloss": "cheap",
+       "tone": [
+        2,
+        0
+       ]
+      },
+      {
+       "t": "。",
+       "tone": []
+      },
+      {
+       "t": "那些",
+       "dictId": "w-naxie-2",
+       "pinyin": "nàxiē",
+       "gloss": "those",
+       "tone": [
+        4,
+        1
+       ]
+      },
+      {
+       "t": "衣服",
+       "dictId": "w-yifu",
+       "pinyin": "yīfu",
+       "gloss": "clothes",
+       "tone": [
+        1,
+        0
+       ]
+      },
+      {
+       "t": "呢",
+       "dictId": "w-ne",
+       "pinyin": "ne",
+       "gloss": "particle for elliptical questions or ongoing action",
+       "tone": [
+        0
+       ]
+      },
+      {
+       "t": "？",
+       "tone": []
+      }
+     ],
+     "en": "These books are cheap. What about those clothes?",
+     "audioId": "aud-hsk1-21-dlg-03",
+     "speaker": "Anna"
+    },
+    {
+     "id": "hsk1-21-dlg-04",
+     "zh": "那些衣服一百五十块。这件衣服五十块。",
+     "tokens": [
+      {
+       "t": "那些",
+       "dictId": "w-naxie-2",
+       "pinyin": "nàxiē",
+       "gloss": "those",
+       "tone": [
+        4,
+        1
+       ]
+      },
+      {
+       "t": "衣服",
+       "dictId": "w-yifu",
+       "pinyin": "yīfu",
+       "gloss": "clothes",
+       "tone": [
+        1,
+        0
+       ]
+      },
+      {
+       "t": "一",
+       "dictId": "w-yi",
+       "pinyin": "yī",
+       "gloss": "one",
+       "tone": [
+        1
+       ],
+       "spokenPinyin": "yì",
+       "sandhiNote": "一 before a 3rd tone is spoken yì."
+      },
+      {
+       "t": "百",
+       "dictId": "w-bai",
+       "pinyin": "bǎi",
+       "gloss": "hundred",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "五",
+       "dictId": "w-wu",
+       "pinyin": "wǔ",
+       "gloss": "five",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "十",
+       "dictId": "w-shi",
+       "pinyin": "shí",
+       "gloss": "ten",
+       "tone": [
+        2
+       ]
+      },
+      {
+       "t": "块",
+       "dictId": "w-kuai",
+       "pinyin": "kuài",
+       "gloss": "yuan (colloquial money unit)",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "。",
+       "tone": []
+      },
+      {
+       "t": "这",
+       "dictId": "w-zhe",
+       "pinyin": "zhè",
+       "gloss": "this",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "件",
+       "dictId": "w-jian-2",
+       "pinyin": "jiàn",
+       "gloss": "measure for clothes and matters",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "衣服",
+       "dictId": "w-yifu",
+       "pinyin": "yīfu",
+       "gloss": "clothes",
+       "tone": [
+        1,
+        0
+       ]
+      },
+      {
+       "t": "五",
+       "dictId": "w-wu",
+       "pinyin": "wǔ",
+       "gloss": "five",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "十",
+       "dictId": "w-shi",
+       "pinyin": "shí",
+       "gloss": "ten",
+       "tone": [
+        2
+       ]
+      },
+      {
+       "t": "块",
+       "dictId": "w-kuai",
+       "pinyin": "kuài",
+       "gloss": "yuan (colloquial money unit)",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "。",
+       "tone": []
+      }
+     ],
+     "en": "Those clothes are a hundred and fifty yuan. This item of clothing is fifty.",
+     "audioId": "aud-hsk1-21-dlg-04",
+     "speaker": "李明"
+    },
+    {
+     "id": "hsk1-21-dlg-05",
+     "zh": "这个怎么卖？",
+     "tokens": [
+      {
+       "t": "这个",
+       "dictId": "w-zhege",
+       "pinyin": "zhège",
+       "gloss": "this one",
+       "tone": [
+        4,
+        0
+       ]
+      },
+      {
+       "t": "怎么卖",
+       "pinyin": "zěnme mài",
+       "gloss": "how much is this (market-style) (bonus word)",
+       "tone": [
+        3,
+        4,
+        0
+       ]
+      },
+      {
+       "t": "？",
+       "tone": []
+      }
+     ],
+     "en": "How much is this one?",
+     "audioId": "aud-hsk1-21-dlg-05",
+     "speaker": "Anna"
+    },
+    {
+     "id": "hsk1-21-dlg-06",
+     "zh": "这个五十块，那个也五十块。",
+     "tokens": [
+      {
+       "t": "这个",
+       "dictId": "w-zhege",
+       "pinyin": "zhège",
+       "gloss": "this one",
+       "tone": [
+        4,
+        0
+       ]
+      },
+      {
+       "t": "五",
+       "dictId": "w-wu",
+       "pinyin": "wǔ",
+       "gloss": "five",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "十",
+       "dictId": "w-shi",
+       "pinyin": "shí",
+       "gloss": "ten",
+       "tone": [
+        2
+       ]
+      },
+      {
+       "t": "块",
+       "dictId": "w-kuai",
+       "pinyin": "kuài",
+       "gloss": "yuan (colloquial money unit)",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "，",
+       "tone": []
+      },
+      {
+       "t": "那个",
+       "dictId": "w-nage-2",
+       "pinyin": "nàge",
+       "gloss": "that one",
+       "tone": [
+        4,
+        0
+       ]
+      },
+      {
+       "t": "也",
+       "dictId": "w-ye",
+       "pinyin": "yě",
+       "gloss": "also",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "五",
+       "dictId": "w-wu",
+       "pinyin": "wǔ",
+       "gloss": "five",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "十",
+       "dictId": "w-shi",
+       "pinyin": "shí",
+       "gloss": "ten",
+       "tone": [
+        2
+       ]
+      },
+      {
+       "t": "块",
+       "dictId": "w-kuai",
+       "pinyin": "kuài",
+       "gloss": "yuan (colloquial money unit)",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "。",
+       "tone": []
+      }
+     ],
+     "en": "This one is fifty; that one is fifty too.",
+     "audioId": "aud-hsk1-21-dlg-06",
+     "speaker": "李明"
+    },
+    {
+     "id": "hsk1-21-dlg-07",
+     "zh": "我买两本书，也买一件衣服。",
+     "tokens": [
+      {
+       "t": "我",
+       "dictId": "w-wo",
+       "pinyin": "wǒ",
+       "gloss": "I",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "买",
+       "dictId": "w-mai",
+       "pinyin": "mǎi",
+       "gloss": "to buy",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "两",
+       "dictId": "w-liang",
+       "pinyin": "liǎng",
+       "gloss": "two (for quantities)",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "本",
+       "dictId": "w-ben",
+       "pinyin": "běn",
+       "gloss": "measure word for books and notebooks",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "书",
+       "dictId": "w-shu",
+       "pinyin": "shū",
+       "gloss": "book",
+       "tone": [
+        1
+       ]
+      },
+      {
+       "t": "，",
+       "tone": []
+      },
+      {
+       "t": "也",
+       "dictId": "w-ye",
+       "pinyin": "yě",
+       "gloss": "also",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "买",
+       "dictId": "w-mai",
+       "pinyin": "mǎi",
+       "gloss": "to buy",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "一",
+       "dictId": "w-yi",
+       "pinyin": "yī",
+       "gloss": "one",
+       "tone": [
+        1
+       ],
+       "spokenPinyin": "yí",
+       "sandhiNote": "一 before a 4th tone is spoken yí: 一件 yí jiàn."
+      },
+      {
+       "t": "件",
+       "dictId": "w-jian-2",
+       "pinyin": "jiàn",
+       "gloss": "measure for clothes and matters",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "衣服",
+       "dictId": "w-yifu",
+       "pinyin": "yīfu",
+       "gloss": "clothes",
+       "tone": [
+        1,
+        0
+       ]
+      },
+      {
+       "t": "。",
+       "tone": []
+      }
+     ],
+     "en": "I will buy two books, and one item of clothing.",
+     "audioId": "aud-hsk1-21-dlg-07",
+     "speaker": "Anna"
+    },
+    {
+     "id": "hsk1-21-dlg-08",
+     "zh": "好。你朋友的两只猫很小，也很好玩儿。",
+     "tokens": [
+      {
+       "t": "好",
+       "dictId": "w-hao",
+       "pinyin": "hǎo",
+       "gloss": "good",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "。",
+       "tone": []
+      },
+      {
+       "t": "你",
+       "dictId": "w-ni",
+       "pinyin": "nǐ",
+       "gloss": "you",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "朋友",
+       "dictId": "w-pengyou",
+       "pinyin": "péngyou",
+       "gloss": "friend",
+       "tone": [
+        2,
+        0
+       ]
+      },
+      {
+       "t": "的",
+       "dictId": "w-de",
+       "pinyin": "de",
+       "gloss": "particle marking possession or attributes",
+       "tone": [
+        0
+       ]
+      },
+      {
+       "t": "两",
+       "dictId": "w-liang",
+       "pinyin": "liǎng",
+       "gloss": "two (for quantities)",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "只",
+       "dictId": "w-zhi",
+       "pinyin": "zhī",
+       "gloss": "measure for animals and one of a pair",
+       "tone": [
+        1
+       ]
+      },
+      {
+       "t": "猫",
+       "dictId": "w-mao",
+       "pinyin": "māo",
+       "gloss": "cat",
+       "tone": [
+        1
+       ]
+      },
+      {
+       "t": "很",
+       "dictId": "w-hen",
+       "pinyin": "hěn",
+       "gloss": "very",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "小",
+       "dictId": "w-xiao",
+       "pinyin": "xiǎo",
+       "gloss": "small",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "，",
+       "tone": []
+      },
+      {
+       "t": "也",
+       "dictId": "w-ye",
+       "pinyin": "yě",
+       "gloss": "also",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "很",
+       "dictId": "w-hen",
+       "pinyin": "hěn",
+       "gloss": "very",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "好玩儿",
+       "dictId": "w-haowanr",
+       "pinyin": "hǎowánr",
+       "gloss": "fun",
+       "tone": [
+        3,
+        2,
+        0
+       ]
+      },
+      {
+       "t": "。",
+       "tone": []
+      }
+     ],
+     "en": "Good. Your friend's two cats are small, and a lot of fun.",
+     "audioId": "aud-hsk1-21-dlg-08",
+     "speaker": "李明"
+    }
+   ]
+  },
+  {
+   "id": "hsk1-21-blk-vocab",
+   "type": "vocab",
+   "titleEn": "New words",
+   "wordIds": [
+    "w-zhege",
+    "w-nage-2",
+    "w-zhexie",
+    "w-naxie-2",
+    "w-ben",
+    "w-jian-2",
+    "w-zhi",
+    "w-liang",
+    "w-xie",
+    "w-bai"
+   ]
+  },
+  {
+   "id": "hsk1-21-blk-grammar",
+   "type": "grammar",
+   "titleEn": "Grammar: measure words 本 / 件 / 只, and 两 not 二",
+   "grammarPointId": "g-measure-words",
+   "explainEn": "Counting needs a measure word between number and noun, and the measure depends on the noun: 本 for books （两本书）, 件 for clothes （一件衣服）, 只 for animals （两只猫）, and 个 as the emergency fallback you already know. These/ those split by number too: 这个/那个 (this/that one), 这些/那些 (these/those). For quantities, two is 两 liǎng, not 二 — 二 is for counting, dates and phone digits; 两本书, 两个小时, 两只猫. 些 xiē is some: 一些东西 (some things). Prices climb with 百 bǎi: 一百块， 一百五十块. At a market stall, 这个怎么卖？ sounds local; in fixed-price shops, 这个多少钱 stays clearest.",
+   "pattern": "number + 本/件/只/个 + noun · 两 + measure · 这个/那个, 这些/那些",
+   "examples": [
+    {
+     "id": "hsk1-21-gr-01",
+     "zh": "我有两只猫。",
+     "tokens": [
+      {
+       "t": "我",
+       "dictId": "w-wo",
+       "pinyin": "wǒ",
+       "gloss": "I",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "有",
+       "dictId": "w-you",
+       "pinyin": "yǒu",
+       "gloss": "to have",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "两",
+       "dictId": "w-liang",
+       "pinyin": "liǎng",
+       "gloss": "two (for quantities)",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "只",
+       "dictId": "w-zhi",
+       "pinyin": "zhī",
+       "gloss": "measure for animals and one of a pair",
+       "tone": [
+        1
+       ]
+      },
+      {
+       "t": "猫",
+       "dictId": "w-mao",
+       "pinyin": "māo",
+       "gloss": "cat",
+       "tone": [
+        1
+       ]
+      },
+      {
+       "t": "。",
+       "tone": []
+      }
+     ],
+     "en": "I have two cats.",
+     "audioId": "aud-hsk1-21-gr-01"
+    },
+    {
+     "id": "hsk1-21-gr-02",
+     "zh": "一件衣服五十块。",
+     "tokens": [
+      {
+       "t": "一",
+       "dictId": "w-yi",
+       "pinyin": "yī",
+       "gloss": "one",
+       "tone": [
+        1
+       ],
+       "spokenPinyin": "yí",
+       "sandhiNote": "一 before a 4th tone is spoken yí: 一件 yí jiàn."
+      },
+      {
+       "t": "件",
+       "dictId": "w-jian-2",
+       "pinyin": "jiàn",
+       "gloss": "measure for clothes and matters",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "衣服",
+       "dictId": "w-yifu",
+       "pinyin": "yīfu",
+       "gloss": "clothes",
+       "tone": [
+        1,
+        0
+       ]
+      },
+      {
+       "t": "五",
+       "dictId": "w-wu",
+       "pinyin": "wǔ",
+       "gloss": "five",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "十",
+       "dictId": "w-shi",
+       "pinyin": "shí",
+       "gloss": "ten",
+       "tone": [
+        2
+       ]
+      },
+      {
+       "t": "块",
+       "dictId": "w-kuai",
+       "pinyin": "kuài",
+       "gloss": "yuan (colloquial money unit)",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "。",
+       "tone": []
+      }
+     ],
+     "en": "One item of clothing is fifty yuan.",
+     "audioId": "aud-hsk1-21-gr-02"
+    },
+    {
+     "id": "hsk1-21-gr-03",
+     "zh": "我买一些东西。",
+     "tokens": [
+      {
+       "t": "我",
+       "dictId": "w-wo",
+       "pinyin": "wǒ",
+       "gloss": "I",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "买",
+       "dictId": "w-mai",
+       "pinyin": "mǎi",
+       "gloss": "to buy",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "一",
+       "dictId": "w-yi",
+       "pinyin": "yī",
+       "gloss": "one",
+       "tone": [
+        1
+       ],
+       "spokenPinyin": "yì",
+       "sandhiNote": "一 before a 1st tone is spoken yì: 一些 yì xiē."
+      },
+      {
+       "t": "些",
+       "dictId": "w-xie",
+       "pinyin": "xiē",
+       "gloss": "some",
+       "tone": [
+        1
+       ]
+      },
+      {
+       "t": "东西",
+       "dictId": "w-dongxi",
+       "pinyin": "dōngxi",
+       "gloss": "thing",
+       "tone": [
+        1,
+        0
+       ]
+      },
+      {
+       "t": "。",
+       "tone": []
+      }
+     ],
+     "en": "I am buying some things.",
+     "audioId": "aud-hsk1-21-gr-03"
+    }
+   ],
+   "items": [
+    {
+     "id": "hsk1-21-gr-d1",
+     "kind": "fill-blank",
+     "promptEn": "我买两 ___ 书。(two books)",
+     "options": [
+      "本",
+      "件",
+      "只"
+     ],
+     "answer": "本",
+     "dictId": "w-ben",
+     "explainEn": "Books take 本; clothes 件, animals 只."
+    },
+    {
+     "id": "hsk1-21-gr-d2",
+     "kind": "choose-meaning",
+     "promptEn": "两本书 means…",
+     "options": [
+      "two books",
+      "two hundred books",
+      "these books"
+     ],
+     "answer": "two books",
+     "dictId": "w-liang"
+    }
+   ]
+  },
+  {
+   "id": "hsk1-21-blk-listening",
+   "type": "listening",
+   "titleEn": "Listening",
+   "items": [
+    {
+     "id": "hsk1-21-l1",
+     "kind": "choose-meaning",
+     "promptEn": "How much is this book?",
+     "options": [
+      "a hundred yuan",
+      "fifty yuan",
+      "a hundred and fifty"
+     ],
+     "answer": "a hundred yuan",
+     "dictId": "w-bai",
+     "sentence": {
+      "id": "hsk1-21-ls-01",
+      "zh": "这本书一百块。",
+      "tokens": [
+       {
+        "t": "这",
+        "dictId": "w-zhe",
+        "pinyin": "zhè",
+        "gloss": "this",
+        "tone": [
+         4
+        ]
+       },
+       {
+        "t": "本",
+        "dictId": "w-ben",
+        "pinyin": "běn",
+        "gloss": "measure word for books and notebooks",
+        "tone": [
+         3
+        ]
+       },
+       {
+        "t": "书",
+        "dictId": "w-shu",
+        "pinyin": "shū",
+        "gloss": "book",
+        "tone": [
+         1
+        ]
+       },
+       {
+        "t": "一",
+        "dictId": "w-yi",
+        "pinyin": "yī",
+        "gloss": "one",
+        "tone": [
+         1
+        ],
+        "spokenPinyin": "yì",
+        "sandhiNote": "一 before a 3rd tone is spoken yì."
+       },
+       {
+        "t": "百",
+        "dictId": "w-bai",
+        "pinyin": "bǎi",
+        "gloss": "hundred",
+        "tone": [
+         3
+        ]
+       },
+       {
+        "t": "块",
+        "dictId": "w-kuai",
+        "pinyin": "kuài",
+        "gloss": "yuan (colloquial money unit)",
+        "tone": [
+         4
+        ]
+       },
+       {
+        "t": "。",
+        "tone": []
+       }
+      ],
+      "en": "This book is a hundred yuan.",
+      "audioId": "aud-hsk1-21-ls-01",
+      "speaker": "李明"
+     }
+    },
+    {
+     "id": "hsk1-21-l2",
+     "kind": "choose-meaning",
+     "promptEn": "What will she buy?",
+     "options": [
+      "two books and one item of clothing",
+      "two items of clothing",
+      "some books"
+     ],
+     "answer": "two books and one item of clothing",
+     "dictId": "w-jian-2",
+     "sentence": {
+      "id": "hsk1-21-ls-02",
+      "zh": "我买两本书，也买一件衣服。",
+      "tokens": [
+       {
+        "t": "我",
+        "dictId": "w-wo",
+        "pinyin": "wǒ",
+        "gloss": "I",
+        "tone": [
+         3
+        ]
+       },
+       {
+        "t": "买",
+        "dictId": "w-mai",
+        "pinyin": "mǎi",
+        "gloss": "to buy",
+        "tone": [
+         3
+        ]
+       },
+       {
+        "t": "两",
+        "dictId": "w-liang",
+        "pinyin": "liǎng",
+        "gloss": "two (for quantities)",
+        "tone": [
+         3
+        ]
+       },
+       {
+        "t": "本",
+        "dictId": "w-ben",
+        "pinyin": "běn",
+        "gloss": "measure word for books and notebooks",
+        "tone": [
+         3
+        ]
+       },
+       {
+        "t": "书",
+        "dictId": "w-shu",
+        "pinyin": "shū",
+        "gloss": "book",
+        "tone": [
+         1
+        ]
+       },
+       {
+        "t": "，",
+        "tone": []
+       },
+       {
+        "t": "也",
+        "dictId": "w-ye",
+        "pinyin": "yě",
+        "gloss": "also",
+        "tone": [
+         3
+        ]
+       },
+       {
+        "t": "买",
+        "dictId": "w-mai",
+        "pinyin": "mǎi",
+        "gloss": "to buy",
+        "tone": [
+         3
+        ]
+       },
+       {
+        "t": "一",
+        "dictId": "w-yi",
+        "pinyin": "yī",
+        "gloss": "one",
+        "tone": [
+         1
+        ],
+        "spokenPinyin": "yí",
+        "sandhiNote": "一 before a 4th tone is spoken yí."
+       },
+       {
+        "t": "件",
+        "dictId": "w-jian-2",
+        "pinyin": "jiàn",
+        "gloss": "measure for clothes and matters",
+        "tone": [
+         4
+        ]
+       },
+       {
+        "t": "衣服",
+        "dictId": "w-yifu",
+        "pinyin": "yīfu",
+        "gloss": "clothes",
+        "tone": [
+         1,
+         0
+        ]
+       },
+       {
+        "t": "。",
+        "tone": []
+       }
+      ],
+      "en": "I will buy two books, and one item of clothing.",
+      "audioId": "aud-hsk1-21-ls-02",
+      "speaker": "Anna"
+     }
+    },
+    {
+     "id": "hsk1-21-l3",
+     "kind": "choose-meaning",
+     "promptEn": "How many cats does the friend have?",
+     "options": [
+      "two",
+      "one",
+      "some"
+     ],
+     "answer": "two",
+     "dictId": "w-zhi",
+     "sentence": {
+      "id": "hsk1-21-ls-03",
+      "zh": "你朋友有两只猫。",
+      "tokens": [
+       {
+        "t": "你",
+        "dictId": "w-ni",
+        "pinyin": "nǐ",
+        "gloss": "you",
+        "tone": [
+         3
+        ]
+       },
+       {
+        "t": "朋友",
+        "dictId": "w-pengyou",
+        "pinyin": "péngyou",
+        "gloss": "friend",
+        "tone": [
+         2,
+         0
+        ]
+       },
+       {
+        "t": "有",
+        "dictId": "w-you",
+        "pinyin": "yǒu",
+        "gloss": "to have",
+        "tone": [
+         3
+        ]
+       },
+       {
+        "t": "两",
+        "dictId": "w-liang",
+        "pinyin": "liǎng",
+        "gloss": "two (for quantities)",
+        "tone": [
+         3
+        ]
+       },
+       {
+        "t": "只",
+        "dictId": "w-zhi",
+        "pinyin": "zhī",
+        "gloss": "measure for animals and one of a pair",
+        "tone": [
+         1
+        ]
+       },
+       {
+        "t": "猫",
+        "dictId": "w-mao",
+        "pinyin": "māo",
+        "gloss": "cat",
+        "tone": [
+         1
+        ]
+       },
+       {
+        "t": "。",
+        "tone": []
+       }
+      ],
+      "en": "Your friend has two cats.",
+      "audioId": "aud-hsk1-21-ls-03",
+      "speaker": "李明"
+     }
+    }
+   ]
+  },
+  {
+   "id": "hsk1-21-blk-speaking",
+   "type": "speaking",
+   "titleEn": "Speaking: shadow and compare",
+   "sentenceIds": [
+    "hsk1-21-dlg-01",
+    "hsk1-21-dlg-07"
+   ]
+  },
+  {
+   "id": "hsk1-21-blk-roleplay",
+   "type": "roleplay",
+   "titleEn": "Roleplay: buy the books",
+   "sceneEn": "You are Anna in a bookshop. This book is a hundred yuan, that one fifty; you buy two books and one item of clothing.",
+   "startNodeId": "n1",
+   "nodes": [
+    {
+     "id": "n1",
+     "speaker": "npc",
+     "sentence": {
+      "id": "hsk1-21-rp-01",
+      "zh": "这本书多少钱？",
+      "tokens": [
+       {
+        "t": "这",
+        "dictId": "w-zhe",
+        "pinyin": "zhè",
+        "gloss": "this",
+        "tone": [
+         4
+        ]
+       },
+       {
+        "t": "本",
+        "dictId": "w-ben",
+        "pinyin": "běn",
+        "gloss": "measure word for books and notebooks",
+        "tone": [
+         3
+        ]
+       },
+       {
+        "t": "书",
+        "dictId": "w-shu",
+        "pinyin": "shū",
+        "gloss": "book",
+        "tone": [
+         1
+        ]
+       },
+       {
+        "t": "多少",
+        "dictId": "w-duoshao",
+        "pinyin": "duōshao",
+        "gloss": "how many",
+        "tone": [
+         1,
+         0
+        ]
+       },
+       {
+        "t": "钱",
+        "dictId": "w-qian-3",
+        "pinyin": "qián",
+        "gloss": "money",
+        "tone": [
+         2
+        ]
+       },
+       {
+        "t": "？",
+        "tone": []
+       }
+      ],
+      "en": "How much is this book?",
+      "audioId": "aud-hsk1-21-rp-01",
+      "speaker": "李明"
+     },
+     "next": "n2"
+    },
+    {
+     "id": "n2",
+     "speaker": "learner",
+     "promptEn": "Say this book is a hundred yuan, that book is fifty.",
+     "speakMode": "choice-then-record",
+     "choices": [
+      {
+       "id": "c1",
+       "correct": true,
+       "feedbackEn": "这本/那本 with prices in 块. Shopping like a regular.",
+       "next": "n3",
+       "sentence": {
+        "id": "hsk1-21-rp-02",
+        "zh": "这本书一百块，那本书五十块。",
+        "tokens": [
+         {
+          "t": "这",
+          "dictId": "w-zhe",
+          "pinyin": "zhè",
+          "gloss": "this",
+          "tone": [
+           4
+          ]
+         },
+         {
+          "t": "本",
+          "dictId": "w-ben",
+          "pinyin": "běn",
+          "gloss": "measure word for books and notebooks",
+          "tone": [
+           3
+          ]
+         },
+         {
+          "t": "书",
+          "dictId": "w-shu",
+          "pinyin": "shū",
+          "gloss": "book",
+          "tone": [
+           1
+          ]
+         },
+         {
+          "t": "一",
+          "dictId": "w-yi",
+          "pinyin": "yī",
+          "gloss": "one",
+          "tone": [
+           1
+          ],
+          "spokenPinyin": "yì",
+          "sandhiNote": "一 before a 3rd tone is spoken yì."
+         },
+         {
+          "t": "百",
+          "dictId": "w-bai",
+          "pinyin": "bǎi",
+          "gloss": "hundred",
+          "tone": [
+           3
+          ]
+         },
+         {
+          "t": "块",
+          "dictId": "w-kuai",
+          "pinyin": "kuài",
+          "gloss": "yuan (colloquial money unit)",
+          "tone": [
+           4
+          ]
+         },
+         {
+          "t": "，",
+          "tone": []
+         },
+         {
+          "t": "那",
+          "dictId": "w-na-2",
+          "pinyin": "nà",
+          "gloss": "that",
+          "tone": [
+           4
+          ]
+         },
+         {
+          "t": "本",
+          "dictId": "w-ben",
+          "pinyin": "běn",
+          "gloss": "measure word for books and notebooks",
+          "tone": [
+           3
+          ]
+         },
+         {
+          "t": "书",
+          "dictId": "w-shu",
+          "pinyin": "shū",
+          "gloss": "book",
+          "tone": [
+           1
+          ]
+         },
+         {
+          "t": "五",
+          "dictId": "w-wu",
+          "pinyin": "wǔ",
+          "gloss": "five",
+          "tone": [
+           3
+          ]
+         },
+         {
+          "t": "十",
+          "dictId": "w-shi",
+          "pinyin": "shí",
+          "gloss": "ten",
+          "tone": [
+           2
+          ]
+         },
+         {
+          "t": "块",
+          "dictId": "w-kuai",
+          "pinyin": "kuài",
+          "gloss": "yuan (colloquial money unit)",
+          "tone": [
+           4
+          ]
+         },
+         {
+          "t": "。",
+          "tone": []
+         }
+        ],
+        "en": "This book is a hundred yuan; that book is fifty.",
+        "audioId": "aud-hsk1-21-rp-02",
+        "speaker": "Anna"
+       }
+      },
+      {
+       "id": "c2",
+       "correct": false,
+       "feedbackEn": "这本一百书块 scatters the book, the hundred and the yuan. Noun first, then price: 这本书一百块.",
+       "next": "n2",
+       "sentence": {
+        "id": "hsk1-21-rp-03",
+        "zh": "这本一百书块。",
+        "tokens": [
+         {
+          "t": "这",
+          "dictId": "w-zhe",
+          "pinyin": "zhè",
+          "gloss": "this",
+          "tone": [
+           4
+          ]
+         },
+         {
+          "t": "本",
+          "dictId": "w-ben",
+          "pinyin": "běn",
+          "gloss": "measure word for books and notebooks",
+          "tone": [
+           3
+          ]
+         },
+         {
+          "t": "一",
+          "dictId": "w-yi",
+          "pinyin": "yī",
+          "gloss": "one",
+          "tone": [
+           1
+          ],
+          "spokenPinyin": "yì",
+          "sandhiNote": "一 before a 3rd tone is spoken yì."
+         },
+         {
+          "t": "百",
+          "dictId": "w-bai",
+          "pinyin": "bǎi",
+          "gloss": "hundred",
+          "tone": [
+           3
+          ]
+         },
+         {
+          "t": "书",
+          "dictId": "w-shu",
+          "pinyin": "shū",
+          "gloss": "book",
+          "tone": [
+           1
+          ]
+         },
+         {
+          "t": "块",
+          "dictId": "w-kuai",
+          "pinyin": "kuài",
+          "gloss": "yuan (colloquial money unit)",
+          "tone": [
+           4
+          ]
+         },
+         {
+          "t": "。",
+          "tone": []
+         }
+        ],
+        "en": "(word order error)",
+        "audioId": "aud-hsk1-21-rp-03",
+        "speaker": "Anna"
+       }
+      }
+     ]
+    },
+    {
+     "id": "n3",
+     "speaker": "npc",
+     "sentence": {
+      "id": "hsk1-21-rp-04",
+      "zh": "你买几本书？",
+      "tokens": [
+       {
+        "t": "你",
+        "dictId": "w-ni",
+        "pinyin": "nǐ",
+        "gloss": "you",
+        "tone": [
+         3
+        ]
+       },
+       {
+        "t": "买",
+        "dictId": "w-mai",
+        "pinyin": "mǎi",
+        "gloss": "to buy",
+        "tone": [
+         3
+        ]
+       },
+       {
+        "t": "几",
+        "dictId": "w-ji",
+        "pinyin": "jǐ",
+        "gloss": "how many",
+        "tone": [
+         3
+        ]
+       },
+       {
+        "t": "本",
+        "dictId": "w-ben",
+        "pinyin": "běn",
+        "gloss": "measure word for books and notebooks",
+        "tone": [
+         3
+        ]
+       },
+       {
+        "t": "书",
+        "dictId": "w-shu",
+        "pinyin": "shū",
+        "gloss": "book",
+        "tone": [
+         1
+        ]
+       },
+       {
+        "t": "？",
+        "tone": []
+       }
+      ],
+      "en": "How many books are you buying?",
+      "audioId": "aud-hsk1-21-rp-04",
+      "speaker": "李明"
+     },
+     "next": "n4"
+    },
+    {
+     "id": "n4",
+     "speaker": "learner",
+     "promptEn": "Say two books, and one item of clothing.",
+     "speakMode": "choice-then-record",
+     "choices": [
+      {
+       "id": "c1",
+       "correct": true,
+       "feedbackEn": "两本 and 一件 — right measure word each time.",
+       "next": "end",
+       "sentence": {
+        "id": "hsk1-21-rp-05",
+        "zh": "我买两本书，也买一件衣服。",
+        "tokens": [
+         {
+          "t": "我",
+          "dictId": "w-wo",
+          "pinyin": "wǒ",
+          "gloss": "I",
+          "tone": [
+           3
+          ]
+         },
+         {
+          "t": "买",
+          "dictId": "w-mai",
+          "pinyin": "mǎi",
+          "gloss": "to buy",
+          "tone": [
+           3
+          ]
+         },
+         {
+          "t": "两",
+          "dictId": "w-liang",
+          "pinyin": "liǎng",
+          "gloss": "two (for quantities)",
+          "tone": [
+           3
+          ]
+         },
+         {
+          "t": "本",
+          "dictId": "w-ben",
+          "pinyin": "běn",
+          "gloss": "measure word for books and notebooks",
+          "tone": [
+           3
+          ]
+         },
+         {
+          "t": "书",
+          "dictId": "w-shu",
+          "pinyin": "shū",
+          "gloss": "book",
+          "tone": [
+           1
+          ]
+         },
+         {
+          "t": "，",
+          "tone": []
+         },
+         {
+          "t": "也",
+          "dictId": "w-ye",
+          "pinyin": "yě",
+          "gloss": "also",
+          "tone": [
+           3
+          ]
+         },
+         {
+          "t": "买",
+          "dictId": "w-mai",
+          "pinyin": "mǎi",
+          "gloss": "to buy",
+          "tone": [
+           3
+          ]
+         },
+         {
+          "t": "一",
+          "dictId": "w-yi",
+          "pinyin": "yī",
+          "gloss": "one",
+          "tone": [
+           1
+          ],
+          "spokenPinyin": "yí",
+          "sandhiNote": "一 before a 4th tone is spoken yí."
+         },
+         {
+          "t": "件",
+          "dictId": "w-jian-2",
+          "pinyin": "jiàn",
+          "gloss": "measure for clothes and matters",
+          "tone": [
+           4
+          ]
+         },
+         {
+          "t": "衣服",
+          "dictId": "w-yifu",
+          "pinyin": "yīfu",
+          "gloss": "clothes",
+          "tone": [
+           1,
+           0
+          ]
+         },
+         {
+          "t": "。",
+          "tone": []
+         }
+        ],
+        "en": "Two books, and one item of clothing.",
+        "audioId": "aud-hsk1-21-rp-05",
+        "speaker": "Anna"
+       }
+      },
+      {
+       "id": "c2",
+       "correct": false,
+       "feedbackEn": "二本书 uses the counting two. Quantities take 两: 两本书. 二 keeps its job in dates and phone numbers.",
+       "next": "n4",
+       "sentence": {
+        "id": "hsk1-21-rp-06",
+        "zh": "我买二本书。",
+        "tokens": [
+         {
+          "t": "我",
+          "dictId": "w-wo",
+          "pinyin": "wǒ",
+          "gloss": "I",
+          "tone": [
+           3
+          ]
+         },
+         {
+          "t": "买",
+          "dictId": "w-mai",
+          "pinyin": "mǎi",
+          "gloss": "to buy",
+          "tone": [
+           3
+          ]
+         },
+         {
+          "t": "二",
+          "dictId": "w-er",
+          "pinyin": "èr",
+          "gloss": "two",
+          "tone": [
+           4
+          ]
+         },
+         {
+          "t": "本",
+          "dictId": "w-ben",
+          "pinyin": "běn",
+          "gloss": "measure word for books and notebooks",
+          "tone": [
+           3
+          ]
+         },
+         {
+          "t": "书",
+          "dictId": "w-shu",
+          "pinyin": "shū",
+          "gloss": "book",
+          "tone": [
+           1
+          ]
+         },
+         {
+          "t": "。",
+          "tone": []
+         }
+        ],
+        "en": "(二 for 两)",
+        "audioId": "aud-hsk1-21-rp-06",
+        "speaker": "Anna"
+       }
+      }
+     ]
+    },
+    {
+     "id": "end",
+     "speaker": "system",
+     "summaryEn": "You counted books, clothes and cats — 本, 件, 只, and 两 for quantities."
+    }
+   ]
+  },
+  {
+   "id": "hsk1-21-blk-writing",
+   "type": "writing",
+   "titleEn": "Writing: stroke order (optional)",
+   "charIds": [
+    "本",
+    "件",
+    "只",
+    "百"
+   ],
+   "mode": "trace"
+  },
+  {
+   "id": "hsk1-21-blk-quiz",
+   "type": "quiz",
+   "titleEn": "Lesson check",
+   "items": [
+    {
+     "id": "hsk1-21-q1",
+     "kind": "choose-meaning",
+     "promptEn": "这个 means…",
+     "options": [
+      "this one",
+      "that one",
+      "these"
+     ],
+     "answer": "this one",
+     "dictId": "w-zhege"
+    },
+    {
+     "id": "hsk1-21-q2",
+     "kind": "choose-pinyin",
+     "promptEn": "件 (measure word for clothes) is pronounced…",
+     "options": [
+      "jiàn",
+      "jiǎn",
+      "qiàn"
+     ],
+     "answer": "jiàn",
+     "dictId": "w-jian-2"
+    },
+    {
+     "id": "hsk1-21-q3",
+     "kind": "fill-blank",
+     "promptEn": "我有两 ___ 猫。(two cats)",
+     "options": [
+      "只",
+      "本",
+      "件"
+     ],
+     "answer": "只",
+     "dictId": "w-zhi"
+    },
+    {
+     "id": "hsk1-21-q4",
+     "kind": "choose-meaning",
+     "promptEn": "两 is used for…",
+     "options": [
+      "quantities (two books)",
+      "phone digits",
+      "dates"
+     ],
+     "answer": "quantities (two books)",
+     "dictId": "w-liang"
+    },
+    {
+     "id": "hsk1-21-q5",
+     "kind": "choose-meaning",
+     "promptEn": "一百块 means…",
+     "options": [
+      "a hundred yuan",
+      "fifty yuan",
+      "some yuan"
+     ],
+     "answer": "a hundred yuan",
+     "dictId": "w-bai"
+    }
+   ]
+  }
+ ]
+}

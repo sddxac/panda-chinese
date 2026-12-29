@@ -1,0 +1,1786 @@
+{
+ "schemaVersion": 1,
+ "contentVersion": "2026-12-29-m2-batch3",
+ "lessonId": "hsk1-08",
+ "stage": "hsk1",
+ "order": 108,
+ "titleEn": "Restaurant & shopping",
+ "titleZh": "这个多少钱？",
+ "canDoEn": "Ask prices, bargain politely, and talk about eating out.",
+ "newWordIds": [
+  "w-cai",
+  "w-haochi",
+  "w-fandian",
+  "w-shangdian",
+  "w-mai",
+  "w-mai-2",
+  "w-qian-3",
+  "w-kuai",
+  "w-gui",
+  "w-pianyi",
+  "w-dongxi"
+ ],
+ "newCharIds": [
+  "菜",
+  "好",
+  "吃",
+  "饭",
+  "商",
+  "买",
+  "卖",
+  "钱",
+  "块",
+  "贵",
+  "便",
+  "宜",
+  "东",
+  "西"
+ ],
+ "grammarPointIds": [
+  "g-price"
+ ],
+ "cultureNote": "Textbooks say 饭馆, but friends usually suggest 出去吃, let's eat out, or name a 餐厅. 饭店 can also mean a hotel, so context matters when booking or meeting someone.",
+ "blocks": [
+  {
+   "id": "hsk1-08-blk-dialogue",
+   "type": "dialogue",
+   "titleEn": "Dialogue: shopping, then lunch plans",
+   "sceneEn": "Anna is buying small things at a shop with Li Ming, then they plan lunch. Bonus words: 出去吃 chūqù chī = eat out, 餐厅 cāntīng = restaurant (the everyday word).",
+   "sentences": [
+    {
+     "id": "hsk1-08-dlg-01",
+     "zh": "这个东西多少钱？",
+     "tokens": [
+      {
+       "t": "这个",
+       "dictId": "w-zhege",
+       "pinyin": "zhège",
+       "gloss": "this one",
+       "tone": [
+        4,
+        0
+       ]
+      },
+      {
+       "t": "东西",
+       "dictId": "w-dongxi",
+       "pinyin": "dōngxi",
+       "gloss": "thing",
+       "tone": [
+        1,
+        0
+       ]
+      },
+      {
+       "t": "多少",
+       "dictId": "w-duoshao",
+       "pinyin": "duōshao",
+       "gloss": "how many",
+       "tone": [
+        1,
+        0
+       ]
+      },
+      {
+       "t": "钱",
+       "dictId": "w-qian-3",
+       "pinyin": "qián",
+       "gloss": "money",
+       "tone": [
+        2
+       ]
+      },
+      {
+       "t": "？",
+       "tone": []
+      }
+     ],
+     "en": "How much is this thing? (preview: 这个 comes in lesson 21)",
+     "audioId": "aud-hsk1-08-dlg-01",
+     "speaker": "Anna"
+    },
+    {
+     "id": "hsk1-08-dlg-02",
+     "zh": "五块五。",
+     "tokens": [
+      {
+       "t": "五",
+       "dictId": "w-wu",
+       "pinyin": "wǔ",
+       "gloss": "five",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "块",
+       "dictId": "w-kuai",
+       "pinyin": "kuài",
+       "gloss": "yuan (colloquial money unit)",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "五",
+       "dictId": "w-wu",
+       "pinyin": "wǔ",
+       "gloss": "five",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "。",
+       "tone": []
+      }
+     ],
+     "en": "Five yuan fifty. (spoken prices use 块, not 元)",
+     "audioId": "aud-hsk1-08-dlg-02",
+     "speaker": "李明"
+    },
+    {
+     "id": "hsk1-08-dlg-03",
+     "zh": "五块五？不贵，很便宜。",
+     "tokens": [
+      {
+       "t": "五",
+       "dictId": "w-wu",
+       "pinyin": "wǔ",
+       "gloss": "five",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "块",
+       "dictId": "w-kuai",
+       "pinyin": "kuài",
+       "gloss": "yuan (colloquial money unit)",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "五",
+       "dictId": "w-wu",
+       "pinyin": "wǔ",
+       "gloss": "five",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "？",
+       "tone": []
+      },
+      {
+       "t": "不",
+       "dictId": "w-bu",
+       "pinyin": "bù",
+       "gloss": "not (negation)",
+       "tone": [
+        4
+       ],
+       "spokenPinyin": "bú",
+       "sandhiNote": "不 before a 4th tone is spoken bú: 不贵 bú guì."
+      },
+      {
+       "t": "贵",
+       "dictId": "w-gui",
+       "pinyin": "guì",
+       "gloss": "expensive",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "，",
+       "tone": []
+      },
+      {
+       "t": "很",
+       "dictId": "w-hen",
+       "pinyin": "hěn",
+       "gloss": "very",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "便宜",
+       "dictId": "w-pianyi",
+       "pinyin": "piányi",
+       "gloss": "cheap",
+       "tone": [
+        2,
+        0
+       ]
+      },
+      {
+       "t": "。",
+       "tone": []
+      }
+     ],
+     "en": "Five fifty? That is not expensive — very cheap.",
+     "audioId": "aud-hsk1-08-dlg-03",
+     "speaker": "Anna"
+    },
+    {
+     "id": "hsk1-08-dlg-04",
+     "zh": "这家商店卖的东西很便宜。",
+     "tokens": [
+      {
+       "t": "这",
+       "dictId": "w-zhe",
+       "pinyin": "zhè",
+       "gloss": "this",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "家",
+       "dictId": "w-jia",
+       "pinyin": "jiā",
+       "gloss": "home",
+       "tone": [
+        1
+       ]
+      },
+      {
+       "t": "商店",
+       "dictId": "w-shangdian",
+       "pinyin": "shāngdiàn",
+       "gloss": "shop",
+       "tone": [
+        1,
+        4
+       ]
+      },
+      {
+       "t": "卖",
+       "dictId": "w-mai-2",
+       "pinyin": "mài",
+       "gloss": "to sell",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "的",
+       "dictId": "w-de",
+       "pinyin": "de",
+       "gloss": "particle marking possession or attributes",
+       "tone": [
+        0
+       ]
+      },
+      {
+       "t": "东西",
+       "dictId": "w-dongxi",
+       "pinyin": "dōngxi",
+       "gloss": "thing",
+       "tone": [
+        1,
+        0
+       ]
+      },
+      {
+       "t": "很",
+       "dictId": "w-hen",
+       "pinyin": "hěn",
+       "gloss": "very",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "便宜",
+       "dictId": "w-pianyi",
+       "pinyin": "piányi",
+       "gloss": "cheap",
+       "tone": [
+        2,
+        0
+       ]
+      },
+      {
+       "t": "。",
+       "tone": []
+      }
+     ],
+     "en": "The things this shop sells are very cheap.",
+     "audioId": "aud-hsk1-08-dlg-04",
+     "speaker": "李明"
+    },
+    {
+     "id": "hsk1-08-dlg-05",
+     "zh": "我买两个，十一块钱。",
+     "tokens": [
+      {
+       "t": "我",
+       "dictId": "w-wo",
+       "pinyin": "wǒ",
+       "gloss": "I",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "买",
+       "dictId": "w-mai",
+       "pinyin": "mǎi",
+       "gloss": "to buy",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "两",
+       "dictId": "w-liang",
+       "pinyin": "liǎng",
+       "gloss": "two (for quantities)",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "个",
+       "dictId": "w-ge-2",
+       "pinyin": "gè",
+       "gloss": "general measure word",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "，",
+       "tone": []
+      },
+      {
+       "t": "十",
+       "dictId": "w-shi",
+       "pinyin": "shí",
+       "gloss": "ten",
+       "tone": [
+        2
+       ]
+      },
+      {
+       "t": "一",
+       "dictId": "w-yi",
+       "pinyin": "yī",
+       "gloss": "one",
+       "tone": [
+        1
+       ]
+      },
+      {
+       "t": "块",
+       "dictId": "w-kuai",
+       "pinyin": "kuài",
+       "gloss": "yuan (colloquial money unit)",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "钱",
+       "dictId": "w-qian-3",
+       "pinyin": "qián",
+       "gloss": "money",
+       "tone": [
+        2
+       ]
+      },
+      {
+       "t": "。",
+       "tone": []
+      }
+     ],
+     "en": "I will buy two — eleven yuan. (preview: 两 for quantities, lesson 21)",
+     "audioId": "aud-hsk1-08-dlg-05",
+     "speaker": "Anna"
+    },
+    {
+     "id": "hsk1-08-dlg-06",
+     "zh": "中午我们出去吃，好吗？这家餐厅的菜很好吃。",
+     "tokens": [
+      {
+       "t": "中午",
+       "dictId": "w-zhongwu",
+       "pinyin": "zhōngwǔ",
+       "gloss": "noon",
+       "tone": [
+        1,
+        3
+       ]
+      },
+      {
+       "t": "我们",
+       "dictId": "w-women",
+       "pinyin": "wǒmen",
+       "gloss": "we",
+       "tone": [
+        3,
+        0
+       ]
+      },
+      {
+       "t": "出去吃",
+       "pinyin": "chūqù chī",
+       "gloss": "eat out (bonus word)",
+       "tone": [
+        1,
+        4,
+        1
+       ]
+      },
+      {
+       "t": "，",
+       "tone": []
+      },
+      {
+       "t": "好",
+       "dictId": "w-hao",
+       "pinyin": "hǎo",
+       "gloss": "good",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "吗",
+       "dictId": "w-ma",
+       "pinyin": "ma",
+       "gloss": "question particle",
+       "tone": [
+        0
+       ]
+      },
+      {
+       "t": "？",
+       "tone": []
+      },
+      {
+       "t": "这",
+       "dictId": "w-zhe",
+       "pinyin": "zhè",
+       "gloss": "this",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "家",
+       "dictId": "w-jia",
+       "pinyin": "jiā",
+       "gloss": "home",
+       "tone": [
+        1
+       ]
+      },
+      {
+       "t": "餐厅",
+       "pinyin": "cāntīng",
+       "gloss": "restaurant (bonus word)",
+       "tone": [
+        1,
+        1
+       ]
+      },
+      {
+       "t": "的",
+       "dictId": "w-de",
+       "pinyin": "de",
+       "gloss": "particle marking possession or attributes",
+       "tone": [
+        0
+       ]
+      },
+      {
+       "t": "菜",
+       "dictId": "w-cai",
+       "pinyin": "cài",
+       "gloss": "dish",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "很",
+       "dictId": "w-hen",
+       "pinyin": "hěn",
+       "gloss": "very",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "好吃",
+       "dictId": "w-haochi",
+       "pinyin": "hǎochī",
+       "gloss": "tasty",
+       "tone": [
+        3,
+        1
+       ]
+      },
+      {
+       "t": "。",
+       "tone": []
+      }
+     ],
+     "en": "Shall we eat out at noon? This restaurant's dishes are very tasty.",
+     "audioId": "aud-hsk1-08-dlg-06",
+     "speaker": "李明"
+    },
+    {
+     "id": "hsk1-08-dlg-07",
+     "zh": "餐厅的菜贵吗？",
+     "tokens": [
+      {
+       "t": "餐厅",
+       "pinyin": "cāntīng",
+       "gloss": "restaurant (bonus word)",
+       "tone": [
+        1,
+        1
+       ]
+      },
+      {
+       "t": "的",
+       "dictId": "w-de",
+       "pinyin": "de",
+       "gloss": "particle marking possession or attributes",
+       "tone": [
+        0
+       ]
+      },
+      {
+       "t": "菜",
+       "dictId": "w-cai",
+       "pinyin": "cài",
+       "gloss": "dish",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "贵",
+       "dictId": "w-gui",
+       "pinyin": "guì",
+       "gloss": "expensive",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "吗",
+       "dictId": "w-ma",
+       "pinyin": "ma",
+       "gloss": "question particle",
+       "tone": [
+        0
+       ]
+      },
+      {
+       "t": "？",
+       "tone": []
+      }
+     ],
+     "en": "Are the restaurant's dishes expensive?",
+     "audioId": "aud-hsk1-08-dlg-07",
+     "speaker": "Anna"
+    },
+    {
+     "id": "hsk1-08-dlg-08",
+     "zh": "不贵，一个菜二十块。那家饭店也很好吃。",
+     "tokens": [
+      {
+       "t": "不",
+       "dictId": "w-bu",
+       "pinyin": "bù",
+       "gloss": "not (negation)",
+       "tone": [
+        4
+       ],
+       "spokenPinyin": "bú",
+       "sandhiNote": "不 before a 4th tone is spoken bú."
+      },
+      {
+       "t": "贵",
+       "dictId": "w-gui",
+       "pinyin": "guì",
+       "gloss": "expensive",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "，",
+       "tone": []
+      },
+      {
+       "t": "一",
+       "dictId": "w-yi",
+       "pinyin": "yī",
+       "gloss": "one",
+       "tone": [
+        1
+       ],
+       "spokenPinyin": "yí",
+       "sandhiNote": "一 before a 4th tone is spoken yí."
+      },
+      {
+       "t": "个",
+       "dictId": "w-ge-2",
+       "pinyin": "gè",
+       "gloss": "general measure word",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "菜",
+       "dictId": "w-cai",
+       "pinyin": "cài",
+       "gloss": "dish",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "二",
+       "dictId": "w-er",
+       "pinyin": "èr",
+       "gloss": "two",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "十",
+       "dictId": "w-shi",
+       "pinyin": "shí",
+       "gloss": "ten",
+       "tone": [
+        2
+       ]
+      },
+      {
+       "t": "块",
+       "dictId": "w-kuai",
+       "pinyin": "kuài",
+       "gloss": "yuan (colloquial money unit)",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "。",
+       "tone": []
+      },
+      {
+       "t": "那",
+       "dictId": "w-na-2",
+       "pinyin": "nà",
+       "gloss": "that",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "家",
+       "dictId": "w-jia",
+       "pinyin": "jiā",
+       "gloss": "home",
+       "tone": [
+        1
+       ]
+      },
+      {
+       "t": "饭店",
+       "dictId": "w-fandian",
+       "pinyin": "fàndiàn",
+       "gloss": "restaurant",
+       "tone": [
+        4,
+        4
+       ]
+      },
+      {
+       "t": "也",
+       "dictId": "w-ye",
+       "pinyin": "yě",
+       "gloss": "also",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "很",
+       "dictId": "w-hen",
+       "pinyin": "hěn",
+       "gloss": "very",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "好吃",
+       "dictId": "w-haochi",
+       "pinyin": "hǎochī",
+       "gloss": "tasty",
+       "tone": [
+        3,
+        1
+       ]
+      },
+      {
+       "t": "。",
+       "tone": []
+      }
+     ],
+     "en": "Not expensive — one dish is twenty yuan. That restaurant (饭店) is tasty too.",
+     "audioId": "aud-hsk1-08-dlg-08",
+     "speaker": "李明"
+    }
+   ]
+  },
+  {
+   "id": "hsk1-08-blk-vocab",
+   "type": "vocab",
+   "titleEn": "New words",
+   "wordIds": [
+    "w-cai",
+    "w-haochi",
+    "w-fandian",
+    "w-shangdian",
+    "w-mai",
+    "w-mai-2",
+    "w-qian-3",
+    "w-kuai",
+    "w-gui",
+    "w-pianyi",
+    "w-dongxi"
+   ]
+  },
+  {
+   "id": "hsk1-08-blk-grammar",
+   "type": "grammar",
+   "titleEn": "Grammar: prices with 块, and softening 贵",
+   "grammarPointId": "g-price",
+   "explainEn": "Ask 这个多少钱？ (how much is this). Spoken prices use 块 kuài, with 毛 for ten-cent units: 五块五 = 5.50 yuan. Reading a price tag aloud with 元 sounds like a newsreader. Watch the tones: 买 mǎi (buy, 3rd tone) vs 卖 mài (sell, 4th) — the pair from Stage 0, now with real money. Calling something 贵 to a seller's face is blunt; soften it: 有点贵，能便宜点吗？ (a bit pricey — can you do cheaper?) That works at markets, not in fixed-price malls.",
+   "pattern": "这个多少钱？ · number 块 (五块五 = 5.50) · 有点贵，能便宜点吗？",
+   "examples": [
+    {
+     "id": "hsk1-08-gr-01",
+     "zh": "这个多少钱？",
+     "tokens": [
+      {
+       "t": "这个",
+       "dictId": "w-zhege",
+       "pinyin": "zhège",
+       "gloss": "this one",
+       "tone": [
+        4,
+        0
+       ]
+      },
+      {
+       "t": "多少",
+       "dictId": "w-duoshao",
+       "pinyin": "duōshao",
+       "gloss": "how many",
+       "tone": [
+        1,
+        0
+       ]
+      },
+      {
+       "t": "钱",
+       "dictId": "w-qian-3",
+       "pinyin": "qián",
+       "gloss": "money",
+       "tone": [
+        2
+       ]
+      },
+      {
+       "t": "？",
+       "tone": []
+      }
+     ],
+     "en": "How much is this?",
+     "audioId": "aud-hsk1-08-gr-01"
+    },
+    {
+     "id": "hsk1-08-gr-02",
+     "zh": "十块钱。",
+     "tokens": [
+      {
+       "t": "十",
+       "dictId": "w-shi",
+       "pinyin": "shí",
+       "gloss": "ten",
+       "tone": [
+        2
+       ]
+      },
+      {
+       "t": "块",
+       "dictId": "w-kuai",
+       "pinyin": "kuài",
+       "gloss": "yuan (colloquial money unit)",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "钱",
+       "dictId": "w-qian-3",
+       "pinyin": "qián",
+       "gloss": "money",
+       "tone": [
+        2
+       ]
+      },
+      {
+       "t": "。",
+       "tone": []
+      }
+     ],
+     "en": "Ten yuan.",
+     "audioId": "aud-hsk1-08-gr-02"
+    },
+    {
+     "id": "hsk1-08-gr-03",
+     "zh": "有点贵，能便宜点吗？",
+     "tokens": [
+      {
+       "t": "有",
+       "dictId": "w-you",
+       "pinyin": "yǒu",
+       "gloss": "a bit (in 有点)",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "点",
+       "dictId": "w-dian",
+       "pinyin": "diǎn",
+       "gloss": "a bit",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "贵",
+       "dictId": "w-gui",
+       "pinyin": "guì",
+       "gloss": "expensive",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "，",
+       "tone": []
+      },
+      {
+       "t": "能",
+       "dictId": "w-neng",
+       "pinyin": "néng",
+       "gloss": "can",
+       "tone": [
+        2
+       ]
+      },
+      {
+       "t": "便宜",
+       "dictId": "w-pianyi",
+       "pinyin": "piányi",
+       "gloss": "cheap",
+       "tone": [
+        2,
+        0
+       ]
+      },
+      {
+       "t": "点",
+       "dictId": "w-dian",
+       "pinyin": "diǎn",
+       "gloss": "a bit",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "吗",
+       "dictId": "w-ma",
+       "pinyin": "ma",
+       "gloss": "question particle",
+       "tone": [
+        0
+       ]
+      },
+      {
+       "t": "？",
+       "tone": []
+      }
+     ],
+     "en": "A bit pricey — can you do cheaper? (preview: 能 comes in lesson 13)",
+     "audioId": "aud-hsk1-08-gr-03"
+    }
+   ],
+   "items": [
+    {
+     "id": "hsk1-08-gr-d1",
+     "kind": "fill-blank",
+     "promptEn": "这个多少 ___？(How much is this?)",
+     "options": [
+      "钱",
+      "块",
+      "贵"
+     ],
+     "answer": "钱",
+     "dictId": "w-qian-3"
+    },
+    {
+     "id": "hsk1-08-gr-d2",
+     "kind": "tone-choice",
+     "promptEn": "买 (buy) and 卖 (sell) differ by…",
+     "options": [
+      "tone: mǎi vs mài",
+      "initial: m vs n",
+      "nothing"
+     ],
+     "answer": "tone: mǎi vs mài",
+     "dictId": "w-mai",
+     "explainEn": "3rd tone buys, 4th tone sells. Your wallet cares about this tone."
+    }
+   ]
+  },
+  {
+   "id": "hsk1-08-blk-listening",
+   "type": "listening",
+   "titleEn": "Listening",
+   "items": [
+    {
+     "id": "hsk1-08-l1",
+     "kind": "choose-meaning",
+     "promptEn": "How much is the thing?",
+     "options": [
+      "5.50 yuan",
+      "55 yuan",
+      "5 yuan"
+     ],
+     "answer": "5.50 yuan",
+     "dictId": "w-kuai",
+     "sentence": {
+      "id": "hsk1-08-ls-01",
+      "zh": "这个东西五块五。",
+      "tokens": [
+       {
+        "t": "这个",
+        "dictId": "w-zhege",
+        "pinyin": "zhège",
+        "gloss": "this one",
+        "tone": [
+         4,
+         0
+        ]
+       },
+       {
+        "t": "东西",
+        "dictId": "w-dongxi",
+        "pinyin": "dōngxi",
+        "gloss": "thing",
+        "tone": [
+         1,
+         0
+        ]
+       },
+       {
+        "t": "五",
+        "dictId": "w-wu",
+        "pinyin": "wǔ",
+        "gloss": "five",
+        "tone": [
+         3
+        ]
+       },
+       {
+        "t": "块",
+        "dictId": "w-kuai",
+        "pinyin": "kuài",
+        "gloss": "yuan (colloquial money unit)",
+        "tone": [
+         4
+        ]
+       },
+       {
+        "t": "五",
+        "dictId": "w-wu",
+        "pinyin": "wǔ",
+        "gloss": "five",
+        "tone": [
+         3
+        ]
+       },
+       {
+        "t": "。",
+        "tone": []
+       }
+      ],
+      "en": "This thing is five yuan fifty.",
+      "audioId": "aud-hsk1-08-ls-01",
+      "speaker": "李明"
+     }
+    },
+    {
+     "id": "hsk1-08-l2",
+     "kind": "choose-meaning",
+     "promptEn": "What did he say?",
+     "options": [
+      "This restaurant's dishes are very tasty.",
+      "This shop sells cheap things.",
+      "That hotel is very expensive."
+     ],
+     "answer": "This restaurant's dishes are very tasty.",
+     "dictId": "w-cai",
+     "sentence": {
+      "id": "hsk1-08-ls-02",
+      "zh": "这家餐厅的菜很好吃。",
+      "tokens": [
+       {
+        "t": "这",
+        "dictId": "w-zhe",
+        "pinyin": "zhè",
+        "gloss": "this",
+        "tone": [
+         4
+        ]
+       },
+       {
+        "t": "家",
+        "dictId": "w-jia",
+        "pinyin": "jiā",
+        "gloss": "home",
+        "tone": [
+         1
+        ]
+       },
+       {
+        "t": "餐厅",
+        "pinyin": "cāntīng",
+        "gloss": "restaurant (bonus word)",
+        "tone": [
+         1,
+         1
+        ]
+       },
+       {
+        "t": "的",
+        "dictId": "w-de",
+        "pinyin": "de",
+        "gloss": "particle marking possession or attributes",
+        "tone": [
+         0
+        ]
+       },
+       {
+        "t": "菜",
+        "dictId": "w-cai",
+        "pinyin": "cài",
+        "gloss": "dish",
+        "tone": [
+         4
+        ]
+       },
+       {
+        "t": "很",
+        "dictId": "w-hen",
+        "pinyin": "hěn",
+        "gloss": "very",
+        "tone": [
+         3
+        ]
+       },
+       {
+        "t": "好吃",
+        "dictId": "w-haochi",
+        "pinyin": "hǎochī",
+        "gloss": "tasty",
+        "tone": [
+         3,
+         1
+        ]
+       },
+       {
+        "t": "。",
+        "tone": []
+       }
+      ],
+      "en": "This restaurant's dishes are very tasty.",
+      "audioId": "aud-hsk1-08-ls-02",
+      "speaker": "李明"
+     }
+    },
+    {
+     "id": "hsk1-08-l3",
+     "kind": "choose-meaning",
+     "promptEn": "How much for two?",
+     "options": [
+      "eleven yuan",
+      "ten yuan",
+      "five fifty"
+     ],
+     "answer": "eleven yuan",
+     "dictId": "w-mai",
+     "sentence": {
+      "id": "hsk1-08-ls-03",
+      "zh": "我买两个，十一块钱。",
+      "tokens": [
+       {
+        "t": "我",
+        "dictId": "w-wo",
+        "pinyin": "wǒ",
+        "gloss": "I",
+        "tone": [
+         3
+        ]
+       },
+       {
+        "t": "买",
+        "dictId": "w-mai",
+        "pinyin": "mǎi",
+        "gloss": "to buy",
+        "tone": [
+         3
+        ]
+       },
+       {
+        "t": "两",
+        "dictId": "w-liang",
+        "pinyin": "liǎng",
+        "gloss": "two (for quantities)",
+        "tone": [
+         3
+        ]
+       },
+       {
+        "t": "个",
+        "dictId": "w-ge-2",
+        "pinyin": "gè",
+        "gloss": "general measure word",
+        "tone": [
+         4
+        ]
+       },
+       {
+        "t": "，",
+        "tone": []
+       },
+       {
+        "t": "十",
+        "dictId": "w-shi",
+        "pinyin": "shí",
+        "gloss": "ten",
+        "tone": [
+         2
+        ]
+       },
+       {
+        "t": "一",
+        "dictId": "w-yi",
+        "pinyin": "yī",
+        "gloss": "one",
+        "tone": [
+         1
+        ]
+       },
+       {
+        "t": "块",
+        "dictId": "w-kuai",
+        "pinyin": "kuài",
+        "gloss": "yuan (colloquial money unit)",
+        "tone": [
+         4
+        ]
+       },
+       {
+        "t": "钱",
+        "dictId": "w-qian-3",
+        "pinyin": "qián",
+        "gloss": "money",
+        "tone": [
+         2
+        ]
+       },
+       {
+        "t": "。",
+        "tone": []
+       }
+      ],
+      "en": "I will buy two — eleven yuan.",
+      "audioId": "aud-hsk1-08-ls-03",
+      "speaker": "Anna"
+     }
+    }
+   ]
+  },
+  {
+   "id": "hsk1-08-blk-speaking",
+   "type": "speaking",
+   "titleEn": "Speaking: shadow and compare",
+   "sentenceIds": [
+    "hsk1-08-dlg-01",
+    "hsk1-08-dlg-06"
+   ]
+  },
+  {
+   "id": "hsk1-08-blk-roleplay",
+   "type": "roleplay",
+   "titleEn": "Roleplay: buy two, eat out",
+   "sceneEn": "You are Anna in a small shop. You want to buy this thing, then agree to eat out at noon.",
+   "startNodeId": "n1",
+   "nodes": [
+    {
+     "id": "n1",
+     "speaker": "npc",
+     "sentence": {
+      "id": "hsk1-08-rp-01",
+      "zh": "你买什么？",
+      "tokens": [
+       {
+        "t": "你",
+        "dictId": "w-ni",
+        "pinyin": "nǐ",
+        "gloss": "you",
+        "tone": [
+         3
+        ]
+       },
+       {
+        "t": "买",
+        "dictId": "w-mai",
+        "pinyin": "mǎi",
+        "gloss": "to buy",
+        "tone": [
+         3
+        ]
+       },
+       {
+        "t": "什么",
+        "dictId": "w-shenme",
+        "pinyin": "shénme",
+        "gloss": "what",
+        "tone": [
+         2,
+         0
+        ]
+       },
+       {
+        "t": "？",
+        "tone": []
+       }
+      ],
+      "en": "What would you like to buy?",
+      "audioId": "aud-hsk1-08-rp-01",
+      "speaker": "李明"
+     },
+     "next": "n2"
+    },
+    {
+     "id": "n2",
+     "speaker": "learner",
+     "promptEn": "Say you will buy this thing, and ask how much it is.",
+     "speakMode": "choice-then-record",
+     "choices": [
+      {
+       "id": "c1",
+       "correct": true,
+       "feedbackEn": "买 plus 多少钱 — the complete shopping move.",
+       "next": "n3",
+       "sentence": {
+        "id": "hsk1-08-rp-02",
+        "zh": "我买这个东西，多少钱？",
+        "tokens": [
+         {
+          "t": "我",
+          "dictId": "w-wo",
+          "pinyin": "wǒ",
+          "gloss": "I",
+          "tone": [
+           3
+          ]
+         },
+         {
+          "t": "买",
+          "dictId": "w-mai",
+          "pinyin": "mǎi",
+          "gloss": "to buy",
+          "tone": [
+           3
+          ]
+         },
+         {
+          "t": "这个",
+          "dictId": "w-zhege",
+          "pinyin": "zhège",
+          "gloss": "this one",
+          "tone": [
+           4,
+           0
+          ]
+         },
+         {
+          "t": "东西",
+          "dictId": "w-dongxi",
+          "pinyin": "dōngxi",
+          "gloss": "thing",
+          "tone": [
+           1,
+           0
+          ]
+         },
+         {
+          "t": "，",
+          "tone": []
+         },
+         {
+          "t": "多少",
+          "dictId": "w-duoshao",
+          "pinyin": "duōshao",
+          "gloss": "how many",
+          "tone": [
+           1,
+           0
+          ]
+         },
+         {
+          "t": "钱",
+          "dictId": "w-qian-3",
+          "pinyin": "qián",
+          "gloss": "money",
+          "tone": [
+           2
+          ]
+         },
+         {
+          "t": "？",
+          "tone": []
+         }
+        ],
+        "en": "I will buy this thing. How much is it?",
+        "audioId": "aud-hsk1-08-rp-02",
+        "speaker": "Anna"
+       }
+      },
+      {
+       "id": "c2",
+       "correct": false,
+       "feedbackEn": "我卖这个东西 makes you the seller. Unless you work here, you want 买 mǎi, 3rd tone.",
+       "next": "n2",
+       "sentence": {
+        "id": "hsk1-08-rp-03",
+        "zh": "我卖这个东西，多少钱？",
+        "tokens": [
+         {
+          "t": "我",
+          "dictId": "w-wo",
+          "pinyin": "wǒ",
+          "gloss": "I",
+          "tone": [
+           3
+          ]
+         },
+         {
+          "t": "卖",
+          "dictId": "w-mai-2",
+          "pinyin": "mài",
+          "gloss": "to sell",
+          "tone": [
+           4
+          ]
+         },
+         {
+          "t": "这个",
+          "dictId": "w-zhege",
+          "pinyin": "zhège",
+          "gloss": "this one",
+          "tone": [
+           4,
+           0
+          ]
+         },
+         {
+          "t": "东西",
+          "dictId": "w-dongxi",
+          "pinyin": "dōngxi",
+          "gloss": "thing",
+          "tone": [
+           1,
+           0
+          ]
+         },
+         {
+          "t": "，",
+          "tone": []
+         },
+         {
+          "t": "多少",
+          "dictId": "w-duoshao",
+          "pinyin": "duōshao",
+          "gloss": "how many",
+          "tone": [
+           1,
+           0
+          ]
+         },
+         {
+          "t": "钱",
+          "dictId": "w-qian-3",
+          "pinyin": "qián",
+          "gloss": "money",
+          "tone": [
+           2
+          ]
+         },
+         {
+          "t": "？",
+          "tone": []
+         }
+        ],
+        "en": "(buy/sell swapped)",
+        "audioId": "aud-hsk1-08-rp-03",
+        "speaker": "Anna"
+       }
+      }
+     ]
+    },
+    {
+     "id": "n3",
+     "speaker": "npc",
+     "sentence": {
+      "id": "hsk1-08-rp-04",
+      "zh": "中午我们出去吃，好吗？",
+      "tokens": [
+       {
+        "t": "中午",
+        "dictId": "w-zhongwu",
+        "pinyin": "zhōngwǔ",
+        "gloss": "noon",
+        "tone": [
+         1,
+         3
+        ]
+       },
+       {
+        "t": "我们",
+        "dictId": "w-women",
+        "pinyin": "wǒmen",
+        "gloss": "we",
+        "tone": [
+         3,
+         0
+        ]
+       },
+       {
+        "t": "出去吃",
+        "pinyin": "chūqù chī",
+        "gloss": "eat out (bonus word)",
+        "tone": [
+         1,
+         4,
+         1
+        ]
+       },
+       {
+        "t": "，",
+        "tone": []
+       },
+       {
+        "t": "好",
+        "dictId": "w-hao",
+        "pinyin": "hǎo",
+        "gloss": "good",
+        "tone": [
+         3
+        ]
+       },
+       {
+        "t": "吗",
+        "dictId": "w-ma",
+        "pinyin": "ma",
+        "gloss": "question particle",
+        "tone": [
+         0
+        ]
+       },
+       {
+        "t": "？",
+        "tone": []
+       }
+      ],
+      "en": "Shall we eat out at noon?",
+      "audioId": "aud-hsk1-08-rp-04",
+      "speaker": "李明"
+     },
+     "next": "n4"
+    },
+    {
+     "id": "n4",
+     "speaker": "learner",
+     "promptEn": "Agree, and say this restaurant's dishes are tasty.",
+     "speakMode": "choice-then-record",
+     "choices": [
+      {
+       "id": "c1",
+       "correct": true,
+       "feedbackEn": "出去吃 agreed, 餐厅 named. Lunch sorted.",
+       "next": "end",
+       "sentence": {
+        "id": "hsk1-08-rp-05",
+        "zh": "好。这家餐厅的菜很好吃。",
+        "tokens": [
+         {
+          "t": "好",
+          "dictId": "w-hao",
+          "pinyin": "hǎo",
+          "gloss": "good",
+          "tone": [
+           3
+          ]
+         },
+         {
+          "t": "。",
+          "tone": []
+         },
+         {
+          "t": "这",
+          "dictId": "w-zhe",
+          "pinyin": "zhè",
+          "gloss": "this",
+          "tone": [
+           4
+          ]
+         },
+         {
+          "t": "家",
+          "dictId": "w-jia",
+          "pinyin": "jiā",
+          "gloss": "home",
+          "tone": [
+           1
+          ]
+         },
+         {
+          "t": "餐厅",
+          "pinyin": "cāntīng",
+          "gloss": "restaurant (bonus word)",
+          "tone": [
+           1,
+           1
+          ]
+         },
+         {
+          "t": "的",
+          "dictId": "w-de",
+          "pinyin": "de",
+          "gloss": "particle marking possession or attributes",
+          "tone": [
+           0
+          ]
+         },
+         {
+          "t": "菜",
+          "dictId": "w-cai",
+          "pinyin": "cài",
+          "gloss": "dish",
+          "tone": [
+           4
+          ]
+         },
+         {
+          "t": "很",
+          "dictId": "w-hen",
+          "pinyin": "hěn",
+          "gloss": "very",
+          "tone": [
+           3
+          ]
+         },
+         {
+          "t": "好吃",
+          "dictId": "w-haochi",
+          "pinyin": "hǎochī",
+          "gloss": "tasty",
+          "tone": [
+           3,
+           1
+          ]
+         },
+         {
+          "t": "。",
+          "tone": []
+         }
+        ],
+        "en": "OK. This restaurant's dishes are very tasty.",
+        "audioId": "aud-hsk1-08-rp-05",
+        "speaker": "Anna"
+       }
+      },
+      {
+       "id": "c2",
+       "correct": false,
+       "feedbackEn": "我买钱 means buying money itself. Tempting business model, but lunch first.",
+       "next": "n4",
+       "sentence": {
+        "id": "hsk1-08-rp-06",
+        "zh": "好。我买钱。",
+        "tokens": [
+         {
+          "t": "好",
+          "dictId": "w-hao",
+          "pinyin": "hǎo",
+          "gloss": "good",
+          "tone": [
+           3
+          ]
+         },
+         {
+          "t": "。",
+          "tone": []
+         },
+         {
+          "t": "我",
+          "dictId": "w-wo",
+          "pinyin": "wǒ",
+          "gloss": "I",
+          "tone": [
+           3
+          ]
+         },
+         {
+          "t": "买",
+          "dictId": "w-mai",
+          "pinyin": "mǎi",
+          "gloss": "to buy",
+          "tone": [
+           3
+          ]
+         },
+         {
+          "t": "钱",
+          "dictId": "w-qian-3",
+          "pinyin": "qián",
+          "gloss": "money",
+          "tone": [
+           2
+          ]
+         },
+         {
+          "t": "。",
+          "tone": []
+         }
+        ],
+        "en": "(nonsense)",
+        "audioId": "aud-hsk1-08-rp-06",
+        "speaker": "Anna"
+       }
+      }
+     ]
+    },
+    {
+     "id": "end",
+     "speaker": "system",
+     "summaryEn": "You asked a price, bought two, and agreed to eat out — 买 not 卖, prices in 块."
+    }
+   ]
+  },
+  {
+   "id": "hsk1-08-blk-writing",
+   "type": "writing",
+   "titleEn": "Writing: stroke order (optional)",
+   "charIds": [
+    "买",
+    "卖",
+    "钱",
+    "贵"
+   ],
+   "mode": "trace"
+  },
+  {
+   "id": "hsk1-08-blk-quiz",
+   "type": "quiz",
+   "titleEn": "Lesson check",
+   "items": [
+    {
+     "id": "hsk1-08-q1",
+     "kind": "choose-meaning",
+     "promptEn": "贵 means…",
+     "options": [
+      "expensive",
+      "cheap",
+      "tasty"
+     ],
+     "answer": "expensive",
+     "dictId": "w-gui"
+    },
+    {
+     "id": "hsk1-08-q2",
+     "kind": "choose-pinyin",
+     "promptEn": "便宜 (cheap) is pronounced…",
+     "options": [
+      "piányi",
+      "piànyi",
+      "biányi"
+     ],
+     "answer": "piányi",
+     "dictId": "w-pianyi"
+    },
+    {
+     "id": "hsk1-08-q3",
+     "kind": "fill-blank",
+     "promptEn": "这个多少 ___？",
+     "options": [
+      "钱",
+      "贵",
+      "卖"
+     ],
+     "answer": "钱",
+     "dictId": "w-qian-3"
+    },
+    {
+     "id": "hsk1-08-q4",
+     "kind": "choose-meaning",
+     "promptEn": "卖 means…",
+     "options": [
+      "to sell",
+      "to buy",
+      "to eat"
+     ],
+     "answer": "to sell",
+     "dictId": "w-mai-2"
+    },
+    {
+     "id": "hsk1-08-q5",
+     "kind": "choose-meaning",
+     "promptEn": "In 五块五, 块 is…",
+     "options": [
+      "the spoken yuan unit",
+      "a shop",
+      "a dish"
+     ],
+     "answer": "the spoken yuan unit",
+     "dictId": "w-kuai"
+    }
+   ]
+  }
+ ]
+}

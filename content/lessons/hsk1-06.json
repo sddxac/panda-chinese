@@ -1,0 +1,1861 @@
+{
+ "schemaVersion": 1,
+ "contentVersion": "2026-12-29-m2-batch3",
+ "lessonId": "hsk1-06",
+ "stage": "hsk1",
+ "order": 106,
+ "titleEn": "What time is it?",
+ "titleZh": "现在几点？",
+ "canDoEn": "Tell the time, and say when in the day things happen.",
+ "newWordIds": [
+  "w-dian",
+  "w-fen",
+  "w-fenzhong",
+  "w-xiaoshi",
+  "w-shijian",
+  "w-xianzai",
+  "w-zaoshang",
+  "w-shangwu",
+  "w-zhongwu",
+  "w-xiawu",
+  "w-wanshang"
+ ],
+ "newCharIds": [
+  "点",
+  "分",
+  "钟",
+  "小",
+  "时",
+  "间",
+  "现",
+  "在",
+  "早",
+  "上",
+  "午",
+  "中",
+  "下",
+  "晚"
+ ],
+ "grammarPointIds": [
+  "g-tell-time"
+ ],
+ "cultureNote": "Chinese time runs big to small: 上午九点, morning nine o'clock, never nine in the morning. Say the part of day first, then the hour, and schedules, trains and meetings all follow that order.",
+ "blocks": [
+  {
+   "id": "hsk1-06-blk-dialogue",
+   "type": "dialogue",
+   "titleEn": "Dialogue: fixing a meeting time",
+   "sceneEn": "Monday morning in the office. Anna and Li Ming fix a time to talk in the afternoon.",
+   "sentences": [
+    {
+     "id": "hsk1-06-dlg-01",
+     "zh": "现在几点？",
+     "tokens": [
+      {
+       "t": "现在",
+       "dictId": "w-xianzai",
+       "pinyin": "xiànzài",
+       "gloss": "now",
+       "tone": [
+        4,
+        4
+       ]
+      },
+      {
+       "t": "几",
+       "dictId": "w-ji",
+       "pinyin": "jǐ",
+       "gloss": "how many",
+       "tone": [
+        3
+       ],
+       "spokenPinyin": "jí",
+       "sandhiNote": "Two 3rd tones in a row: the first is spoken as a 2nd tone — 几点 jí diǎn."
+      },
+      {
+       "t": "点",
+       "dictId": "w-dian",
+       "pinyin": "diǎn",
+       "gloss": "o'clock (hour)",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "？",
+       "tone": []
+      }
+     ],
+     "en": "What time is it now?",
+     "audioId": "aud-hsk1-06-dlg-01",
+     "speaker": "Anna"
+    },
+    {
+     "id": "hsk1-06-dlg-02",
+     "zh": "现在上午九点十分。",
+     "tokens": [
+      {
+       "t": "现在",
+       "dictId": "w-xianzai",
+       "pinyin": "xiànzài",
+       "gloss": "now",
+       "tone": [
+        4,
+        4
+       ]
+      },
+      {
+       "t": "上午",
+       "dictId": "w-shangwu",
+       "pinyin": "shàngwǔ",
+       "gloss": "morning (before noon)",
+       "tone": [
+        4,
+        3
+       ]
+      },
+      {
+       "t": "九",
+       "dictId": "w-jiu",
+       "pinyin": "jiǔ",
+       "gloss": "nine",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "点",
+       "dictId": "w-dian",
+       "pinyin": "diǎn",
+       "gloss": "o'clock (hour)",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "十",
+       "dictId": "w-shi",
+       "pinyin": "shí",
+       "gloss": "ten",
+       "tone": [
+        2
+       ]
+      },
+      {
+       "t": "分",
+       "dictId": "w-fen",
+       "pinyin": "fēn",
+       "gloss": "minute (of the hour)",
+       "tone": [
+        1
+       ]
+      },
+      {
+       "t": "。",
+       "tone": []
+      }
+     ],
+     "en": "It is 9:10 in the morning.",
+     "audioId": "aud-hsk1-06-dlg-02",
+     "speaker": "李明"
+    },
+    {
+     "id": "hsk1-06-dlg-03",
+     "zh": "你上午有时间吗？",
+     "tokens": [
+      {
+       "t": "你",
+       "dictId": "w-ni",
+       "pinyin": "nǐ",
+       "gloss": "you",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "上午",
+       "dictId": "w-shangwu",
+       "pinyin": "shàngwǔ",
+       "gloss": "morning (before noon)",
+       "tone": [
+        4,
+        3
+       ]
+      },
+      {
+       "t": "有",
+       "dictId": "w-you",
+       "pinyin": "yǒu",
+       "gloss": "to have",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "时间",
+       "dictId": "w-shijian",
+       "pinyin": "shíjiān",
+       "gloss": "time",
+       "tone": [
+        2,
+        1
+       ]
+      },
+      {
+       "t": "吗",
+       "dictId": "w-ma",
+       "pinyin": "ma",
+       "gloss": "question particle",
+       "tone": [
+        0
+       ]
+      },
+      {
+       "t": "？",
+       "tone": []
+      }
+     ],
+     "en": "Do you have time this morning?",
+     "audioId": "aud-hsk1-06-dlg-03",
+     "speaker": "Anna"
+    },
+    {
+     "id": "hsk1-06-dlg-04",
+     "zh": "我上午没有时间。下午三点有时间，我们有三十分钟。",
+     "tokens": [
+      {
+       "t": "我",
+       "dictId": "w-wo",
+       "pinyin": "wǒ",
+       "gloss": "I",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "上午",
+       "dictId": "w-shangwu",
+       "pinyin": "shàngwǔ",
+       "gloss": "morning (before noon)",
+       "tone": [
+        4,
+        3
+       ]
+      },
+      {
+       "t": "没有",
+       "dictId": "w-meiyou",
+       "pinyin": "méiyǒu",
+       "gloss": "to not have",
+       "tone": [
+        2,
+        3
+       ]
+      },
+      {
+       "t": "时间",
+       "dictId": "w-shijian",
+       "pinyin": "shíjiān",
+       "gloss": "time",
+       "tone": [
+        2,
+        1
+       ]
+      },
+      {
+       "t": "。",
+       "tone": []
+      },
+      {
+       "t": "下午",
+       "dictId": "w-xiawu",
+       "pinyin": "xiàwǔ",
+       "gloss": "afternoon",
+       "tone": [
+        4,
+        3
+       ]
+      },
+      {
+       "t": "三",
+       "dictId": "w-san",
+       "pinyin": "sān",
+       "gloss": "three",
+       "tone": [
+        1
+       ]
+      },
+      {
+       "t": "点",
+       "dictId": "w-dian",
+       "pinyin": "diǎn",
+       "gloss": "o'clock (hour)",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "有",
+       "dictId": "w-you",
+       "pinyin": "yǒu",
+       "gloss": "to have",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "时间",
+       "dictId": "w-shijian",
+       "pinyin": "shíjiān",
+       "gloss": "time",
+       "tone": [
+        2,
+        1
+       ]
+      },
+      {
+       "t": "，",
+       "tone": []
+      },
+      {
+       "t": "我们",
+       "dictId": "w-women",
+       "pinyin": "wǒmen",
+       "gloss": "we",
+       "tone": [
+        3,
+        0
+       ]
+      },
+      {
+       "t": "有",
+       "dictId": "w-you",
+       "pinyin": "yǒu",
+       "gloss": "to have",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "三",
+       "dictId": "w-san",
+       "pinyin": "sān",
+       "gloss": "three",
+       "tone": [
+        1
+       ]
+      },
+      {
+       "t": "十",
+       "dictId": "w-shi",
+       "pinyin": "shí",
+       "gloss": "ten",
+       "tone": [
+        2
+       ]
+      },
+      {
+       "t": "分钟",
+       "dictId": "w-fenzhong",
+       "pinyin": "fēnzhōng",
+       "gloss": "minute (unit of time)",
+       "tone": [
+        1,
+        1
+       ]
+      },
+      {
+       "t": "。",
+       "tone": []
+      }
+     ],
+     "en": "I have no time this morning. I have time at 3 p.m. — we have thirty minutes.",
+     "audioId": "aud-hsk1-06-dlg-04",
+     "speaker": "李明"
+    },
+    {
+     "id": "hsk1-06-dlg-05",
+     "zh": "好，下午三点。你早上喝咖啡吗？",
+     "tokens": [
+      {
+       "t": "好",
+       "dictId": "w-hao",
+       "pinyin": "hǎo",
+       "gloss": "good",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "，",
+       "tone": []
+      },
+      {
+       "t": "下午",
+       "dictId": "w-xiawu",
+       "pinyin": "xiàwǔ",
+       "gloss": "afternoon",
+       "tone": [
+        4,
+        3
+       ]
+      },
+      {
+       "t": "三",
+       "dictId": "w-san",
+       "pinyin": "sān",
+       "gloss": "three",
+       "tone": [
+        1
+       ]
+      },
+      {
+       "t": "点",
+       "dictId": "w-dian",
+       "pinyin": "diǎn",
+       "gloss": "o'clock (hour)",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "。",
+       "tone": []
+      },
+      {
+       "t": "你",
+       "dictId": "w-ni",
+       "pinyin": "nǐ",
+       "gloss": "you",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "早上",
+       "dictId": "w-zaoshang",
+       "pinyin": "zǎoshang",
+       "gloss": "early morning",
+       "tone": [
+        3,
+        0
+       ]
+      },
+      {
+       "t": "喝",
+       "dictId": "w-he",
+       "pinyin": "hē",
+       "gloss": "to drink",
+       "tone": [
+        1
+       ]
+      },
+      {
+       "t": "咖啡",
+       "pinyin": "kāfēi",
+       "gloss": "coffee (bonus word)",
+       "tone": [
+        1,
+        1
+       ]
+      },
+      {
+       "t": "吗",
+       "dictId": "w-ma",
+       "pinyin": "ma",
+       "gloss": "question particle",
+       "tone": [
+        0
+       ]
+      },
+      {
+       "t": "？",
+       "tone": []
+      }
+     ],
+     "en": "OK, 3 p.m. Do you drink coffee in the morning?",
+     "audioId": "aud-hsk1-06-dlg-05",
+     "speaker": "Anna"
+    },
+    {
+     "id": "hsk1-06-dlg-06",
+     "zh": "喝。我早上七点喝咖啡，中午十二点吃饭。",
+     "tokens": [
+      {
+       "t": "喝",
+       "dictId": "w-he",
+       "pinyin": "hē",
+       "gloss": "to drink",
+       "tone": [
+        1
+       ]
+      },
+      {
+       "t": "。",
+       "tone": []
+      },
+      {
+       "t": "我",
+       "dictId": "w-wo",
+       "pinyin": "wǒ",
+       "gloss": "I",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "早上",
+       "dictId": "w-zaoshang",
+       "pinyin": "zǎoshang",
+       "gloss": "early morning",
+       "tone": [
+        3,
+        0
+       ]
+      },
+      {
+       "t": "七",
+       "dictId": "w-qi",
+       "pinyin": "qī",
+       "gloss": "seven",
+       "tone": [
+        1
+       ]
+      },
+      {
+       "t": "点",
+       "dictId": "w-dian",
+       "pinyin": "diǎn",
+       "gloss": "o'clock (hour)",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "喝",
+       "dictId": "w-he",
+       "pinyin": "hē",
+       "gloss": "to drink",
+       "tone": [
+        1
+       ]
+      },
+      {
+       "t": "咖啡",
+       "pinyin": "kāfēi",
+       "gloss": "coffee (bonus word)",
+       "tone": [
+        1,
+        1
+       ]
+      },
+      {
+       "t": "，",
+       "tone": []
+      },
+      {
+       "t": "中午",
+       "dictId": "w-zhongwu",
+       "pinyin": "zhōngwǔ",
+       "gloss": "noon",
+       "tone": [
+        1,
+        3
+       ]
+      },
+      {
+       "t": "十",
+       "dictId": "w-shi",
+       "pinyin": "shí",
+       "gloss": "ten",
+       "tone": [
+        2
+       ]
+      },
+      {
+       "t": "二",
+       "dictId": "w-er",
+       "pinyin": "èr",
+       "gloss": "two",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "点",
+       "dictId": "w-dian",
+       "pinyin": "diǎn",
+       "gloss": "o'clock (hour)",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "吃",
+       "dictId": "w-chi",
+       "pinyin": "chī",
+       "gloss": "to eat",
+       "tone": [
+        1
+       ]
+      },
+      {
+       "t": "饭",
+       "dictId": "w-fan",
+       "pinyin": "fàn",
+       "gloss": "cooked rice",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "。",
+       "tone": []
+      }
+     ],
+     "en": "I do. I drink coffee at seven in the morning, and eat at twelve noon.",
+     "audioId": "aud-hsk1-06-dlg-06",
+     "speaker": "李明"
+    },
+    {
+     "id": "hsk1-06-dlg-07",
+     "zh": "我中午也喝咖啡，晚上不喝。",
+     "tokens": [
+      {
+       "t": "我",
+       "dictId": "w-wo",
+       "pinyin": "wǒ",
+       "gloss": "I",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "中午",
+       "dictId": "w-zhongwu",
+       "pinyin": "zhōngwǔ",
+       "gloss": "noon",
+       "tone": [
+        1,
+        3
+       ]
+      },
+      {
+       "t": "也",
+       "dictId": "w-ye",
+       "pinyin": "yě",
+       "gloss": "also",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "喝",
+       "dictId": "w-he",
+       "pinyin": "hē",
+       "gloss": "to drink",
+       "tone": [
+        1
+       ]
+      },
+      {
+       "t": "咖啡",
+       "pinyin": "kāfēi",
+       "gloss": "coffee (bonus word)",
+       "tone": [
+        1,
+        1
+       ]
+      },
+      {
+       "t": "，",
+       "tone": []
+      },
+      {
+       "t": "晚上",
+       "dictId": "w-wanshang",
+       "pinyin": "wǎnshang",
+       "gloss": "evening",
+       "tone": [
+        3,
+        0
+       ]
+      },
+      {
+       "t": "不",
+       "dictId": "w-bu",
+       "pinyin": "bù",
+       "gloss": "not (negation)",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "喝",
+       "dictId": "w-he",
+       "pinyin": "hē",
+       "gloss": "to drink",
+       "tone": [
+        1
+       ]
+      },
+      {
+       "t": "。",
+       "tone": []
+      }
+     ],
+     "en": "I drink coffee at noon too, but not in the evening.",
+     "audioId": "aud-hsk1-06-dlg-07",
+     "speaker": "Anna"
+    },
+    {
+     "id": "hsk1-06-dlg-08",
+     "zh": "好。现在九点十分，我们下午三点见。",
+     "tokens": [
+      {
+       "t": "好",
+       "dictId": "w-hao",
+       "pinyin": "hǎo",
+       "gloss": "good",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "。",
+       "tone": []
+      },
+      {
+       "t": "现在",
+       "dictId": "w-xianzai",
+       "pinyin": "xiànzài",
+       "gloss": "now",
+       "tone": [
+        4,
+        4
+       ]
+      },
+      {
+       "t": "九",
+       "dictId": "w-jiu",
+       "pinyin": "jiǔ",
+       "gloss": "nine",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "点",
+       "dictId": "w-dian",
+       "pinyin": "diǎn",
+       "gloss": "o'clock (hour)",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "十",
+       "dictId": "w-shi",
+       "pinyin": "shí",
+       "gloss": "ten",
+       "tone": [
+        2
+       ]
+      },
+      {
+       "t": "分",
+       "dictId": "w-fen",
+       "pinyin": "fēn",
+       "gloss": "minute (of the hour)",
+       "tone": [
+        1
+       ]
+      },
+      {
+       "t": "，",
+       "tone": []
+      },
+      {
+       "t": "我们",
+       "dictId": "w-women",
+       "pinyin": "wǒmen",
+       "gloss": "we",
+       "tone": [
+        3,
+        0
+       ]
+      },
+      {
+       "t": "下午",
+       "dictId": "w-xiawu",
+       "pinyin": "xiàwǔ",
+       "gloss": "afternoon",
+       "tone": [
+        4,
+        3
+       ]
+      },
+      {
+       "t": "三",
+       "dictId": "w-san",
+       "pinyin": "sān",
+       "gloss": "three",
+       "tone": [
+        1
+       ]
+      },
+      {
+       "t": "点",
+       "dictId": "w-dian",
+       "pinyin": "diǎn",
+       "gloss": "o'clock (hour)",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "见",
+       "dictId": "w-jian",
+       "pinyin": "jiàn",
+       "gloss": "to see",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "。",
+       "tone": []
+      }
+     ],
+     "en": "Good. It is 9:10 now — see you at three this afternoon.",
+     "audioId": "aud-hsk1-06-dlg-08",
+     "speaker": "李明"
+    }
+   ]
+  },
+  {
+   "id": "hsk1-06-blk-vocab",
+   "type": "vocab",
+   "titleEn": "New words",
+   "wordIds": [
+    "w-dian",
+    "w-fen",
+    "w-fenzhong",
+    "w-xiaoshi",
+    "w-shijian",
+    "w-xianzai",
+    "w-zaoshang",
+    "w-shangwu",
+    "w-zhongwu",
+    "w-xiawu",
+    "w-wanshang"
+   ]
+  },
+  {
+   "id": "hsk1-06-blk-grammar",
+   "type": "grammar",
+   "titleEn": "Grammar: telling the time",
+   "grammarPointId": "g-tell-time",
+   "explainEn": "Clock time is number + 点 (o'clock), then number + 分 for minutes: 九点十分 = 9:10. Ask 现在几点？ (what time is it now). The part of day comes first: 上午九点 (9 a.m.), 下午三点 (3 p.m.), 晚上八点 (8 p.m.) — never after the hour like English. Duration uses 分钟 (minutes) and 小时 (hours): 三十分钟 = thirty minutes, 一个小时 = one hour. 时间 is time in general: 你有时间吗？ = do you have time?",
+   "pattern": "上午/中午/下午/晚上 + number 点 + number 分 · 现在几点？",
+   "examples": [
+    {
+     "id": "hsk1-06-gr-01",
+     "zh": "现在是晚上八点。",
+     "tokens": [
+      {
+       "t": "现在",
+       "dictId": "w-xianzai",
+       "pinyin": "xiànzài",
+       "gloss": "now",
+       "tone": [
+        4,
+        4
+       ]
+      },
+      {
+       "t": "是",
+       "dictId": "w-shi-3",
+       "pinyin": "shì",
+       "gloss": "to be",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "晚上",
+       "dictId": "w-wanshang",
+       "pinyin": "wǎnshang",
+       "gloss": "evening",
+       "tone": [
+        3,
+        0
+       ]
+      },
+      {
+       "t": "八",
+       "dictId": "w-ba",
+       "pinyin": "bā",
+       "gloss": "eight",
+       "tone": [
+        1
+       ]
+      },
+      {
+       "t": "点",
+       "dictId": "w-dian",
+       "pinyin": "diǎn",
+       "gloss": "o'clock (hour)",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "。",
+       "tone": []
+      }
+     ],
+     "en": "It is eight in the evening now.",
+     "audioId": "aud-hsk1-06-gr-01"
+    },
+    {
+     "id": "hsk1-06-gr-02",
+     "zh": "我有三十分钟。",
+     "tokens": [
+      {
+       "t": "我",
+       "dictId": "w-wo",
+       "pinyin": "wǒ",
+       "gloss": "I",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "有",
+       "dictId": "w-you",
+       "pinyin": "yǒu",
+       "gloss": "to have",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "三",
+       "dictId": "w-san",
+       "pinyin": "sān",
+       "gloss": "three",
+       "tone": [
+        1
+       ]
+      },
+      {
+       "t": "十",
+       "dictId": "w-shi",
+       "pinyin": "shí",
+       "gloss": "ten",
+       "tone": [
+        2
+       ]
+      },
+      {
+       "t": "分钟",
+       "dictId": "w-fenzhong",
+       "pinyin": "fēnzhōng",
+       "gloss": "minute (unit of time)",
+       "tone": [
+        1,
+        1
+       ]
+      },
+      {
+       "t": "。",
+       "tone": []
+      }
+     ],
+     "en": "I have thirty minutes.",
+     "audioId": "aud-hsk1-06-gr-02"
+    },
+    {
+     "id": "hsk1-06-gr-03",
+     "zh": "一个小时是六十分钟。",
+     "tokens": [
+      {
+       "t": "一",
+       "dictId": "w-yi",
+       "pinyin": "yī",
+       "gloss": "one",
+       "tone": [
+        1
+       ],
+       "spokenPinyin": "yí",
+       "sandhiNote": "一 before a 4th tone is spoken yí: 一个 yí gè."
+      },
+      {
+       "t": "个",
+       "dictId": "w-ge-2",
+       "pinyin": "gè",
+       "gloss": "general measure word",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "小时",
+       "dictId": "w-xiaoshi",
+       "pinyin": "xiǎoshí",
+       "gloss": "hour",
+       "tone": [
+        3,
+        2
+       ]
+      },
+      {
+       "t": "是",
+       "dictId": "w-shi-3",
+       "pinyin": "shì",
+       "gloss": "to be",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "六",
+       "dictId": "w-liu",
+       "pinyin": "liù",
+       "gloss": "six",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "十",
+       "dictId": "w-shi",
+       "pinyin": "shí",
+       "gloss": "ten",
+       "tone": [
+        2
+       ]
+      },
+      {
+       "t": "分钟",
+       "dictId": "w-fenzhong",
+       "pinyin": "fēnzhōng",
+       "gloss": "minute (unit of time)",
+       "tone": [
+        1,
+        1
+       ]
+      },
+      {
+       "t": "。",
+       "tone": []
+      }
+     ],
+     "en": "One hour is sixty minutes.",
+     "audioId": "aud-hsk1-06-gr-03"
+    }
+   ],
+   "items": [
+    {
+     "id": "hsk1-06-gr-d1",
+     "kind": "fill-blank",
+     "promptEn": "现在几 ___？(What time is it?)",
+     "options": [
+      "点",
+      "分",
+      "号"
+     ],
+     "answer": "点",
+     "dictId": "w-dian"
+    },
+    {
+     "id": "hsk1-06-gr-d2",
+     "kind": "sentence-order",
+     "promptEn": "Put in order: 三点 / 下午 / 我们 / 有时间",
+     "options": [
+      "我们下午三点有时间",
+      "三点下午我们有时间",
+      "有时间我们三点下午"
+     ],
+     "answer": "我们下午三点有时间",
+     "dictId": "w-xiawu",
+     "explainEn": "Part of day before the hour: 下午三点."
+    }
+   ]
+  },
+  {
+   "id": "hsk1-06-blk-listening",
+   "type": "listening",
+   "titleEn": "Listening",
+   "items": [
+    {
+     "id": "hsk1-06-l1",
+     "kind": "choose-meaning",
+     "promptEn": "What time is it?",
+     "options": [
+      "9:10 in the morning",
+      "10:09 in the morning",
+      "9:10 in the evening"
+     ],
+     "answer": "9:10 in the morning",
+     "dictId": "w-xianzai",
+     "sentence": {
+      "id": "hsk1-06-ls-01",
+      "zh": "现在上午九点十分。",
+      "tokens": [
+       {
+        "t": "现在",
+        "dictId": "w-xianzai",
+        "pinyin": "xiànzài",
+        "gloss": "now",
+        "tone": [
+         4,
+         4
+        ]
+       },
+       {
+        "t": "上午",
+        "dictId": "w-shangwu",
+        "pinyin": "shàngwǔ",
+        "gloss": "morning (before noon)",
+        "tone": [
+         4,
+         3
+        ]
+       },
+       {
+        "t": "九",
+        "dictId": "w-jiu",
+        "pinyin": "jiǔ",
+        "gloss": "nine",
+        "tone": [
+         3
+        ]
+       },
+       {
+        "t": "点",
+        "dictId": "w-dian",
+        "pinyin": "diǎn",
+        "gloss": "o'clock (hour)",
+        "tone": [
+         3
+        ]
+       },
+       {
+        "t": "十",
+        "dictId": "w-shi",
+        "pinyin": "shí",
+        "gloss": "ten",
+        "tone": [
+         2
+        ]
+       },
+       {
+        "t": "分",
+        "dictId": "w-fen",
+        "pinyin": "fēn",
+        "gloss": "minute (of the hour)",
+        "tone": [
+         1
+        ]
+       },
+       {
+        "t": "。",
+        "tone": []
+       }
+      ],
+      "en": "It is 9:10 in the morning.",
+      "audioId": "aud-hsk1-06-ls-01",
+      "speaker": "李明"
+     }
+    },
+    {
+     "id": "hsk1-06-l2",
+     "kind": "choose-meaning",
+     "promptEn": "When does he have time?",
+     "options": [
+      "3 p.m.",
+      "3 a.m.",
+      "30 minutes"
+     ],
+     "answer": "3 p.m.",
+     "dictId": "w-xiawu",
+     "sentence": {
+      "id": "hsk1-06-ls-02",
+      "zh": "下午三点有时间。",
+      "tokens": [
+       {
+        "t": "下午",
+        "dictId": "w-xiawu",
+        "pinyin": "xiàwǔ",
+        "gloss": "afternoon",
+        "tone": [
+         4,
+         3
+        ]
+       },
+       {
+        "t": "三",
+        "dictId": "w-san",
+        "pinyin": "sān",
+        "gloss": "three",
+        "tone": [
+         1
+        ]
+       },
+       {
+        "t": "点",
+        "dictId": "w-dian",
+        "pinyin": "diǎn",
+        "gloss": "o'clock (hour)",
+        "tone": [
+         3
+        ]
+       },
+       {
+        "t": "有",
+        "dictId": "w-you",
+        "pinyin": "yǒu",
+        "gloss": "to have",
+        "tone": [
+         3
+        ]
+       },
+       {
+        "t": "时间",
+        "dictId": "w-shijian",
+        "pinyin": "shíjiān",
+        "gloss": "time",
+        "tone": [
+         2,
+         1
+        ]
+       },
+       {
+        "t": "。",
+        "tone": []
+       }
+      ],
+      "en": "I have time at 3 p.m.",
+      "audioId": "aud-hsk1-06-ls-02",
+      "speaker": "李明"
+     }
+    },
+    {
+     "id": "hsk1-06-l3",
+     "kind": "choose-meaning",
+     "promptEn": "When does he drink coffee?",
+     "options": [
+      "seven in the morning",
+      "twelve noon",
+      "in the evening"
+     ],
+     "answer": "seven in the morning",
+     "dictId": "w-zaoshang",
+     "sentence": {
+      "id": "hsk1-06-ls-03",
+      "zh": "我早上七点喝咖啡。",
+      "tokens": [
+       {
+        "t": "我",
+        "dictId": "w-wo",
+        "pinyin": "wǒ",
+        "gloss": "I",
+        "tone": [
+         3
+        ]
+       },
+       {
+        "t": "早上",
+        "dictId": "w-zaoshang",
+        "pinyin": "zǎoshang",
+        "gloss": "early morning",
+        "tone": [
+         3,
+         0
+        ]
+       },
+       {
+        "t": "七",
+        "dictId": "w-qi",
+        "pinyin": "qī",
+        "gloss": "seven",
+        "tone": [
+         1
+        ]
+       },
+       {
+        "t": "点",
+        "dictId": "w-dian",
+        "pinyin": "diǎn",
+        "gloss": "o'clock (hour)",
+        "tone": [
+         3
+        ]
+       },
+       {
+        "t": "喝",
+        "dictId": "w-he",
+        "pinyin": "hē",
+        "gloss": "to drink",
+        "tone": [
+         1
+        ]
+       },
+       {
+        "t": "咖啡",
+        "pinyin": "kāfēi",
+        "gloss": "coffee (bonus word)",
+        "tone": [
+         1,
+         1
+        ]
+       },
+       {
+        "t": "。",
+        "tone": []
+       }
+      ],
+      "en": "I drink coffee at seven in the morning.",
+      "audioId": "aud-hsk1-06-ls-03",
+      "speaker": "李明"
+     }
+    }
+   ]
+  },
+  {
+   "id": "hsk1-06-blk-speaking",
+   "type": "speaking",
+   "titleEn": "Speaking: shadow and compare",
+   "sentenceIds": [
+    "hsk1-06-dlg-01",
+    "hsk1-06-dlg-02"
+   ]
+  },
+  {
+   "id": "hsk1-06-blk-roleplay",
+   "type": "roleplay",
+   "titleEn": "Roleplay: fix a time",
+   "sceneEn": "Li Ming asks the time, then whether you are free in the afternoon. It is 9:10 a.m.; you are free at 3 p.m.",
+   "startNodeId": "n1",
+   "nodes": [
+    {
+     "id": "n1",
+     "speaker": "npc",
+     "sentence": {
+      "id": "hsk1-06-rp-01",
+      "zh": "现在几点？",
+      "tokens": [
+       {
+        "t": "现在",
+        "dictId": "w-xianzai",
+        "pinyin": "xiànzài",
+        "gloss": "now",
+        "tone": [
+         4,
+         4
+        ]
+       },
+       {
+        "t": "几",
+        "dictId": "w-ji",
+        "pinyin": "jǐ",
+        "gloss": "how many",
+        "tone": [
+         3
+        ]
+       },
+       {
+        "t": "点",
+        "dictId": "w-dian",
+        "pinyin": "diǎn",
+        "gloss": "o'clock (hour)",
+        "tone": [
+         3
+        ]
+       },
+       {
+        "t": "？",
+        "tone": []
+       }
+      ],
+      "en": "What time is it now?",
+      "audioId": "aud-hsk1-06-rp-01",
+      "speaker": "李明"
+     },
+     "next": "n2"
+    },
+    {
+     "id": "n2",
+     "speaker": "learner",
+     "promptEn": "Say it is 9:10 in the morning.",
+     "speakMode": "choice-then-record",
+     "choices": [
+      {
+       "id": "c1",
+       "correct": true,
+       "feedbackEn": "上午九点十分 — part of day first, then hour, then minutes.",
+       "next": "n3",
+       "sentence": {
+        "id": "hsk1-06-rp-02",
+        "zh": "现在上午九点十分。",
+        "tokens": [
+         {
+          "t": "现在",
+          "dictId": "w-xianzai",
+          "pinyin": "xiànzài",
+          "gloss": "now",
+          "tone": [
+           4,
+           4
+          ]
+         },
+         {
+          "t": "上午",
+          "dictId": "w-shangwu",
+          "pinyin": "shàngwǔ",
+          "gloss": "morning (before noon)",
+          "tone": [
+           4,
+           3
+          ]
+         },
+         {
+          "t": "九",
+          "dictId": "w-jiu",
+          "pinyin": "jiǔ",
+          "gloss": "nine",
+          "tone": [
+           3
+          ]
+         },
+         {
+          "t": "点",
+          "dictId": "w-dian",
+          "pinyin": "diǎn",
+          "gloss": "o'clock (hour)",
+          "tone": [
+           3
+          ]
+         },
+         {
+          "t": "十",
+          "dictId": "w-shi",
+          "pinyin": "shí",
+          "gloss": "ten",
+          "tone": [
+           2
+          ]
+         },
+         {
+          "t": "分",
+          "dictId": "w-fen",
+          "pinyin": "fēn",
+          "gloss": "minute (of the hour)",
+          "tone": [
+           1
+          ]
+         },
+         {
+          "t": "。",
+          "tone": []
+         }
+        ],
+        "en": "It is 9:10 in the morning.",
+        "audioId": "aud-hsk1-06-rp-02",
+        "speaker": "Anna"
+       }
+      },
+      {
+       "id": "c2",
+       "correct": false,
+       "feedbackEn": "九点十分上午 puts the morning at the end, English-style. Chinese runs big to small: 上午九点十分.",
+       "next": "n2",
+       "sentence": {
+        "id": "hsk1-06-rp-03",
+        "zh": "现在九点十分上午。",
+        "tokens": [
+         {
+          "t": "现在",
+          "dictId": "w-xianzai",
+          "pinyin": "xiànzài",
+          "gloss": "now",
+          "tone": [
+           4,
+           4
+          ]
+         },
+         {
+          "t": "九",
+          "dictId": "w-jiu",
+          "pinyin": "jiǔ",
+          "gloss": "nine",
+          "tone": [
+           3
+          ]
+         },
+         {
+          "t": "点",
+          "dictId": "w-dian",
+          "pinyin": "diǎn",
+          "gloss": "o'clock (hour)",
+          "tone": [
+           3
+          ]
+         },
+         {
+          "t": "十",
+          "dictId": "w-shi",
+          "pinyin": "shí",
+          "gloss": "ten",
+          "tone": [
+           2
+          ]
+         },
+         {
+          "t": "分",
+          "dictId": "w-fen",
+          "pinyin": "fēn",
+          "gloss": "minute (of the hour)",
+          "tone": [
+           1
+          ]
+         },
+         {
+          "t": "上午",
+          "dictId": "w-shangwu",
+          "pinyin": "shàngwǔ",
+          "gloss": "morning (before noon)",
+          "tone": [
+           4,
+           3
+          ]
+         },
+         {
+          "t": "。",
+          "tone": []
+         }
+        ],
+        "en": "(part of day last)",
+        "audioId": "aud-hsk1-06-rp-03",
+        "speaker": "Anna"
+       }
+      }
+     ]
+    },
+    {
+     "id": "n3",
+     "speaker": "npc",
+     "sentence": {
+      "id": "hsk1-06-rp-04",
+      "zh": "你下午有时间吗？",
+      "tokens": [
+       {
+        "t": "你",
+        "dictId": "w-ni",
+        "pinyin": "nǐ",
+        "gloss": "you",
+        "tone": [
+         3
+        ]
+       },
+       {
+        "t": "下午",
+        "dictId": "w-xiawu",
+        "pinyin": "xiàwǔ",
+        "gloss": "afternoon",
+        "tone": [
+         4,
+         3
+        ]
+       },
+       {
+        "t": "有",
+        "dictId": "w-you",
+        "pinyin": "yǒu",
+        "gloss": "to have",
+        "tone": [
+         3
+        ]
+       },
+       {
+        "t": "时间",
+        "dictId": "w-shijian",
+        "pinyin": "shíjiān",
+        "gloss": "time",
+        "tone": [
+         2,
+         1
+        ]
+       },
+       {
+        "t": "吗",
+        "dictId": "w-ma",
+        "pinyin": "ma",
+        "gloss": "question particle",
+        "tone": [
+         0
+        ]
+       },
+       {
+        "t": "？",
+        "tone": []
+       }
+      ],
+      "en": "Do you have time this afternoon?",
+      "audioId": "aud-hsk1-06-rp-04",
+      "speaker": "李明"
+     },
+     "next": "n4"
+    },
+    {
+     "id": "n4",
+     "speaker": "learner",
+     "promptEn": "Say yes, at three.",
+     "speakMode": "choice-then-record",
+     "choices": [
+      {
+       "id": "c1",
+       "correct": true,
+       "feedbackEn": "Short and clear.",
+       "next": "end",
+       "sentence": {
+        "id": "hsk1-06-rp-05",
+        "zh": "有，下午三点有时间。",
+        "tokens": [
+         {
+          "t": "有",
+          "dictId": "w-you",
+          "pinyin": "yǒu",
+          "gloss": "to have",
+          "tone": [
+           3
+          ]
+         },
+         {
+          "t": "，",
+          "tone": []
+         },
+         {
+          "t": "下午",
+          "dictId": "w-xiawu",
+          "pinyin": "xiàwǔ",
+          "gloss": "afternoon",
+          "tone": [
+           4,
+           3
+          ]
+         },
+         {
+          "t": "三",
+          "dictId": "w-san",
+          "pinyin": "sān",
+          "gloss": "three",
+          "tone": [
+           1
+          ]
+         },
+         {
+          "t": "点",
+          "dictId": "w-dian",
+          "pinyin": "diǎn",
+          "gloss": "o'clock (hour)",
+          "tone": [
+           3
+          ]
+         },
+         {
+          "t": "有",
+          "dictId": "w-you",
+          "pinyin": "yǒu",
+          "gloss": "to have",
+          "tone": [
+           3
+          ]
+         },
+         {
+          "t": "时间",
+          "dictId": "w-shijian",
+          "pinyin": "shíjiān",
+          "gloss": "time",
+          "tone": [
+           2,
+           1
+          ]
+         },
+         {
+          "t": "。",
+          "tone": []
+         }
+        ],
+        "en": "Yes, I have time at 3 p.m.",
+        "audioId": "aud-hsk1-06-rp-05",
+        "speaker": "Anna"
+       }
+      },
+      {
+       "id": "c2",
+       "correct": false,
+       "feedbackEn": "时间有 at the end sounds like the time is having you. 有时间 is the chunk: 下午三点有时间.",
+       "next": "n4",
+       "sentence": {
+        "id": "hsk1-06-rp-06",
+        "zh": "我下午三点时间有。",
+        "tokens": [
+         {
+          "t": "我",
+          "dictId": "w-wo",
+          "pinyin": "wǒ",
+          "gloss": "I",
+          "tone": [
+           3
+          ]
+         },
+         {
+          "t": "下午",
+          "dictId": "w-xiawu",
+          "pinyin": "xiàwǔ",
+          "gloss": "afternoon",
+          "tone": [
+           4,
+           3
+          ]
+         },
+         {
+          "t": "三",
+          "dictId": "w-san",
+          "pinyin": "sān",
+          "gloss": "three",
+          "tone": [
+           1
+          ]
+         },
+         {
+          "t": "点",
+          "dictId": "w-dian",
+          "pinyin": "diǎn",
+          "gloss": "o'clock (hour)",
+          "tone": [
+           3
+          ]
+         },
+         {
+          "t": "时间",
+          "dictId": "w-shijian",
+          "pinyin": "shíjiān",
+          "gloss": "time",
+          "tone": [
+           2,
+           1
+          ]
+         },
+         {
+          "t": "有",
+          "dictId": "w-you",
+          "pinyin": "yǒu",
+          "gloss": "to have",
+          "tone": [
+           3
+          ]
+         },
+         {
+          "t": "。",
+          "tone": []
+         }
+        ],
+        "en": "(word order error)",
+        "audioId": "aud-hsk1-06-rp-06",
+        "speaker": "Anna"
+       }
+      }
+     ]
+    },
+    {
+     "id": "end",
+     "speaker": "system",
+     "summaryEn": "You told the time and fixed a meeting — part of day first, then the hour."
+    }
+   ]
+  },
+  {
+   "id": "hsk1-06-blk-writing",
+   "type": "writing",
+   "titleEn": "Writing: stroke order (optional)",
+   "charIds": [
+    "点",
+    "分",
+    "时",
+    "晚"
+   ],
+   "mode": "trace"
+  },
+  {
+   "id": "hsk1-06-blk-quiz",
+   "type": "quiz",
+   "titleEn": "Lesson check",
+   "items": [
+    {
+     "id": "hsk1-06-q1",
+     "kind": "choose-meaning",
+     "promptEn": "In 九点, 点 means…",
+     "options": [
+      "o'clock",
+      "minute",
+      "a little"
+     ],
+     "answer": "o'clock",
+     "dictId": "w-dian"
+    },
+    {
+     "id": "hsk1-06-q2",
+     "kind": "fill-blank",
+     "promptEn": "现在几 ___？",
+     "options": [
+      "点",
+      "号",
+      "月"
+     ],
+     "answer": "点",
+     "dictId": "w-dian"
+    },
+    {
+     "id": "hsk1-06-q3",
+     "kind": "choose-meaning",
+     "promptEn": "中午 means…",
+     "options": [
+      "noon / midday",
+      "morning",
+      "evening"
+     ],
+     "answer": "noon / midday",
+     "dictId": "w-zhongwu"
+    },
+    {
+     "id": "hsk1-06-q4",
+     "kind": "choose-pinyin",
+     "promptEn": "小时 (hour) is pronounced…",
+     "options": [
+      "xiǎoshí",
+      "xiǎoshì",
+      "xiāoshí"
+     ],
+     "answer": "xiǎoshí",
+     "dictId": "w-xiaoshi"
+    },
+    {
+     "id": "hsk1-06-q5",
+     "kind": "choose-meaning",
+     "promptEn": "晚上 means…",
+     "options": [
+      "evening / night",
+      "early morning",
+      "afternoon"
+     ],
+     "answer": "evening / night",
+     "dictId": "w-wanshang"
+    }
+   ]
+  }
+ ]
+}

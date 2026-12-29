@@ -1,0 +1,1708 @@
+{
+ "schemaVersion": 1,
+ "contentVersion": "2026-12-29-m2-batch3",
+ "lessonId": "hsk1-22",
+ "stage": "hsk1",
+ "order": 122,
+ "titleEn": "Position & direction",
+ "titleZh": "手机在哪里？",
+ "canDoEn": "Say where things are: on, under, in front, behind, inside and outside.",
+ "newWordIds": [
+  "w-shang",
+  "w-xia",
+  "w-qian-2",
+  "w-hou",
+  "w-li",
+  "w-wai",
+  "w-waibian",
+  "w-bian"
+ ],
+ "newCharIds": [
+  "上",
+  "下",
+  "前",
+  "后",
+  "里",
+  "外",
+  "边"
+ ],
+ "grammarPointIds": [
+  "g-position"
+ ],
+ "cultureNote": "外边 is understood, but 外面 is the more common everyday word for outside. The same pattern gives 里面 for inside. 边 survives best in 这边 and 那边, this side and that side.",
+ "blocks": [
+  {
+   "id": "hsk1-22-blk-dialogue",
+   "type": "dialogue",
+   "titleEn": "Dialogue: where is my phone?",
+   "sceneEn": "In the office, Anna cannot find her phone and her coat. Bonus words: 外面 wàimian = outside (the everyday word), 楼下 lóuxià = downstairs.",
+   "sentences": [
+    {
+     "id": "hsk1-22-dlg-01",
+     "zh": "我的手机在哪里？",
+     "tokens": [
+      {
+       "t": "我",
+       "dictId": "w-wo",
+       "pinyin": "wǒ",
+       "gloss": "I",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "的",
+       "dictId": "w-de",
+       "pinyin": "de",
+       "gloss": "particle marking possession or attributes",
+       "tone": [
+        0
+       ]
+      },
+      {
+       "t": "手机",
+       "dictId": "w-shouji",
+       "pinyin": "shǒujī",
+       "gloss": "mobile phone",
+       "tone": [
+        3,
+        1
+       ]
+      },
+      {
+       "t": "在",
+       "dictId": "w-zai-2",
+       "pinyin": "zài",
+       "gloss": "at",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "哪里",
+       "dictId": "w-nali",
+       "pinyin": "nǎlǐ",
+       "gloss": "where (formal)",
+       "tone": [
+        3,
+        3
+       ]
+      },
+      {
+       "t": "？",
+       "tone": []
+      }
+     ],
+     "en": "Where is my phone?",
+     "audioId": "aud-hsk1-22-dlg-01",
+     "speaker": "Anna"
+    },
+    {
+     "id": "hsk1-22-dlg-02",
+     "zh": "手机在桌子上。杯子也在桌子上。",
+     "tokens": [
+      {
+       "t": "手机",
+       "dictId": "w-shouji",
+       "pinyin": "shǒujī",
+       "gloss": "mobile phone",
+       "tone": [
+        3,
+        1
+       ]
+      },
+      {
+       "t": "在",
+       "dictId": "w-zai-2",
+       "pinyin": "zài",
+       "gloss": "at",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "桌子",
+       "dictId": "w-zhuozi",
+       "pinyin": "zhuōzi",
+       "gloss": "table",
+       "tone": [
+        1,
+        0
+       ]
+      },
+      {
+       "t": "上",
+       "dictId": "w-shang",
+       "pinyin": "shàng",
+       "gloss": "on",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "。",
+       "tone": []
+      },
+      {
+       "t": "杯子",
+       "dictId": "w-beizi",
+       "pinyin": "bēizi",
+       "gloss": "cup",
+       "tone": [
+        1,
+        0
+       ]
+      },
+      {
+       "t": "也",
+       "dictId": "w-ye",
+       "pinyin": "yě",
+       "gloss": "also",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "在",
+       "dictId": "w-zai-2",
+       "pinyin": "zài",
+       "gloss": "at",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "桌子",
+       "dictId": "w-zhuozi",
+       "pinyin": "zhuōzi",
+       "gloss": "table",
+       "tone": [
+        1,
+        0
+       ]
+      },
+      {
+       "t": "上",
+       "dictId": "w-shang",
+       "pinyin": "shàng",
+       "gloss": "on",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "。",
+       "tone": []
+      }
+     ],
+     "en": "Your phone is on the table. The cup is on the table too.",
+     "audioId": "aud-hsk1-22-dlg-02",
+     "speaker": "李明"
+    },
+    {
+     "id": "hsk1-22-dlg-03",
+     "zh": "电脑前边没有手机。",
+     "tokens": [
+      {
+       "t": "电脑",
+       "dictId": "w-diannao",
+       "pinyin": "diànnǎo",
+       "gloss": "computer",
+       "tone": [
+        4,
+        3
+       ]
+      },
+      {
+       "t": "前",
+       "dictId": "w-qian-2",
+       "pinyin": "qián",
+       "gloss": "before",
+       "tone": [
+        2
+       ]
+      },
+      {
+       "t": "边",
+       "dictId": "w-bian",
+       "pinyin": "biān",
+       "gloss": "side",
+       "tone": [
+        1
+       ]
+      },
+      {
+       "t": "没有",
+       "dictId": "w-meiyou",
+       "pinyin": "méiyǒu",
+       "gloss": "to not have",
+       "tone": [
+        2,
+        3
+       ]
+      },
+      {
+       "t": "手机",
+       "dictId": "w-shouji",
+       "pinyin": "shǒujī",
+       "gloss": "mobile phone",
+       "tone": [
+        3,
+        1
+       ]
+      },
+      {
+       "t": "。",
+       "tone": []
+      }
+     ],
+     "en": "There is no phone in front of the computer.",
+     "audioId": "aud-hsk1-22-dlg-03",
+     "speaker": "Anna"
+    },
+    {
+     "id": "hsk1-22-dlg-04",
+     "zh": "手机在电脑后边。",
+     "tokens": [
+      {
+       "t": "手机",
+       "dictId": "w-shouji",
+       "pinyin": "shǒujī",
+       "gloss": "mobile phone",
+       "tone": [
+        3,
+        1
+       ]
+      },
+      {
+       "t": "在",
+       "dictId": "w-zai-2",
+       "pinyin": "zài",
+       "gloss": "at",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "电脑",
+       "dictId": "w-diannao",
+       "pinyin": "diànnǎo",
+       "gloss": "computer",
+       "tone": [
+        4,
+        3
+       ]
+      },
+      {
+       "t": "后",
+       "dictId": "w-hou",
+       "pinyin": "hòu",
+       "gloss": "after",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "边",
+       "dictId": "w-bian",
+       "pinyin": "biān",
+       "gloss": "side",
+       "tone": [
+        1
+       ]
+      },
+      {
+       "t": "。",
+       "tone": []
+      }
+     ],
+     "en": "The phone is behind the computer.",
+     "audioId": "aud-hsk1-22-dlg-04",
+     "speaker": "李明"
+    },
+    {
+     "id": "hsk1-22-dlg-05",
+     "zh": "谢谢！我是外国人，中文不好。我的衣服呢？",
+     "tokens": [
+      {
+       "t": "谢谢",
+       "dictId": "w-xiexie",
+       "pinyin": "xièxie",
+       "gloss": "thank you",
+       "tone": [
+        4,
+        0
+       ]
+      },
+      {
+       "t": "！",
+       "tone": []
+      },
+      {
+       "t": "我",
+       "dictId": "w-wo",
+       "pinyin": "wǒ",
+       "gloss": "I",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "是",
+       "dictId": "w-shi-3",
+       "pinyin": "shì",
+       "gloss": "to be",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "外",
+       "dictId": "w-wai",
+       "pinyin": "wài",
+       "gloss": "foreign (in 外国人)",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "国",
+       "dictId": "w-guo",
+       "pinyin": "guó",
+       "gloss": "country",
+       "tone": [
+        2
+       ]
+      },
+      {
+       "t": "人",
+       "dictId": "w-ren",
+       "pinyin": "rén",
+       "gloss": "person",
+       "tone": [
+        2
+       ]
+      },
+      {
+       "t": "，",
+       "tone": []
+      },
+      {
+       "t": "中文",
+       "dictId": "w-zhongwen",
+       "pinyin": "Zhōngwén",
+       "gloss": "Chinese (the language, written)",
+       "tone": [
+        1,
+        2
+       ]
+      },
+      {
+       "t": "不",
+       "dictId": "w-bu",
+       "pinyin": "bù",
+       "gloss": "not (negation)",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "好",
+       "dictId": "w-hao",
+       "pinyin": "hǎo",
+       "gloss": "good",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "。",
+       "tone": []
+      },
+      {
+       "t": "我",
+       "dictId": "w-wo",
+       "pinyin": "wǒ",
+       "gloss": "I",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "的",
+       "dictId": "w-de",
+       "pinyin": "de",
+       "gloss": "particle marking possession or attributes",
+       "tone": [
+        0
+       ]
+      },
+      {
+       "t": "衣服",
+       "dictId": "w-yifu",
+       "pinyin": "yīfu",
+       "gloss": "clothes",
+       "tone": [
+        1,
+        0
+       ]
+      },
+      {
+       "t": "呢",
+       "dictId": "w-ne",
+       "pinyin": "ne",
+       "gloss": "particle for elliptical questions or ongoing action",
+       "tone": [
+        0
+       ]
+      },
+      {
+       "t": "？",
+       "tone": []
+      }
+     ],
+     "en": "Thanks! I am a foreigner, my Chinese is not good. Where is my coat?",
+     "audioId": "aud-hsk1-22-dlg-05",
+     "speaker": "Anna"
+    },
+    {
+     "id": "hsk1-22-dlg-06",
+     "zh": "衣服在椅子下边。",
+     "tokens": [
+      {
+       "t": "衣服",
+       "dictId": "w-yifu",
+       "pinyin": "yīfu",
+       "gloss": "clothes",
+       "tone": [
+        1,
+        0
+       ]
+      },
+      {
+       "t": "在",
+       "dictId": "w-zai-2",
+       "pinyin": "zài",
+       "gloss": "at",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "椅子",
+       "dictId": "w-yizi",
+       "pinyin": "yǐzi",
+       "gloss": "chair",
+       "tone": [
+        3,
+        0
+       ]
+      },
+      {
+       "t": "下",
+       "dictId": "w-xia",
+       "pinyin": "xià",
+       "gloss": "down",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "边",
+       "dictId": "w-bian",
+       "pinyin": "biān",
+       "gloss": "side",
+       "tone": [
+        1
+       ]
+      },
+      {
+       "t": "。",
+       "tone": []
+      }
+     ],
+     "en": "Your coat is under the chair.",
+     "audioId": "aud-hsk1-22-dlg-06",
+     "speaker": "李明"
+    },
+    {
+     "id": "hsk1-22-dlg-07",
+     "zh": "外边冷吗？我想去外边。",
+     "tokens": [
+      {
+       "t": "外边",
+       "dictId": "w-waibian",
+       "pinyin": "wàibian",
+       "gloss": "outside",
+       "tone": [
+        4,
+        0
+       ]
+      },
+      {
+       "t": "冷",
+       "dictId": "w-leng",
+       "pinyin": "lěng",
+       "gloss": "cold",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "吗",
+       "dictId": "w-ma",
+       "pinyin": "ma",
+       "gloss": "question particle",
+       "tone": [
+        0
+       ]
+      },
+      {
+       "t": "？",
+       "tone": []
+      },
+      {
+       "t": "我",
+       "dictId": "w-wo",
+       "pinyin": "wǒ",
+       "gloss": "I",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "想",
+       "dictId": "w-xiang",
+       "pinyin": "xiǎng",
+       "gloss": "to want",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "去",
+       "dictId": "w-qu",
+       "pinyin": "qù",
+       "gloss": "to go",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "外边",
+       "dictId": "w-waibian",
+       "pinyin": "wàibian",
+       "gloss": "outside",
+       "tone": [
+        4,
+        0
+       ]
+      },
+      {
+       "t": "。",
+       "tone": []
+      }
+     ],
+     "en": "Is it cold outside? I want to go outside.",
+     "audioId": "aud-hsk1-22-dlg-07",
+     "speaker": "Anna"
+    },
+    {
+     "id": "hsk1-22-dlg-08",
+     "zh": "外面很冷，房间里很热。你在房间里喝茶吧。",
+     "tokens": [
+      {
+       "t": "外面",
+       "pinyin": "wàimian",
+       "gloss": "outside (bonus word)",
+       "tone": [
+        4,
+        0
+       ]
+      },
+      {
+       "t": "很",
+       "dictId": "w-hen",
+       "pinyin": "hěn",
+       "gloss": "very",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "冷",
+       "dictId": "w-leng",
+       "pinyin": "lěng",
+       "gloss": "cold",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "，",
+       "tone": []
+      },
+      {
+       "t": "房间",
+       "dictId": "w-fangjian",
+       "pinyin": "fángjiān",
+       "gloss": "room",
+       "tone": [
+        2,
+        1
+       ]
+      },
+      {
+       "t": "里",
+       "dictId": "w-li",
+       "pinyin": "lǐ",
+       "gloss": "in",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "很",
+       "dictId": "w-hen",
+       "pinyin": "hěn",
+       "gloss": "very",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "热",
+       "dictId": "w-re",
+       "pinyin": "rè",
+       "gloss": "hot",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "。",
+       "tone": []
+      },
+      {
+       "t": "你",
+       "dictId": "w-ni",
+       "pinyin": "nǐ",
+       "gloss": "you",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "在",
+       "dictId": "w-zai-2",
+       "pinyin": "zài",
+       "gloss": "at",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "房间",
+       "dictId": "w-fangjian",
+       "pinyin": "fángjiān",
+       "gloss": "room",
+       "tone": [
+        2,
+        1
+       ]
+      },
+      {
+       "t": "里",
+       "dictId": "w-li",
+       "pinyin": "lǐ",
+       "gloss": "in",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "喝",
+       "dictId": "w-he",
+       "pinyin": "hē",
+       "gloss": "to drink",
+       "tone": [
+        1
+       ]
+      },
+      {
+       "t": "茶",
+       "dictId": "w-cha",
+       "pinyin": "chá",
+       "gloss": "tea",
+       "tone": [
+        2
+       ]
+      },
+      {
+       "t": "吧",
+       "dictId": "w-ba-2",
+       "pinyin": "ba",
+       "gloss": "particle marking a suggestion or soft question",
+       "tone": [
+        0
+       ]
+      },
+      {
+       "t": "。",
+       "tone": []
+      }
+     ],
+     "en": "It is very cold outside; inside the room is warm. Have some tea in the room.",
+     "audioId": "aud-hsk1-22-dlg-08",
+     "speaker": "李明"
+    }
+   ]
+  },
+  {
+   "id": "hsk1-22-blk-vocab",
+   "type": "vocab",
+   "titleEn": "New words",
+   "wordIds": [
+    "w-shang",
+    "w-xia",
+    "w-qian-2",
+    "w-hou",
+    "w-li",
+    "w-wai",
+    "w-waibian",
+    "w-bian"
+   ]
+  },
+  {
+   "id": "hsk1-22-blk-grammar",
+   "type": "grammar",
+   "titleEn": "Grammar: position words go after the noun",
+   "grammarPointId": "g-position",
+   "explainEn": "English puts position first (on the table, under the chair); Chinese puts it after the noun: 桌子上 (table-on), 椅子下边 (chair-under). The pattern is noun + 上/下/前/后/里/外, often with 边 biān added: 上边, 下边, 前边, 后边, 里边, 外边. 里 and 外 also work alone: 房间里 (inside the room), 家里 (at home), 外国人 (foreigner, lit. outside-country person). For outside, daily speech prefers 外面 over 外边 — same meaning, more common word. Location sentences use 在: 手机在桌子上.",
+   "pattern": "noun + 上/下/前/后/里/外 (+ 边) · thing + 在 + place",
+   "examples": [
+    {
+     "id": "hsk1-22-gr-01",
+     "zh": "杯子在桌子上。",
+     "tokens": [
+      {
+       "t": "杯子",
+       "dictId": "w-beizi",
+       "pinyin": "bēizi",
+       "gloss": "cup",
+       "tone": [
+        1,
+        0
+       ]
+      },
+      {
+       "t": "在",
+       "dictId": "w-zai-2",
+       "pinyin": "zài",
+       "gloss": "at",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "桌子",
+       "dictId": "w-zhuozi",
+       "pinyin": "zhuōzi",
+       "gloss": "table",
+       "tone": [
+        1,
+        0
+       ]
+      },
+      {
+       "t": "上",
+       "dictId": "w-shang",
+       "pinyin": "shàng",
+       "gloss": "on",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "。",
+       "tone": []
+      }
+     ],
+     "en": "The cup is on the table.",
+     "audioId": "aud-hsk1-22-gr-01"
+    },
+    {
+     "id": "hsk1-22-gr-02",
+     "zh": "猫在椅子下边。",
+     "tokens": [
+      {
+       "t": "猫",
+       "dictId": "w-mao",
+       "pinyin": "māo",
+       "gloss": "cat",
+       "tone": [
+        1
+       ]
+      },
+      {
+       "t": "在",
+       "dictId": "w-zai-2",
+       "pinyin": "zài",
+       "gloss": "at",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "椅子",
+       "dictId": "w-yizi",
+       "pinyin": "yǐzi",
+       "gloss": "chair",
+       "tone": [
+        3,
+        0
+       ]
+      },
+      {
+       "t": "下",
+       "dictId": "w-xia",
+       "pinyin": "xià",
+       "gloss": "down",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "边",
+       "dictId": "w-bian",
+       "pinyin": "biān",
+       "gloss": "side",
+       "tone": [
+        1
+       ]
+      },
+      {
+       "t": "。",
+       "tone": []
+      }
+     ],
+     "en": "The cat is under the chair.",
+     "audioId": "aud-hsk1-22-gr-02"
+    },
+    {
+     "id": "hsk1-22-gr-03",
+     "zh": "楼下有商店。",
+     "tokens": [
+      {
+       "t": "楼下",
+       "pinyin": "lóuxià",
+       "gloss": "downstairs (bonus word)",
+       "tone": [
+        2,
+        4
+       ]
+      },
+      {
+       "t": "有",
+       "dictId": "w-you",
+       "pinyin": "yǒu",
+       "gloss": "to have",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "商店",
+       "dictId": "w-shangdian",
+       "pinyin": "shāngdiàn",
+       "gloss": "shop",
+       "tone": [
+        1,
+        4
+       ]
+      },
+      {
+       "t": "。",
+       "tone": []
+      }
+     ],
+     "en": "There is a shop downstairs.",
+     "audioId": "aud-hsk1-22-gr-03"
+    }
+   ],
+   "items": [
+    {
+     "id": "hsk1-22-gr-d1",
+     "kind": "fill-blank",
+     "promptEn": "手机在桌子 ___。(on the table)",
+     "options": [
+      "上",
+      "下",
+      "前"
+     ],
+     "answer": "上",
+     "dictId": "w-shang",
+     "explainEn": "Position comes after the noun: 桌子上."
+    },
+    {
+     "id": "hsk1-22-gr-d2",
+     "kind": "choose-meaning",
+     "promptEn": "衣服在椅子下边 means…",
+     "options": [
+      "The coat is under the chair",
+      "The coat is on the chair",
+      "The chair is under the coat"
+     ],
+     "answer": "The coat is under the chair",
+     "dictId": "w-xia"
+    }
+   ]
+  },
+  {
+   "id": "hsk1-22-blk-listening",
+   "type": "listening",
+   "titleEn": "Listening",
+   "items": [
+    {
+     "id": "hsk1-22-l1",
+     "kind": "choose-meaning",
+     "promptEn": "Where is the phone?",
+     "options": [
+      "behind the computer",
+      "in front of the computer",
+      "on the chair"
+     ],
+     "answer": "behind the computer",
+     "dictId": "w-hou",
+     "sentence": {
+      "id": "hsk1-22-ls-01",
+      "zh": "手机在电脑后边。",
+      "tokens": [
+       {
+        "t": "手机",
+        "dictId": "w-shouji",
+        "pinyin": "shǒujī",
+        "gloss": "mobile phone",
+        "tone": [
+         3,
+         1
+        ]
+       },
+       {
+        "t": "在",
+        "dictId": "w-zai-2",
+        "pinyin": "zài",
+        "gloss": "at",
+        "tone": [
+         4
+        ]
+       },
+       {
+        "t": "电脑",
+        "dictId": "w-diannao",
+        "pinyin": "diànnǎo",
+        "gloss": "computer",
+        "tone": [
+         4,
+         3
+        ]
+       },
+       {
+        "t": "后",
+        "dictId": "w-hou",
+        "pinyin": "hòu",
+        "gloss": "after",
+        "tone": [
+         4
+        ]
+       },
+       {
+        "t": "边",
+        "dictId": "w-bian",
+        "pinyin": "biān",
+        "gloss": "side",
+        "tone": [
+         1
+        ]
+       },
+       {
+        "t": "。",
+        "tone": []
+       }
+      ],
+      "en": "The phone is behind the computer.",
+      "audioId": "aud-hsk1-22-ls-01",
+      "speaker": "李明"
+     }
+    },
+    {
+     "id": "hsk1-22-l2",
+     "kind": "choose-meaning",
+     "promptEn": "Where is the coat?",
+     "options": [
+      "under the chair",
+      "on the table",
+      "outside"
+     ],
+     "answer": "under the chair",
+     "dictId": "w-xia",
+     "sentence": {
+      "id": "hsk1-22-ls-02",
+      "zh": "衣服在椅子下边。",
+      "tokens": [
+       {
+        "t": "衣服",
+        "dictId": "w-yifu",
+        "pinyin": "yīfu",
+        "gloss": "clothes",
+        "tone": [
+         1,
+         0
+        ]
+       },
+       {
+        "t": "在",
+        "dictId": "w-zai-2",
+        "pinyin": "zài",
+        "gloss": "at",
+        "tone": [
+         4
+        ]
+       },
+       {
+        "t": "椅子",
+        "dictId": "w-yizi",
+        "pinyin": "yǐzi",
+        "gloss": "chair",
+        "tone": [
+         3,
+         0
+        ]
+       },
+       {
+        "t": "下",
+        "dictId": "w-xia",
+        "pinyin": "xià",
+        "gloss": "down",
+        "tone": [
+         4
+        ]
+       },
+       {
+        "t": "边",
+        "dictId": "w-bian",
+        "pinyin": "biān",
+        "gloss": "side",
+        "tone": [
+         1
+        ]
+       },
+       {
+        "t": "。",
+        "tone": []
+       }
+      ],
+      "en": "Your coat is under the chair.",
+      "audioId": "aud-hsk1-22-ls-02",
+      "speaker": "李明"
+     }
+    },
+    {
+     "id": "hsk1-22-l3",
+     "kind": "choose-meaning",
+     "promptEn": "What is the weather like?",
+     "options": [
+      "cold outside, warm inside",
+      "hot outside, cold inside",
+      "cold everywhere"
+     ],
+     "answer": "cold outside, warm inside",
+     "dictId": "w-waibian",
+     "sentence": {
+      "id": "hsk1-22-ls-03",
+      "zh": "外面很冷，房间里很热。",
+      "tokens": [
+       {
+        "t": "外面",
+        "pinyin": "wàimian",
+        "gloss": "outside (bonus word)",
+        "tone": [
+         4,
+         0
+        ]
+       },
+       {
+        "t": "很",
+        "dictId": "w-hen",
+        "pinyin": "hěn",
+        "gloss": "very",
+        "tone": [
+         3
+        ]
+       },
+       {
+        "t": "冷",
+        "dictId": "w-leng",
+        "pinyin": "lěng",
+        "gloss": "cold",
+        "tone": [
+         3
+        ]
+       },
+       {
+        "t": "，",
+        "tone": []
+       },
+       {
+        "t": "房间",
+        "dictId": "w-fangjian",
+        "pinyin": "fángjiān",
+        "gloss": "room",
+        "tone": [
+         2,
+         1
+        ]
+       },
+       {
+        "t": "里",
+        "dictId": "w-li",
+        "pinyin": "lǐ",
+        "gloss": "in",
+        "tone": [
+         3
+        ]
+       },
+       {
+        "t": "很",
+        "dictId": "w-hen",
+        "pinyin": "hěn",
+        "gloss": "very",
+        "tone": [
+         3
+        ]
+       },
+       {
+        "t": "热",
+        "dictId": "w-re",
+        "pinyin": "rè",
+        "gloss": "hot",
+        "tone": [
+         4
+        ]
+       },
+       {
+        "t": "。",
+        "tone": []
+       }
+      ],
+      "en": "It is very cold outside; inside the room is warm.",
+      "audioId": "aud-hsk1-22-ls-03",
+      "speaker": "李明"
+     }
+    }
+   ]
+  },
+  {
+   "id": "hsk1-22-blk-speaking",
+   "type": "speaking",
+   "titleEn": "Speaking: shadow and compare",
+   "sentenceIds": [
+    "hsk1-22-dlg-01",
+    "hsk1-22-dlg-08"
+   ]
+  },
+  {
+   "id": "hsk1-22-blk-roleplay",
+   "type": "roleplay",
+   "titleEn": "Roleplay: find your things",
+   "sceneEn": "You are Anna in the office. Your phone is behind the computer; your coat is under the chair.",
+   "startNodeId": "n1",
+   "nodes": [
+    {
+     "id": "n1",
+     "speaker": "npc",
+     "sentence": {
+      "id": "hsk1-22-rp-01",
+      "zh": "你的手机在哪里？",
+      "tokens": [
+       {
+        "t": "你",
+        "dictId": "w-ni",
+        "pinyin": "nǐ",
+        "gloss": "you",
+        "tone": [
+         3
+        ]
+       },
+       {
+        "t": "的",
+        "dictId": "w-de",
+        "pinyin": "de",
+        "gloss": "particle marking possession or attributes",
+        "tone": [
+         0
+        ]
+       },
+       {
+        "t": "手机",
+        "dictId": "w-shouji",
+        "pinyin": "shǒujī",
+        "gloss": "mobile phone",
+        "tone": [
+         3,
+         1
+        ]
+       },
+       {
+        "t": "在",
+        "dictId": "w-zai-2",
+        "pinyin": "zài",
+        "gloss": "at",
+        "tone": [
+         4
+        ]
+       },
+       {
+        "t": "哪里",
+        "dictId": "w-nali",
+        "pinyin": "nǎlǐ",
+        "gloss": "where (formal)",
+        "tone": [
+         3,
+         3
+        ]
+       },
+       {
+        "t": "？",
+        "tone": []
+       }
+      ],
+      "en": "Where is your phone?",
+      "audioId": "aud-hsk1-22-rp-01",
+      "speaker": "李明"
+     },
+     "next": "n2"
+    },
+    {
+     "id": "n2",
+     "speaker": "learner",
+     "promptEn": "Say your phone is behind the computer.",
+     "speakMode": "choice-then-record",
+     "choices": [
+      {
+       "id": "c1",
+       "correct": true,
+       "feedbackEn": "电脑后边 — position after the noun. Found it.",
+       "next": "n3",
+       "sentence": {
+        "id": "hsk1-22-rp-02",
+        "zh": "手机在电脑后边。",
+        "tokens": [
+         {
+          "t": "手机",
+          "dictId": "w-shouji",
+          "pinyin": "shǒujī",
+          "gloss": "mobile phone",
+          "tone": [
+           3,
+           1
+          ]
+         },
+         {
+          "t": "在",
+          "dictId": "w-zai-2",
+          "pinyin": "zài",
+          "gloss": "at",
+          "tone": [
+           4
+          ]
+         },
+         {
+          "t": "电脑",
+          "dictId": "w-diannao",
+          "pinyin": "diànnǎo",
+          "gloss": "computer",
+          "tone": [
+           4,
+           3
+          ]
+         },
+         {
+          "t": "后",
+          "dictId": "w-hou",
+          "pinyin": "hòu",
+          "gloss": "after",
+          "tone": [
+           4
+          ]
+         },
+         {
+          "t": "边",
+          "dictId": "w-bian",
+          "pinyin": "biān",
+          "gloss": "side",
+          "tone": [
+           1
+          ]
+         },
+         {
+          "t": "。",
+          "tone": []
+         }
+        ],
+        "en": "The phone is behind the computer.",
+        "audioId": "aud-hsk1-22-rp-02",
+        "speaker": "Anna"
+       }
+      },
+      {
+       "id": "c2",
+       "correct": false,
+       "feedbackEn": "手机后边在电脑 puts the computer behind your phone. The landmark comes first: 电脑后边.",
+       "next": "n2",
+       "sentence": {
+        "id": "hsk1-22-rp-03",
+        "zh": "手机后边在电脑。",
+        "tokens": [
+         {
+          "t": "手机",
+          "dictId": "w-shouji",
+          "pinyin": "shǒujī",
+          "gloss": "mobile phone",
+          "tone": [
+           3,
+           1
+          ]
+         },
+         {
+          "t": "后",
+          "dictId": "w-hou",
+          "pinyin": "hòu",
+          "gloss": "after",
+          "tone": [
+           4
+          ]
+         },
+         {
+          "t": "边",
+          "dictId": "w-bian",
+          "pinyin": "biān",
+          "gloss": "side",
+          "tone": [
+           1
+          ]
+         },
+         {
+          "t": "在",
+          "dictId": "w-zai-2",
+          "pinyin": "zài",
+          "gloss": "at",
+          "tone": [
+           4
+          ]
+         },
+         {
+          "t": "电脑",
+          "dictId": "w-diannao",
+          "pinyin": "diànnǎo",
+          "gloss": "computer",
+          "tone": [
+           4,
+           3
+          ]
+         },
+         {
+          "t": "。",
+          "tone": []
+         }
+        ],
+        "en": "(word order error)",
+        "audioId": "aud-hsk1-22-rp-03",
+        "speaker": "Anna"
+       }
+      }
+     ]
+    },
+    {
+     "id": "n3",
+     "speaker": "npc",
+     "sentence": {
+      "id": "hsk1-22-rp-04",
+      "zh": "你的衣服呢？",
+      "tokens": [
+       {
+        "t": "你",
+        "dictId": "w-ni",
+        "pinyin": "nǐ",
+        "gloss": "you",
+        "tone": [
+         3
+        ]
+       },
+       {
+        "t": "的",
+        "dictId": "w-de",
+        "pinyin": "de",
+        "gloss": "particle marking possession or attributes",
+        "tone": [
+         0
+        ]
+       },
+       {
+        "t": "衣服",
+        "dictId": "w-yifu",
+        "pinyin": "yīfu",
+        "gloss": "clothes",
+        "tone": [
+         1,
+         0
+        ]
+       },
+       {
+        "t": "呢",
+        "dictId": "w-ne",
+        "pinyin": "ne",
+        "gloss": "particle for elliptical questions or ongoing action",
+        "tone": [
+         0
+        ]
+       },
+       {
+        "t": "？",
+        "tone": []
+       }
+      ],
+      "en": "And your coat?",
+      "audioId": "aud-hsk1-22-rp-04",
+      "speaker": "李明"
+     },
+     "next": "n4"
+    },
+    {
+     "id": "n4",
+     "speaker": "learner",
+     "promptEn": "Say your coat is under the chair.",
+     "speakMode": "choice-then-record",
+     "choices": [
+      {
+       "id": "c1",
+       "correct": true,
+       "feedbackEn": "椅子下边, exactly right.",
+       "next": "end",
+       "sentence": {
+        "id": "hsk1-22-rp-05",
+        "zh": "衣服在椅子下边。",
+        "tokens": [
+         {
+          "t": "衣服",
+          "dictId": "w-yifu",
+          "pinyin": "yīfu",
+          "gloss": "clothes",
+          "tone": [
+           1,
+           0
+          ]
+         },
+         {
+          "t": "在",
+          "dictId": "w-zai-2",
+          "pinyin": "zài",
+          "gloss": "at",
+          "tone": [
+           4
+          ]
+         },
+         {
+          "t": "椅子",
+          "dictId": "w-yizi",
+          "pinyin": "yǐzi",
+          "gloss": "chair",
+          "tone": [
+           3,
+           0
+          ]
+         },
+         {
+          "t": "下",
+          "dictId": "w-xia",
+          "pinyin": "xià",
+          "gloss": "down",
+          "tone": [
+           4
+          ]
+         },
+         {
+          "t": "边",
+          "dictId": "w-bian",
+          "pinyin": "biān",
+          "gloss": "side",
+          "tone": [
+           1
+          ]
+         },
+         {
+          "t": "。",
+          "tone": []
+         }
+        ],
+        "en": "My coat is under the chair.",
+        "audioId": "aud-hsk1-22-rp-05",
+        "speaker": "Anna"
+       }
+      },
+      {
+       "id": "c2",
+       "correct": false,
+       "feedbackEn": "下边椅子在衣服 buries the chair under the coat. Thing first, then 在, then place: 衣服在椅子下边.",
+       "next": "n4",
+       "sentence": {
+        "id": "hsk1-22-rp-06",
+        "zh": "下边椅子在衣服。",
+        "tokens": [
+         {
+          "t": "下",
+          "dictId": "w-xia",
+          "pinyin": "xià",
+          "gloss": "down",
+          "tone": [
+           4
+          ]
+         },
+         {
+          "t": "边",
+          "dictId": "w-bian",
+          "pinyin": "biān",
+          "gloss": "side",
+          "tone": [
+           1
+          ]
+         },
+         {
+          "t": "椅子",
+          "dictId": "w-yizi",
+          "pinyin": "yǐzi",
+          "gloss": "chair",
+          "tone": [
+           3,
+           0
+          ]
+         },
+         {
+          "t": "在",
+          "dictId": "w-zai-2",
+          "pinyin": "zài",
+          "gloss": "at",
+          "tone": [
+           4
+          ]
+         },
+         {
+          "t": "衣服",
+          "dictId": "w-yifu",
+          "pinyin": "yīfu",
+          "gloss": "clothes",
+          "tone": [
+           1,
+           0
+          ]
+         },
+         {
+          "t": "。",
+          "tone": []
+         }
+        ],
+        "en": "(word order error)",
+        "audioId": "aud-hsk1-22-rp-06",
+        "speaker": "Anna"
+       }
+      }
+     ]
+    },
+    {
+     "id": "end",
+     "speaker": "system",
+     "summaryEn": "You located your phone and coat — position words after the noun, every time."
+    }
+   ]
+  },
+  {
+   "id": "hsk1-22-blk-writing",
+   "type": "writing",
+   "titleEn": "Writing: stroke order (optional)",
+   "charIds": [
+    "上",
+    "下",
+    "前",
+    "后"
+   ],
+   "mode": "trace"
+  },
+  {
+   "id": "hsk1-22-blk-quiz",
+   "type": "quiz",
+   "titleEn": "Lesson check",
+   "items": [
+    {
+     "id": "hsk1-22-q1",
+     "kind": "choose-meaning",
+     "promptEn": "桌子上 means…",
+     "options": [
+      "on the table",
+      "under the table",
+      "the table is big"
+     ],
+     "answer": "on the table",
+     "dictId": "w-shang"
+    },
+    {
+     "id": "hsk1-22-q2",
+     "kind": "fill-blank",
+     "promptEn": "猫在椅子 ___ 边。(under the chair)",
+     "options": [
+      "下",
+      "上",
+      "外"
+     ],
+     "answer": "下",
+     "dictId": "w-xia"
+    },
+    {
+     "id": "hsk1-22-q3",
+     "kind": "choose-meaning",
+     "promptEn": "外边 means…",
+     "options": [
+      "outside",
+      "inside",
+      "behind"
+     ],
+     "answer": "outside",
+     "dictId": "w-waibian"
+    },
+    {
+     "id": "hsk1-22-q4",
+     "kind": "choose-pinyin",
+     "promptEn": "里 (inside) is pronounced…",
+     "options": [
+      "lǐ",
+      "lì",
+      "lí"
+     ],
+     "answer": "lǐ",
+     "dictId": "w-li"
+    },
+    {
+     "id": "hsk1-22-q5",
+     "kind": "choose-meaning",
+     "promptEn": "In 前边 and 后边, 边 means…",
+     "options": [
+      "side",
+      "table",
+      "room"
+     ],
+     "answer": "side",
+     "dictId": "w-bian"
+    }
+   ]
+  }
+ ]
+}

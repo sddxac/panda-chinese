@@ -1,0 +1,1491 @@
+{
+ "schemaVersion": 1,
+ "contentVersion": "2026-12-29-m2-batch3",
+ "lessonId": "hsk1-04",
+ "stage": "hsk1",
+ "order": 104,
+ "titleEn": "Where are you from?",
+ "titleZh": "你是哪国人？",
+ "canDoEn": "Say where you are from, and where people and things are.",
+ "newWordIds": [
+  "w-zhongguo",
+  "w-zhongwen",
+  "w-hanyu",
+  "w-guo",
+  "w-na",
+  "w-nali",
+  "w-zhe",
+  "w-na-2",
+  "w-zai-2",
+  "w-shi-3"
+ ],
+ "newCharIds": [
+  "中",
+  "国",
+  "文",
+  "汉",
+  "语",
+  "哪",
+  "里",
+  "这",
+  "那",
+  "在",
+  "是"
+ ],
+ "grammarPointIds": [
+  "g-shi-zai"
+ ],
+ "cultureNote": "汉语 is the formal, exam-style name for the language. In conversation, compliments and daily talk use 中文: 你的中文很好. Use 汉语 in class names, tests and official contexts.",
+ "blocks": [
+  {
+   "id": "hsk1-04-blk-dialogue",
+   "type": "dialogue",
+   "titleEn": "Dialogue: where are you from?",
+   "sceneEn": "In the office kitchen, Li Ming asks Anna where she is from. Bonus word: 英国 Yīngguó = the UK (not in your 300 list — tap it anyway).",
+   "sentences": [
+    {
+     "id": "hsk1-04-dlg-01",
+     "zh": "Anna，你是哪国人？",
+     "tokens": [
+      {
+       "t": "Anna",
+       "pinyin": "Anna",
+       "gloss": "Anna (name)",
+       "tone": [
+        0,
+        0,
+        0,
+        0
+       ]
+      },
+      {
+       "t": "，",
+       "tone": []
+      },
+      {
+       "t": "你",
+       "dictId": "w-ni",
+       "pinyin": "nǐ",
+       "gloss": "you",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "是",
+       "dictId": "w-shi-3",
+       "pinyin": "shì",
+       "gloss": "to be",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "哪",
+       "dictId": "w-na",
+       "pinyin": "nǎ",
+       "gloss": "which",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "国",
+       "dictId": "w-guo",
+       "pinyin": "guó",
+       "gloss": "country",
+       "tone": [
+        2
+       ]
+      },
+      {
+       "t": "人",
+       "dictId": "w-ren",
+       "pinyin": "rén",
+       "gloss": "person",
+       "tone": [
+        2
+       ]
+      },
+      {
+       "t": "？",
+       "tone": []
+      }
+     ],
+     "en": "Anna, where are you from? (lit. You are which-country person?)",
+     "audioId": "aud-hsk1-04-dlg-01",
+     "speaker": "李明"
+    },
+    {
+     "id": "hsk1-04-dlg-02",
+     "zh": "我是英国人。你呢？",
+     "tokens": [
+      {
+       "t": "我",
+       "dictId": "w-wo",
+       "pinyin": "wǒ",
+       "gloss": "I",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "是",
+       "dictId": "w-shi-3",
+       "pinyin": "shì",
+       "gloss": "to be",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "英国",
+       "pinyin": "Yīngguó",
+       "gloss": "the UK (bonus word)",
+       "tone": [
+        1,
+        2
+       ]
+      },
+      {
+       "t": "人",
+       "dictId": "w-ren",
+       "pinyin": "rén",
+       "gloss": "person",
+       "tone": [
+        2
+       ]
+      },
+      {
+       "t": "。",
+       "tone": []
+      },
+      {
+       "t": "你",
+       "dictId": "w-ni",
+       "pinyin": "nǐ",
+       "gloss": "you",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "呢",
+       "dictId": "w-ne",
+       "pinyin": "ne",
+       "gloss": "particle for elliptical questions or ongoing action",
+       "tone": [
+        0
+       ]
+      },
+      {
+       "t": "？",
+       "tone": []
+      }
+     ],
+     "en": "I am British. And you?",
+     "audioId": "aud-hsk1-04-dlg-02",
+     "speaker": "Anna"
+    },
+    {
+     "id": "hsk1-04-dlg-03",
+     "zh": "我是中国人。",
+     "tokens": [
+      {
+       "t": "我",
+       "dictId": "w-wo",
+       "pinyin": "wǒ",
+       "gloss": "I",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "是",
+       "dictId": "w-shi-3",
+       "pinyin": "shì",
+       "gloss": "to be",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "中国",
+       "dictId": "w-zhongguo",
+       "pinyin": "Zhōngguó",
+       "gloss": "China",
+       "tone": [
+        1,
+        2
+       ]
+      },
+      {
+       "t": "人",
+       "dictId": "w-ren",
+       "pinyin": "rén",
+       "gloss": "person",
+       "tone": [
+        2
+       ]
+      },
+      {
+       "t": "。",
+       "tone": []
+      }
+     ],
+     "en": "I am Chinese.",
+     "audioId": "aud-hsk1-04-dlg-03",
+     "speaker": "李明"
+    },
+    {
+     "id": "hsk1-04-dlg-04",
+     "zh": "你家在哪里？",
+     "tokens": [
+      {
+       "t": "你",
+       "dictId": "w-ni",
+       "pinyin": "nǐ",
+       "gloss": "you",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "家",
+       "dictId": "w-jia",
+       "pinyin": "jiā",
+       "gloss": "home",
+       "tone": [
+        1
+       ]
+      },
+      {
+       "t": "在",
+       "dictId": "w-zai-2",
+       "pinyin": "zài",
+       "gloss": "at",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "哪里",
+       "dictId": "w-nali",
+       "pinyin": "nǎlǐ",
+       "gloss": "where (formal)",
+       "tone": [
+        3,
+        3
+       ]
+      },
+      {
+       "t": "？",
+       "tone": []
+      }
+     ],
+     "en": "Where is your family home?",
+     "audioId": "aud-hsk1-04-dlg-04",
+     "speaker": "Anna"
+    },
+    {
+     "id": "hsk1-04-dlg-05",
+     "zh": "我家在北京。你的中文很好！",
+     "tokens": [
+      {
+       "t": "我",
+       "dictId": "w-wo",
+       "pinyin": "wǒ",
+       "gloss": "I",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "家",
+       "dictId": "w-jia",
+       "pinyin": "jiā",
+       "gloss": "home",
+       "tone": [
+        1
+       ]
+      },
+      {
+       "t": "在",
+       "dictId": "w-zai-2",
+       "pinyin": "zài",
+       "gloss": "at",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "北京",
+       "pinyin": "Běijīng",
+       "gloss": "北京 (name)",
+       "tone": [
+        3,
+        1
+       ]
+      },
+      {
+       "t": "。",
+       "tone": []
+      },
+      {
+       "t": "你",
+       "dictId": "w-ni",
+       "pinyin": "nǐ",
+       "gloss": "you",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "的",
+       "dictId": "w-de",
+       "pinyin": "de",
+       "gloss": "particle marking possession or attributes",
+       "tone": [
+        0
+       ]
+      },
+      {
+       "t": "中文",
+       "dictId": "w-zhongwen",
+       "pinyin": "Zhōngwén",
+       "gloss": "Chinese (the language, written)",
+       "tone": [
+        1,
+        2
+       ]
+      },
+      {
+       "t": "很",
+       "dictId": "w-hen",
+       "pinyin": "hěn",
+       "gloss": "very",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "好",
+       "dictId": "w-hao",
+       "pinyin": "hǎo",
+       "gloss": "good",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "！",
+       "tone": []
+      }
+     ],
+     "en": "My family is in Beijing. Your Chinese is very good!",
+     "audioId": "aud-hsk1-04-dlg-05",
+     "speaker": "李明"
+    },
+    {
+     "id": "hsk1-04-dlg-06",
+     "zh": "谢谢！我的中文不好。",
+     "tokens": [
+      {
+       "t": "谢谢",
+       "dictId": "w-xiexie",
+       "pinyin": "xièxie",
+       "gloss": "thank you",
+       "tone": [
+        4,
+        0
+       ]
+      },
+      {
+       "t": "！",
+       "tone": []
+      },
+      {
+       "t": "我",
+       "dictId": "w-wo",
+       "pinyin": "wǒ",
+       "gloss": "I",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "的",
+       "dictId": "w-de",
+       "pinyin": "de",
+       "gloss": "particle marking possession or attributes",
+       "tone": [
+        0
+       ]
+      },
+      {
+       "t": "中文",
+       "dictId": "w-zhongwen",
+       "pinyin": "Zhōngwén",
+       "gloss": "Chinese (the language, written)",
+       "tone": [
+        1,
+        2
+       ]
+      },
+      {
+       "t": "不",
+       "dictId": "w-bu",
+       "pinyin": "bù",
+       "gloss": "not (negation)",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "好",
+       "dictId": "w-hao",
+       "pinyin": "hǎo",
+       "gloss": "good",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "。",
+       "tone": []
+      }
+     ],
+     "en": "Thanks! My Chinese is not good. (The humble reply — very common.)",
+     "audioId": "aud-hsk1-04-dlg-06",
+     "speaker": "Anna"
+    },
+    {
+     "id": "hsk1-04-dlg-07",
+     "zh": "这是你的手机吗？",
+     "tokens": [
+      {
+       "t": "这",
+       "dictId": "w-zhe",
+       "pinyin": "zhè",
+       "gloss": "this",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "是",
+       "dictId": "w-shi-3",
+       "pinyin": "shì",
+       "gloss": "to be",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "你",
+       "dictId": "w-ni",
+       "pinyin": "nǐ",
+       "gloss": "you",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "的",
+       "dictId": "w-de",
+       "pinyin": "de",
+       "gloss": "particle marking possession or attributes",
+       "tone": [
+        0
+       ]
+      },
+      {
+       "t": "手机",
+       "dictId": "w-shouji",
+       "pinyin": "shǒujī",
+       "gloss": "mobile phone",
+       "tone": [
+        3,
+        1
+       ]
+      },
+      {
+       "t": "吗",
+       "dictId": "w-ma",
+       "pinyin": "ma",
+       "gloss": "question particle",
+       "tone": [
+        0
+       ]
+      },
+      {
+       "t": "？",
+       "tone": []
+      }
+     ],
+     "en": "Is this your phone?",
+     "audioId": "aud-hsk1-04-dlg-07",
+     "speaker": "李明"
+    },
+    {
+     "id": "hsk1-04-dlg-08",
+     "zh": "不是。那是我的手机。",
+     "tokens": [
+      {
+       "t": "不",
+       "dictId": "w-bu",
+       "pinyin": "bù",
+       "gloss": "not (negation)",
+       "tone": [
+        4
+       ],
+       "spokenPinyin": "bú",
+       "sandhiNote": "不 is bù, but before a 4th tone it is spoken bú."
+      },
+      {
+       "t": "是",
+       "dictId": "w-shi-3",
+       "pinyin": "shì",
+       "gloss": "to be",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "。",
+       "tone": []
+      },
+      {
+       "t": "那",
+       "dictId": "w-na-2",
+       "pinyin": "nà",
+       "gloss": "that",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "是",
+       "dictId": "w-shi-3",
+       "pinyin": "shì",
+       "gloss": "to be",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "我",
+       "dictId": "w-wo",
+       "pinyin": "wǒ",
+       "gloss": "I",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "的",
+       "dictId": "w-de",
+       "pinyin": "de",
+       "gloss": "particle marking possession or attributes",
+       "tone": [
+        0
+       ]
+      },
+      {
+       "t": "手机",
+       "dictId": "w-shouji",
+       "pinyin": "shǒujī",
+       "gloss": "mobile phone",
+       "tone": [
+        3,
+        1
+       ]
+      },
+      {
+       "t": "。",
+       "tone": []
+      }
+     ],
+     "en": "No. That is my phone.",
+     "audioId": "aud-hsk1-04-dlg-08",
+     "speaker": "Anna"
+    }
+   ]
+  },
+  {
+   "id": "hsk1-04-blk-vocab",
+   "type": "vocab",
+   "titleEn": "New words",
+   "wordIds": [
+    "w-zhongguo",
+    "w-zhongwen",
+    "w-hanyu",
+    "w-guo",
+    "w-na",
+    "w-nali",
+    "w-zhe",
+    "w-na-2",
+    "w-zai-2",
+    "w-shi-3"
+   ]
+  },
+  {
+   "id": "hsk1-04-blk-grammar",
+   "type": "grammar",
+   "titleEn": "Grammar: 是 (identity) vs 在 (location)",
+   "grammarPointId": "g-shi-zai",
+   "explainEn": "是 shì links who/what something is: 我是中国人 (I am Chinese), 这是我的手机 (this is my phone). 在 zài says where something is: 我家在北京 (my family home is in Beijing). Mixing them up is the classic beginner tell — a person 是 a nationality, but 在 a place. 哪国人 asks nationality: 你是哪国人？ Answer 我是 + country + 人. 这 zhè (this, near you) and 那 nà (that, over there) point at things. And say 中文 in conversation; 汉语 is the formal/exam name for the language — same language, different outfit.",
+   "pattern": "我是 + country + 人 · place/person + 在 + place · 这是 / 那是",
+   "examples": [
+    {
+     "id": "hsk1-04-gr-01",
+     "zh": "我是英国人。",
+     "tokens": [
+      {
+       "t": "我",
+       "dictId": "w-wo",
+       "pinyin": "wǒ",
+       "gloss": "I",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "是",
+       "dictId": "w-shi-3",
+       "pinyin": "shì",
+       "gloss": "to be",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "英国",
+       "pinyin": "Yīngguó",
+       "gloss": "the UK (bonus word)",
+       "tone": [
+        1,
+        2
+       ]
+      },
+      {
+       "t": "人",
+       "dictId": "w-ren",
+       "pinyin": "rén",
+       "gloss": "person",
+       "tone": [
+        2
+       ]
+      },
+      {
+       "t": "。",
+       "tone": []
+      }
+     ],
+     "en": "I am British.",
+     "audioId": "aud-hsk1-04-gr-01"
+    },
+    {
+     "id": "hsk1-04-gr-02",
+     "zh": "我的家人在中国。",
+     "tokens": [
+      {
+       "t": "我",
+       "dictId": "w-wo",
+       "pinyin": "wǒ",
+       "gloss": "I",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "的",
+       "dictId": "w-de",
+       "pinyin": "de",
+       "gloss": "particle marking possession or attributes",
+       "tone": [
+        0
+       ]
+      },
+      {
+       "t": "家人",
+       "dictId": "w-jiaren",
+       "pinyin": "jiārén",
+       "gloss": "family members",
+       "tone": [
+        1,
+        2
+       ]
+      },
+      {
+       "t": "在",
+       "dictId": "w-zai-2",
+       "pinyin": "zài",
+       "gloss": "at",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "中国",
+       "dictId": "w-zhongguo",
+       "pinyin": "Zhōngguó",
+       "gloss": "China",
+       "tone": [
+        1,
+        2
+       ]
+      },
+      {
+       "t": "。",
+       "tone": []
+      }
+     ],
+     "en": "My family is in China.",
+     "audioId": "aud-hsk1-04-gr-02"
+    },
+    {
+     "id": "hsk1-04-gr-03",
+     "zh": "我学习汉语。",
+     "tokens": [
+      {
+       "t": "我",
+       "dictId": "w-wo",
+       "pinyin": "wǒ",
+       "gloss": "I",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "学习",
+       "dictId": "w-xuexi",
+       "pinyin": "xuéxí",
+       "gloss": "to study",
+       "tone": [
+        2,
+        2
+       ]
+      },
+      {
+       "t": "汉语",
+       "dictId": "w-hanyu",
+       "pinyin": "Hànyǔ",
+       "gloss": "Chinese (the language)",
+       "tone": [
+        4,
+        3
+       ]
+      },
+      {
+       "t": "。",
+       "tone": []
+      }
+     ],
+     "en": "I study Chinese. (preview: 学习 comes in lesson 12; 汉语 is the formal name)",
+     "audioId": "aud-hsk1-04-gr-03"
+    }
+   ],
+   "items": [
+    {
+     "id": "hsk1-04-gr-d1",
+     "kind": "fill-blank",
+     "promptEn": "我家 ___ 北京。(My family home is in Beijing.)",
+     "options": [
+      "在",
+      "是",
+      "哪"
+     ],
+     "answer": "在",
+     "dictId": "w-zai-2",
+     "explainEn": "Location takes 在, identity takes 是."
+    },
+    {
+     "id": "hsk1-04-gr-d2",
+     "kind": "choose-meaning",
+     "promptEn": "你是哪国人？ asks…",
+     "options": [
+      "Where are you from?",
+      "Where is your home?",
+      "What is your name?"
+     ],
+     "answer": "Where are you from?",
+     "dictId": "w-na"
+    }
+   ]
+  },
+  {
+   "id": "hsk1-04-blk-listening",
+   "type": "listening",
+   "titleEn": "Listening",
+   "items": [
+    {
+     "id": "hsk1-04-l1",
+     "kind": "choose-meaning",
+     "promptEn": "What did he say?",
+     "options": [
+      "I am Chinese.",
+      "I am in China.",
+      "My family is in Beijing."
+     ],
+     "answer": "I am Chinese.",
+     "dictId": "w-zhongguo",
+     "sentence": {
+      "id": "hsk1-04-ls-01",
+      "zh": "我是中国人。",
+      "tokens": [
+       {
+        "t": "我",
+        "dictId": "w-wo",
+        "pinyin": "wǒ",
+        "gloss": "I",
+        "tone": [
+         3
+        ]
+       },
+       {
+        "t": "是",
+        "dictId": "w-shi-3",
+        "pinyin": "shì",
+        "gloss": "to be",
+        "tone": [
+         4
+        ]
+       },
+       {
+        "t": "中国",
+        "dictId": "w-zhongguo",
+        "pinyin": "Zhōngguó",
+        "gloss": "China",
+        "tone": [
+         1,
+         2
+        ]
+       },
+       {
+        "t": "人",
+        "dictId": "w-ren",
+        "pinyin": "rén",
+        "gloss": "person",
+        "tone": [
+         2
+        ]
+       },
+       {
+        "t": "。",
+        "tone": []
+       }
+      ],
+      "en": "I am Chinese.",
+      "audioId": "aud-hsk1-04-ls-01",
+      "speaker": "李明"
+     }
+    },
+    {
+     "id": "hsk1-04-l2",
+     "kind": "choose-meaning",
+     "promptEn": "What is she asking?",
+     "options": [
+      "Where is your family home?",
+      "How many people in your family?",
+      "Is this your phone?"
+     ],
+     "answer": "Where is your family home?",
+     "dictId": "w-nali",
+     "sentence": {
+      "id": "hsk1-04-ls-02",
+      "zh": "你家在哪里？",
+      "tokens": [
+       {
+        "t": "你",
+        "dictId": "w-ni",
+        "pinyin": "nǐ",
+        "gloss": "you",
+        "tone": [
+         3
+        ]
+       },
+       {
+        "t": "家",
+        "dictId": "w-jia",
+        "pinyin": "jiā",
+        "gloss": "home",
+        "tone": [
+         1
+        ]
+       },
+       {
+        "t": "在",
+        "dictId": "w-zai-2",
+        "pinyin": "zài",
+        "gloss": "at",
+        "tone": [
+         4
+        ]
+       },
+       {
+        "t": "哪里",
+        "dictId": "w-nali",
+        "pinyin": "nǎlǐ",
+        "gloss": "where (formal)",
+        "tone": [
+         3,
+         3
+        ]
+       },
+       {
+        "t": "？",
+        "tone": []
+       }
+      ],
+      "en": "Where is your family home?",
+      "audioId": "aud-hsk1-04-ls-02",
+      "speaker": "Anna"
+     }
+    },
+    {
+     "id": "hsk1-04-l3",
+     "kind": "choose-meaning",
+     "promptEn": "What did she say?",
+     "options": [
+      "That is my phone.",
+      "This is your phone.",
+      "My phone is in Beijing."
+     ],
+     "answer": "That is my phone.",
+     "dictId": "w-na-2",
+     "sentence": {
+      "id": "hsk1-04-ls-03",
+      "zh": "那是我的手机。",
+      "tokens": [
+       {
+        "t": "那",
+        "dictId": "w-na-2",
+        "pinyin": "nà",
+        "gloss": "that",
+        "tone": [
+         4
+        ]
+       },
+       {
+        "t": "是",
+        "dictId": "w-shi-3",
+        "pinyin": "shì",
+        "gloss": "to be",
+        "tone": [
+         4
+        ]
+       },
+       {
+        "t": "我",
+        "dictId": "w-wo",
+        "pinyin": "wǒ",
+        "gloss": "I",
+        "tone": [
+         3
+        ]
+       },
+       {
+        "t": "的",
+        "dictId": "w-de",
+        "pinyin": "de",
+        "gloss": "particle marking possession or attributes",
+        "tone": [
+         0
+        ]
+       },
+       {
+        "t": "手机",
+        "dictId": "w-shouji",
+        "pinyin": "shǒujī",
+        "gloss": "mobile phone",
+        "tone": [
+         3,
+         1
+        ]
+       },
+       {
+        "t": "。",
+        "tone": []
+       }
+      ],
+      "en": "That is my phone.",
+      "audioId": "aud-hsk1-04-ls-03",
+      "speaker": "Anna"
+     }
+    }
+   ]
+  },
+  {
+   "id": "hsk1-04-blk-speaking",
+   "type": "speaking",
+   "titleEn": "Speaking: shadow and compare",
+   "sentenceIds": [
+    "hsk1-04-dlg-01",
+    "hsk1-04-dlg-08"
+   ]
+  },
+  {
+   "id": "hsk1-04-blk-roleplay",
+   "type": "roleplay",
+   "titleEn": "Roleplay: where are you from?",
+   "sceneEn": "A colleague is making small talk. You are Anna, from the UK; your family is in the UK.",
+   "startNodeId": "n1",
+   "nodes": [
+    {
+     "id": "n1",
+     "speaker": "npc",
+     "sentence": {
+      "id": "hsk1-04-rp-01",
+      "zh": "Anna，你是哪国人？",
+      "tokens": [
+       {
+        "t": "Anna",
+        "pinyin": "Anna",
+        "gloss": "Anna (name)",
+        "tone": [
+         0,
+         0,
+         0,
+         0
+        ]
+       },
+       {
+        "t": "，",
+        "tone": []
+       },
+       {
+        "t": "你",
+        "dictId": "w-ni",
+        "pinyin": "nǐ",
+        "gloss": "you",
+        "tone": [
+         3
+        ]
+       },
+       {
+        "t": "是",
+        "dictId": "w-shi-3",
+        "pinyin": "shì",
+        "gloss": "to be",
+        "tone": [
+         4
+        ]
+       },
+       {
+        "t": "哪",
+        "dictId": "w-na",
+        "pinyin": "nǎ",
+        "gloss": "which",
+        "tone": [
+         3
+        ]
+       },
+       {
+        "t": "国",
+        "dictId": "w-guo",
+        "pinyin": "guó",
+        "gloss": "country",
+        "tone": [
+         2
+        ]
+       },
+       {
+        "t": "人",
+        "dictId": "w-ren",
+        "pinyin": "rén",
+        "gloss": "person",
+        "tone": [
+         2
+        ]
+       },
+       {
+        "t": "？",
+        "tone": []
+       }
+      ],
+      "en": "Anna, where are you from?",
+      "audioId": "aud-hsk1-04-rp-01",
+      "speaker": "李明"
+     },
+     "next": "n2"
+    },
+    {
+     "id": "n2",
+     "speaker": "learner",
+     "promptEn": "Say you are British.",
+     "speakMode": "choice-then-record",
+     "choices": [
+      {
+       "id": "c1",
+       "correct": true,
+       "feedbackEn": "我是英国人 — identity with 是, exactly right.",
+       "next": "n3",
+       "sentence": {
+        "id": "hsk1-04-rp-02",
+        "zh": "我是英国人。",
+        "tokens": [
+         {
+          "t": "我",
+          "dictId": "w-wo",
+          "pinyin": "wǒ",
+          "gloss": "I",
+          "tone": [
+           3
+          ]
+         },
+         {
+          "t": "是",
+          "dictId": "w-shi-3",
+          "pinyin": "shì",
+          "gloss": "to be",
+          "tone": [
+           4
+          ]
+         },
+         {
+          "t": "英国",
+          "pinyin": "Yīngguó",
+          "gloss": "the UK (bonus word)",
+          "tone": [
+           1,
+           2
+          ]
+         },
+         {
+          "t": "人",
+          "dictId": "w-ren",
+          "pinyin": "rén",
+          "gloss": "person",
+          "tone": [
+           2
+          ]
+         },
+         {
+          "t": "。",
+          "tone": []
+         }
+        ],
+        "en": "I am British.",
+        "audioId": "aud-hsk1-04-rp-02",
+        "speaker": "Anna"
+       }
+      },
+      {
+       "id": "c2",
+       "correct": false,
+       "feedbackEn": "我在英国人 puts you inside a British person. Location takes 在, identity takes 是: 我是英国人.",
+       "next": "n2",
+       "sentence": {
+        "id": "hsk1-04-rp-03",
+        "zh": "我在英国人。",
+        "tokens": [
+         {
+          "t": "我",
+          "dictId": "w-wo",
+          "pinyin": "wǒ",
+          "gloss": "I",
+          "tone": [
+           3
+          ]
+         },
+         {
+          "t": "在",
+          "dictId": "w-zai-2",
+          "pinyin": "zài",
+          "gloss": "at",
+          "tone": [
+           4
+          ]
+         },
+         {
+          "t": "英国",
+          "pinyin": "Yīngguó",
+          "gloss": "the UK (bonus word)",
+          "tone": [
+           1,
+           2
+          ]
+         },
+         {
+          "t": "人",
+          "dictId": "w-ren",
+          "pinyin": "rén",
+          "gloss": "person",
+          "tone": [
+           2
+          ]
+         },
+         {
+          "t": "。",
+          "tone": []
+         }
+        ],
+        "en": "(wrong verb)",
+        "audioId": "aud-hsk1-04-rp-03",
+        "speaker": "Anna"
+       }
+      }
+     ]
+    },
+    {
+     "id": "n3",
+     "speaker": "npc",
+     "sentence": {
+      "id": "hsk1-04-rp-04",
+      "zh": "你家在哪里？",
+      "tokens": [
+       {
+        "t": "你",
+        "dictId": "w-ni",
+        "pinyin": "nǐ",
+        "gloss": "you",
+        "tone": [
+         3
+        ]
+       },
+       {
+        "t": "家",
+        "dictId": "w-jia",
+        "pinyin": "jiā",
+        "gloss": "home",
+        "tone": [
+         1
+        ]
+       },
+       {
+        "t": "在",
+        "dictId": "w-zai-2",
+        "pinyin": "zài",
+        "gloss": "at",
+        "tone": [
+         4
+        ]
+       },
+       {
+        "t": "哪里",
+        "dictId": "w-nali",
+        "pinyin": "nǎlǐ",
+        "gloss": "where (formal)",
+        "tone": [
+         3,
+         3
+        ]
+       },
+       {
+        "t": "？",
+        "tone": []
+       }
+      ],
+      "en": "Where is your family home?",
+      "audioId": "aud-hsk1-04-rp-04",
+      "speaker": "李明"
+     },
+     "next": "n4"
+    },
+    {
+     "id": "n4",
+     "speaker": "learner",
+     "promptEn": "Say your family home is in the UK.",
+     "speakMode": "choice-then-record",
+     "choices": [
+      {
+       "id": "c1",
+       "correct": true,
+       "feedbackEn": "我家在英国 — place with 在. Perfect.",
+       "next": "end",
+       "sentence": {
+        "id": "hsk1-04-rp-05",
+        "zh": "我家在英国。",
+        "tokens": [
+         {
+          "t": "我",
+          "dictId": "w-wo",
+          "pinyin": "wǒ",
+          "gloss": "I",
+          "tone": [
+           3
+          ]
+         },
+         {
+          "t": "家",
+          "dictId": "w-jia",
+          "pinyin": "jiā",
+          "gloss": "home",
+          "tone": [
+           1
+          ]
+         },
+         {
+          "t": "在",
+          "dictId": "w-zai-2",
+          "pinyin": "zài",
+          "gloss": "at",
+          "tone": [
+           4
+          ]
+         },
+         {
+          "t": "英国",
+          "pinyin": "Yīngguó",
+          "gloss": "the UK (bonus word)",
+          "tone": [
+           1,
+           2
+          ]
+         },
+         {
+          "t": "。",
+          "tone": []
+         }
+        ],
+        "en": "My family home is in the UK.",
+        "audioId": "aud-hsk1-04-rp-05",
+        "speaker": "Anna"
+       }
+      },
+      {
+       "id": "c2",
+       "correct": false,
+       "feedbackEn": "我家是英国 claims your home IS the entire United Kingdom. Ambitious, but 在 is the word you want.",
+       "next": "n4",
+       "sentence": {
+        "id": "hsk1-04-rp-06",
+        "zh": "我家是英国。",
+        "tokens": [
+         {
+          "t": "我",
+          "dictId": "w-wo",
+          "pinyin": "wǒ",
+          "gloss": "I",
+          "tone": [
+           3
+          ]
+         },
+         {
+          "t": "家",
+          "dictId": "w-jia",
+          "pinyin": "jiā",
+          "gloss": "home",
+          "tone": [
+           1
+          ]
+         },
+         {
+          "t": "是",
+          "dictId": "w-shi-3",
+          "pinyin": "shì",
+          "gloss": "to be",
+          "tone": [
+           4
+          ]
+         },
+         {
+          "t": "英国",
+          "pinyin": "Yīngguó",
+          "gloss": "the UK (bonus word)",
+          "tone": [
+           1,
+           2
+          ]
+         },
+         {
+          "t": "。",
+          "tone": []
+         }
+        ],
+        "en": "(wrong verb)",
+        "audioId": "aud-hsk1-04-rp-06",
+        "speaker": "Anna"
+       }
+      }
+     ]
+    },
+    {
+     "id": "end",
+     "speaker": "system",
+     "summaryEn": "You said where you are from and where your family lives — 是 for identity, 在 for place."
+    }
+   ]
+  },
+  {
+   "id": "hsk1-04-blk-writing",
+   "type": "writing",
+   "titleEn": "Writing: stroke order (optional)",
+   "charIds": [
+    "中",
+    "国",
+    "哪",
+    "这"
+   ],
+   "mode": "trace"
+  },
+  {
+   "id": "hsk1-04-blk-quiz",
+   "type": "quiz",
+   "titleEn": "Lesson check",
+   "items": [
+    {
+     "id": "hsk1-04-q1",
+     "kind": "choose-meaning",
+     "promptEn": "哪国人 asks about…",
+     "options": [
+      "nationality",
+      "age",
+      "family size"
+     ],
+     "answer": "nationality",
+     "dictId": "w-na"
+    },
+    {
+     "id": "hsk1-04-q2",
+     "kind": "choose-pinyin",
+     "promptEn": "汉语 (Chinese, formal name) is pronounced…",
+     "options": [
+      "Hànyǔ",
+      "Hányǔ",
+      "Hànyù"
+     ],
+     "answer": "Hànyǔ",
+     "dictId": "w-hanyu"
+    },
+    {
+     "id": "hsk1-04-q3",
+     "kind": "fill-blank",
+     "promptEn": "我 ___ 中国人。",
+     "options": [
+      "是",
+      "在",
+      "哪"
+     ],
+     "answer": "是",
+     "dictId": "w-shi-3"
+    },
+    {
+     "id": "hsk1-04-q4",
+     "kind": "choose-meaning",
+     "promptEn": "我家在北京 means…",
+     "options": [
+      "My family home is in Beijing",
+      "I am from Beijing",
+      "My family is Beijing"
+     ],
+     "answer": "My family home is in Beijing",
+     "dictId": "w-zai-2"
+    },
+    {
+     "id": "hsk1-04-q5",
+     "kind": "choose-meaning",
+     "promptEn": "中文 means…",
+     "options": [
+      "the Chinese language",
+      "China",
+      "a Chinese person"
+     ],
+     "answer": "the Chinese language",
+     "dictId": "w-zhongwen"
+    }
+   ]
+  }
+ ]
+}

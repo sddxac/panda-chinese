@@ -1,0 +1,1802 @@
+{
+ "schemaVersion": 1,
+ "contentVersion": "2026-12-29-m2-batch3",
+ "lessonId": "hsk1-13",
+ "stage": "hsk1",
+ "order": 113,
+ "titleEn": "Likes, wants & can-do",
+ "titleZh": "我想去上海玩",
+ "canDoEn": "Say what you like, what you want to do, and what you can or cannot do.",
+ "newWordIds": [
+  "w-xihuan",
+  "w-xiang",
+  "w-yao",
+  "w-buyao",
+  "w-hui-2",
+  "w-neng",
+  "w-keyi",
+  "w-juede",
+  "w-ai",
+  "w-wan"
+ ],
+ "newCharIds": [
+  "喜",
+  "欢",
+  "想",
+  "要",
+  "不",
+  "会",
+  "能",
+  "可",
+  "以",
+  "觉",
+  "得",
+  "爱",
+  "玩"
+ ],
+ "grammarPointIds": [
+  "g-modal-verbs"
+ ],
+ "cultureNote": "喜欢 is everyday liking. 爱 is stronger: love for people, or passionate devotion to food and hobbies. 我爱你 is serious; for coffee, 我喜欢咖啡 or 我离不开咖啡 sounds more natural.",
+ "blocks": [
+  {
+   "id": "hsk1-13-blk-dialogue",
+   "type": "dialogue",
+   "titleEn": "Dialogue: weekend plans",
+   "sceneEn": "Friday afternoon. Anna and Li Ming plan a Saturday trip. Bonus words: 没问题 méi wèntí = no problem, 行 xíng = OK (the quick everyday yes).",
+   "sentences": [
+    {
+     "id": "hsk1-13-dlg-01",
+     "zh": "明天星期六，你想去哪里玩？",
+     "tokens": [
+      {
+       "t": "明天",
+       "dictId": "w-mingtian",
+       "pinyin": "míngtiān",
+       "gloss": "tomorrow",
+       "tone": [
+        2,
+        1
+       ]
+      },
+      {
+       "t": "星期",
+       "dictId": "w-xingqi",
+       "pinyin": "xīngqī",
+       "gloss": "week",
+       "tone": [
+        1,
+        1
+       ]
+      },
+      {
+       "t": "六",
+       "dictId": "w-liu",
+       "pinyin": "liù",
+       "gloss": "six",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "，",
+       "tone": []
+      },
+      {
+       "t": "你",
+       "dictId": "w-ni",
+       "pinyin": "nǐ",
+       "gloss": "you",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "想",
+       "dictId": "w-xiang",
+       "pinyin": "xiǎng",
+       "gloss": "to want",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "去",
+       "dictId": "w-qu",
+       "pinyin": "qù",
+       "gloss": "to go",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "哪里",
+       "dictId": "w-nali",
+       "pinyin": "nǎlǐ",
+       "gloss": "where (formal)",
+       "tone": [
+        3,
+        3
+       ]
+      },
+      {
+       "t": "玩",
+       "dictId": "w-wan",
+       "pinyin": "wán",
+       "gloss": "to play",
+       "tone": [
+        2
+       ]
+      },
+      {
+       "t": "？",
+       "tone": []
+      }
+     ],
+     "en": "Tomorrow is Saturday. Where do you want to go and have fun?",
+     "audioId": "aud-hsk1-13-dlg-01",
+     "speaker": "李明"
+    },
+    {
+     "id": "hsk1-13-dlg-02",
+     "zh": "我想去上海玩，我喜欢上海。",
+     "tokens": [
+      {
+       "t": "我",
+       "dictId": "w-wo",
+       "pinyin": "wǒ",
+       "gloss": "I",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "想",
+       "dictId": "w-xiang",
+       "pinyin": "xiǎng",
+       "gloss": "to want",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "去",
+       "dictId": "w-qu",
+       "pinyin": "qù",
+       "gloss": "to go",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "上海",
+       "pinyin": "Shànghǎi",
+       "gloss": "上海 (name)",
+       "tone": [
+        4,
+        3
+       ]
+      },
+      {
+       "t": "玩",
+       "dictId": "w-wan",
+       "pinyin": "wán",
+       "gloss": "to play",
+       "tone": [
+        2
+       ]
+      },
+      {
+       "t": "，",
+       "tone": []
+      },
+      {
+       "t": "我",
+       "dictId": "w-wo",
+       "pinyin": "wǒ",
+       "gloss": "I",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "喜欢",
+       "dictId": "w-xihuan",
+       "pinyin": "xǐhuan",
+       "gloss": "to like",
+       "tone": [
+        3,
+        0
+       ]
+      },
+      {
+       "t": "上海",
+       "pinyin": "Shànghǎi",
+       "gloss": "上海 (name)",
+       "tone": [
+        4,
+        3
+       ]
+      },
+      {
+       "t": "。",
+       "tone": []
+      }
+     ],
+     "en": "I want to go to Shanghai for fun. I like Shanghai.",
+     "audioId": "aud-hsk1-13-dlg-02",
+     "speaker": "Anna"
+    },
+    {
+     "id": "hsk1-13-dlg-03",
+     "zh": "你会开车吗？我们能开车去吗？",
+     "tokens": [
+      {
+       "t": "你",
+       "dictId": "w-ni",
+       "pinyin": "nǐ",
+       "gloss": "you",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "会",
+       "dictId": "w-hui-2",
+       "pinyin": "huì",
+       "gloss": "can",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "开车",
+       "dictId": "w-kaiche",
+       "pinyin": "kāichē",
+       "gloss": "to drive a car",
+       "tone": [
+        1,
+        1
+       ]
+      },
+      {
+       "t": "吗",
+       "dictId": "w-ma",
+       "pinyin": "ma",
+       "gloss": "question particle",
+       "tone": [
+        0
+       ]
+      },
+      {
+       "t": "？",
+       "tone": []
+      },
+      {
+       "t": "我们",
+       "dictId": "w-women",
+       "pinyin": "wǒmen",
+       "gloss": "we",
+       "tone": [
+        3,
+        0
+       ]
+      },
+      {
+       "t": "能",
+       "dictId": "w-neng",
+       "pinyin": "néng",
+       "gloss": "can",
+       "tone": [
+        2
+       ]
+      },
+      {
+       "t": "开车",
+       "dictId": "w-kaiche",
+       "pinyin": "kāichē",
+       "gloss": "to drive a car",
+       "tone": [
+        1,
+        1
+       ]
+      },
+      {
+       "t": "去",
+       "dictId": "w-qu",
+       "pinyin": "qù",
+       "gloss": "to go",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "吗",
+       "dictId": "w-ma",
+       "pinyin": "ma",
+       "gloss": "question particle",
+       "tone": [
+        0
+       ]
+      },
+      {
+       "t": "？",
+       "tone": []
+      }
+     ],
+     "en": "Can you drive? Can we drive there?",
+     "audioId": "aud-hsk1-13-dlg-03",
+     "speaker": "李明"
+    },
+    {
+     "id": "hsk1-13-dlg-04",
+     "zh": "我不会开车。可以坐火车去吗？",
+     "tokens": [
+      {
+       "t": "我",
+       "dictId": "w-wo",
+       "pinyin": "wǒ",
+       "gloss": "I",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "不",
+       "dictId": "w-bu",
+       "pinyin": "bù",
+       "gloss": "not (negation)",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "会",
+       "dictId": "w-hui-2",
+       "pinyin": "huì",
+       "gloss": "can",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "开车",
+       "dictId": "w-kaiche",
+       "pinyin": "kāichē",
+       "gloss": "to drive a car",
+       "tone": [
+        1,
+        1
+       ]
+      },
+      {
+       "t": "。",
+       "tone": []
+      },
+      {
+       "t": "可以",
+       "dictId": "w-keyi",
+       "pinyin": "kěyǐ",
+       "gloss": "can",
+       "tone": [
+        3,
+        3
+       ]
+      },
+      {
+       "t": "坐",
+       "dictId": "w-zuo",
+       "pinyin": "zuò",
+       "gloss": "to sit",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "火车",
+       "dictId": "w-huoche",
+       "pinyin": "huǒchē",
+       "gloss": "train",
+       "tone": [
+        3,
+        1
+       ]
+      },
+      {
+       "t": "去",
+       "dictId": "w-qu",
+       "pinyin": "qù",
+       "gloss": "to go",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "吗",
+       "dictId": "w-ma",
+       "pinyin": "ma",
+       "gloss": "question particle",
+       "tone": [
+        0
+       ]
+      },
+      {
+       "t": "？",
+       "tone": []
+      }
+     ],
+     "en": "I cannot drive. Can we go by train?",
+     "audioId": "aud-hsk1-13-dlg-04",
+     "speaker": "Anna"
+    },
+    {
+     "id": "hsk1-13-dlg-05",
+     "zh": "没问题，坐火车两个小时。",
+     "tokens": [
+      {
+       "t": "没问题",
+       "pinyin": "méi wèntí",
+       "gloss": "no problem (bonus word)",
+       "tone": [
+        2,
+        4,
+        2
+       ]
+      },
+      {
+       "t": "，",
+       "tone": []
+      },
+      {
+       "t": "坐",
+       "dictId": "w-zuo",
+       "pinyin": "zuò",
+       "gloss": "to sit",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "火车",
+       "dictId": "w-huoche",
+       "pinyin": "huǒchē",
+       "gloss": "train",
+       "tone": [
+        3,
+        1
+       ]
+      },
+      {
+       "t": "两",
+       "dictId": "w-liang",
+       "pinyin": "liǎng",
+       "gloss": "two (for quantities)",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "个",
+       "dictId": "w-ge-2",
+       "pinyin": "gè",
+       "gloss": "general measure word",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "小时",
+       "dictId": "w-xiaoshi",
+       "pinyin": "xiǎoshí",
+       "gloss": "hour",
+       "tone": [
+        3,
+        2
+       ]
+      },
+      {
+       "t": "。",
+       "tone": []
+      }
+     ],
+     "en": "No problem — two hours by train. (preview: 两 for quantities, lesson 21)",
+     "audioId": "aud-hsk1-13-dlg-05",
+     "speaker": "李明"
+    },
+    {
+     "id": "hsk1-13-dlg-06",
+     "zh": "我觉得坐火车很好。我想喝茶，你要茶吗？",
+     "tokens": [
+      {
+       "t": "我",
+       "dictId": "w-wo",
+       "pinyin": "wǒ",
+       "gloss": "I",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "觉得",
+       "dictId": "w-juede",
+       "pinyin": "juéde",
+       "gloss": "to think",
+       "tone": [
+        2,
+        0
+       ]
+      },
+      {
+       "t": "坐",
+       "dictId": "w-zuo",
+       "pinyin": "zuò",
+       "gloss": "to sit",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "火车",
+       "dictId": "w-huoche",
+       "pinyin": "huǒchē",
+       "gloss": "train",
+       "tone": [
+        3,
+        1
+       ]
+      },
+      {
+       "t": "很",
+       "dictId": "w-hen",
+       "pinyin": "hěn",
+       "gloss": "very",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "好",
+       "dictId": "w-hao",
+       "pinyin": "hǎo",
+       "gloss": "good",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "。",
+       "tone": []
+      },
+      {
+       "t": "我",
+       "dictId": "w-wo",
+       "pinyin": "wǒ",
+       "gloss": "I",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "想",
+       "dictId": "w-xiang",
+       "pinyin": "xiǎng",
+       "gloss": "to want",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "喝",
+       "dictId": "w-he",
+       "pinyin": "hē",
+       "gloss": "to drink",
+       "tone": [
+        1
+       ]
+      },
+      {
+       "t": "茶",
+       "dictId": "w-cha",
+       "pinyin": "chá",
+       "gloss": "tea",
+       "tone": [
+        2
+       ]
+      },
+      {
+       "t": "，",
+       "tone": []
+      },
+      {
+       "t": "你",
+       "dictId": "w-ni",
+       "pinyin": "nǐ",
+       "gloss": "you",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "要",
+       "dictId": "w-yao",
+       "pinyin": "yào",
+       "gloss": "to want",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "茶",
+       "dictId": "w-cha",
+       "pinyin": "chá",
+       "gloss": "tea",
+       "tone": [
+        2
+       ]
+      },
+      {
+       "t": "吗",
+       "dictId": "w-ma",
+       "pinyin": "ma",
+       "gloss": "question particle",
+       "tone": [
+        0
+       ]
+      },
+      {
+       "t": "？",
+       "tone": []
+      }
+     ],
+     "en": "I think going by train is great. I want some tea — do you want tea?",
+     "audioId": "aud-hsk1-13-dlg-06",
+     "speaker": "Anna"
+    },
+    {
+     "id": "hsk1-13-dlg-07",
+     "zh": "我也想喝茶，我爱喝茶。不要买贵的茶。",
+     "tokens": [
+      {
+       "t": "我",
+       "dictId": "w-wo",
+       "pinyin": "wǒ",
+       "gloss": "I",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "也",
+       "dictId": "w-ye",
+       "pinyin": "yě",
+       "gloss": "also",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "想",
+       "dictId": "w-xiang",
+       "pinyin": "xiǎng",
+       "gloss": "to want",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "喝",
+       "dictId": "w-he",
+       "pinyin": "hē",
+       "gloss": "to drink",
+       "tone": [
+        1
+       ]
+      },
+      {
+       "t": "茶",
+       "dictId": "w-cha",
+       "pinyin": "chá",
+       "gloss": "tea",
+       "tone": [
+        2
+       ]
+      },
+      {
+       "t": "，",
+       "tone": []
+      },
+      {
+       "t": "我",
+       "dictId": "w-wo",
+       "pinyin": "wǒ",
+       "gloss": "I",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "爱",
+       "dictId": "w-ai",
+       "pinyin": "ài",
+       "gloss": "to love",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "喝",
+       "dictId": "w-he",
+       "pinyin": "hē",
+       "gloss": "to drink",
+       "tone": [
+        1
+       ]
+      },
+      {
+       "t": "茶",
+       "dictId": "w-cha",
+       "pinyin": "chá",
+       "gloss": "tea",
+       "tone": [
+        2
+       ]
+      },
+      {
+       "t": "。",
+       "tone": []
+      },
+      {
+       "t": "不要",
+       "dictId": "w-buyao",
+       "pinyin": "búyào",
+       "gloss": "do not (ask somebody to not do something)",
+       "tone": [
+        2,
+        4
+       ]
+      },
+      {
+       "t": "买",
+       "dictId": "w-mai",
+       "pinyin": "mǎi",
+       "gloss": "to buy",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "贵",
+       "dictId": "w-gui",
+       "pinyin": "guì",
+       "gloss": "expensive",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "的",
+       "dictId": "w-de",
+       "pinyin": "de",
+       "gloss": "particle marking possession or attributes",
+       "tone": [
+        0
+       ]
+      },
+      {
+       "t": "茶",
+       "dictId": "w-cha",
+       "pinyin": "chá",
+       "gloss": "tea",
+       "tone": [
+        2
+       ]
+      },
+      {
+       "t": "。",
+       "tone": []
+      }
+     ],
+     "en": "I want tea too — I love tea. Do not buy expensive tea.",
+     "audioId": "aud-hsk1-13-dlg-07",
+     "speaker": "李明"
+    },
+    {
+     "id": "hsk1-13-dlg-08",
+     "zh": "行，明天见！",
+     "tokens": [
+      {
+       "t": "行",
+       "pinyin": "xíng",
+       "gloss": "OK / that works (bonus word)",
+       "tone": [
+        2
+       ]
+      },
+      {
+       "t": "，",
+       "tone": []
+      },
+      {
+       "t": "明天",
+       "dictId": "w-mingtian",
+       "pinyin": "míngtiān",
+       "gloss": "tomorrow",
+       "tone": [
+        2,
+        1
+       ]
+      },
+      {
+       "t": "见",
+       "dictId": "w-jian",
+       "pinyin": "jiàn",
+       "gloss": "to see",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "！",
+       "tone": []
+      }
+     ],
+     "en": "OK, see you tomorrow! (preview: 见 in lesson 27)",
+     "audioId": "aud-hsk1-13-dlg-08",
+     "speaker": "Anna"
+    }
+   ]
+  },
+  {
+   "id": "hsk1-13-blk-vocab",
+   "type": "vocab",
+   "titleEn": "New words",
+   "wordIds": [
+    "w-xihuan",
+    "w-xiang",
+    "w-yao",
+    "w-buyao",
+    "w-hui-2",
+    "w-neng",
+    "w-keyi",
+    "w-juede",
+    "w-ai",
+    "w-wan"
+   ]
+  },
+  {
+   "id": "hsk1-13-blk-grammar",
+   "type": "grammar",
+   "titleEn": "Grammar: 想 / 要 / 会 / 能 / 可以 — five ways to \"can\" and \"want\"",
+   "grammarPointId": "g-modal-verbs",
+   "explainEn": "想 xiǎng is want to / would like: 我想去上海. 要 yào is stronger — want, need, or be about to; in a shop 我要这个 can sound demanding, so ordering uses 来一杯 (lesson 7). 不要 búyào tells someone not to do something: 不要买咖啡. For \"can\": 会 huì is a learned skill （会开车， 会说中文）, 能 néng is being able in the situation （明天我能去）, and 可以 kěyǐ is permission or \"that works\": 可以坐火车去吗？ Agreeing to a plan, people usually just say 行 or 没问题. 觉得 juéde introduces an opinion: 我觉得上海很好. And mind 爱 ài: it is stronger than 喜欢 — love for people, or real devotion to tea.",
+   "pattern": "想 + verb (want to) · 会 + skill · 能/可以 + verb · 觉得 + opinion",
+   "examples": [
+    {
+     "id": "hsk1-13-gr-01",
+     "zh": "我想学中文。",
+     "tokens": [
+      {
+       "t": "我",
+       "dictId": "w-wo",
+       "pinyin": "wǒ",
+       "gloss": "I",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "想",
+       "dictId": "w-xiang",
+       "pinyin": "xiǎng",
+       "gloss": "to want",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "学",
+       "dictId": "w-xue",
+       "pinyin": "xué",
+       "gloss": "to learn",
+       "tone": [
+        2
+       ]
+      },
+      {
+       "t": "中文",
+       "dictId": "w-zhongwen",
+       "pinyin": "Zhōngwén",
+       "gloss": "Chinese (the language, written)",
+       "tone": [
+        1,
+        2
+       ]
+      },
+      {
+       "t": "。",
+       "tone": []
+      }
+     ],
+     "en": "I want to learn Chinese. (preview: 学 in lesson 24)",
+     "audioId": "aud-hsk1-13-gr-01"
+    },
+    {
+     "id": "hsk1-13-gr-02",
+     "zh": "你会写吗？",
+     "tokens": [
+      {
+       "t": "你",
+       "dictId": "w-ni",
+       "pinyin": "nǐ",
+       "gloss": "you",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "会",
+       "dictId": "w-hui-2",
+       "pinyin": "huì",
+       "gloss": "can",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "写",
+       "dictId": "w-xie-2",
+       "pinyin": "xiě",
+       "gloss": "to write",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "吗",
+       "dictId": "w-ma",
+       "pinyin": "ma",
+       "gloss": "question particle",
+       "tone": [
+        0
+       ]
+      },
+      {
+       "t": "？",
+       "tone": []
+      }
+     ],
+     "en": "Can you write (characters)?",
+     "audioId": "aud-hsk1-13-gr-02"
+    },
+    {
+     "id": "hsk1-13-gr-03",
+     "zh": "我觉得上海很好。",
+     "tokens": [
+      {
+       "t": "我",
+       "dictId": "w-wo",
+       "pinyin": "wǒ",
+       "gloss": "I",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "觉得",
+       "dictId": "w-juede",
+       "pinyin": "juéde",
+       "gloss": "to think",
+       "tone": [
+        2,
+        0
+       ]
+      },
+      {
+       "t": "上海",
+       "pinyin": "Shànghǎi",
+       "gloss": "上海 (name)",
+       "tone": [
+        4,
+        3
+       ]
+      },
+      {
+       "t": "很",
+       "dictId": "w-hen",
+       "pinyin": "hěn",
+       "gloss": "very",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "好",
+       "dictId": "w-hao",
+       "pinyin": "hǎo",
+       "gloss": "good",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "。",
+       "tone": []
+      }
+     ],
+     "en": "I think Shanghai is great.",
+     "audioId": "aud-hsk1-13-gr-03"
+    }
+   ],
+   "items": [
+    {
+     "id": "hsk1-13-gr-d1",
+     "kind": "fill-blank",
+     "promptEn": "我不会开车，我们坐火车去， ___ 吗？(Can we go by train?)",
+     "options": [
+      "可以",
+      "喜欢",
+      "觉得"
+     ],
+     "answer": "可以",
+     "dictId": "w-keyi",
+     "explainEn": "可以 asks permission / whether something works."
+    },
+    {
+     "id": "hsk1-13-gr-d2",
+     "kind": "choose-meaning",
+     "promptEn": "不要买咖啡 means…",
+     "options": [
+      "Do not buy coffee",
+      "I do not like coffee",
+      "Coffee is not expensive"
+     ],
+     "answer": "Do not buy coffee",
+     "dictId": "w-buyao"
+    }
+   ]
+  },
+  {
+   "id": "hsk1-13-blk-listening",
+   "type": "listening",
+   "titleEn": "Listening",
+   "items": [
+    {
+     "id": "hsk1-13-l1",
+     "kind": "choose-meaning",
+     "promptEn": "Where does she want to go?",
+     "options": [
+      "Shanghai",
+      "Beijing",
+      "the university"
+     ],
+     "answer": "Shanghai",
+     "dictId": "w-xiang",
+     "sentence": {
+      "id": "hsk1-13-ls-01",
+      "zh": "我想去上海玩。",
+      "tokens": [
+       {
+        "t": "我",
+        "dictId": "w-wo",
+        "pinyin": "wǒ",
+        "gloss": "I",
+        "tone": [
+         3
+        ]
+       },
+       {
+        "t": "想",
+        "dictId": "w-xiang",
+        "pinyin": "xiǎng",
+        "gloss": "to want",
+        "tone": [
+         3
+        ]
+       },
+       {
+        "t": "去",
+        "dictId": "w-qu",
+        "pinyin": "qù",
+        "gloss": "to go",
+        "tone": [
+         4
+        ]
+       },
+       {
+        "t": "上海",
+        "pinyin": "Shànghǎi",
+        "gloss": "上海 (name)",
+        "tone": [
+         4,
+         3
+        ]
+       },
+       {
+        "t": "玩",
+        "dictId": "w-wan",
+        "pinyin": "wán",
+        "gloss": "to play",
+        "tone": [
+         2
+        ]
+       },
+       {
+        "t": "。",
+        "tone": []
+       }
+      ],
+      "en": "I want to go to Shanghai for fun.",
+      "audioId": "aud-hsk1-13-ls-01",
+      "speaker": "Anna"
+     }
+    },
+    {
+     "id": "hsk1-13-l2",
+     "kind": "choose-meaning",
+     "promptEn": "Can she drive?",
+     "options": [
+      "No, she cannot drive",
+      "Yes, she can drive",
+      "She does not like cars"
+     ],
+     "answer": "No, she cannot drive",
+     "dictId": "w-hui-2",
+     "sentence": {
+      "id": "hsk1-13-ls-02",
+      "zh": "我不会开车。",
+      "tokens": [
+       {
+        "t": "我",
+        "dictId": "w-wo",
+        "pinyin": "wǒ",
+        "gloss": "I",
+        "tone": [
+         3
+        ]
+       },
+       {
+        "t": "不",
+        "dictId": "w-bu",
+        "pinyin": "bù",
+        "gloss": "not (negation)",
+        "tone": [
+         4
+        ]
+       },
+       {
+        "t": "会",
+        "dictId": "w-hui-2",
+        "pinyin": "huì",
+        "gloss": "can",
+        "tone": [
+         4
+        ]
+       },
+       {
+        "t": "开车",
+        "dictId": "w-kaiche",
+        "pinyin": "kāichē",
+        "gloss": "to drive a car",
+        "tone": [
+         1,
+         1
+        ]
+       },
+       {
+        "t": "。",
+        "tone": []
+       }
+      ],
+      "en": "I cannot drive.",
+      "audioId": "aud-hsk1-13-ls-02",
+      "speaker": "Anna"
+     }
+    },
+    {
+     "id": "hsk1-13-l3",
+     "kind": "choose-meaning",
+     "promptEn": "What does he love?",
+     "options": [
+      "tea",
+      "coffee",
+      "trains"
+     ],
+     "answer": "tea",
+     "dictId": "w-ai",
+     "sentence": {
+      "id": "hsk1-13-ls-03",
+      "zh": "我爱喝茶。",
+      "tokens": [
+       {
+        "t": "我",
+        "dictId": "w-wo",
+        "pinyin": "wǒ",
+        "gloss": "I",
+        "tone": [
+         3
+        ]
+       },
+       {
+        "t": "爱",
+        "dictId": "w-ai",
+        "pinyin": "ài",
+        "gloss": "to love",
+        "tone": [
+         4
+        ]
+       },
+       {
+        "t": "喝",
+        "dictId": "w-he",
+        "pinyin": "hē",
+        "gloss": "to drink",
+        "tone": [
+         1
+        ]
+       },
+       {
+        "t": "茶",
+        "dictId": "w-cha",
+        "pinyin": "chá",
+        "gloss": "tea",
+        "tone": [
+         2
+        ]
+       },
+       {
+        "t": "。",
+        "tone": []
+       }
+      ],
+      "en": "I love tea.",
+      "audioId": "aud-hsk1-13-ls-03",
+      "speaker": "李明"
+     }
+    }
+   ]
+  },
+  {
+   "id": "hsk1-13-blk-speaking",
+   "type": "speaking",
+   "titleEn": "Speaking: shadow and compare",
+   "sentenceIds": [
+    "hsk1-13-dlg-02",
+    "hsk1-13-dlg-04"
+   ]
+  },
+  {
+   "id": "hsk1-13-blk-roleplay",
+   "type": "roleplay",
+   "titleEn": "Roleplay: make a plan",
+   "sceneEn": "Li Ming asks where you want to go on Saturday, then whether you can drive. You want Shanghai, by train.",
+   "startNodeId": "n1",
+   "nodes": [
+    {
+     "id": "n1",
+     "speaker": "npc",
+     "sentence": {
+      "id": "hsk1-13-rp-01",
+      "zh": "明天你想去哪里玩？",
+      "tokens": [
+       {
+        "t": "明天",
+        "dictId": "w-mingtian",
+        "pinyin": "míngtiān",
+        "gloss": "tomorrow",
+        "tone": [
+         2,
+         1
+        ]
+       },
+       {
+        "t": "你",
+        "dictId": "w-ni",
+        "pinyin": "nǐ",
+        "gloss": "you",
+        "tone": [
+         3
+        ]
+       },
+       {
+        "t": "想",
+        "dictId": "w-xiang",
+        "pinyin": "xiǎng",
+        "gloss": "to want",
+        "tone": [
+         3
+        ]
+       },
+       {
+        "t": "去",
+        "dictId": "w-qu",
+        "pinyin": "qù",
+        "gloss": "to go",
+        "tone": [
+         4
+        ]
+       },
+       {
+        "t": "哪里",
+        "dictId": "w-nali",
+        "pinyin": "nǎlǐ",
+        "gloss": "where (formal)",
+        "tone": [
+         3,
+         3
+        ]
+       },
+       {
+        "t": "玩",
+        "dictId": "w-wan",
+        "pinyin": "wán",
+        "gloss": "to play",
+        "tone": [
+         2
+        ]
+       },
+       {
+        "t": "？",
+        "tone": []
+       }
+      ],
+      "en": "Where do you want to go tomorrow?",
+      "audioId": "aud-hsk1-13-rp-01",
+      "speaker": "李明"
+     },
+     "next": "n2"
+    },
+    {
+     "id": "n2",
+     "speaker": "learner",
+     "promptEn": "Say you want to go to Shanghai for fun.",
+     "speakMode": "choice-then-record",
+     "choices": [
+      {
+       "id": "c1",
+       "correct": true,
+       "feedbackEn": "想去上海玩 — want, go, place, fun. In that order.",
+       "next": "n3",
+       "sentence": {
+        "id": "hsk1-13-rp-02",
+        "zh": "我想去上海玩。",
+        "tokens": [
+         {
+          "t": "我",
+          "dictId": "w-wo",
+          "pinyin": "wǒ",
+          "gloss": "I",
+          "tone": [
+           3
+          ]
+         },
+         {
+          "t": "想",
+          "dictId": "w-xiang",
+          "pinyin": "xiǎng",
+          "gloss": "to want",
+          "tone": [
+           3
+          ]
+         },
+         {
+          "t": "去",
+          "dictId": "w-qu",
+          "pinyin": "qù",
+          "gloss": "to go",
+          "tone": [
+           4
+          ]
+         },
+         {
+          "t": "上海",
+          "pinyin": "Shànghǎi",
+          "gloss": "上海 (name)",
+          "tone": [
+           4,
+           3
+          ]
+         },
+         {
+          "t": "玩",
+          "dictId": "w-wan",
+          "pinyin": "wán",
+          "gloss": "to play",
+          "tone": [
+           2
+          ]
+         },
+         {
+          "t": "。",
+          "tone": []
+         }
+        ],
+        "en": "I want to go to Shanghai for fun.",
+        "audioId": "aud-hsk1-13-rp-02",
+        "speaker": "Anna"
+       }
+      },
+      {
+       "id": "c2",
+       "correct": false,
+       "feedbackEn": "我想上海去玩 sends Shanghai off on the trip instead of you. Destination after 去: 想去上海玩.",
+       "next": "n2",
+       "sentence": {
+        "id": "hsk1-13-rp-03",
+        "zh": "我想上海去玩。",
+        "tokens": [
+         {
+          "t": "我",
+          "dictId": "w-wo",
+          "pinyin": "wǒ",
+          "gloss": "I",
+          "tone": [
+           3
+          ]
+         },
+         {
+          "t": "想",
+          "dictId": "w-xiang",
+          "pinyin": "xiǎng",
+          "gloss": "to want",
+          "tone": [
+           3
+          ]
+         },
+         {
+          "t": "上海",
+          "pinyin": "Shànghǎi",
+          "gloss": "上海 (name)",
+          "tone": [
+           4,
+           3
+          ]
+         },
+         {
+          "t": "去",
+          "dictId": "w-qu",
+          "pinyin": "qù",
+          "gloss": "to go",
+          "tone": [
+           4
+          ]
+         },
+         {
+          "t": "玩",
+          "dictId": "w-wan",
+          "pinyin": "wán",
+          "gloss": "to play",
+          "tone": [
+           2
+          ]
+         },
+         {
+          "t": "。",
+          "tone": []
+         }
+        ],
+        "en": "(word order error)",
+        "audioId": "aud-hsk1-13-rp-03",
+        "speaker": "Anna"
+       }
+      }
+     ]
+    },
+    {
+     "id": "n3",
+     "speaker": "npc",
+     "sentence": {
+      "id": "hsk1-13-rp-04",
+      "zh": "你会开车吗？",
+      "tokens": [
+       {
+        "t": "你",
+        "dictId": "w-ni",
+        "pinyin": "nǐ",
+        "gloss": "you",
+        "tone": [
+         3
+        ]
+       },
+       {
+        "t": "会",
+        "dictId": "w-hui-2",
+        "pinyin": "huì",
+        "gloss": "can",
+        "tone": [
+         4
+        ]
+       },
+       {
+        "t": "开车",
+        "dictId": "w-kaiche",
+        "pinyin": "kāichē",
+        "gloss": "to drive a car",
+        "tone": [
+         1,
+         1
+        ]
+       },
+       {
+        "t": "吗",
+        "dictId": "w-ma",
+        "pinyin": "ma",
+        "gloss": "question particle",
+        "tone": [
+         0
+        ]
+       },
+       {
+        "t": "？",
+        "tone": []
+       }
+      ],
+      "en": "Can you drive?",
+      "audioId": "aud-hsk1-13-rp-04",
+      "speaker": "李明"
+     },
+     "next": "n4"
+    },
+    {
+     "id": "n4",
+     "speaker": "learner",
+     "promptEn": "Say you cannot drive, and suggest the train.",
+     "speakMode": "choice-then-record",
+     "choices": [
+      {
+       "id": "c1",
+       "correct": true,
+       "feedbackEn": "不会 for the skill you do not have, 可以吗 for the suggestion. Exactly right.",
+       "next": "end",
+       "sentence": {
+        "id": "hsk1-13-rp-05",
+        "zh": "我不会开车。我们坐火车去，可以吗？",
+        "tokens": [
+         {
+          "t": "我",
+          "dictId": "w-wo",
+          "pinyin": "wǒ",
+          "gloss": "I",
+          "tone": [
+           3
+          ]
+         },
+         {
+          "t": "不",
+          "dictId": "w-bu",
+          "pinyin": "bù",
+          "gloss": "not (negation)",
+          "tone": [
+           4
+          ]
+         },
+         {
+          "t": "会",
+          "dictId": "w-hui-2",
+          "pinyin": "huì",
+          "gloss": "can",
+          "tone": [
+           4
+          ]
+         },
+         {
+          "t": "开车",
+          "dictId": "w-kaiche",
+          "pinyin": "kāichē",
+          "gloss": "to drive a car",
+          "tone": [
+           1,
+           1
+          ]
+         },
+         {
+          "t": "。",
+          "tone": []
+         },
+         {
+          "t": "我们",
+          "dictId": "w-women",
+          "pinyin": "wǒmen",
+          "gloss": "we",
+          "tone": [
+           3,
+           0
+          ]
+         },
+         {
+          "t": "坐",
+          "dictId": "w-zuo",
+          "pinyin": "zuò",
+          "gloss": "to sit",
+          "tone": [
+           4
+          ]
+         },
+         {
+          "t": "火车",
+          "dictId": "w-huoche",
+          "pinyin": "huǒchē",
+          "gloss": "train",
+          "tone": [
+           3,
+           1
+          ]
+         },
+         {
+          "t": "去",
+          "dictId": "w-qu",
+          "pinyin": "qù",
+          "gloss": "to go",
+          "tone": [
+           4
+          ]
+         },
+         {
+          "t": "，",
+          "tone": []
+         },
+         {
+          "t": "可以",
+          "dictId": "w-keyi",
+          "pinyin": "kěyǐ",
+          "gloss": "can",
+          "tone": [
+           3,
+           3
+          ]
+         },
+         {
+          "t": "吗",
+          "dictId": "w-ma",
+          "pinyin": "ma",
+          "gloss": "question particle",
+          "tone": [
+           0
+          ]
+         },
+         {
+          "t": "？",
+          "tone": []
+         }
+        ],
+        "en": "I cannot drive. Can we go by train?",
+        "audioId": "aud-hsk1-13-rp-05",
+        "speaker": "Anna"
+       }
+      },
+      {
+       "id": "c2",
+       "correct": false,
+       "feedbackEn": "我开车会 parks 会 at the end like a trailer. Skills go 会 + verb: 我会开车 — or in your case, 我不会开车.",
+       "next": "n4",
+       "sentence": {
+        "id": "hsk1-13-rp-06",
+        "zh": "我开车会。",
+        "tokens": [
+         {
+          "t": "我",
+          "dictId": "w-wo",
+          "pinyin": "wǒ",
+          "gloss": "I",
+          "tone": [
+           3
+          ]
+         },
+         {
+          "t": "开车",
+          "dictId": "w-kaiche",
+          "pinyin": "kāichē",
+          "gloss": "to drive a car",
+          "tone": [
+           1,
+           1
+          ]
+         },
+         {
+          "t": "会",
+          "dictId": "w-hui-2",
+          "pinyin": "huì",
+          "gloss": "can",
+          "tone": [
+           4
+          ]
+         },
+         {
+          "t": "。",
+          "tone": []
+         }
+        ],
+        "en": "(word order error)",
+        "audioId": "aud-hsk1-13-rp-06",
+        "speaker": "Anna"
+       }
+      }
+     ]
+    },
+    {
+     "id": "end",
+     "speaker": "system",
+     "summaryEn": "You made a weekend plan — 想 for wanting, 会 for skills, 可以 for \"that works\"."
+    }
+   ]
+  },
+  {
+   "id": "hsk1-13-blk-writing",
+   "type": "writing",
+   "titleEn": "Writing: stroke order (optional)",
+   "charIds": [
+    "想",
+    "爱",
+    "玩",
+    "会"
+   ],
+   "mode": "trace"
+  },
+  {
+   "id": "hsk1-13-blk-quiz",
+   "type": "quiz",
+   "titleEn": "Lesson check",
+   "items": [
+    {
+     "id": "hsk1-13-q1",
+     "kind": "choose-meaning",
+     "promptEn": "喜欢 means…",
+     "options": [
+      "to like",
+      "to want",
+      "to think"
+     ],
+     "answer": "to like",
+     "dictId": "w-xihuan"
+    },
+    {
+     "id": "hsk1-13-q2",
+     "kind": "choose-pinyin",
+     "promptEn": "觉得 (to think / feel) is pronounced…",
+     "options": [
+      "juéde",
+      "juěde",
+      "xuéde"
+     ],
+     "answer": "juéde",
+     "dictId": "w-juede"
+    },
+    {
+     "id": "hsk1-13-q3",
+     "kind": "fill-blank",
+     "promptEn": "我 ___ 开车。(I can drive — a learned skill.)",
+     "options": [
+      "会",
+      "想",
+      "爱"
+     ],
+     "answer": "会",
+     "dictId": "w-hui-2"
+    },
+    {
+     "id": "hsk1-13-q4",
+     "kind": "choose-meaning",
+     "promptEn": "可以坐火车去吗？ asks…",
+     "options": [
+      "Can we go by train?",
+      "Do you like trains?",
+      "Where is the train?"
+     ],
+     "answer": "Can we go by train?",
+     "dictId": "w-keyi"
+    },
+    {
+     "id": "hsk1-13-q5",
+     "kind": "choose-meaning",
+     "promptEn": "不要 means…",
+     "options": [
+      "do not (do something)",
+      "do not like",
+      "cannot"
+     ],
+     "answer": "do not (do something)",
+     "dictId": "w-buyao"
+    }
+   ]
+  }
+ ]
+}

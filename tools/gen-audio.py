@@ -129,10 +129,16 @@ def est_bytes(seconds: float) -> int:
 
 
 def summarize(planned: list[dict]) -> dict:
+    # Lesson group label reflects the lessons actually present (M2: 1-30);
+    # totals are the actual planned entries, no extrapolation.
+    lesson_nums = sorted({int(m.group(1)) for p in planned
+                          if (m := re.match(r"aud-hsk1-(\d+)-", p["audioId"]))})
+    lesson_key = (f"hsk1 lessons {lesson_nums[0]}-{lesson_nums[-1]}"
+                  if lesson_nums else "hsk1 lessons")
     groups: dict[str, list[dict]] = {}
     for p in planned:
         key = ("dictionary words" if is_word(p["audioId"])
-               else "stage0" if "-stage0-" in p["audioId"] else "hsk1 lessons 1-3")
+               else "stage0" if "-stage0-" in p["audioId"] else lesson_key)
         groups.setdefault(key, []).append(p)
     out = {}
     for key, items in groups.items():
@@ -141,17 +147,13 @@ def summarize(planned: list[dict]) -> dict:
                     "chars": sum(len(p["text"]) for p in items),
                     "estSeconds": round(secs, 1),
                     "estMB": round(sum(est_bytes(est_seconds(p["text"])) for p in items) / 1e6, 2)}
-    # Extrapolate 30 lessons: scale the 3 authored lessons x10.
-    lesson = out.get("hsk1 lessons 1-3", {"clips": 0, "estSeconds": 0, "estMB": 0})
-    total_clips = (out.get("dictionary words", {}).get("clips", 0)
-                   + out.get("stage0", {}).get("clips", 0) + lesson["clips"] * 10)
-    total_secs = (out.get("dictionary words", {}).get("estSeconds", 0)
-                  + out.get("stage0", {}).get("estSeconds", 0) + lesson["estSeconds"] * 10)
-    total_mb = (out.get("dictionary words", {}).get("estMB", 0)
-                + out.get("stage0", {}).get("estMB", 0) + lesson["estMB"] * 10)
-    out["FULL 30-lesson estimate"] = {
-        "clips": total_clips, "estSeconds": round(total_secs),
-        "estMinutes": round(total_secs / 60, 1), "estMB": round(total_mb, 1)}
+    total_secs = sum(s["estSeconds"] for s in out.values())
+    out["TOTAL (actual planned entries)"] = {
+        "clips": sum(s["clips"] for s in out.values()),
+        "chars": sum(s["chars"] for s in out.values()),
+        "estSeconds": round(total_secs),
+        "estMinutes": round(total_secs / 60, 1),
+        "estMB": round(sum(s["estMB"] for s in out.values()), 1)}
     return out
 
 

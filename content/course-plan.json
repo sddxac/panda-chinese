@@ -1,8 +1,8 @@
 {
  "schemaVersion": 1,
- "contentVersion": "2026-12-29-m1.3",
+ "contentVersion": "2026-12-29-m2-batch3",
  "standard": "HSK 3.0 (2025 syllabus), level 1: 300 words",
- "note": "Allocation draft for M2 batch production. Lessons 1-3 are authored; 4-30 are planned themes with fixed word sets.",
+ "note": "Allocation for M2 batch production. All 30 lessons are authored (M2 batch 1: L4-L12, batch 2: L13-L21, batch 3: L22-L30).",
  "lessons": [
   {
    "lessonId": "hsk1-01",
@@ -118,7 +118,7 @@
    "lessonId": "hsk1-04",
    "order": 4,
    "titleEn": "Where are you from?",
-   "status": "planned",
+   "status": "authored",
    "wordIds": [
     "w-zhongguo",
     "w-zhongwen",
@@ -148,7 +148,7 @@
    "lessonId": "hsk1-05",
    "order": 5,
    "titleEn": "Days & dates",
-   "status": "planned",
+   "status": "authored",
    "wordIds": [
     "w-jintian",
     "w-mingtian",
@@ -180,7 +180,7 @@
    "lessonId": "hsk1-06",
    "order": 6,
    "titleEn": "What time is it?",
-   "status": "planned",
+   "status": "authored",
    "wordIds": [
     "w-dian",
     "w-fen",
@@ -212,7 +212,7 @@
    "lessonId": "hsk1-07",
    "order": 7,
    "titleEn": "Food & drink basics",
-   "status": "planned",
+   "status": "authored",
    "wordIds": [
     "w-chi",
     "w-he",
@@ -244,7 +244,7 @@
    "lessonId": "hsk1-08",
    "order": 8,
    "titleEn": "Restaurant & shopping",
-   "status": "planned",
+   "status": "authored",
    "wordIds": [
     "w-cai",
     "w-haochi",
@@ -276,7 +276,7 @@
    "lessonId": "hsk1-09",
    "order": 9,
    "titleEn": "Getting around",
-   "status": "planned",
+   "status": "authored",
    "wordIds": [
     "w-qu",
     "w-lai",
@@ -306,7 +306,7 @@
    "lessonId": "hsk1-10",
    "order": 10,
    "titleEn": "Places around town",
-   "status": "planned",
+   "status": "authored",
    "wordIds": [
     "w-fangjian",
     "w-zhuozi",
@@ -332,7 +332,7 @@
    "lessonId": "hsk1-11",
    "order": 11,
    "titleEn": "People in your life",
-   "status": "planned",
+   "status": "authored",
    "wordIds": [
     "w-pengyou",
     "w-tongxue",
@@ -364,7 +364,7 @@
    "lessonId": "hsk1-12",
    "order": 12,
    "titleEn": "Work & study",
-   "status": "planned",
+   "status": "authored",
    "wordIds": [
     "w-gongzuo",
     "w-gongsi",
@@ -394,7 +394,7 @@
    "lessonId": "hsk1-13",
    "order": 13,
    "titleEn": "Likes, wants & can-do",
-   "status": "planned",
+   "status": "authored",
    "wordIds": [
     "w-xihuan",
     "w-xiang",
@@ -424,7 +424,7 @@
    "lessonId": "hsk1-14",
    "order": 14,
    "titleEn": "Weather, health & rest",
-   "status": "planned",
+   "status": "authored",
    "wordIds": [
     "w-tianqi",
     "w-leng",
@@ -454,7 +454,7 @@
    "lessonId": "hsk1-15",
    "order": 15,
    "titleEn": "Home life",
-   "status": "planned",
+   "status": "authored",
    "wordIds": [
     "w-erzi",
     "w-nver",
@@ -484,7 +484,7 @@
    "lessonId": "hsk1-16",
    "order": 16,
    "titleEn": "Asking questions",
-   "status": "planned",
+   "status": "authored",
    "wordIds": [
     "w-sheishu",
     "w-nage",
@@ -512,7 +512,7 @@
    "lessonId": "hsk1-17",
    "order": 17,
    "titleEn": "Saying no & small words",
-   "status": "planned",
+   "status": "authored",
    "wordIds": [
     "w-bu",
     "w-meiyou",
@@ -540,7 +540,7 @@
    "lessonId": "hsk1-18",
    "order": 18,
    "titleEn": "Describing things",
-   "status": "planned",
+   "status": "authored",
    "wordIds": [
     "w-da",
     "w-xiao",
@@ -568,7 +568,7 @@
    "lessonId": "hsk1-19",
    "order": 19,
    "titleEn": "Polite phrases & phone calls",
-   "status": "planned",
+   "status": "authored",
    "wordIds": [
     "w-qing",
     "w-wei",
@@ -596,7 +596,7 @@
    "lessonId": "hsk1-20",
    "order": 20,
    "titleEn": "Tech, film & music",
-   "status": "planned",
+   "status": "authored",
    "wordIds": [
     "w-diannao",
     "w-dianshi",
@@ -630,7 +630,7 @@
    "lessonId": "hsk1-21",
    "order": 21,
    "titleEn": "This, that & measure words",
-   "status": "planned",
+   "status": "authored",
    "wordIds": [
     "w-zhege",
     "w-nage-2",
@@ -660,7 +660,7 @@
    "lessonId": "hsk1-22",
    "order": 22,
    "titleEn": "Position & direction",
-   "status": "planned",
+   "status": "authored",
    "wordIds": [
     "w-shang",
     "w-xia",
@@ -686,7 +686,7 @@
    "lessonId": "hsk1-23",
    "order": 23,
    "titleEn": "Daily routine & meals",
-   "status": "planned",
+   "status": "authored",
    "wordIds": [
     "w-zao",
     "w-zaofan",
@@ -714,7 +714,7 @@
    "lessonId": "hsk1-24",
    "order": 24,
    "titleEn": "School life",
-   "status": "planned",
+   "status": "authored",
    "wordIds": [
     "w-xiaoxue",
     "w-xiaoxuesheng",
@@ -746,7 +746,7 @@
    "lessonId": "hsk1-25",
    "order": 25,
    "titleEn": "He, she, they",
-   "status": "planned",
+   "status": "authored",
    "wordIds": [
     "w-ta",
     "w-ta-3",
@@ -776,7 +776,7 @@
    "lessonId": "hsk1-26",
    "order": 26,
    "titleEn": "Supermarket & finding things",
-   "status": "planned",
+   "status": "authored",
    "wordIds": [
     "w-chaoshi",
     "w-niunai",
@@ -810,7 +810,7 @@
    "lessonId": "hsk1-27",
    "order": 27,
    "titleEn": "And, also & giving",
-   "status": "planned",
+   "status": "authored",
    "wordIds": [
     "w-he-2",
     "w-dui",
@@ -834,7 +834,7 @@
    "lessonId": "hsk1-28",
    "order": 28,
    "titleEn": "A little, some, half",
-   "status": "planned",
+   "status": "authored",
    "wordIds": [
     "w-yiban",
     "w-youde",
@@ -858,7 +858,7 @@
    "lessonId": "hsk1-29",
    "order": 29,
    "titleEn": "Time words & ordinals",
-   "status": "planned",
+   "status": "authored",
    "wordIds": [
     "w-shihou",
     "w-ri",
@@ -884,7 +884,7 @@
    "lessonId": "hsk1-30",
    "order": 30,
    "titleEn": "Here, there & survival review",
-   "status": "planned",
+   "status": "authored",
    "wordIds": [
     "w-nar",
     "w-zher",

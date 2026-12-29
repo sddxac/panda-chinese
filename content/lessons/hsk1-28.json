@@ -1,0 +1,1779 @@
+{
+ "schemaVersion": 1,
+ "contentVersion": "2026-12-29-m2-batch3",
+ "lessonId": "hsk1-28",
+ "stage": "hsk1",
+ "order": 128,
+ "titleEn": "A little, some, half",
+ "titleZh": "我有点儿累",
+ "canDoEn": "Say a bit, some and half, and soften requests with 一下.",
+ "newWordIds": [
+  "w-yiban",
+  "w-youde",
+  "w-youdianr",
+  "w-youxie",
+  "w-yixie",
+  "w-yidianr",
+  "w-yixia"
+ ],
+ "newCharIds": [
+  "一",
+  "半",
+  "有",
+  "的",
+  "点",
+  "儿",
+  "些",
+  "下"
+ ],
+ "grammarPointIds": [
+  "g-youdianr-yidianr"
+ ],
+ "cultureNote": "有点儿 usually precedes adjectives with a slightly negative feel: 有点累, a bit tired. 一点儿 follows verbs or comparatives: 慢一点儿. Swapping them is a classic learner tell.",
+ "blocks": [
+  {
+   "id": "hsk1-28-blk-dialogue",
+   "type": "dialogue",
+   "titleEn": "Dialogue: tired, hungry, sharing",
+   "sceneEn": "After work, Anna and Li Ming share dumplings. Bonus words: 累 lèi = tired, 慢 màn = slow.",
+   "sentences": [
+    {
+     "id": "hsk1-28-dlg-01",
+     "zh": "Anna，你今天累吗？",
+     "tokens": [
+      {
+       "t": "Anna",
+       "pinyin": "Anna",
+       "gloss": "Anna (name)",
+       "tone": [
+        0,
+        0,
+        0,
+        0
+       ]
+      },
+      {
+       "t": "，",
+       "tone": []
+      },
+      {
+       "t": "你",
+       "dictId": "w-ni",
+       "pinyin": "nǐ",
+       "gloss": "you",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "今天",
+       "dictId": "w-jintian",
+       "pinyin": "jīntiān",
+       "gloss": "today",
+       "tone": [
+        1,
+        1
+       ]
+      },
+      {
+       "t": "累",
+       "pinyin": "lèi",
+       "gloss": "tired (bonus word)",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "吗",
+       "dictId": "w-ma",
+       "pinyin": "ma",
+       "gloss": "question particle",
+       "tone": [
+        0
+       ]
+      },
+      {
+       "t": "？",
+       "tone": []
+      }
+     ],
+     "en": "Anna, are you tired today?",
+     "audioId": "aud-hsk1-28-dlg-01",
+     "speaker": "李明"
+    },
+    {
+     "id": "hsk1-28-dlg-02",
+     "zh": "我有点儿累。我想休息一下。",
+     "tokens": [
+      {
+       "t": "我",
+       "dictId": "w-wo",
+       "pinyin": "wǒ",
+       "gloss": "I",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "有点儿",
+       "dictId": "w-youdianr",
+       "pinyin": "yǒudiǎnr",
+       "gloss": "a bit",
+       "tone": [
+        3,
+        3,
+        0
+       ]
+      },
+      {
+       "t": "累",
+       "pinyin": "lèi",
+       "gloss": "tired (bonus word)",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "。",
+       "tone": []
+      },
+      {
+       "t": "我",
+       "dictId": "w-wo",
+       "pinyin": "wǒ",
+       "gloss": "I",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "想",
+       "dictId": "w-xiang",
+       "pinyin": "xiǎng",
+       "gloss": "to want",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "休息",
+       "dictId": "w-xiuxi",
+       "pinyin": "xiūxi",
+       "gloss": "to rest",
+       "tone": [
+        1,
+        0
+       ]
+      },
+      {
+       "t": "一下",
+       "dictId": "w-yixia",
+       "pinyin": "yíxià",
+       "gloss": "once",
+       "tone": [
+        2,
+        4
+       ]
+      },
+      {
+       "t": "。",
+       "tone": []
+      }
+     ],
+     "en": "I am a bit tired. I want to rest a little.",
+     "audioId": "aud-hsk1-28-dlg-02",
+     "speaker": "Anna"
+    },
+    {
+     "id": "hsk1-28-dlg-03",
+     "zh": "我们吃一些饺子，好吗？",
+     "tokens": [
+      {
+       "t": "我们",
+       "dictId": "w-women",
+       "pinyin": "wǒmen",
+       "gloss": "we",
+       "tone": [
+        3,
+        0
+       ]
+      },
+      {
+       "t": "吃",
+       "dictId": "w-chi",
+       "pinyin": "chī",
+       "gloss": "to eat",
+       "tone": [
+        1
+       ]
+      },
+      {
+       "t": "一些",
+       "dictId": "w-yixie",
+       "pinyin": "yìxiē",
+       "gloss": "some",
+       "tone": [
+        4,
+        1
+       ]
+      },
+      {
+       "t": "饺子",
+       "dictId": "w-jiaozi",
+       "pinyin": "jiǎozi",
+       "gloss": "dumpling (jiǎozi)",
+       "tone": [
+        3,
+        0
+       ]
+      },
+      {
+       "t": "，",
+       "tone": []
+      },
+      {
+       "t": "好",
+       "dictId": "w-hao",
+       "pinyin": "hǎo",
+       "gloss": "good",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "吗",
+       "dictId": "w-ma",
+       "pinyin": "ma",
+       "gloss": "question particle",
+       "tone": [
+        0
+       ]
+      },
+      {
+       "t": "？",
+       "tone": []
+      }
+     ],
+     "en": "Shall we eat some dumplings?",
+     "audioId": "aud-hsk1-28-dlg-03",
+     "speaker": "李明"
+    },
+    {
+     "id": "hsk1-28-dlg-04",
+     "zh": "好。有些菜很好吃，有些不好吃。",
+     "tokens": [
+      {
+       "t": "好",
+       "dictId": "w-hao",
+       "pinyin": "hǎo",
+       "gloss": "good",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "。",
+       "tone": []
+      },
+      {
+       "t": "有些",
+       "dictId": "w-youxie",
+       "pinyin": "yǒuxiē",
+       "gloss": "some",
+       "tone": [
+        3,
+        1
+       ]
+      },
+      {
+       "t": "菜",
+       "dictId": "w-cai",
+       "pinyin": "cài",
+       "gloss": "dish",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "很",
+       "dictId": "w-hen",
+       "pinyin": "hěn",
+       "gloss": "very",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "好吃",
+       "dictId": "w-haochi",
+       "pinyin": "hǎochī",
+       "gloss": "tasty",
+       "tone": [
+        3,
+        1
+       ]
+      },
+      {
+       "t": "，",
+       "tone": []
+      },
+      {
+       "t": "有些",
+       "dictId": "w-youxie",
+       "pinyin": "yǒuxiē",
+       "gloss": "some",
+       "tone": [
+        3,
+        1
+       ]
+      },
+      {
+       "t": "不",
+       "dictId": "w-bu",
+       "pinyin": "bù",
+       "gloss": "not (negation)",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "好吃",
+       "dictId": "w-haochi",
+       "pinyin": "hǎochī",
+       "gloss": "tasty",
+       "tone": [
+        3,
+        1
+       ]
+      },
+      {
+       "t": "。",
+       "tone": []
+      }
+     ],
+     "en": "OK. Some dishes are very tasty, some are not.",
+     "audioId": "aud-hsk1-28-dlg-04",
+     "speaker": "Anna"
+    },
+    {
+     "id": "hsk1-28-dlg-05",
+     "zh": "有的人喜欢吃饺子，有的人喜欢吃面条儿。",
+     "tokens": [
+      {
+       "t": "有的",
+       "dictId": "w-youde",
+       "pinyin": "yǒude",
+       "gloss": "some (people or things)",
+       "tone": [
+        3,
+        0
+       ]
+      },
+      {
+       "t": "人",
+       "dictId": "w-ren",
+       "pinyin": "rén",
+       "gloss": "person",
+       "tone": [
+        2
+       ]
+      },
+      {
+       "t": "喜欢",
+       "dictId": "w-xihuan",
+       "pinyin": "xǐhuan",
+       "gloss": "to like",
+       "tone": [
+        3,
+        0
+       ]
+      },
+      {
+       "t": "吃",
+       "dictId": "w-chi",
+       "pinyin": "chī",
+       "gloss": "to eat",
+       "tone": [
+        1
+       ]
+      },
+      {
+       "t": "饺子",
+       "dictId": "w-jiaozi",
+       "pinyin": "jiǎozi",
+       "gloss": "dumpling (jiǎozi)",
+       "tone": [
+        3,
+        0
+       ]
+      },
+      {
+       "t": "，",
+       "tone": []
+      },
+      {
+       "t": "有的",
+       "dictId": "w-youde",
+       "pinyin": "yǒude",
+       "gloss": "some (people or things)",
+       "tone": [
+        3,
+        0
+       ]
+      },
+      {
+       "t": "人",
+       "dictId": "w-ren",
+       "pinyin": "rén",
+       "gloss": "person",
+       "tone": [
+        2
+       ]
+      },
+      {
+       "t": "喜欢",
+       "dictId": "w-xihuan",
+       "pinyin": "xǐhuan",
+       "gloss": "to like",
+       "tone": [
+        3,
+        0
+       ]
+      },
+      {
+       "t": "吃",
+       "dictId": "w-chi",
+       "pinyin": "chī",
+       "gloss": "to eat",
+       "tone": [
+        1
+       ]
+      },
+      {
+       "t": "面条儿",
+       "dictId": "w-miantiaor",
+       "pinyin": "miàntiáor",
+       "gloss": "noodles",
+       "tone": [
+        4,
+        2,
+        0
+       ]
+      },
+      {
+       "t": "。",
+       "tone": []
+      }
+     ],
+     "en": "Some people like dumplings, some people like noodles.",
+     "audioId": "aud-hsk1-28-dlg-05",
+     "speaker": "李明"
+    },
+    {
+     "id": "hsk1-28-dlg-06",
+     "zh": "我吃一半饺子，你吃一半。",
+     "tokens": [
+      {
+       "t": "我",
+       "dictId": "w-wo",
+       "pinyin": "wǒ",
+       "gloss": "I",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "吃",
+       "dictId": "w-chi",
+       "pinyin": "chī",
+       "gloss": "to eat",
+       "tone": [
+        1
+       ]
+      },
+      {
+       "t": "一半",
+       "dictId": "w-yiban",
+       "pinyin": "yíbàn",
+       "gloss": "half (of something)",
+       "tone": [
+        2,
+        4
+       ]
+      },
+      {
+       "t": "饺子",
+       "dictId": "w-jiaozi",
+       "pinyin": "jiǎozi",
+       "gloss": "dumpling (jiǎozi)",
+       "tone": [
+        3,
+        0
+       ]
+      },
+      {
+       "t": "，",
+       "tone": []
+      },
+      {
+       "t": "你",
+       "dictId": "w-ni",
+       "pinyin": "nǐ",
+       "gloss": "you",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "吃",
+       "dictId": "w-chi",
+       "pinyin": "chī",
+       "gloss": "to eat",
+       "tone": [
+        1
+       ]
+      },
+      {
+       "t": "一半",
+       "dictId": "w-yiban",
+       "pinyin": "yíbàn",
+       "gloss": "half (of something)",
+       "tone": [
+        2,
+        4
+       ]
+      },
+      {
+       "t": "。",
+       "tone": []
+      }
+     ],
+     "en": "I will eat half the dumplings, you eat half.",
+     "audioId": "aud-hsk1-28-dlg-06",
+     "speaker": "Anna"
+    },
+    {
+     "id": "hsk1-28-dlg-07",
+     "zh": "好。你喝一点儿茶吗？",
+     "tokens": [
+      {
+       "t": "好",
+       "dictId": "w-hao",
+       "pinyin": "hǎo",
+       "gloss": "good",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "。",
+       "tone": []
+      },
+      {
+       "t": "你",
+       "dictId": "w-ni",
+       "pinyin": "nǐ",
+       "gloss": "you",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "喝",
+       "dictId": "w-he",
+       "pinyin": "hē",
+       "gloss": "to drink",
+       "tone": [
+        1
+       ]
+      },
+      {
+       "t": "一点儿",
+       "dictId": "w-yidianr",
+       "pinyin": "yìdiǎnr",
+       "gloss": "a little",
+       "tone": [
+        4,
+        3,
+        0
+       ]
+      },
+      {
+       "t": "茶",
+       "dictId": "w-cha",
+       "pinyin": "chá",
+       "gloss": "tea",
+       "tone": [
+        2
+       ]
+      },
+      {
+       "t": "吗",
+       "dictId": "w-ma",
+       "pinyin": "ma",
+       "gloss": "question particle",
+       "tone": [
+        0
+       ]
+      },
+      {
+       "t": "？",
+       "tone": []
+      }
+     ],
+     "en": "OK. Would you like a little tea?",
+     "audioId": "aud-hsk1-28-dlg-07",
+     "speaker": "李明"
+    },
+    {
+     "id": "hsk1-28-dlg-08",
+     "zh": "喝。茶有点儿热，慢一点儿喝。",
+     "tokens": [
+      {
+       "t": "喝",
+       "dictId": "w-he",
+       "pinyin": "hē",
+       "gloss": "to drink",
+       "tone": [
+        1
+       ]
+      },
+      {
+       "t": "。",
+       "tone": []
+      },
+      {
+       "t": "茶",
+       "dictId": "w-cha",
+       "pinyin": "chá",
+       "gloss": "tea",
+       "tone": [
+        2
+       ]
+      },
+      {
+       "t": "有点儿",
+       "dictId": "w-youdianr",
+       "pinyin": "yǒudiǎnr",
+       "gloss": "a bit",
+       "tone": [
+        3,
+        3,
+        0
+       ]
+      },
+      {
+       "t": "热",
+       "dictId": "w-re",
+       "pinyin": "rè",
+       "gloss": "hot",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "，",
+       "tone": []
+      },
+      {
+       "t": "慢",
+       "pinyin": "màn",
+       "gloss": "slow (bonus word)",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "一点儿",
+       "dictId": "w-yidianr",
+       "pinyin": "yìdiǎnr",
+       "gloss": "a little",
+       "tone": [
+        4,
+        3,
+        0
+       ]
+      },
+      {
+       "t": "喝",
+       "dictId": "w-he",
+       "pinyin": "hē",
+       "gloss": "to drink",
+       "tone": [
+        1
+       ]
+      },
+      {
+       "t": "。",
+       "tone": []
+      }
+     ],
+     "en": "Yes. The tea is a bit hot; drink it a bit more slowly.",
+     "audioId": "aud-hsk1-28-dlg-08",
+     "speaker": "Anna"
+    }
+   ]
+  },
+  {
+   "id": "hsk1-28-blk-vocab",
+   "type": "vocab",
+   "titleEn": "New words",
+   "wordIds": [
+    "w-yiban",
+    "w-youde",
+    "w-youdianr",
+    "w-youxie",
+    "w-yixie",
+    "w-yidianr",
+    "w-yixia"
+   ]
+  },
+  {
+   "id": "hsk1-28-blk-grammar",
+   "type": "grammar",
+   "titleEn": "Grammar: 有点儿 before, 一点儿 after",
+   "grammarPointId": "g-youdianr-yidianr",
+   "explainEn": "有点儿 yǒudiǎnr goes before an adjective, usually something slightly negative: 有点儿累 (a bit tired), 有点儿热 (a bit hot), 有点儿贵 (a bit expensive). 一点儿 yìdiǎnr goes after a verb or adjective: 喝一点儿茶 (drink a little tea), 慢一点儿 (a bit slower), 便宜一点儿 (a bit cheaper). Swapping them is the classic learner tell. 一些 yìxiē is some before a noun: 一些饺子. 有些 yǒuxiē and 有的 yǒude split a group: 有些菜好吃, 有的人喜欢饺子. 一半 yíbàn is half: 一半饺子. 一下 yíxià after a verb softens it: 休息一下, 看一下 — a quick little do of something.",
+   "pattern": "有点儿 + adjective · verb/adjective + 一点儿 · 一些 + noun · 有些/有的 + group · verb + 一下",
+   "examples": [
+    {
+     "id": "hsk1-28-gr-01",
+     "zh": "我有点儿累，想休息一下。",
+     "tokens": [
+      {
+       "t": "我",
+       "dictId": "w-wo",
+       "pinyin": "wǒ",
+       "gloss": "I",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "有点儿",
+       "dictId": "w-youdianr",
+       "pinyin": "yǒudiǎnr",
+       "gloss": "a bit",
+       "tone": [
+        3,
+        3,
+        0
+       ]
+      },
+      {
+       "t": "累",
+       "pinyin": "lèi",
+       "gloss": "tired (bonus word)",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "，",
+       "tone": []
+      },
+      {
+       "t": "想",
+       "dictId": "w-xiang",
+       "pinyin": "xiǎng",
+       "gloss": "to want",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "休息",
+       "dictId": "w-xiuxi",
+       "pinyin": "xiūxi",
+       "gloss": "to rest",
+       "tone": [
+        1,
+        0
+       ]
+      },
+      {
+       "t": "一下",
+       "dictId": "w-yixia",
+       "pinyin": "yíxià",
+       "gloss": "once",
+       "tone": [
+        2,
+        4
+       ]
+      },
+      {
+       "t": "。",
+       "tone": []
+      }
+     ],
+     "en": "I am a bit tired; I want to rest a little.",
+     "audioId": "aud-hsk1-28-gr-01"
+    },
+    {
+     "id": "hsk1-28-gr-02",
+     "zh": "这件衣服便宜一点儿。",
+     "tokens": [
+      {
+       "t": "这",
+       "dictId": "w-zhe",
+       "pinyin": "zhè",
+       "gloss": "this",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "件",
+       "dictId": "w-jian-2",
+       "pinyin": "jiàn",
+       "gloss": "measure for clothes and matters",
+       "tone": [
+        4
+       ]
+      },
+      {
+       "t": "衣服",
+       "dictId": "w-yifu",
+       "pinyin": "yīfu",
+       "gloss": "clothes",
+       "tone": [
+        1,
+        0
+       ]
+      },
+      {
+       "t": "便宜",
+       "dictId": "w-pianyi",
+       "pinyin": "piányi",
+       "gloss": "cheap",
+       "tone": [
+        2,
+        0
+       ]
+      },
+      {
+       "t": "一点儿",
+       "dictId": "w-yidianr",
+       "pinyin": "yìdiǎnr",
+       "gloss": "a little",
+       "tone": [
+        4,
+        3,
+        0
+       ]
+      },
+      {
+       "t": "。",
+       "tone": []
+      }
+     ],
+     "en": "This item of clothing is a bit cheaper.",
+     "audioId": "aud-hsk1-28-gr-02"
+    },
+    {
+     "id": "hsk1-28-gr-03",
+     "zh": "有些人喜欢喝茶，有些人喜欢喝水。",
+     "tokens": [
+      {
+       "t": "有些",
+       "dictId": "w-youxie",
+       "pinyin": "yǒuxiē",
+       "gloss": "some",
+       "tone": [
+        3,
+        1
+       ]
+      },
+      {
+       "t": "人",
+       "dictId": "w-ren",
+       "pinyin": "rén",
+       "gloss": "person",
+       "tone": [
+        2
+       ]
+      },
+      {
+       "t": "喜欢",
+       "dictId": "w-xihuan",
+       "pinyin": "xǐhuan",
+       "gloss": "to like",
+       "tone": [
+        3,
+        0
+       ]
+      },
+      {
+       "t": "喝",
+       "dictId": "w-he",
+       "pinyin": "hē",
+       "gloss": "to drink",
+       "tone": [
+        1
+       ]
+      },
+      {
+       "t": "茶",
+       "dictId": "w-cha",
+       "pinyin": "chá",
+       "gloss": "tea",
+       "tone": [
+        2
+       ]
+      },
+      {
+       "t": "，",
+       "tone": []
+      },
+      {
+       "t": "有些",
+       "dictId": "w-youxie",
+       "pinyin": "yǒuxiē",
+       "gloss": "some",
+       "tone": [
+        3,
+        1
+       ]
+      },
+      {
+       "t": "人",
+       "dictId": "w-ren",
+       "pinyin": "rén",
+       "gloss": "person",
+       "tone": [
+        2
+       ]
+      },
+      {
+       "t": "喜欢",
+       "dictId": "w-xihuan",
+       "pinyin": "xǐhuan",
+       "gloss": "to like",
+       "tone": [
+        3,
+        0
+       ]
+      },
+      {
+       "t": "喝",
+       "dictId": "w-he",
+       "pinyin": "hē",
+       "gloss": "to drink",
+       "tone": [
+        1
+       ]
+      },
+      {
+       "t": "水",
+       "dictId": "w-shui",
+       "pinyin": "shuǐ",
+       "gloss": "water",
+       "tone": [
+        3
+       ]
+      },
+      {
+       "t": "。",
+       "tone": []
+      }
+     ],
+     "en": "Some people like tea, some people like water.",
+     "audioId": "aud-hsk1-28-gr-03"
+    }
+   ],
+   "items": [
+    {
+     "id": "hsk1-28-gr-d1",
+     "kind": "fill-blank",
+     "promptEn": "我 ___ 累。(a bit tired)",
+     "options": [
+      "有点儿",
+      "一点儿",
+      "一半"
+     ],
+     "answer": "有点儿",
+     "dictId": "w-youdianr",
+     "explainEn": "Before an adjective: 有点儿累."
+    },
+    {
+     "id": "hsk1-28-gr-d2",
+     "kind": "fill-blank",
+     "promptEn": "慢 ___ 。(a bit slower)",
+     "options": [
+      "一点儿",
+      "有点儿",
+      "有的"
+     ],
+     "answer": "一点儿",
+     "dictId": "w-yidianr",
+     "explainEn": "After the adjective: 慢一点儿."
+    }
+   ]
+  },
+  {
+   "id": "hsk1-28-blk-listening",
+   "type": "listening",
+   "titleEn": "Listening",
+   "items": [
+    {
+     "id": "hsk1-28-l1",
+     "kind": "choose-meaning",
+     "promptEn": "How does she feel?",
+     "options": [
+      "a bit tired, wants to rest",
+      "very hungry",
+      "a bit hot"
+     ],
+     "answer": "a bit tired, wants to rest",
+     "dictId": "w-youdianr",
+     "sentence": {
+      "id": "hsk1-28-ls-01",
+      "zh": "我有点儿累，想休息一下。",
+      "tokens": [
+       {
+        "t": "我",
+        "dictId": "w-wo",
+        "pinyin": "wǒ",
+        "gloss": "I",
+        "tone": [
+         3
+        ]
+       },
+       {
+        "t": "有点儿",
+        "dictId": "w-youdianr",
+        "pinyin": "yǒudiǎnr",
+        "gloss": "a bit",
+        "tone": [
+         3,
+         3,
+         0
+        ]
+       },
+       {
+        "t": "累",
+        "pinyin": "lèi",
+        "gloss": "tired (bonus word)",
+        "tone": [
+         4
+        ]
+       },
+       {
+        "t": "，",
+        "tone": []
+       },
+       {
+        "t": "想",
+        "dictId": "w-xiang",
+        "pinyin": "xiǎng",
+        "gloss": "to want",
+        "tone": [
+         3
+        ]
+       },
+       {
+        "t": "休息",
+        "dictId": "w-xiuxi",
+        "pinyin": "xiūxi",
+        "gloss": "to rest",
+        "tone": [
+         1,
+         0
+        ]
+       },
+       {
+        "t": "一下",
+        "dictId": "w-yixia",
+        "pinyin": "yíxià",
+        "gloss": "once",
+        "tone": [
+         2,
+         4
+        ]
+       },
+       {
+        "t": "。",
+        "tone": []
+       }
+      ],
+      "en": "I am a bit tired; I want to rest a little.",
+      "audioId": "aud-hsk1-28-ls-01",
+      "speaker": "Anna"
+     }
+    },
+    {
+     "id": "hsk1-28-l2",
+     "kind": "choose-meaning",
+     "promptEn": "How do they share the dumplings?",
+     "options": [
+      "half each",
+      "she eats them all",
+      "some today, some tomorrow"
+     ],
+     "answer": "half each",
+     "dictId": "w-yiban",
+     "sentence": {
+      "id": "hsk1-28-ls-02",
+      "zh": "我吃一半饺子，你吃一半。",
+      "tokens": [
+       {
+        "t": "我",
+        "dictId": "w-wo",
+        "pinyin": "wǒ",
+        "gloss": "I",
+        "tone": [
+         3
+        ]
+       },
+       {
+        "t": "吃",
+        "dictId": "w-chi",
+        "pinyin": "chī",
+        "gloss": "to eat",
+        "tone": [
+         1
+        ]
+       },
+       {
+        "t": "一半",
+        "dictId": "w-yiban",
+        "pinyin": "yíbàn",
+        "gloss": "half (of something)",
+        "tone": [
+         2,
+         4
+        ]
+       },
+       {
+        "t": "饺子",
+        "dictId": "w-jiaozi",
+        "pinyin": "jiǎozi",
+        "gloss": "dumpling (jiǎozi)",
+        "tone": [
+         3,
+         0
+        ]
+       },
+       {
+        "t": "，",
+        "tone": []
+       },
+       {
+        "t": "你",
+        "dictId": "w-ni",
+        "pinyin": "nǐ",
+        "gloss": "you",
+        "tone": [
+         3
+        ]
+       },
+       {
+        "t": "吃",
+        "dictId": "w-chi",
+        "pinyin": "chī",
+        "gloss": "to eat",
+        "tone": [
+         1
+        ]
+       },
+       {
+        "t": "一半",
+        "dictId": "w-yiban",
+        "pinyin": "yíbàn",
+        "gloss": "half (of something)",
+        "tone": [
+         2,
+         4
+        ]
+       },
+       {
+        "t": "。",
+        "tone": []
+       }
+      ],
+      "en": "I will eat half the dumplings, you eat half.",
+      "audioId": "aud-hsk1-28-ls-02",
+      "speaker": "Anna"
+     }
+    },
+    {
+     "id": "hsk1-28-l3",
+     "kind": "choose-meaning",
+     "promptEn": "What does she say about the dishes?",
+     "options": [
+      "some are tasty, some are not",
+      "all are tasty",
+      "none are tasty"
+     ],
+     "answer": "some are tasty, some are not",
+     "dictId": "w-youxie",
+     "sentence": {
+      "id": "hsk1-28-ls-03",
+      "zh": "有些菜很好吃，有些不好吃。",
+      "tokens": [
+       {
+        "t": "有些",
+        "dictId": "w-youxie",
+        "pinyin": "yǒuxiē",
+        "gloss": "some",
+        "tone": [
+         3,
+         1
+        ]
+       },
+       {
+        "t": "菜",
+        "dictId": "w-cai",
+        "pinyin": "cài",
+        "gloss": "dish",
+        "tone": [
+         4
+        ]
+       },
+       {
+        "t": "很",
+        "dictId": "w-hen",
+        "pinyin": "hěn",
+        "gloss": "very",
+        "tone": [
+         3
+        ]
+       },
+       {
+        "t": "好吃",
+        "dictId": "w-haochi",
+        "pinyin": "hǎochī",
+        "gloss": "tasty",
+        "tone": [
+         3,
+         1
+        ]
+       },
+       {
+        "t": "，",
+        "tone": []
+       },
+       {
+        "t": "有些",
+        "dictId": "w-youxie",
+        "pinyin": "yǒuxiē",
+        "gloss": "some",
+        "tone": [
+         3,
+         1
+        ]
+       },
+       {
+        "t": "不",
+        "dictId": "w-bu",
+        "pinyin": "bù",
+        "gloss": "not (negation)",
+        "tone": [
+         4
+        ]
+       },
+       {
+        "t": "好吃",
+        "dictId": "w-haochi",
+        "pinyin": "hǎochī",
+        "gloss": "tasty",
+        "tone": [
+         3,
+         1
+        ]
+       },
+       {
+        "t": "。",
+        "tone": []
+       }
+      ],
+      "en": "Some dishes are very tasty, some are not.",
+      "audioId": "aud-hsk1-28-ls-03",
+      "speaker": "Anna"
+     }
+    }
+   ]
+  },
+  {
+   "id": "hsk1-28-blk-speaking",
+   "type": "speaking",
+   "titleEn": "Speaking: shadow and compare",
+   "sentenceIds": [
+    "hsk1-28-dlg-02",
+    "hsk1-28-dlg-06"
+   ]
+  },
+  {
+   "id": "hsk1-28-blk-roleplay",
+   "type": "roleplay",
+   "titleEn": "Roleplay: a bit tired, half each",
+   "sceneEn": "You are Anna after work: a bit tired, sharing dumplings half and half.",
+   "startNodeId": "n1",
+   "nodes": [
+    {
+     "id": "n1",
+     "speaker": "npc",
+     "sentence": {
+      "id": "hsk1-28-rp-01",
+      "zh": "你累吗？",
+      "tokens": [
+       {
+        "t": "你",
+        "dictId": "w-ni",
+        "pinyin": "nǐ",
+        "gloss": "you",
+        "tone": [
+         3
+        ]
+       },
+       {
+        "t": "累",
+        "pinyin": "lèi",
+        "gloss": "tired (bonus word)",
+        "tone": [
+         4
+        ]
+       },
+       {
+        "t": "吗",
+        "dictId": "w-ma",
+        "pinyin": "ma",
+        "gloss": "question particle",
+        "tone": [
+         0
+        ]
+       },
+       {
+        "t": "？",
+        "tone": []
+       }
+      ],
+      "en": "Are you tired?",
+      "audioId": "aud-hsk1-28-rp-01",
+      "speaker": "李明"
+     },
+     "next": "n2"
+    },
+    {
+     "id": "n2",
+     "speaker": "learner",
+     "promptEn": "Say you are a bit tired and want to rest a little.",
+     "speakMode": "choice-then-record",
+     "choices": [
+      {
+       "id": "c1",
+       "correct": true,
+       "feedbackEn": "有点儿 before 累, 一下 softening 休息. Textbook-perfect, life-sized.",
+       "next": "n3",
+       "sentence": {
+        "id": "hsk1-28-rp-02",
+        "zh": "我有点儿累，想休息一下。",
+        "tokens": [
+         {
+          "t": "我",
+          "dictId": "w-wo",
+          "pinyin": "wǒ",
+          "gloss": "I",
+          "tone": [
+           3
+          ]
+         },
+         {
+          "t": "有点儿",
+          "dictId": "w-youdianr",
+          "pinyin": "yǒudiǎnr",
+          "gloss": "a bit",
+          "tone": [
+           3,
+           3,
+           0
+          ]
+         },
+         {
+          "t": "累",
+          "pinyin": "lèi",
+          "gloss": "tired (bonus word)",
+          "tone": [
+           4
+          ]
+         },
+         {
+          "t": "，",
+          "tone": []
+         },
+         {
+          "t": "想",
+          "dictId": "w-xiang",
+          "pinyin": "xiǎng",
+          "gloss": "to want",
+          "tone": [
+           3
+          ]
+         },
+         {
+          "t": "休息",
+          "dictId": "w-xiuxi",
+          "pinyin": "xiūxi",
+          "gloss": "to rest",
+          "tone": [
+           1,
+           0
+          ]
+         },
+         {
+          "t": "一下",
+          "dictId": "w-yixia",
+          "pinyin": "yíxià",
+          "gloss": "once",
+          "tone": [
+           2,
+           4
+          ]
+         },
+         {
+          "t": "。",
+          "tone": []
+         }
+        ],
+        "en": "I am a bit tired; I want to rest a little.",
+        "audioId": "aud-hsk1-28-rp-02",
+        "speaker": "Anna"
+       }
+      },
+      {
+       "id": "c2",
+       "correct": false,
+       "feedbackEn": "我一点儿累 swaps the pair. Before an adjective it is 有点儿: 我有点儿累.",
+       "next": "n2",
+       "sentence": {
+        "id": "hsk1-28-rp-03",
+        "zh": "我一点儿累。",
+        "tokens": [
+         {
+          "t": "我",
+          "dictId": "w-wo",
+          "pinyin": "wǒ",
+          "gloss": "I",
+          "tone": [
+           3
+          ]
+         },
+         {
+          "t": "一点儿",
+          "dictId": "w-yidianr",
+          "pinyin": "yìdiǎnr",
+          "gloss": "a little",
+          "tone": [
+           4,
+           3,
+           0
+          ]
+         },
+         {
+          "t": "累",
+          "pinyin": "lèi",
+          "gloss": "tired (bonus word)",
+          "tone": [
+           4
+          ]
+         },
+         {
+          "t": "。",
+          "tone": []
+         }
+        ],
+        "en": "(swapped pair)",
+        "audioId": "aud-hsk1-28-rp-03",
+        "speaker": "Anna"
+       }
+      }
+     ]
+    },
+    {
+     "id": "n3",
+     "speaker": "npc",
+     "sentence": {
+      "id": "hsk1-28-rp-04",
+      "zh": "你吃多少饺子？",
+      "tokens": [
+       {
+        "t": "你",
+        "dictId": "w-ni",
+        "pinyin": "nǐ",
+        "gloss": "you",
+        "tone": [
+         3
+        ]
+       },
+       {
+        "t": "吃",
+        "dictId": "w-chi",
+        "pinyin": "chī",
+        "gloss": "to eat",
+        "tone": [
+         1
+        ]
+       },
+       {
+        "t": "多少",
+        "dictId": "w-duoshao",
+        "pinyin": "duōshao",
+        "gloss": "how many",
+        "tone": [
+         1,
+         0
+        ]
+       },
+       {
+        "t": "饺子",
+        "dictId": "w-jiaozi",
+        "pinyin": "jiǎozi",
+        "gloss": "dumpling (jiǎozi)",
+        "tone": [
+         3,
+         0
+        ]
+       },
+       {
+        "t": "？",
+        "tone": []
+       }
+      ],
+      "en": "How many dumplings will you eat?",
+      "audioId": "aud-hsk1-28-rp-04",
+      "speaker": "李明"
+     },
+     "next": "n4"
+    },
+    {
+     "id": "n4",
+     "speaker": "learner",
+     "promptEn": "Say you will eat half, and he eats half.",
+     "speakMode": "choice-then-record",
+     "choices": [
+      {
+       "id": "c1",
+       "correct": true,
+       "feedbackEn": "一半 each. Diplomacy, dumpling-style.",
+       "next": "end",
+       "sentence": {
+        "id": "hsk1-28-rp-05",
+        "zh": "我吃一半，你吃一半。",
+        "tokens": [
+         {
+          "t": "我",
+          "dictId": "w-wo",
+          "pinyin": "wǒ",
+          "gloss": "I",
+          "tone": [
+           3
+          ]
+         },
+         {
+          "t": "吃",
+          "dictId": "w-chi",
+          "pinyin": "chī",
+          "gloss": "to eat",
+          "tone": [
+           1
+          ]
+         },
+         {
+          "t": "一半",
+          "dictId": "w-yiban",
+          "pinyin": "yíbàn",
+          "gloss": "half (of something)",
+          "tone": [
+           2,
+           4
+          ]
+         },
+         {
+          "t": "，",
+          "tone": []
+         },
+         {
+          "t": "你",
+          "dictId": "w-ni",
+          "pinyin": "nǐ",
+          "gloss": "you",
+          "tone": [
+           3
+          ]
+         },
+         {
+          "t": "吃",
+          "dictId": "w-chi",
+          "pinyin": "chī",
+          "gloss": "to eat",
+          "tone": [
+           1
+          ]
+         },
+         {
+          "t": "一半",
+          "dictId": "w-yiban",
+          "pinyin": "yíbàn",
+          "gloss": "half (of something)",
+          "tone": [
+           2,
+           4
+          ]
+         },
+         {
+          "t": "。",
+          "tone": []
+         }
+        ],
+        "en": "I will eat half, you eat half.",
+        "audioId": "aud-hsk1-28-rp-05",
+        "speaker": "Anna"
+       }
+      },
+      {
+       "id": "c2",
+       "correct": false,
+       "feedbackEn": "我一半吃饺子 sends half of you to eat. 一半 is the amount, after the verb: 我吃一半.",
+       "next": "n4",
+       "sentence": {
+        "id": "hsk1-28-rp-06",
+        "zh": "我一半吃饺子。",
+        "tokens": [
+         {
+          "t": "我",
+          "dictId": "w-wo",
+          "pinyin": "wǒ",
+          "gloss": "I",
+          "tone": [
+           3
+          ]
+         },
+         {
+          "t": "一半",
+          "dictId": "w-yiban",
+          "pinyin": "yíbàn",
+          "gloss": "half (of something)",
+          "tone": [
+           2,
+           4
+          ]
+         },
+         {
+          "t": "吃",
+          "dictId": "w-chi",
+          "pinyin": "chī",
+          "gloss": "to eat",
+          "tone": [
+           1
+          ]
+         },
+         {
+          "t": "饺子",
+          "dictId": "w-jiaozi",
+          "pinyin": "jiǎozi",
+          "gloss": "dumpling (jiǎozi)",
+          "tone": [
+           3,
+           0
+          ]
+         },
+         {
+          "t": "。",
+          "tone": []
+         }
+        ],
+        "en": "(word order error)",
+        "audioId": "aud-hsk1-28-rp-06",
+        "speaker": "Anna"
+       }
+      }
+     ]
+    },
+    {
+     "id": "end",
+     "speaker": "system",
+     "summaryEn": "You were a bit tired, rested a little, and split the dumplings half and half."
+    }
+   ]
+  },
+  {
+   "id": "hsk1-28-blk-writing",
+   "type": "writing",
+   "titleEn": "Writing: stroke order (optional)",
+   "charIds": [
+    "些",
+    "半",
+    "点",
+    "下"
+   ],
+   "mode": "trace"
+  },
+  {
+   "id": "hsk1-28-blk-quiz",
+   "type": "quiz",
+   "titleEn": "Lesson check",
+   "items": [
+    {
+     "id": "hsk1-28-q1",
+     "kind": "fill-blank",
+     "promptEn": "我 ___ 累。(a bit tired)",
+     "options": [
+      "有点儿",
+      "一点儿",
+      "一些"
+     ],
+     "answer": "有点儿",
+     "dictId": "w-youdianr"
+    },
+    {
+     "id": "hsk1-28-q2",
+     "kind": "fill-blank",
+     "promptEn": "喝 ___ 茶。(a little tea)",
+     "options": [
+      "一点儿",
+      "有点儿",
+      "有的"
+     ],
+     "answer": "一点儿",
+     "dictId": "w-yidianr"
+    },
+    {
+     "id": "hsk1-28-q3",
+     "kind": "choose-meaning",
+     "promptEn": "一半 means…",
+     "options": [
+      "half",
+      "some",
+      "a little"
+     ],
+     "answer": "half",
+     "dictId": "w-yiban"
+    },
+    {
+     "id": "hsk1-28-q4",
+     "kind": "choose-meaning",
+     "promptEn": "一些饺子 means…",
+     "options": [
+      "some dumplings",
+      "half the dumplings",
+      "a bit of dumpling"
+     ],
+     "answer": "some dumplings",
+     "dictId": "w-yixie"
+    },
+    {
+     "id": "hsk1-28-q5",
+     "kind": "choose-meaning",
+     "promptEn": "休息一下 means…",
+     "options": [
+      "rest a little",
+      "rest tomorrow",
+      "rest at home"
+     ],
+     "answer": "rest a little",
+     "dictId": "w-yixia"
+    }
+   ]
+  }
+ ]
+}
