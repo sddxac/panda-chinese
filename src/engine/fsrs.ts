@@ -63,13 +63,14 @@ export function newCard(
 }
 
 /**
- * Earliest KNOWN study time of a legacy card (second-review M1):
- * the earliest reviewLog entry for the card/word wins; otherwise the
- * card's own lastReview (a real past study), then createdAt as a
- * lower bound. Returns null when nothing is known -- callers must
- * not fabricate "now" for a card that was already studied before
- * firstReviewedAt existed, or yesterday's word would eat today's
- * new-word quota on its first post-upgrade review.
+ * Earliest KNOWN study time of a legacy card (second-review M1,
+ * third-review fix): ONLY real study evidence -- the earliest
+ * reviewLog entry for the card/word, or the card's own lastReview.
+ * createdAt is deliberately excluded: a card created yesterday but
+ * first studied today must count against TODAY's new-word quota,
+ * not be backdated to its creation day. Returns null when nothing
+ * is known; callers then treat a never-reviewed card as genuinely
+ * new (stamped "now") and never fabricate a past study time.
  */
 export function earliestKnownStudy(
   card: FsrsCard, log: ReviewLogEntry[] = [],
@@ -79,7 +80,6 @@ export function earliestKnownStudy(
     ...log.filter((r) => r.cardId === card.cardId || r.dictId === card.dictId)
       .map((r) => r.reviewedAt),
     card.lastReview,
-    card.createdAt,
   ].filter((s): s is string => !!s);
   return stamps.length ? stamps.sort()[0] : null;
 }

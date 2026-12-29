@@ -248,6 +248,20 @@ public class MainActivity extends Activity {
      *  (routed by requestId to the owning Recorder, second-review M5).
      *  Bumping recGen abandons any queued start task (M4). */
     private void cancelRecording(String reason) {
+        cancelRecording(reason, null);
+    }
+
+    /** Bound cancel (third-review fix): when requestId is given,
+     *  only that request may be cancelled -- a stale cancel task
+     *  must not bump recGen and kill a newer legitimate start.
+     *  UI thread only: all recGen/ownership mutation is funnelled
+     *  here and into ui.post(...) bridge entry points. */
+    private void cancelRecording(String reason, String boundRequestId) {
+        if (boundRequestId != null
+                && !boundRequestId.equals(currentRecRequestId)
+                && !boundRequestId.equals(pendingRecRequestId)) {
+            return;
+        }
         recGen++;
         String requestId = currentRecRequestId != null
                 ? currentRecRequestId : pendingRecRequestId;
@@ -492,6 +506,15 @@ public class MainActivity extends Activity {
 
         @JavascriptInterface public void startRecord(
                 final String requestId, final String recordingId) {
+            // Bridge methods run on the JS bridge thread; ALL
+            // recording ownership / recGen mutation is funnelled
+            // onto the UI thread (third-review fix) so it cannot
+            // race onPause/onStop/permission callbacks.
+            ui.post(() -> startRecordOnUi(requestId, recordingId));
+        }
+
+        private void startRecordOnUi(
+                final String requestId, final String recordingId) {
             // Unique native owner (second-review M5): a new request
             // explicitly ends any previous pending/active recording
             // and resets its frontend state via __recStopped(requestId).
@@ -540,8 +563,11 @@ public class MainActivity extends Activity {
             });
         }
 
-        @JavascriptInterface public void cancelRecord() {
-            ui.post(() -> cancelRecording("cancelled"));
+        @JavascriptInterface public void cancelRecord(final String requestId) {
+            // Bound to the caller's requestId (third-review fix):
+            // an old cancel queued on the UI thread no-ops if a
+            // newer request has since taken ownership.
+            ui.post(() -> cancelRecording("cancelled", requestId));
         }
 
         @JavascriptInterface public void playRecording(

@@ -101,6 +101,12 @@ export class Recorder {
   private startedAt = 0;
   private requestId = '';
   private disposed = false;
+  /** Operation generation (third-review fix): every start/stop/
+   *  cancel/takeover bumps it; each await re-checks generation +
+   *  requestId + ownership before touching state, so a stale
+   *  getUserMedia resolution or stop timeout can never overwrite
+   *  a newer operation's state. */
+  private generation = 0;
   private listeners = new Set<(s: RecorderState) => void>();
 
   constructor(private recordingId: string = 'default') {}
@@ -139,9 +145,15 @@ export class Recorder {
     if (nativeOwner === this) nativeOwner = null;
   }
 
-  /** A newer start() took over the mic: end this request explicitly
-   *  instead of leaving it stuck in 'starting' (second-review M5). */
+  /** A newer start() took over the mic: end an in-flight request
+   *  explicitly instead of leaving it stuck in 'starting'
+   *  (second-review M5). Third-review fix: ONLY starting/recording
+   *  operations are cancelled -- a completed recording ('ready')
+   *  keeps its playback state, so recording sentence B never
+   *  destroys sentence A's playable take. */
   private takeoverReset() {
+    if (this.state !== 'starting' && this.state !== 'recording') return;
+    this.generation++;
     if (this.requestId) nativePending.delete(this.requestId);
     this.cancelActive(false);
     this.recording = null;
@@ -152,11 +164,14 @@ export class Recorder {
    *  `notifyNative=false` when another recorder already owns the
    *  native side -- cancelling then would kill ITS recording. */
   private cancelActive(notifyNative = true) {
+    this.generation++;
     const bridge = getBridge();
     if (this.requestId) nativePending.delete(this.requestId);
     if (nativeOwner === this) nativeOwner = null;
     if (notifyNative && (this.state === 'recording' || this.state === 'starting')) {
-      try { bridge?.cancelRecord?.(); } catch { /* ignore */ }
+      // Bound to this requestId: a stale cancel must not kill a
+      // newer legitimate native start (third-review fix).
+      try { bridge?.cancelRecord?.(this.requestId || undefined); } catch { /* ignore */ }
       if (!bridge?.cancelRecord && bridge?.stopRecord && this.requestId) {
         try { bridge.stopRecord(this.requestId); } catch { /* ignore */ }
       }
@@ -190,6 +205,7 @@ export class Recorder {
   async start(): Promise<RecorderState> {
     this.disposed = false;
     this.recording = null;
+    const gen = ++this.generation;
     // Unique owner: a new start explicitly ends the previous
     // recorder's request (second-review M5), native or web.
     if (nativeOwner && nativeOwner !== this) nativeOwner.takeoverReset();
@@ -201,19 +217,27 @@ export class Recorder {
       const requestId = this.requestId;
       nativePending.set(requestId, {
         started: () => {
-          if (this.disposed || this.requestId !== requestId) return;
+          if (this.disposed || gen !== this.generation
+            || this.requestId !== requestId || nativeOwner !== this) return;
           this.startedAt = Date.now();
           this.setState(recorderTransition(this.state, 'started'));
         },
         error: (reason) => {
-          if (this.disposed || this.requestId !== requestId) return;
+          if (this.disposed || gen !== this.generation
+            || this.requestId !== requestId) return;
           if (nativeOwner === this) nativeOwner = null;
           this.setState(recorderTransition(this.state,
             /permanent/i.test(reason) ? 'denied-permanent'
               : /denied|permission/i.test(reason) ? 'denied' : 'error'));
         },
-        done: (_ok, durationMs) => { this.doneWaiter?.(durationMs); },
-        stopped: (reason) => this.handleNativeStopped(reason),
+        done: (_ok, durationMs) => {
+          if (this.requestId === requestId) this.doneWaiter?.(durationMs);
+        },
+        stopped: (reason) => {
+          if (gen === this.generation && this.requestId === requestId) {
+            this.handleNativeStopped(reason);
+          }
+        },
       });
       this.setState(recorderTransition(this.state, 'start'));
       bridge.startRecord(requestId, this.recordingId);
@@ -222,32 +246,39 @@ export class Recorder {
     const nav = (globalThis as any).navigator;
     const MR = (globalThis as any).MediaRecorder;
     if (!nav?.mediaDevices?.getUserMedia || !MR) {
+      if (nativeOwner === this) nativeOwner = null;
       this.setState(recorderTransition(this.state, 'unavailable'));
       return this.state;
     }
     this.setState(recorderTransition(this.state, 'start'));
+    let stream: any;
     try {
-      this.stream = await nav.mediaDevices.getUserMedia({ audio: true });
+      stream = await nav.mediaDevices.getUserMedia({ audio: true });
     } catch (e: any) {
-      if (this.disposed) return this.state;
+      if (this.disposed || gen !== this.generation || nativeOwner !== this) {
+        return this.state;
+      }
       const denied = e?.name === 'NotAllowedError' || e?.name === 'SecurityError';
       let permanent = false;
       if (denied) {
         try {
           const perm = await nav.permissions?.query?.({ name: 'microphone' });
+          if (gen !== this.generation) return this.state;
           permanent = perm?.state === 'denied';
         } catch { /* permissions API unsupported: treat as soft denial */ }
       }
+      if (nativeOwner === this) nativeOwner = null;
       this.setState(recorderTransition(this.state,
         permanent ? 'denied-permanent' : denied ? 'denied' : 'error'));
       return this.state;
     }
-    if (this.disposed) {
-      // Permission granted after unmount: release immediately (M4).
-      this.stream?.getTracks?.().forEach((t: any) => { try { t.stop(); } catch { /* ignore */ } });
-      this.stream = null;
+    if (this.disposed || gen !== this.generation || nativeOwner !== this) {
+      // Permission granted after unmount/takeover: release the
+      // stream immediately, never start for a stale operation.
+      stream?.getTracks?.().forEach((t: any) => { try { t.stop(); } catch { /* ignore */ } });
       return this.state;
     }
+    this.stream = stream;
     this.chunks = [];
     this.media = new MR(this.stream);
     this.media.ondataavailable = (ev: any) => { if (ev.data?.size) this.chunks.push(ev.data); };
@@ -261,13 +292,27 @@ export class Recorder {
     const bridge = getBridge();
     if (bridge?.stopRecord && this.native) {
       if (this.state !== 'recording') return null;
+      const gen = ++this.generation;
       const requestId = this.requestId;
       const done = new Promise<number | undefined>((resolve) => {
+        // The timeout only resolves THIS stop's promise; the
+        // generation check after the await decides whether it
+        // may still touch state (third-review fix).
         const timer = setTimeout(() => resolve(undefined), 2000);
         this.doneWaiter = (durationMs) => { clearTimeout(timer); resolve(durationMs); };
       });
       bridge.stopRecord(requestId);
       const durationMs = await done;
+      this.doneWaiter = null;
+      if (gen !== this.generation || this.requestId !== requestId
+        || this.disposed) {
+        return null; // superseded while stopping: newer state wins
+      }
+      nativePending.delete(requestId);
+      // Third-review fix: release native ownership as soon as the
+      // take is complete ('ready'), so the next start() takeover
+      // has nothing to reset and this take stays playable.
+      if (nativeOwner === this) nativeOwner = null;
       this.recording = {
         recordingId: this.recordingId, native: true,
         durationMs: durationMs ?? (Date.now() - this.startedAt),
@@ -276,19 +321,25 @@ export class Recorder {
       return this.recording;
     }
     if (!this.media) return null;
-    const done = new Promise<void>((resolve) => { this.media.onstop = () => resolve(); });
-    this.media.stop();
+    const gen = ++this.generation;
+    const media = this.media;
+    const stream = this.stream;
+    const chunks = this.chunks;
+    const done = new Promise<void>((resolve) => { media.onstop = () => resolve(); });
+    media.stop();
     await done;
-    this.stream?.getTracks?.().forEach((t: any) => t.stop());
-    this.stream = null;
-    const blob = new Blob(this.chunks, { type: this.media.mimeType || 'audio/webm' });
+    stream?.getTracks?.().forEach((t: any) => t.stop());
+    if (gen !== this.generation || this.disposed) return null;
+    if (this.stream === stream) this.stream = null;
+    const blob = new Blob(chunks, { type: media.mimeType || 'audio/webm' });
+    if (nativeOwner === this) nativeOwner = null;
     this.recording = {
       recordingId: this.recordingId,
       blob,
       url: (globalThis as any).URL?.createObjectURL?.(blob),
       durationMs: Date.now() - this.startedAt,
     };
-    this.media = null;
+    if (this.media === media) this.media = null;
     this.setState(recorderTransition(this.state, 'stopped'));
     return this.recording;
   }

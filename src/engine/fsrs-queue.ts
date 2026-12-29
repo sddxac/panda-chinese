@@ -104,15 +104,36 @@ export function buildReviewQueue(
     fresh.push(c);
   }
   const buriedDue = burySiblings(due);
-  const freshPool = burySiblings(fresh);
+  // Separator pool stays un-buried: each separator is chosen
+  // dynamically (third-review fix) by CURRENT remaining count, so
+  // a word with more cards left separates first -- taking the head
+  // of a pre-buried list could strand its siblings adjacent later
+  // (due A x3 + new B x1/C x3 must yield A C A C A B C).
+  const freshPool = [...fresh];
+  const pickSeparator = (avoidDictId: string): FsrsCard | null => {
+    const counts = new Map<string, number>();
+    for (const c of freshPool) counts.set(c.dictId, (counts.get(c.dictId) ?? 0) + 1);
+    let best = -1;
+    for (let i = 0; i < freshPool.length; i++) {
+      const cand = freshPool[i];
+      if (cand.dictId === avoidDictId) continue;
+      if (best === -1) { best = i; continue; }
+      const cur = freshPool[best];
+      const byCount = (counts.get(cand.dictId) ?? 0) - (counts.get(cur.dictId) ?? 0);
+      if (byCount > 0) { best = i; continue; }
+      if (byCount < 0) continue;
+      if (cand.due.localeCompare(cur.due) < 0) best = i;
+    }
+    return best === -1 ? null : freshPool.splice(best, 1)[0];
+  };
   const out: FsrsCard[] = [];
   for (const card of buriedDue) {
     const prev = out[out.length - 1];
     if (prev && prev.dictId === card.dictId) {
       // Same-word adjacency unavoidable within due cards: separate
       // with a new card of a different word if one is available.
-      const idx = freshPool.findIndex((c) => c.dictId !== card.dictId);
-      if (idx >= 0) out.push(freshPool.splice(idx, 1)[0]);
+      const sep = pickSeparator(card.dictId);
+      if (sep) out.push(sep);
     }
     out.push(card);
   }

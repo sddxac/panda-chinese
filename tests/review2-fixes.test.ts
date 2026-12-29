@@ -189,7 +189,10 @@ describe('review2 recorder: requestId dispatch + unique owner takeover', () => {
     expect(a.state).toBe('recording');
     (globalThis as any).__recStopped('paused', reqA2);
     expect(a.state).toBe('idle');
-    expect(b.state).toBe('idle'); // A takeover explicitly reset B
+    // Third-review fix: B's completed take survives A's takeover --
+    // only starting/recording operations are reset, never 'ready'.
+    expect(b.state).toBe('ready');
+    expect(b.playMine()).toBe(true);
     delete (globalThis as any).AndroidBridge;
   });
 });

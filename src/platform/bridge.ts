@@ -20,8 +20,10 @@ export interface AndroidBridge {
   stopRecord?: (requestId: string) => void;
   /** Play the recording stored under recordingId (M5). */
   playRecording?: (rate: number, requestId: string, recordingId?: string) => void;
-  /** Cancel a pending/active recording and release the mic (M4). */
-  cancelRecord?: () => void;
+  /** Cancel a pending/active recording and release the mic (M4).
+   *  Bound to requestId so a stale cancel cannot kill a newer
+   *  legitimate start (third-review fix). */
+  cancelRecord?: (requestId?: string) => void;
   /** Very light haptic tap (M2 spec), duration in ms. */
   vibrate?: (ms: number) => void;
   /** Open this app's system settings page (mic permission guide, M6). */
