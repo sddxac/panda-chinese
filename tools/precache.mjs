@@ -36,24 +36,33 @@ export function renderServiceWorker(precache, version) {
 // Versioned precache of the shell + hashed JS/CSS startup deps (M7);
 // runtime cache stores ONLY complete HTTP 200 responses, never 206
 // Partial Content (M8); Range requests are served by slicing the
-// cached full response when available.
+// cached full response, fetching+caching the full 200 on first use.
+//
+// Update safety (second-review M7): NO unconditional skipWaiting()
+// and NO clients.claim(). A new worker waits until pages controlled
+// by the old worker close, so activation (which deletes old caches)
+// can never pull hashed lesson/stroke chunks out from under an open
+// page that has not loaded them yet. The page may explicitly post
+// {type:'SKIP_WAITING'} (e.g. after a user-confirmed refresh).
 const CACHE = 'panda-chinese-shell-${version}';
 const PRECACHE = ${JSON.stringify(precache, null, 1)};
 
 self.addEventListener('install', (e) => {
-  e.waitUntil(caches.open(CACHE).then((c) => c.addAll(PRECACHE)).then(() => self.skipWaiting()));
+  e.waitUntil(caches.open(CACHE).then((c) => c.addAll(PRECACHE)));
+});
+self.addEventListener('message', (e) => {
+  if (e.data && e.data.type === 'SKIP_WAITING') self.skipWaiting();
 });
 self.addEventListener('activate', (e) => {
+  // Reached only once old clients are gone (or explicit skip):
+  // deleting superseded caches here cannot break an open page.
   e.waitUntil(
     caches.keys()
-      .then((keys) => Promise.all(keys.filter((k) => k !== CACHE).map((k) => caches.delete(k))))
-      .then(() => self.clients.claim()),
+      .then((keys) => Promise.all(keys.filter((k) => k !== CACHE).map((k) => caches.delete(k)))),
   );
 });
 
-async function rangeFromCache(request) {
-  const hit = await caches.match(request, { ignoreSearch: true });
-  if (!hit) return null;
+async function sliceRange(hit, request) {
   const range = request.headers.get('range') || '';
   const m = /^bytes=(\\d+)-(\\d*)$/.exec(range);
   if (!m) return hit;
@@ -82,11 +91,20 @@ self.addEventListener('fetch', (e) => {
   if (e.request.method !== 'GET' || url.origin !== self.location.origin) return;
   e.respondWith((async () => {
     if (e.request.headers.has('range')) {
-      const ranged = await rangeFromCache(e.request);
-      if (ranged) return ranged;
-      // Not cached: let the network answer the Range request as-is.
-      // A 206 response must never be Cache.put (it throws / poisons
-      // the cache with a partial body), so it is returned uncached.
+      const hit = await caches.match(e.request, { ignoreSearch: true });
+      if (hit) return sliceRange(hit, e.request);
+      // First play of this clip (second-review M8): fetch the FULL
+      // resource (no Range header), cache the complete 200, then
+      // slice the Range answer from it -- so a clip heard online is
+      // also playable offline. A 206 is never Cache.put.
+      try {
+        const full = await fetch(e.request.url);
+        if (full.status === 200) {
+          const cache = await caches.open(CACHE);
+          await cache.put(e.request, full.clone());
+          return sliceRange(full, e.request);
+        }
+      } catch (err) { /* fall through to plain Range fetch */ }
       const res = await fetch(e.request);
       if (res.status === 200) {
         const copy = res.clone();

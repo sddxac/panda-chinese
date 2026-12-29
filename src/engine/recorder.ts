@@ -47,6 +47,51 @@ export function recorderTransition(
   }
 }
 
+/**
+ * Native callback dispatch (second-review M5 regression): callbacks
+ * are routed by requestId through ONE installed dispatcher instead
+ * of each Recorder overwriting the global __recStarted/__recError,
+ * which left the first of two RecordCompare instances stuck in
+ * 'starting' forever. A single native owner is tracked: a new
+ * start() explicitly ends/resets the previous owner's request.
+ */
+interface NativeRecHandlers {
+  started: () => void;
+  error: (reason: string) => void;
+  done: (ok: boolean, durationMs?: number) => void;
+  stopped: (reason: string) => void;
+}
+const nativePending = new Map<string, NativeRecHandlers>();
+let nativeOwner: Recorder | null = null;
+let dispatchersInstalled = false;
+
+function installDispatchers() {
+  if (dispatchersInstalled) return;
+  dispatchersInstalled = true;
+  const w = globalThis as BridgeCallbacks;
+  w.__recStarted = (id) => nativePending.get(id)?.started();
+  w.__recError = (id, reason) => {
+    const h = nativePending.get(id);
+    nativePending.delete(id);
+    h?.error(reason);
+  };
+  w.__recDone = (ok, id, durationMs) => {
+    const h = nativePending.get(id);
+    nativePending.delete(id);
+    h?.done(ok, durationMs);
+  };
+  w.__recStopped = (reason, requestId) => {
+    if (requestId) {
+      const h = nativePending.get(requestId);
+      nativePending.delete(requestId);
+      h?.stopped(reason);
+    } else {
+      // Legacy/native lifecycle stop without an id: current owner.
+      nativeOwner?.handleNativeStopped(reason);
+    }
+  };
+}
+
 export class Recorder {
   state: RecorderState = 'idle';
   recording: Recording | null = null;
@@ -85,10 +130,32 @@ export class Recorder {
     this.setState('idle');
   }
 
-  /** Stop/cancel whatever is active and release the mic (M4). */
-  private cancelActive() {
-    const bridge = getBridge();
+  /** Native lifecycle stop routed to this recorder (owner path). */
+  handleNativeStopped(_reason: string) {
     if (this.state === 'recording' || this.state === 'starting') {
+      this.recording = null;
+      this.setState('idle');
+    }
+    if (nativeOwner === this) nativeOwner = null;
+  }
+
+  /** A newer start() took over the mic: end this request explicitly
+   *  instead of leaving it stuck in 'starting' (second-review M5). */
+  private takeoverReset() {
+    if (this.requestId) nativePending.delete(this.requestId);
+    this.cancelActive(false);
+    this.recording = null;
+    this.setState('idle');
+  }
+
+  /** Stop/cancel whatever is active and release the mic (M4).
+   *  `notifyNative=false` when another recorder already owns the
+   *  native side -- cancelling then would kill ITS recording. */
+  private cancelActive(notifyNative = true) {
+    const bridge = getBridge();
+    if (this.requestId) nativePending.delete(this.requestId);
+    if (nativeOwner === this) nativeOwner = null;
+    if (notifyNative && (this.state === 'recording' || this.state === 'starting')) {
       try { bridge?.cancelRecord?.(); } catch { /* ignore */ }
       if (!bridge?.cancelRecord && bridge?.stopRecord && this.requestId) {
         try { bridge.stopRecord(this.requestId); } catch { /* ignore */ }
@@ -118,32 +185,36 @@ export class Recorder {
     this.listeners.clear();
   }
 
+  private doneWaiter: ((durationMs?: number) => void) | null = null;
+
   async start(): Promise<RecorderState> {
     this.disposed = false;
     this.recording = null;
+    // Unique owner: a new start explicitly ends the previous
+    // recorder's request (second-review M5), native or web.
+    if (nativeOwner && nativeOwner !== this) nativeOwner.takeoverReset();
+    nativeOwner = this;
     const bridge = getBridge();
     if (bridge?.startRecord) {
+      installDispatchers();
       this.requestId = nextRequestId('rec');
       const requestId = this.requestId;
-      const w = globalThis as BridgeCallbacks;
-      w.__recStarted = (id) => {
-        if (id !== requestId || this.disposed) return;
-        this.startedAt = Date.now();
-        this.setState(recorderTransition(this.state, 'started'));
-      };
-      w.__recError = (id, reason) => {
-        if (id !== requestId || this.disposed) return;
-        this.setState(recorderTransition(this.state,
-          /permanent/i.test(reason) ? 'denied-permanent'
-            : /denied|permission/i.test(reason) ? 'denied' : 'error'));
-      };
-      // Native lifecycle stop (app paused, M4): reset local state.
-      w.__recStopped = () => {
-        if (this.state === 'recording' || this.state === 'starting') {
-          this.recording = null;
-          this.setState('idle');
-        }
-      };
+      nativePending.set(requestId, {
+        started: () => {
+          if (this.disposed || this.requestId !== requestId) return;
+          this.startedAt = Date.now();
+          this.setState(recorderTransition(this.state, 'started'));
+        },
+        error: (reason) => {
+          if (this.disposed || this.requestId !== requestId) return;
+          if (nativeOwner === this) nativeOwner = null;
+          this.setState(recorderTransition(this.state,
+            /permanent/i.test(reason) ? 'denied-permanent'
+              : /denied|permission/i.test(reason) ? 'denied' : 'error'));
+        },
+        done: (_ok, durationMs) => { this.doneWaiter?.(durationMs); },
+        stopped: (reason) => this.handleNativeStopped(reason),
+      });
       this.setState(recorderTransition(this.state, 'start'));
       bridge.startRecord(requestId, this.recordingId);
       return this.state;
@@ -192,13 +263,8 @@ export class Recorder {
       if (this.state !== 'recording') return null;
       const requestId = this.requestId;
       const done = new Promise<number | undefined>((resolve) => {
-        const w = globalThis as BridgeCallbacks;
-        const prev = w.__recDone;
         const timer = setTimeout(() => resolve(undefined), 2000);
-        w.__recDone = (ok, id, durationMs) => {
-          prev?.(ok, id, durationMs);
-          if (id === requestId) { clearTimeout(timer); resolve(durationMs); }
-        };
+        this.doneWaiter = (durationMs) => { clearTimeout(timer); resolve(durationMs); };
       });
       bridge.stopRecord(requestId);
       const durationMs = await done;

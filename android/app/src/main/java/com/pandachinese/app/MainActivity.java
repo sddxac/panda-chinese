@@ -101,6 +101,14 @@ public class MainActivity extends Activity {
     private volatile String pendingRecId = null;
     private volatile String currentRecId = null;
     private volatile File currentRecFile = null;
+    // Second-review M4-M6: generation invalidates queued start tasks;
+    // awaitingPermission distinguishes the system permission dialog
+    // (which itself triggers onPause) from truly backgrounding;
+    // currentRecRequestId is the unique native recording owner.
+    private volatile int recGen = 0;
+    private volatile boolean foreground = true;
+    private volatile boolean awaitingPermission = false;
+    private volatile String currentRecRequestId = null;
 
     @Override protected void onCreate(Bundle b) {
         super.onCreate(b);
@@ -205,16 +213,27 @@ public class MainActivity extends Activity {
         return super.onKeyDown(code, e);
     }
 
+    @Override protected void onResume() {
+        super.onResume();
+        foreground = true;
+    }
+
     @Override protected void onPause() {
         super.onPause();
-        // M4: leaving the foreground stops recording + playback and
-        // cancels any pending mic-permission start; frontend resets.
-        cancelRecording("paused");
+        foreground = false;
         stopPlayer();
+        // Second-review M6: the mic permission dialog itself pauses
+        // the activity. While awaiting its result, do NOT cancel the
+        // pending request or the grant would be discarded on return.
+        // Only a real backgrounding (no dialog up) cancels (M4).
+        if (!awaitingPermission) cancelRecording("paused");
     }
 
     @Override protected void onStop() {
         super.onStop();
+        // Fully backgrounded (permission dialog only pauses, never
+        // stops): cancel everything including a pending request.
+        awaitingPermission = false;
         cancelRecording("stopped");
         stopPlayer();
     }
@@ -225,14 +244,21 @@ public class MainActivity extends Activity {
         super.onDestroy();
     }
 
-    /** Stop an active/pending recording, release the mic, tell JS. */
+    /** Stop an active/pending recording, release the mic, tell JS
+     *  (routed by requestId to the owning Recorder, second-review M5).
+     *  Bumping recGen abandons any queued start task (M4). */
     private void cancelRecording(String reason) {
+        recGen++;
+        String requestId = currentRecRequestId != null
+                ? currentRecRequestId : pendingRecRequestId;
         boolean wasActive = recording || pendingRecRequestId != null;
         pendingRecRequestId = null;
         pendingRecId = null;
+        currentRecRequestId = null;
         stopRecorderQuietly();
         if (wasActive) {
-            js("window.__recStopped && window.__recStopped(" + q(reason) + ")");
+            js("window.__recStopped && window.__recStopped(" + q(reason)
+                    + "," + q(requestId) + ")");
         }
     }
 
@@ -240,15 +266,21 @@ public class MainActivity extends Activity {
             int requestCode, String[] permissions, int[] grantResults) {
         super.onRequestPermissionsResult(requestCode, permissions, grantResults);
         if (requestCode != REQ_MIC) return;
+        awaitingPermission = false;
+        // The dialog is gone and the activity is returning to the
+        // foreground (onResume follows); the queued start below must
+        // pass its foreground check.
+        foreground = true;
         final String requestId = pendingRecRequestId;
         final String recId = pendingRecId;
+        final int gen = recGen;
         pendingRecRequestId = null;
         pendingRecId = null;
-        if (requestId == null) return; // cancelled while dialog was up (M4)
+        if (requestId == null) return; // superseded/cancelled meanwhile
         boolean granted = grantResults.length > 0
                 && grantResults[0] == PackageManager.PERMISSION_GRANTED;
         if (granted) {
-            ui.post(() -> startRecordingNow(requestId, recId));
+            ui.post(() -> startRecordingNow(requestId, recId, gen));
         } else {
             // M6: distinguish soft denial from permanent ("don't ask
             // again" / policy) so JS can guide to system settings.
@@ -270,7 +302,17 @@ public class MainActivity extends Activity {
         return new File(dir, "rec-" + safe + ".m4a");
     }
 
-    private void startRecordingNow(final String requestId, final String recordingId) {
+    private void startRecordingNow(
+            final String requestId, final String recordingId, final int gen) {
+        // Second-review M4: a queued start abandons if its generation
+        // was superseded/cancelled or the page is no longer foreground
+        // -- never open the mic for a stale request.
+        if (gen != recGen || !foreground) {
+            js("window.__recStopped && window.__recStopped("
+                    + q(gen != recGen ? "superseded" : "paused") + ","
+                    + q(requestId) + ")");
+            return;
+        }
         try {
             stopPlayer();
             stopRecorderQuietly();
@@ -288,6 +330,7 @@ public class MainActivity extends Activity {
             recStartedAt = System.currentTimeMillis();
             currentRecId = recordingId;
             currentRecFile = f;
+            currentRecRequestId = requestId;
             // M6: explicit success callback.
             js("window.__recStarted && window.__recStarted(" + q(requestId) + ")");
         } catch (Exception e) {
@@ -449,25 +492,49 @@ public class MainActivity extends Activity {
 
         @JavascriptInterface public void startRecord(
                 final String requestId, final String recordingId) {
+            // Unique native owner (second-review M5): a new request
+            // explicitly ends any previous pending/active recording
+            // and resets its frontend state via __recStopped(requestId).
+            final int gen = ++recGen;
+            String previous = currentRecRequestId != null
+                    ? currentRecRequestId : pendingRecRequestId;
+            if (previous != null && !previous.equals(requestId)) {
+                stopRecorderQuietly();
+                js("window.__recStopped && window.__recStopped('superseded',"
+                        + q(previous) + ")");
+            }
+            currentRecRequestId = null;
+            pendingRecRequestId = null;
+            pendingRecId = null;
             if (checkSelfPermission(android.Manifest.permission.RECORD_AUDIO)
                     != PackageManager.PERMISSION_GRANTED) {
                 // M6: wait for the permission result callback instead
-                // of erroring immediately; onPause cancels the pending
-                // start so a late grant never records unprompted (M4).
+                // of erroring immediately. awaitingPermission keeps
+                // onPause (triggered by the dialog itself) from
+                // discarding this pending request (second-review M6).
                 pendingRecRequestId = requestId;
                 pendingRecId = recordingId;
+                awaitingPermission = true;
                 requestPermissions(
                         new String[]{android.Manifest.permission.RECORD_AUDIO}, REQ_MIC);
                 return;
             }
-            ui.post(() -> startRecordingNow(requestId, recordingId));
+            ui.post(() -> startRecordingNow(requestId, recordingId, gen));
         }
 
         @JavascriptInterface public void stopRecord(final String requestId) {
             ui.post(() -> {
-                long duration = recording ? System.currentTimeMillis() - recStartedAt : 0;
-                boolean wasRecording = recording;
-                stopRecorderQuietly();
+                // Only the owning request may stop the mic; a stale
+                // stop from a superseded recorder is a no-op reply.
+                boolean owner = requestId != null
+                        && requestId.equals(currentRecRequestId);
+                long duration = owner && recording
+                        ? System.currentTimeMillis() - recStartedAt : 0;
+                boolean wasRecording = owner && recording;
+                if (owner) {
+                    stopRecorderQuietly();
+                    currentRecRequestId = null;
+                }
                 js("window.__recDone && window.__recDone(" + wasRecording + ","
                         + q(requestId) + "," + duration + ")");
             });

@@ -13,6 +13,7 @@
  * meta keys (contentVersion / strokesVersion) are never overwritten by
  * an import, so restoring an old backup cannot un-seed current content.
  */
+import { dictById } from './content';
 import { getDb } from './db';
 
 export interface Backup {
@@ -76,14 +77,23 @@ function requireUnique(rows: Record<string, unknown>[], key: string, label: stri
   }
 }
 
+/** Tables every backup (any supported version) must carry. */
+const REQUIRED_TABLES = ['cards', 'reviewLog', 'progress', 'mistakes', 'settings', 'meta'];
+
 /**
  * Explicit migration of older backup shapes to backupVersion 1, run
  * BEFORE validation (C1). Legacy = pre-versioning exports: no
  * backupVersion (or 0), settings stored as a plain object instead of
  * kv rows, progress rows without completedBlockIds, cards without
  * elapsed/scheduled days. Anything newer than v1 is refused, never
- * guessed at. Migration only fills structural defaults; every value
- * is still fully validated afterwards.
+ * guessed at.
+ *
+ * Second-review hardening: a legacy file is only recognised when it
+ * actually carries every required table. Missing tables are NEVER
+ * filled with empty arrays -- that would let an arbitrary JSON file
+ * (e.g. {"exportedAt": "..."}) validate as an empty backup and wipe
+ * the database on apply. Migration only fills per-record structural
+ * defaults; every value is still fully validated afterwards.
  */
 export function migrateBackup(raw: unknown): Record<string, unknown> {
   if (!isObj(raw)) throw new BackupError('This file is not a PandaChinese backup (not a JSON object).');
@@ -91,6 +101,14 @@ export function migrateBackup(raw: unknown): Record<string, unknown> {
   if (version === 1) return raw;
   if (version !== undefined && version !== 0) {
     throw new BackupError(`Unsupported backup version: ${String(version)} (expected 1).`);
+  }
+  for (const k of REQUIRED_TABLES) {
+    const v = raw[k];
+    const ok = k === 'settings' ? (Array.isArray(v) || isObj(v)) : Array.isArray(v);
+    if (!ok) {
+      throw new BackupError(
+        `This file is not a PandaChinese backup (missing the "${k}" table).`);
+    }
   }
   const out: Record<string, unknown> = { ...raw, backupVersion: 1 };
   if (isObj(raw.settings)) {
@@ -111,10 +129,51 @@ export function migrateBackup(raw: unknown): Record<string, unknown> {
       ? { correctStreak: 0, resolved: false, resolvedAt: null, lessonId: null, ...m }
       : m));
   }
-  for (const k of ['cards', 'reviewLog', 'progress', 'mistakes', 'settings', 'meta']) {
-    if (out[k] === undefined) out[k] = [];
-  }
   return out;
+}
+
+/** Dictionary reference must resolve and cardId must be dictId:skill. */
+function checkDictRef(at: string, dictId: unknown) {
+  if (!isStr(dictId) || !dictById.has(dictId as string)) {
+    throw new BackupError(`${at} references unknown dictionary word "${String(dictId)}".`);
+  }
+}
+
+/** Nested per-block roleplay state (progress.roleplay) structure. */
+function validateRoleplayState(at: string, roleplay: unknown) {
+  if (!isObj(roleplay)) throw new BackupError(`${at} has invalid roleplay state.`);
+  for (const [blockId, s] of Object.entries(roleplay)) {
+    const where = `${at} roleplay "${blockId}"`;
+    if (!isObj(s)) throw new BackupError(`${where} is not an object.`);
+    if (!isStr(s.blockId) || !isStr(s.nodeId)) {
+      throw new BackupError(`${where} is missing blockId/nodeId.`);
+    }
+    if (!['npc', 'choose', 'shadow', 'done'].includes(s.phase as string)) {
+      throw new BackupError(`${where} has invalid phase "${String(s.phase)}".`);
+    }
+    if (!isObj(s.chosen)
+      || !Object.values(s.chosen).every((v) => isStr(v))) {
+      throw new BackupError(`${where} has invalid chosen choices.`);
+    }
+    if (!isIntIn(s.attempts, 0, 1_000_000)
+      || !isIntIn(s.wrongAttempts, 0, 1_000_000)) {
+      throw new BackupError(`${where} has invalid attempt counts.`);
+    }
+    for (const k of ['recorded', 'skipped']) {
+      if (!Array.isArray(s[k]) || !(s[k] as unknown[]).every((x) => isStr(x))) {
+        throw new BackupError(`${where} has invalid "${k}" list.`);
+      }
+    }
+    for (const k of ['feedbackEn', 'lastWrongChoiceId']) {
+      if (s[k] !== null && s[k] !== undefined && typeof s[k] !== 'string') {
+        throw new BackupError(`${where} has invalid "${k}".`);
+      }
+    }
+    if (s.completedAt !== undefined && s.completedAt !== null
+      && !isIsoDateTime(s.completedAt)) {
+      throw new BackupError(`${where} has invalid "completedAt" date.`);
+    }
+  }
 }
 
 function validateSettingsValue(value: unknown, label: string) {
@@ -157,7 +216,11 @@ export function validateBackup(rawInput: unknown): Backup {
       if (!isStr(c[k])) throw new BackupError(`${at} is missing "${k}".`);
     }
     if (!isIsoDateTime(c.due)) throw new BackupError(`${at} has invalid "due" date "${String(c.due)}".`);
+    checkDictRef(at, c.dictId);
     if (!SKILLS.includes(c.skill as string)) throw new BackupError(`${at} has unknown skill "${String(c.skill)}".`);
+    if (c.cardId !== `${c.dictId}:${c.skill}`) {
+      throw new BackupError(`${at} cardId "${String(c.cardId)}" does not match its word/skill.`);
+    }
     if (!SOURCES.includes(c.source as string)) throw new BackupError(`${at} has unknown source "${String(c.source)}".`);
     if (!isNumIn(c.stability, 0, 100_000)) throw new BackupError(`${at} has invalid "stability".`);
     if (!isNumIn(c.difficulty, 0, 10)) throw new BackupError(`${at} has invalid "difficulty".`);
@@ -187,6 +250,10 @@ export function validateBackup(rawInput: unknown): Backup {
     const at = `Review log entry #${i + 1}`;
     if (!isObj(r) || !isStr(r.cardId) || !isStr(r.dictId)) {
       throw new BackupError(`${at} is malformed.`);
+    }
+    checkDictRef(at, r.dictId);
+    if (r.cardId !== `${r.dictId}:${r.skill}`) {
+      throw new BackupError(`${at} cardId does not match its word/skill.`);
     }
     if (!SKILLS.includes(r.skill as string)) throw new BackupError(`${at} has unknown skill "${String(r.skill)}".`);
     if (!isIntIn(r.rating, 1, 4)) throw new BackupError(`${at} has invalid rating.`);
@@ -218,7 +285,7 @@ export function validateBackup(rawInput: unknown): Backup {
     if (p.completedAt !== undefined && p.completedAt !== null && !isIsoDateTime(p.completedAt)) {
       throw new BackupError(`${at} has invalid "completedAt" date.`);
     }
-    if (p.roleplay !== undefined && !isObj(p.roleplay)) throw new BackupError(`${at} has invalid roleplay state.`);
+    if (p.roleplay !== undefined) validateRoleplayState(at, p.roleplay);
     if (p.speaking !== undefined && (!isObj(p.speaking)
       || !Object.values(p.speaking).every((v) => typeof v === 'string'))) {
       throw new BackupError(`${at} has invalid speaking ratings.`);
@@ -240,6 +307,7 @@ export function validateBackup(rawInput: unknown): Backup {
     if (!isObj(m) || !isStr(m.mistakeId) || !isStr(m.dictId)) {
       throw new BackupError(`${at} is malformed.`);
     }
+    checkDictRef(at, m.dictId);
     if (!isStr(m.kind)) throw new BackupError(`${at} is missing "kind".`);
     if (!isIntIn(m.count, 0, 1_000_000)) throw new BackupError(`${at} has invalid "count".`);
     if (!isIntIn(m.correctStreak, 0, 1_000_000)) throw new BackupError(`${at} has invalid "correctStreak".`);

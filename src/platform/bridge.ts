@@ -49,8 +49,9 @@ export interface BridgeCallbacks {
   /** Native recording actually started (M6: success is explicit). */
   __recStarted?: (requestId: string) => void;
   /** Native side stopped recording (app paused / lifecycle, M4):
-   *  frontend must reset its recording state. */
-  __recStopped?: (reason: string) => void;
+   *  frontend must reset its recording state. requestId routes the
+   *  stop to the owning Recorder instance (second-review M5). */
+  __recStopped?: (reason: string, requestId?: string) => void;
   __asrResult?: (requestId: string, transcript: string, confidence: number) => void;
   __asrError?: (requestId: string, reason: string) => void;
   __backupPicked?: (ok: boolean, requestId: string, text: string) => void;

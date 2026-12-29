@@ -102,3 +102,11 @@ CI 修复记录：vitest exclude 移至独立 vitest.config.ts（vite.config.ts 
 - M7/M8 PWA：构建生成版本化 precache（tools/precache.mjs + vite 插件，含哈希 JS/CSS，public/sw.js 删除）；音频缓存只写完整 200，206 不入缓存，Range 基于缓存切片响应。
 - M2 趣味规范预接入：lesson schema 可选 cultureNote（20-40 词，validate 校验），L1-L3 已补（吃了吗/微信/亲属称谓），对话页底部极简卡片；L1-L3 角色扮演选错反馈改生活化冷幽默；Haptics 极轻 12ms 仅描红完成与复习队列清空两节点，设置可开关（默认开），原生 vibrate 桥 + VIBRATE 权限，Web navigator.vibrate 降级。
 - 验证：validate 局部 OK；单测 72/72（新增 review-fixes 16 个）；Playwright E2E 冒烟通过；双渠道重打 BUILD_OK（direct APK 4,336,781 字节，play AAB 4,140,197 字节，375 音频在包内，权限 INTERNET/网络状态/录音/VIBRATE）。本地 commit，未推送，待用户确认后推。
+
+## 二次 Review 精准收口（2026-12-29，2b29ff5 → db95b46 复审）
+
+- 备份：旧格式迁移严格识别，缺失必需数据表直接拒绝（不再补空数组，{"exportedAt":...} 类非备份文件导入失败且不清空 DB，单测断言数据完好）；补嵌套 roleplay 状态（phase/chosen/attempts/recorded/skipped/feedback/completedAt）与词典引用校验（dictId 须存在、cardId=dictId:skill）。
+- FSRS：旧卡无 firstReviewedAt 时回填真实最早学习时间（reviewLog 最早条目 > lastReview > createdAt，rateAndLog/rateCardWithMistakes 事务内读日志），升级后首复习不占今日新词额度（单测）；队列严格到期优先、到期内错峰，新卡仅为分离同词相邻时穿插（单测：积压 B/C + 新 A 不再 B C B C A B C；ABCABCABC 回归保留）。
+- 录音：权限弹窗触发 onPause 不清待授权请求（awaitingPermission 区分真切后台，onStop 才全清）；原生排队启动加 generation+前台检查，过期/切走放弃开麦；回调按 requestId 分发（单一 dispatcher 注册表）+ 唯一原生所有者，新请求接管显式重置旧请求（单测：B 启动后 A 不再卡 starting、旧回调无作用、路由停止只重置所有者）；stopRecord 只认所有者。
+- PWA SW：移除无条件 skipWaiting/clients.claim（等旧客户端关闭再激活删旧缓存，页面可显式 postMessage SKIP_WAITING）；首次音频 Range 请求拉完整 200 入缓存再切片响应，解决在线听过离线不能听（单测覆盖生成逻辑）。
+- 验证：validate 局部 OK；单测 83/83（新增 review2-fixes 11 个）；Playwright E2E 通过；双渠道重打 BUILD_OK（direct APK 4,336,781 字节，play AAB 4,141,679 字节）。

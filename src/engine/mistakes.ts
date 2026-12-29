@@ -2,7 +2,8 @@ import { getDb } from '../data/db';
 import { getMistakesByDict, putMistake } from '../data/repositories';
 import type { FsrsCard, Mistake, ReviewLogEntry, Skill } from '../data/types';
 import {
-  applyRating, ensureCardsForWord, rateAndLog, withRatingLock, type RatingValue,
+  applyRating, earliestKnownStudy, ensureCardsForWord, rateAndLog,
+  withRatingLock, type RatingValue,
 } from './fsrs';
 import { cardIdFor } from './fsrs-queue';
 
@@ -114,7 +115,9 @@ export function rateCardWithMistakes(
       await tx.done.catch(() => {});
       throw new Error(`unknown card: ${cardId}`);
     }
-    const updated = applyRating(card, rating, now);
+    const priorLog = card.firstReviewedAt ? []
+      : await tx.objectStore('reviewLog').index('cardId').getAll(cardId) as ReviewLogEntry[];
+    const updated = applyRating(card, rating, now, earliestKnownStudy(card, priorLog));
     await tx.objectStore('cards').put(updated);
     await tx.objectStore('reviewLog').add({
       cardId, dictId: card.dictId, skill: card.skill, rating,

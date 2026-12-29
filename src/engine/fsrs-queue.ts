@@ -42,13 +42,15 @@ export function cardIdFor(dictId: string, skill: Skill): string {
  * A B C A B C A B C instead of clumping at the tail. If only
  * same-word cards remain they append in order (unavoidable).
  */
-export function burySiblings<T extends { dictId: string; due?: string }>(cards: T[]): T[] {
+export function burySiblings<T extends { dictId: string; due?: string }>(
+  cards: T[], prevDictId?: string,
+): T[] {
   const remaining = cards.map((card, index) => ({ card, index }));
   const counts = new Map<string, number>();
   for (const c of cards) counts.set(c.dictId, (counts.get(c.dictId) ?? 0) + 1);
   const out: T[] = [];
   while (remaining.length) {
-    const prev = out[out.length - 1]?.dictId;
+    const prev = out[out.length - 1]?.dictId ?? prevDictId;
     let best = -1;
     for (let i = 0; i < remaining.length; i++) {
       const cand = remaining[i];
@@ -70,11 +72,17 @@ export function burySiblings<T extends { dictId: string; due?: string }>(cards: 
 }
 
 /**
- * Build today's queue: due cards first (earliest due first), then new
- * cards limited to `dailyNewWords` distinct words, then sibling burying
- * across the whole queue. Words in `alreadyCountedWords` (first studied
- * earlier today, review M1) already consumed today's allowance: their
- * remaining skill cards are included without charging the quota again.
+ * Build today's queue (second-review M2 regression fix): due cards
+ * STRICTLY before new cards -- burying across the merged queue let
+ * the remaining-count heuristic pull new cards ahead of a due
+ * backlog (B C B C A B C). Now: bury within the due candidates
+ * first; a new card is interleaved ONLY where two same-word due
+ * cards would otherwise sit adjacent and a different-word new card
+ * can separate them; the remaining new cards follow, buried among
+ * themselves. New cards are limited to `dailyNewWords` distinct
+ * words; words in `alreadyCountedWords` (first studied earlier
+ * today, review M1) already consumed today's allowance, so their
+ * remaining skill cards ride along without charging quota again.
  */
 export function buildReviewQueue(
   dueCards: FsrsCard[],
@@ -95,5 +103,19 @@ export function buildReviewQueue(
     }
     fresh.push(c);
   }
-  return burySiblings([...due, ...fresh]);
+  const buriedDue = burySiblings(due);
+  const freshPool = burySiblings(fresh);
+  const out: FsrsCard[] = [];
+  for (const card of buriedDue) {
+    const prev = out[out.length - 1];
+    if (prev && prev.dictId === card.dictId) {
+      // Same-word adjacency unavoidable within due cards: separate
+      // with a new card of a different word if one is available.
+      const idx = freshPool.findIndex((c) => c.dictId !== card.dictId);
+      if (idx >= 0) out.push(freshPool.splice(idx, 1)[0]);
+    }
+    out.push(card);
+  }
+  out.push(...burySiblings(freshPool, out[out.length - 1]?.dictId));
+  return out;
 }

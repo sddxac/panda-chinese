@@ -56,7 +56,7 @@ describe('C1 backup validation hardening', () => {
     bad((b) => { b.settings[0].value.pinyinMode = 'sometimes'; }, /pinyinMode/);
     bad((b) => { b.settings[0].value = 'not-an-object'; }, /settings must be an object/);
     bad((b) => { b.reviewLog.push({
-      cardId: 'x', dictId: 'w-x', skill: 'meaning', rating: 9, stateBefore: 0,
+      cardId: 'w-nihao:meaning', dictId: 'w-nihao', skill: 'meaning', rating: 9, stateBefore: 0,
       reviewedAt: '2026-12-29T09:00:00.000Z', dueAfter: '2026-12-30T09:00:00.000Z',
     }); }, /invalid rating/);
   });
@@ -291,7 +291,7 @@ describe('M7/M8 PWA precache generation', () => {
     expect(sw).toContain("panda-chinese-shell-abc123");
     expect(sw).toContain('res.status === 200');
     expect(sw).not.toMatch(/status === 206[\s\S]{0,200}c\.put/);
-    expect(sw).toContain('rangeFromCache');
+    expect(sw).toContain('sliceRange');
     expect(sw).toContain('Content-Range');
   });
 });

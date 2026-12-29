@@ -62,13 +62,49 @@ export function newCard(
   };
 }
 
-/** Pure rating step: returns the rescheduled card (does not persist). */
-export function applyRating(card: FsrsCard, rating: RatingValue, now: Date): FsrsCard {
+/**
+ * Earliest KNOWN study time of a legacy card (second-review M1):
+ * the earliest reviewLog entry for the card/word wins; otherwise the
+ * card's own lastReview (a real past study), then createdAt as a
+ * lower bound. Returns null when nothing is known -- callers must
+ * not fabricate "now" for a card that was already studied before
+ * firstReviewedAt existed, or yesterday's word would eat today's
+ * new-word quota on its first post-upgrade review.
+ */
+export function earliestKnownStudy(
+  card: FsrsCard, log: ReviewLogEntry[] = [],
+): string | null {
+  const stamps = [
+    card.firstReviewedAt,
+    ...log.filter((r) => r.cardId === card.cardId || r.dictId === card.dictId)
+      .map((r) => r.reviewedAt),
+    card.lastReview,
+    card.createdAt,
+  ].filter((s): s is string => !!s);
+  return stamps.length ? stamps.sort()[0] : null;
+}
+
+/** Pure rating step: returns the rescheduled card (does not persist).
+ *  `earliestKnown` = earliestKnownStudy() from the caller's log read,
+ *  used only to backfill legacy cards (see below). */
+export function applyRating(
+  card: FsrsCard, rating: RatingValue, now: Date, earliestKnown?: string | null,
+): FsrsCard {
   const { card: next } = scheduler.next(toTsCard(card), now, rating as Grade);
   const updated = fromTsCard(card, next);
   // M1: stamp the word's true first-study time once; the daily
   // new-word quota counts from this, never from card creation.
-  if (!updated.firstReviewedAt) updated.firstReviewedAt = now.toISOString();
+  // Second-review fix: only a genuinely new card (never reviewed)
+  // is stamped "now". A legacy card reviewed before the stamp
+  // existed is backfilled with its earliest known study time, so
+  // re-reviewing it after the upgrade does not consume today's
+  // new-word allowance.
+  if (!updated.firstReviewedAt) {
+    const neverReviewed = card.state === 0 && card.reps === 0 && !card.lastReview;
+    updated.firstReviewedAt = neverReviewed
+      ? now.toISOString()
+      : earliestKnown ?? earliestKnownStudy(card);
+  }
   return updated;
 }
 
@@ -185,7 +221,12 @@ export function rateAndLog(
       await tx.done.catch(() => {});
       throw new Error(`unknown card: ${cardId}`);
     }
-    const updated = applyRating(card, rating, now);
+    // Legacy backfill: earliest log entry for this card, read inside
+    // the same transaction, so applyRating never stamps "now" on a
+    // card first studied before firstReviewedAt existed.
+    const priorLog = card.firstReviewedAt ? []
+      : await tx.objectStore('reviewLog').index('cardId').getAll(cardId) as ReviewLogEntry[];
+    const updated = applyRating(card, rating, now, earliestKnownStudy(card, priorLog));
     await tx.objectStore('cards').put(updated);
     await tx.objectStore('reviewLog').add({
       cardId, dictId: card.dictId, skill: card.skill, rating,
@@ -219,9 +260,10 @@ export function wordsStartedOn(
     if (!prev || iso < prev) firstByWord.set(dictId, iso);
   };
   for (const c of cards) note(c.dictId, c.firstReviewedAt);
-  for (const r of reviewLog) {
-    if (!firstByWord.has(r.dictId)) note(r.dictId, r.reviewedAt);
-  }
+  // Log entries compete on equal footing (note keeps the minimum):
+  // a legacy word whose stamp was backfilled late must not outrank
+  // its true earliest log entry.
+  for (const r of reviewLog) note(r.dictId, r.reviewedAt);
   for (const c of cards) {
     if (!firstByWord.has(c.dictId) && c.state !== 0 && c.reps <= 1) {
       note(c.dictId, c.lastReview);
