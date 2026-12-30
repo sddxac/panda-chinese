@@ -188,6 +188,36 @@ export function formatClock(totalSeconds: number): string {
 }
 
 /**
+ * Exam-in-progress guard (review Major 1): while a paper is being sat,
+ * MockExamPage registers an exit handler here. App's hardware-back
+ * handler and bottom tab bar consult it so one accidental tap cannot
+ * unmount the page and silently throw away up to 32 minutes of
+ * answers, bypassing the page's own Quit-exam confirmation. The guard
+ * is only registered during the exam phase — list/intro/result keep
+ * normal navigation.
+ */
+let examExitHandler: (() => void) | null = null;
+const examGuardListeners = new Set<(active: boolean) => void>();
+
+export function setExamGuard(handler: (() => void) | null): void {
+  examExitHandler = handler;
+  for (const fn of examGuardListeners) fn(handler !== null);
+}
+export function examInProgress(): boolean {
+  return examExitHandler !== null;
+}
+export function subscribeExamGuard(fn: (active: boolean) => void): () => void {
+  examGuardListeners.add(fn);
+  return () => { examGuardListeners.delete(fn); };
+}
+/** Ask the exam page to open its quit confirmation. True if handled. */
+export function requestExamExit(): boolean {
+  if (!examExitHandler) return false;
+  examExitHandler();
+  return true;
+}
+
+/**
  * First unanswered index in section [start, end), searching from
  * `current + 1` and wrapping to the section start; -1 if all answered.
  */

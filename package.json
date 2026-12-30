@@ -32,5 +32,5 @@
   "test:e2e": "PLAYWRIGHT_BROWSERS_PATH=${PLAYWRIGHT_BROWSERS_PATH:-.playwright-browsers} playwright test"
  },
  "type": "module",
- "version": "0.2.0"
+ "version": "0.2.1"
 }

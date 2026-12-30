@@ -10,6 +10,7 @@ import { ReviewPage } from '../engine/ReviewPage';
 import { TodayPage } from './TodayPage';
 import { DataCard } from './DataCard';
 import { MockExamPage } from './MockExamPage';
+import { examInProgress, requestExamExit, subscribeExamGuard } from '../engine/mock-exam';
 import { DictPopup } from '../engine/DictPopup';
 import { getBridge, openExternal, type BridgeCallbacks } from '../platform/bridge';
 
@@ -44,6 +45,7 @@ export function App() {
   const [progressMap, setProgressMap] = useState<Record<string, any>>({});
   const [query, setQuery] = useState('');
   const [results, setResults] = useState<DictEntry[]>([]);
+  const [examActive, setExamActive] = useState(examInProgress());
 
   const refresh = () => {
     getAllProgress().then((rows) => {
@@ -52,6 +54,8 @@ export function App() {
       setProgressMap(m);
     }).catch(() => {});
   };
+
+  useEffect(() => subscribeExamGuard(setExamActive), []);
 
   useEffect(() => {
     const onHash = () => { setRoute(routeFromHash()); refresh(); };
@@ -80,6 +84,9 @@ export function App() {
   // lesson -> course list, credits -> Me, other tabs -> Today, Today -> exit.
   useEffect(() => {
     (globalThis as BridgeCallbacks).__back = () => {
+      // Exam in progress: back opens the quit confirmation, never
+      // silently discards the paper (review Major 1).
+      if (route === 'mock' && requestExamExit()) return true;
       if (lessonMatch || route === 'mock') location.hash = '#/courses';
       else if (route === 'credits' || route === 'privacy') location.hash = '#/me';
       else if (route !== 'today') location.hash = '#/today';
@@ -210,10 +217,13 @@ export function App() {
           </>
         )}
       </main>
-      <nav class="tabs">
+      <nav class="tabs" aria-hidden={examActive || undefined}>
         {TABS.map((t) => (
           <a key={t.route} href={`#/${t.route}`} aria-label={t.en}
-            class={tab === t.route || ((route === 'credits' || route === 'privacy') && t.route === 'me') ? 'active' : ''}>
+            aria-disabled={examActive || undefined}
+            tabIndex={examActive ? -1 : undefined}
+            onClick={examActive ? (e) => e.preventDefault() : undefined}
+            class={`${tab === t.route || ((route === 'credits' || route === 'privacy') && t.route === 'me') ? 'active' : ''}${examActive ? ' disabled' : ''}`}>
             <span class="tab-icon">{t.icon}</span>
             <span class="tab-label">{t.en}</span>
           </a>

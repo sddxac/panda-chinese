@@ -14,7 +14,7 @@ jobs:
           node-version: 24
           cache: npm
       - run: npm ci
-      - run: npm run validate
+      - run: npm run validate:full
       - run: npm test
 
   e2e-mobile-smoke:

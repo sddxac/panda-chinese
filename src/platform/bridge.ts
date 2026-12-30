@@ -46,6 +46,8 @@ export interface AndroidBridge {
 
 export interface BridgeCallbacks {
   __clipDone?: (ok: boolean, requestId: string) => void;
+  /** Native clip actually started playing (mock-exam play counting). */
+  __clipStarted?: (requestId: string) => void;
   __recDone?: (ok: boolean, requestId: string, durationMs?: number) => void;
   __recError?: (requestId: string, reason: string) => void;
   /** Native recording actually started (M6: success is explicit). */

@@ -121,6 +121,16 @@ test('mock exam: enter from courses, answer, submit, see score', async ({ page }
 
   // Listening Q1: play button shows the 2-play rule, transcript hidden.
   await expect(page.getByText(/Question 1\/40/)).toBeVisible();
+
+  // Major 1: tab bar inert during the exam; hardware back opens the
+  // quit confirmation instead of discarding the paper.
+  await expect(page.locator('nav.tabs a.disabled')).toHaveCount(5);
+  await page.locator('nav.tabs a[aria-label="Today"]').click({ force: true });
+  await expect(page.getByText(/Question 1\/40/)).toBeVisible();
+  await page.evaluate(() => (window as any).__back());
+  await expect(page.getByText(/Quit without submitting/)).toBeVisible();
+  await page.getByRole('button', { name: 'Stay' }).click();
+  await expect(page.getByText(/Question 1\/40/)).toBeVisible();
   await expect(page.getByRole('button', { name: /Play audio \(0\/2\)/ })).toBeVisible();
   await expect(page.locator('.exam-transcript')).toHaveCount(0);
   await shot(page, '08-mock-listening.png');
@@ -152,6 +162,7 @@ test('mock exam: enter from courses, answer, submit, see score', async ({ page }
 
   // Score report + per-question review with transcript now visible.
   await expect(page.getByRole('heading', { name: /Mock Exam 1 — \d+\/200/ })).toBeVisible();
+  await expect(page.locator('nav.tabs a.disabled')).toHaveCount(0);
   await expect(page.getByText(/Listening \d+\/100/)).toBeVisible();
   await expect(page.locator('.exam-transcript').first()).toContainText('明天');
   await shot(page, '10-mock-result.png');

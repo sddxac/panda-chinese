@@ -184,3 +184,133 @@ describe('mistake-book integration (no FSRS side effects)', () => {
     expect((await getAllCards()).length).toBe(before);
   });
 });
+
+import {
+  examInProgress, requestExamExit, setExamGuard, subscribeExamGuard,
+} from '../src/engine/mock-exam';
+import { applyMockMistakes, persistMockHistory } from '../src/engine/mock-submit';
+import { putCard } from '../src/data/repositories';
+import { AudioPlayer, type AudioDeps } from '../src/engine/audio';
+
+describe('exam-in-progress guard (Major 1)', () => {
+  it('back request opens exit confirmation only while registered', () => {
+    expect(examInProgress()).toBe(false);
+    expect(requestExamExit()).toBe(false);
+    let exits = 0;
+    const seen: boolean[] = [];
+    const unsub = subscribeExamGuard((a) => seen.push(a));
+    setExamGuard(() => { exits += 1; });
+    expect(examInProgress()).toBe(true);
+    expect(requestExamExit()).toBe(true);
+    expect(exits).toBe(1);
+    setExamGuard(null);
+    expect(examInProgress()).toBe(false);
+    expect(requestExamExit()).toBe(false);
+    expect(seen).toEqual([true, false]);
+    unsub();
+  });
+});
+
+describe('applyMockMistakes (Major 2)', () => {
+  it('only studied+answered recorded; correct clears streak; no new cards', async () => {
+    const p2 = data.papers[1];
+    const [qWrong, qRight, qBlank, qUnstudied] = p2.questions;
+    const card = (dictId: string) => ({
+      cardId: `${dictId}-meaning`, dictId, skill: 'meaning' as const,
+      source: 'lesson' as const, due: '2026-12-30T00:00:00.000Z',
+      stability: 1, difficulty: 5, elapsedDays: 0, scheduledDays: 1,
+      reps: 1, lapses: 0, state: 2, lastReview: null,
+      createdAt: '2026-12-29T00:00:00.000Z', firstReviewedAt: '2026-12-29T00:00:00.000Z',
+    });
+    for (const q of [qWrong, qRight, qBlank]) await putCard(card(q.focusDictId) as any);
+    // Pre-existing mistake for the word about to be answered correctly.
+    await recordWrong(qRight.focusDictId, { kind: 'mock-exam-listening', lessonId: null });
+
+    const answers: Record<string, number> = {
+      [qWrong.id]: (qWrong.answerIndex + 1) % qWrong.options.length,
+      [qRight.id]: qRight.answerIndex,
+      [qUnstudied.id]: (qUnstudied.answerIndex + 1) % qUnstudied.options.length,
+      // qBlank deliberately unanswered.
+    };
+    const cardsBefore = (await getAllCards()).length;
+    await applyMockMistakes(p2, answers, scoreExam(p2, answers));
+    const mistakes = await getAllMistakes() as any[];
+    const byDict = (id: string) => mistakes.find((m) => m.dictId === id);
+    expect(byDict(qWrong.focusDictId)).toMatchObject({ resolved: false });
+    expect(byDict(qWrong.focusDictId).count).toBeGreaterThanOrEqual(1);
+    // Correct answer advanced the streak (1 of 2 toward resolved).
+    expect(byDict(qRight.focusDictId)).toMatchObject({ correctStreak: 1, resolved: false });
+    // Unanswered studied word and wrong unstudied word: not recorded.
+    expect(byDict(qBlank.focusDictId)).toBeUndefined();
+    expect(byDict(qUnstudied.focusDictId)).toBeUndefined();
+    // No FSRS cards created / quota consumed.
+    expect((await getAllCards()).length).toBe(cardsBefore);
+  });
+});
+
+describe('persistMockHistory (Minor 1)', () => {
+  it('re-reads stored history and appends instead of overwriting', async () => {
+    await setMeta(MOCK_HISTORY_KEY, [entry(100, 'mock-1', 2)]);
+    const next = await persistMockHistory(entry(160, 'mock-1', 3));
+    expect(next).toHaveLength(2);
+    expect(await getMeta(MOCK_HISTORY_KEY)).toEqual(next);
+  });
+
+  it('malformed stored history is never overwritten', async () => {
+    const bad = [{ nope: true }];
+    await setMeta(MOCK_HISTORY_KEY, bad);
+    expect(await persistMockHistory(entry(160, 'mock-1', 4))).toBeNull();
+    expect(await getMeta(MOCK_HISTORY_KEY)).toEqual(bad);
+  });
+
+  it('missing stored history starts a fresh list', async () => {
+    await setMeta(MOCK_HISTORY_KEY, undefined);
+    const next = await persistMockHistory(entry(120, 'mock-3', 5));
+    expect(next).toEqual([entry(120, 'mock-3', 5)]);
+  });
+});
+
+describe('play counting only on actual start (Minor 3)', () => {
+  const deps = (over: Partial<AudioDeps>): AudioDeps => ({
+    loadManifest: async () => ({ 'aud-x': { file: 'audio/aud-x.mp3' } }),
+    createAudio: () => ({
+      src: '', playbackRate: 1, onended: null, onerror: null,
+      play: async () => {}, pause() {},
+    } as any),
+    synth: null, utterance: (t: string) => ({ text: t }),
+    bridge: undefined, baseUrl: '/', ...over,
+  });
+
+  it('file playback that starts fires onStarted once', async () => {
+    let started = 0;
+    const p = new AudioPlayer(deps({}));
+    await p.play({ audioId: 'aud-x', zh: '你好', onStarted: () => { started += 1; } });
+    expect(started).toBe(1);
+  });
+
+  it('failed clip with no TTS fallback never fires onStarted', async () => {
+    let started = 0;
+    const p = new AudioPlayer(deps({
+      createAudio: () => ({
+        src: '', playbackRate: 1, onended: null, onerror: null,
+        play: async () => { throw new Error('decode failed'); }, pause() {},
+      } as any),
+    }));
+    const r = await p.play({ audioId: 'aud-x', zh: '你好', onStarted: () => { started += 1; } });
+    expect(r.mode).toBe('unavailable');
+    expect(started).toBe(0);
+  });
+
+  it('temporary voice fires onStarted on utterance onstart, not before', async () => {
+    let started = 0;
+    const spoken: any[] = [];
+    const p = new AudioPlayer(deps({
+      loadManifest: async () => ({}),
+      synth: { cancel() {}, getVoices: () => [{ lang: 'zh-CN' }], speak(u: any) { spoken.push(u); } },
+    }));
+    await p.play({ audioId: 'aud-x', zh: '你好', onStarted: () => { started += 1; } });
+    expect(started).toBe(0);
+    spoken[0].onstart();
+    expect(started).toBe(1);
+  });
+});

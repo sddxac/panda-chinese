@@ -282,7 +282,9 @@ describe('M7/M8 PWA precache generation', () => {
     expect(precache).toContain('./index.html');
     expect(precache).toContain('./assets/index-AbC123.js');
     expect(precache).toContain('./assets/index-XyZ.css');
-    expect(precache.some((u: string) => u.includes('audio/'))).toBe(false);
+    // Audio manifest is precached (offline clip lookup); mp3s are not.
+    expect(precache).toContain('./audio/manifest.json');
+    expect(precache.some((u: string) => u.endsWith('.mp3'))).toBe(false);
     expect(precacheVersion(precache, {})).not.toBe(
       precacheVersion([...precache, './assets/new.js'], {}));
   });

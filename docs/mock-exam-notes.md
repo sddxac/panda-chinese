@@ -60,3 +60,50 @@ Real-exam picture items are text options here (stated in-app).
   (enter → answer 40 → submit → score + transcript review → history).
 - Direct APK 13,135,824 bytes, play AAB 11,687,010 bytes, both
   containing 990 mp3 (75 mock). Version 0.2.0 / versionCode 2.
+
+## Post-v0.2.0 review fixes (v0.2.1, 2026-12-30)
+
+External review of 7893d48→62d15eb (2 Major, 6 Minor; all verified
+against the code before fixing):
+
+- Major 1 — accidental exit discarded the paper: an exam-in-progress
+  guard (`setExamGuard` in `src/engine/mock-exam.ts`) is registered
+  only during the exam phase. Hardware back then opens the page's
+  Quit-exam confirmation instead of navigating, and the bottom tab
+  bar is disabled for the duration. List/intro/result navigation is
+  unchanged. Session-storage resume was deliberately NOT added: the
+  guard removes the accidental-loss path, and restoring a half-sat
+  paper across process death would need careful timer/play-limit
+  semantics to avoid becoming a way to reset either — revisit only
+  if real users lose papers to process death.
+- Major 2 — mistake-book flooding: submit now records only studied
+  focus words (an FSRS card exists) that were actually answered;
+  unanswered/unstudied stay in the results review only. Studied +
+  correct calls `recordCorrect`, so exam success clears streaks.
+  Still no FSRS Again rating and no card creation (quota-safe).
+- Minor 1 — history overwrite: submit re-reads stored history and
+  appends; malformed stored history is never overwritten.
+- Minor 2 — KNOWN, DEFERRED: one malformed history entry rejects a
+  whole backup import (`parseMockHistory` is all-or-nothing). Before
+  adding HSK 2 papers, decide the `paperId` format and score limits
+  for higher levels and whether bad entries are dropped or the
+  backup is rejected. No design change in v0.2.1.
+- Minor 3 — failed plays no longer consume the 2-play limit: the
+  player reports actual start (`onStarted`: file play() resolved,
+  native `__clipStarted` after `MediaPlayer.start()`, TTS `onstart`)
+  and the exam counts from that.
+- Minor 4 — `audio/manifest.json` joined the PWA precache SHELL so
+  the player knows every clip offline. The 990 mp3s (~14MB) stay
+  runtime-cached on first play; precaching all audio would make
+  every first web visit download the whole library. Android is
+  unaffected (audio is bundled).
+- Minor 5 — CI now runs `npm run validate:full` (300-word closure
+  enforced on every commit, not just locally).
+- Minor 6 — exam-content load failure shows an error state with
+  Retry instead of perpetual "Loading…"; a stopped listening line
+  resolves as soon as the player generation changes instead of
+  waiting out the 30s backstop. Deliberate choice, documented: if
+  the listening timer expires while the app is backgrounded, the
+  reading section starts with a fresh 20 minutes (the section clock
+  is deadline-based, so backgrounding cannot extend listening; the
+  fresh reading allowance is accepted leniency for a practice exam).

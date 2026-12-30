@@ -18,6 +18,7 @@ nav.tabs a { flex: 1; min-width: 0; min-height: 56px; display: flex; flex-direct
 nav.tabs a .tab-icon { display: flex; line-height: 0; }
 nav.tabs a .tab-label { font-size: 12px; line-height: 1.2; white-space: nowrap; }
 nav.tabs a.active { color: var(--teal); font-weight: 600; }
+nav.tabs a.disabled { opacity: .35; } /* exam in progress: tabs inert */
 label.row { display: flex; justify-content: space-between; align-items: center; padding: 10px 0; }
 .credit { padding: 10px 0; border-bottom: 1px solid #f0ede6; }
 .credit:last-child { border-bottom: none; }

@@ -10,7 +10,11 @@
  */
 import { createHash } from 'node:crypto';
 
-const SHELL = ['./', './index.html', './manifest.webmanifest', './icons/icon.svg', './privacy.html'];
+// audio/manifest.json (89KB) is precached so the player knows every
+// clip offline; the mp3s themselves (990 clips, ~14MB) stay
+// runtime-cached on first play -- precaching all of them would make
+// every first web visit download the whole audio library.
+const SHELL = ['./', './index.html', './manifest.webmanifest', './icons/icon.svg', './privacy.html', './audio/manifest.json'];
 
 /** dist-relative paths -> sorted precache URLs ('./assets/index-*.js'). */
 export function collectPrecache(distFiles) {

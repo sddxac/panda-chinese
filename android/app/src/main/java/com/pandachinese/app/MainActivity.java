@@ -396,6 +396,7 @@ public class MainActivity extends Activity {
                 if (rate != 1f) mp.setPlaybackParams(mp.getPlaybackParams().setSpeed(rate));
             } catch (Exception ignored) {}
             mp.start();
+            if (gen == audioGen) js("window.__clipStarted && window.__clipStarted(" + q(requestId) + ")");
         });
         player.setOnCompletionListener(mp -> {
             if (gen == audioGen) js("window.__clipDone && window.__clipDone(true," + q(requestId) + ")");

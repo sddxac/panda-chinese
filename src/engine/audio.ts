@@ -15,7 +15,14 @@ import { getBridge, type BridgeCallbacks } from '../platform/bridge';
 export const AUDIO_NOTE =
   'Temporary device voice — studio audio (synthetic voices) arrives once generated.';
 export type PlayMode = 'native' | 'file' | 'temporary' | 'unavailable';
-export interface PlayRequest { audioId?: string | null; zh: string; rate?: number }
+export interface PlayRequest {
+  audioId?: string | null; zh: string; rate?: number;
+  /** Fired once, only when playback actually starts (file play()
+   *  resolved, native __clipStarted, or TTS onstart). A clip that
+   *  fails before starting never fires it — the mock exam counts its
+   *  2-play limit from this, so a failed play costs nothing. */
+  onStarted?: () => void;
+}
 export interface PlayResult { mode: PlayMode; generation: number }
 export interface PlayerState {
   status: 'idle' | 'playing';
@@ -64,6 +71,7 @@ export class AudioPlayer {
   private element: AudioLike | null = null;
   private manifestPromise: Promise<Record<string, { file: string }>> | null = null;
   private last: PlayRequest | null = null;
+  private startedCallbacks = new Map<number, () => void>();
 
   constructor(private deps: AudioDeps = defaultDeps()) {
     const w = globalThis as BridgeCallbacks;
@@ -71,6 +79,12 @@ export class AudioPlayer {
     w.__clipDone = (ok, requestId) => {
       prev?.(ok, requestId);
       if (requestId === `clip-${this.state.generation}`) this.finish(this.state.generation);
+    };
+    const prevStarted = w.__clipStarted;
+    w.__clipStarted = (requestId) => {
+      prevStarted?.(requestId);
+      const m = /^clip-(\d+)$/.exec(requestId);
+      if (m) this.startedCallbacks.get(Number(m[1]))?.();
     };
   }
 
@@ -91,15 +105,23 @@ export class AudioPlayer {
     const rate = clampRate(req.rate ?? this.state.rate ?? 1);
     this.stopInternal();
     const generation = this.state.generation + 1;
-    this.last = { ...req, rate };
+    this.last = { audioId: req.audioId, zh: req.zh, rate }; // onStarted is per-play, never replayed
     this.state = { status: 'playing', audioId: req.audioId ?? null, zh: req.zh, rate, mode: null, generation };
     this.emit();
 
+    let started = false;
+    const fireStarted = () => {
+      if (started || !isCurrent(this.state, generation)) return;
+      started = true;
+      this.startedCallbacks.delete(generation);
+      req.onStarted?.();
+    };
     const entry = req.audioId ? (await this.manifest())[req.audioId] : undefined;
     if (!isCurrent(this.state, generation)) return { mode: 'unavailable', generation };
 
     if (entry?.file && this.deps.bridge?.playClip) {
       this.state.mode = 'native'; this.emit();
+      this.startedCallbacks.set(generation, fireStarted);
       this.deps.bridge.playClip(entry.file, rate, `clip-${generation}`);
       return { mode: 'native', generation };
     }
@@ -108,24 +130,26 @@ export class AudioPlayer {
       el.playbackRate = rate;
       el.preservesPitch = true; // 0.75x keeps pitch (HTMLMediaElement)
       el.onended = () => this.finish(generation);
-      el.onerror = () => { if (isCurrent(this.state, generation)) this.speakTemporary(req.zh, rate, generation); };
+      el.onerror = () => { if (isCurrent(this.state, generation)) this.speakTemporary(req.zh, rate, generation, fireStarted); };
       this.element = el;
       this.state.mode = 'file'; this.emit();
+      let mode: PlayMode = 'file';
       try {
         await el.play();
+        fireStarted();
       } catch {
         // A play() rejected because stop()/a newer clip superseded it
         // (AbortError) must NOT fall back to TTS for the old clip.
         if (isCurrent(this.state, generation)) {
-          this.speakTemporary(req.zh, rate, generation);
+          mode = this.speakTemporary(req.zh, rate, generation, fireStarted);
         }
       }
-      return { mode: this.state.mode ?? 'file', generation };
+      return { mode, generation };
     }
-    return { mode: this.speakTemporary(req.zh, rate, generation), generation };
+    return { mode: this.speakTemporary(req.zh, rate, generation, fireStarted), generation };
   }
 
-  private speakTemporary(zh: string, rate: number, generation: number): PlayMode {
+  private speakTemporary(zh: string, rate: number, generation: number, fireStarted?: () => void): PlayMode {
     const synth = this.deps.synth;
     if (!synth) { this.finish(generation); return 'unavailable'; }
     try {
@@ -135,6 +159,7 @@ export class AudioPlayer {
       u.rate = 0.85 * rate;
       const voice = synth.getVoices?.().find((v: any) => v.lang?.startsWith('zh'));
       if (voice) u.voice = voice;
+      u.onstart = () => fireStarted?.();
       u.onend = () => this.finish(generation);
       u.onerror = () => this.finish(generation);
       this.state.mode = 'temporary'; this.emit();
@@ -170,6 +195,7 @@ export class AudioPlayer {
   }
 
   private finish(generation: number) {
+    this.startedCallbacks.delete(generation);
     if (!isCurrent(this.state, generation)) return; // stale callback
     this.state = { ...this.state, status: 'idle' };
     this.element = null;

@@ -1,11 +1,11 @@
 import { useEffect, useRef, useState } from 'preact/hooks';
-import { getMeta, setMeta } from '../data/repositories';
+import { getMeta } from '../data/repositories';
 import { player } from '../engine/audio';
-import { recordWrong } from '../engine/mistakes';
+import { applyMockMistakes, persistMockHistory } from '../engine/mock-submit';
 import {
-  appendHistory, bestAndLatest, canPlayAudio, formatClock, historyEntryFrom,
+  bestAndLatest, canPlayAudio, formatClock, historyEntryFrom,
   MAX_AUDIO_PLAYS, MOCK_HISTORY_KEY, nextUnanswered, parseMockHistory,
-  PASS_POINTS, scoreExam, secondsLeft, TOTAL_POINTS,
+  PASS_POINTS, scoreExam, secondsLeft, setExamGuard, TOTAL_POINTS,
   type MockAudioLine, type MockExamsFile, type MockHistoryEntry,
   type MockPaper, type MockResult, type MockSentence,
 } from '../engine/mock-exam';
@@ -27,7 +27,10 @@ function ExamText({ sentence, small = false }: { sentence: MockSentence; small?:
 type Phase = 'list' | 'intro' | 'exam' | 'result';
 
 /** Play listening lines in sequence (dual voices), resolving when done. */
-async function playLines(lines: MockAudioLine[], token: number, tokenRef: { current: number }) {
+async function playLines(
+  lines: MockAudioLine[], token: number, tokenRef: { current: number },
+  onStarted?: () => void,
+) {
   for (const line of lines) {
     if (tokenRef.current !== token) return;
     await new Promise<void>((resolve) => {
@@ -41,10 +44,13 @@ async function playLines(lines: MockAudioLine[], token: number, tokenRef: { curr
         resolve();
       };
       const unsub = player.subscribe((s) => {
-        if (generation >= 0 && s.generation === generation && s.status === 'idle') done();
+        if (generation < 0) return;
+        // Finished normally, or superseded/stopped (generation moved
+        // on): resolve now instead of waiting out the 30s backstop.
+        if (s.generation !== generation || s.status === 'idle') done();
       });
       const timer = setTimeout(done, 30_000);
-      player.play({ audioId: line.audioId, zh: line.zh })
+      player.play({ audioId: line.audioId, zh: line.zh, onStarted })
         .then((r) => {
           generation = r.generation;
           if (player.state.status === 'idle') done();
@@ -56,6 +62,8 @@ async function playLines(lines: MockAudioLine[], token: number, tokenRef: { curr
 
 export function MockExamPage() {
   const [data, setData] = useState<MockExamsFile | null>(null);
+  const [loadError, setLoadError] = useState(false);
+  const [loadAttempt, setLoadAttempt] = useState(0);
   const [history, setHistory] = useState<MockHistoryEntry[]>([]);
   const [phase, setPhase] = useState<Phase>('list');
   const [paper, setPaper] = useState<MockPaper | null>(null);
@@ -75,13 +83,22 @@ export function MockExamPage() {
 
   useEffect(() => {
     import('../../content/mock-exams.json')
-      .then((m) => setData((m.default ?? m) as MockExamsFile))
-      .catch(() => {});
+      .then((m) => { setData((m.default ?? m) as MockExamsFile); setLoadError(false); })
+      .catch(() => setLoadError(true));
     getMeta(MOCK_HISTORY_KEY)
       .then((v) => setHistory(parseMockHistory(v) ?? []))
       .catch(() => {});
     return () => { playToken.current += 1; player.stop(); };
-  }, []);
+  }, [loadAttempt]);
+
+  // Exam-in-progress guard (Major 1): hardware back opens the quit
+  // confirmation instead of navigating away; App disables the tab
+  // bar while registered. Only during the exam phase.
+  useEffect(() => {
+    if (phase !== 'exam') return;
+    setExamGuard(() => setConfirm('exit'));
+    return () => setExamGuard(null);
+  }, [phase]);
 
   const startSection = (which: 'listening' | 'reading', p: MockPaper) => {
     setSection(which);
@@ -102,26 +119,17 @@ export function MockExamPage() {
     setPhase('result');
     setConfirm(null);
     setNotice(auto ? 'Time is up — your exam was submitted automatically.' : '');
-    // Persist history (meta store; travels in backups) and feed wrong
-    // answers into the mistake book. Deliberately NOT rating FSRS cards
-    // Again here: an exam must not consume the daily new-word quota or
-    // create cards for words the learner has not studied yet.
+    // Persist history (meta store; travels in backups) by re-reading
+    // the stored value at submit time, never overwriting malformed
+    // stored history (Minor 1). Mistake-book feeding only records
+    // studied words that were actually answered, and correct answers
+    // clear streaks (Major 2). Deliberately NOT rating FSRS cards
+    // Again here: an exam must not consume the daily new-word quota.
     const entry = historyEntryFrom(r, new Date());
-    setHistory((prev) => {
-      const next = appendHistory(prev, entry);
-      setMeta(MOCK_HISTORY_KEY, next).catch(() => {});
-      return next;
-    });
-    (async () => {
-      for (const [i, q] of paper.questions.entries()) {
-        if (!r.correct[i]) {
-          await recordWrong(q.focusDictId, {
-            kind: q.section === 'listening' ? 'mock-exam-listening' : 'mock-exam-reading',
-            lessonId: null,
-          }).catch(() => {});
-        }
-      }
-    })();
+    persistMockHistory(entry)
+      .then((next) => { if (next) setHistory(next); })
+      .catch(() => {});
+    void applyMockMistakes(paper, answers, r).catch(() => {});
   };
 
   // Section clock + timeout transitions.
@@ -144,7 +152,20 @@ export function MockExamPage() {
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [nowMs, phase, section, deadline, paper]);
 
-  if (!data) return <div class="card"><h2>HSK 1 Mock Exam</h2><p class="muted">Loading…</p></div>;
+  if (!data) {
+    return loadError ? (
+      <div class="card">
+        <h2>HSK 1 Mock Exam</h2>
+        <p>Could not load the exam papers. Check your connection and try again.</p>
+        <div class="player-nav">
+          <a class="ghost-btn" href="#/courses">Back to courses</a>
+          <button class="primary-btn" onClick={() => setLoadAttempt((n) => n + 1)}>Retry</button>
+        </div>
+      </div>
+    ) : (
+      <div class="card"><h2>HSK 1 Mock Exam</h2><p class="muted">Loading…</p></div>
+    );
+  }
 
   if (phase === 'list' || phase === 'intro') {
     const overall = bestAndLatest(history);
@@ -197,7 +218,8 @@ export function MockExamPage() {
                 Nothing is marked right or wrong until you submit.</li>
               <li>When a section timer runs out it moves on automatically;
                 reading timeout submits the exam.</li>
-              <li>Wrong answers are added to your mistake book for review.</li>
+              <li>Wrong answers for words you have already studied are added
+                to your mistake book for review.</li>
             </ul>
             <div class="player-nav">
               <button class="ghost-btn" onClick={() => setPhase('list')}>Back</button>
@@ -227,7 +249,8 @@ export function MockExamPage() {
           <p>Listening {result.listeningScore}/100 ({result.listeningCorrect}/20) ·
             Reading {result.readingScore}/100 ({result.readingCorrect}/20) ·
             pass mark {PASS_POINTS}/{TOTAL_POINTS}.</p>
-          <p class="muted small">Wrong answers were added to your mistake book.
+          <p class="muted small">Wrong answers for words you have studied were
+            added to your mistake book.
             Review every question below; listening transcripts are now shown
             and audio can be replayed freely.</p>
           <div class="player-nav">
@@ -316,10 +339,15 @@ export function MockExamPage() {
           <button class="primary-btn" disabled={!canPlayAudio(playsUsed) || playingId === q.id}
             onClick={() => {
               const token = ++playToken.current;
-              setPlays((prev) => ({ ...prev, [q.id]: (prev[q.id] ?? 0) + 1 }));
               setPlayingId(q.id);
-              void playLines(q.audio!, token, playToken)
-                .finally(() => { if (playToken.current === token) setPlayingId(null); });
+              // Count toward the 2-play limit only once playback
+              // actually starts; a failed clip costs nothing.
+              let counted = false;
+              void playLines(q.audio!, token, playToken, () => {
+                if (counted) return;
+                counted = true;
+                setPlays((prev) => ({ ...prev, [q.id]: (prev[q.id] ?? 0) + 1 }));
+              }).finally(() => { if (playToken.current === token) setPlayingId(null); });
             }}>
             {playingId === q.id ? '🔊 Playing…' : `▶ Play audio (${playsUsed}/${MAX_AUDIO_PLAYS})`}
           </button>
