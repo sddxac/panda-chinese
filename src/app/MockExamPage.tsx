@@ -78,6 +78,7 @@ export function MockExamPage() {
   const [confirm, setConfirm] = useState<null | 'listening' | 'submit' | 'exit'>(null);
   const [notice, setNotice] = useState('');
   const [result, setResult] = useState<MockResult | null>(null);
+  const [historySaveFailed, setHistorySaveFailed] = useState(false);
   const playToken = useRef(0);
   const submittedRef = useRef(false);
 
@@ -121,14 +122,20 @@ export function MockExamPage() {
     setNotice(auto ? 'Time is up — your exam was submitted automatically.' : '');
     // Persist history (meta store; travels in backups) by re-reading
     // the stored value at submit time, never overwriting malformed
-    // stored history (Minor 1). Mistake-book feeding only records
-    // studied words that were actually answered, and correct answers
-    // clear streaks (Major 2). Deliberately NOT rating FSRS cards
-    // Again here: an exam must not consume the daily new-word quota.
+    // stored history (Minor 1); a skipped save is surfaced on the
+    // results page, never silent. Mistake-book feeding only records
+    // studied words answered wrong — correct exam answers do not
+    // clear mistakes, a lucky guess must not resolve an entry
+    // (Major 2 + v0.2.2 Minor 4). Deliberately NOT rating FSRS
+    // cards Again here: an exam must not consume the new-word quota.
     const entry = historyEntryFrom(r, new Date());
+    setHistorySaveFailed(false);
     persistMockHistory(entry)
-      .then((next) => { if (next) setHistory(next); })
-      .catch(() => {});
+      .then((next) => {
+        if (next) setHistory(next);
+        else setHistorySaveFailed(true);
+      })
+      .catch(() => setHistorySaveFailed(true));
     void applyMockMistakes(paper, answers, r).catch(() => {});
   };
 
@@ -159,7 +166,14 @@ export function MockExamPage() {
         <p>Could not load the exam papers. Check your connection and try again.</p>
         <div class="player-nav">
           <a class="ghost-btn" href="#/courses">Back to courses</a>
-          <button class="primary-btn" onClick={() => setLoadAttempt((n) => n + 1)}>Retry</button>
+          <button class="primary-btn" onClick={() => {
+            // Some browsers cache a failed dynamic import() and
+            // keep returning the same failure, so a second Retry
+            // would never recover — reload the page instead.
+            // (In the APK the file is local; this is web-only.)
+            if (loadAttempt >= 1) location.reload();
+            else setLoadAttempt((n) => n + 1);
+          }}>Retry</button>
         </div>
       </div>
     ) : (
@@ -226,7 +240,7 @@ export function MockExamPage() {
               <button class="primary-btn" onClick={() => {
                 submittedRef.current = false;
                 setAnswers({}); setFlagged(new Set()); setPlays({});
-                setResult(null); setNotice('');
+                setResult(null); setNotice(''); setHistorySaveFailed(false);
                 setPhase('exam');
                 startSection('listening', paper);
               }}>Begin exam</button>
@@ -246,6 +260,9 @@ export function MockExamPage() {
           <h2>{paper.titleEn} — {result.totalScore}/{TOTAL_POINTS}
             {' '}{result.passed ? '✅ Pass' : '— not yet'}</h2>
           {notice && <p class="muted small">{notice}</p>}
+          {historySaveFailed && (
+            <p class="muted small">This attempt couldn't be saved to history.</p>
+          )}
           <p>Listening {result.listeningScore}/100 ({result.listeningCorrect}/20) ·
             Reading {result.readingScore}/100 ({result.readingCorrect}/20) ·
             pass mark {PASS_POINTS}/{TOTAL_POINTS}.</p>

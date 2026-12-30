@@ -58,7 +58,21 @@ export function App() {
   useEffect(() => subscribeExamGuard(setExamActive), []);
 
   useEffect(() => {
-    const onHash = () => { setRoute(routeFromHash()); refresh(); };
+    const onHash = () => {
+      // Exam in progress (web): browser back / back-gesture changes
+      // the URL directly, bypassing the hardware-back guard and tab
+      // bar. Pull the URL back to the exam and open the quit
+      // confirmation instead of unmounting the paper. Setting the
+      // hash re-fires hashchange with route 'mock', which falls
+      // through to normal handling — no loop. Choosing Quit clears
+      // the guard first (phase leaves 'exam'), so leaving then works.
+      if (examInProgress() && routeFromHash() !== 'mock') {
+        location.hash = '#/mock';
+        requestExamExit();
+        return;
+      }
+      setRoute(routeFromHash()); refresh();
+    };
     addEventListener('hashchange', onHash);
     ensureSeeded().then(refresh).catch(() => {});
     getSettings().then(setSettings).catch(() => {});

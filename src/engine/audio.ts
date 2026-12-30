@@ -103,6 +103,10 @@ export class AudioPlayer {
 
   async play(req: PlayRequest): Promise<PlayResult> {
     const rate = clampRate(req.rate ?? this.state.rate ?? 1);
+    // Only the current clip's started-callback matters: drop any
+    // leftovers from clips stopped/superseded before they started,
+    // or their entries (and component closures) leak forever.
+    this.startedCallbacks.clear();
     this.stopInternal();
     const generation = this.state.generation + 1;
     this.last = { audioId: req.audioId, zh: req.zh, rate }; // onStarted is per-play, never replayed
@@ -211,6 +215,7 @@ export class AudioPlayer {
 
   /** Stop playback (leaving a page/block must call this). */
   stop() {
+    this.startedCallbacks.clear();
     this.stopInternal();
     this.state = { ...this.state, status: 'idle', generation: this.state.generation + 1 };
     this.emit();

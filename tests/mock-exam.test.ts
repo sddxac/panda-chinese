@@ -212,11 +212,11 @@ describe('exam-in-progress guard (Major 1)', () => {
 });
 
 describe('applyMockMistakes (Major 2)', () => {
-  it('only studied+answered recorded; correct clears streak; no new cards', async () => {
+  it('only studied+wrong recorded; correct does not clear; no new cards', async () => {
     const p2 = data.papers[1];
     const [qWrong, qRight, qBlank, qUnstudied] = p2.questions;
     const card = (dictId: string) => ({
-      cardId: `${dictId}-meaning`, dictId, skill: 'meaning' as const,
+      cardId: `${dictId}:meaning`, dictId, skill: 'meaning' as const,
       source: 'lesson' as const, due: '2026-12-30T00:00:00.000Z',
       stability: 1, difficulty: 5, elapsedDays: 0, scheduledDays: 1,
       reps: 1, lapses: 0, state: 2, lastReview: null,
@@ -238,8 +238,10 @@ describe('applyMockMistakes (Major 2)', () => {
     const byDict = (id: string) => mistakes.find((m) => m.dictId === id);
     expect(byDict(qWrong.focusDictId)).toMatchObject({ resolved: false });
     expect(byDict(qWrong.focusDictId).count).toBeGreaterThanOrEqual(1);
-    // Correct answer advanced the streak (1 of 2 toward resolved).
-    expect(byDict(qRight.focusDictId)).toMatchObject({ correctStreak: 1, resolved: false });
+    // Correct exam answer does NOT advance the streak (v0.2.2
+    // Minor 4): a lucky guess must not clear a mistake; clearing
+    // is left to review / in-lesson quizzes.
+    expect(byDict(qRight.focusDictId)).toMatchObject({ correctStreak: 0, resolved: false });
     // Unanswered studied word and wrong unstudied word: not recorded.
     expect(byDict(qBlank.focusDictId)).toBeUndefined();
     expect(byDict(qUnstudied.focusDictId)).toBeUndefined();
@@ -312,5 +314,39 @@ describe('play counting only on actual start (Minor 3)', () => {
     expect(started).toBe(0);
     spoken[0].onstart();
     expect(started).toBe(1);
+  });
+});
+
+describe('started-callback leak (v0.2.2 Minor 1)', () => {
+  it('superseded/stopped native clips drop their started callbacks', async () => {
+    const clips: string[] = [];
+    const p = new AudioPlayer({
+      loadManifest: async () => ({ 'aud-x': { file: 'audio/aud-x.mp3' } }),
+      createAudio: () => { throw new Error('native path expected'); },
+      synth: null, utterance: (t: string) => ({ text: t }),
+      bridge: { playClip: (_f: string, _r: number, id: string) => clips.push(id) } as any,
+      baseUrl: '/',
+    });
+    const started: string[] = [];
+    const pending = () => (p as any).startedCallbacks.size as number;
+    const fireStarted = (id: string) => (globalThis as any).__clipStarted(id);
+
+    // Clip A superseded by B before A starts: A's callback is dropped.
+    await p.play({ audioId: 'aud-x', zh: '你好', onStarted: () => started.push('a') });
+    await p.play({ audioId: 'aud-x', zh: '你好', onStarted: () => started.push('b') });
+    expect(pending()).toBe(1); // only B remains
+    fireStarted(clips[0]);
+    expect(started).toEqual([]);
+    fireStarted(clips[1]);
+    expect(started).toEqual(['b']);
+    expect(pending()).toBe(0);
+
+    // Clip C stopped before it starts: stop() drops its callback.
+    await p.play({ audioId: 'aud-x', zh: '你好', onStarted: () => started.push('c') });
+    expect(pending()).toBe(1);
+    p.stop();
+    expect(pending()).toBe(0);
+    fireStarted(clips[2]);
+    expect(started).toEqual(['b']);
   });
 });

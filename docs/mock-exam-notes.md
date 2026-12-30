@@ -107,3 +107,39 @@ against the code before fixing):
   reading section starts with a fresh 20 minutes (the section clock
   is deadline-based, so backgrounding cannot extend listening; the
   fresh reading allowance is accepted leniency for a practice exam).
+
+## Post-v0.2.1 review fixes (v0.2.2, 2026-12-30)
+
+External re-review of the v0.2.1 fix commit confirmed all previous
+items Fixed and raised 5 new Minors (none blocking release); all
+fixed in v0.2.2:
+
+- Minor 1 — audio started-callback leak: `startedCallbacks` entries
+  for native clips stopped/superseded before starting were never
+  removed. `play()` and `stop()` now clear the map (only the
+  current clip's callback matters); onStarted counting semantics
+  unchanged.
+- Minor 2 — web browser back still discarded the exam: the guard
+  covered hardware back and the tab bar, but browser back /
+  Chrome back-gesture changes the URL directly. App's hashchange
+  handler now pulls the URL back to `#/mock` and opens the Quit
+  confirmation while an exam is in progress (no hashchange loop:
+  the pulled-back hash falls through to normal handling; choosing
+  Quit clears the guard first, so leaving then works).
+- Minor 3 — Retry after a failed exam-content load: some browsers
+  cache a failed dynamic `import()` and keep returning the same
+  failure. A second Retry now falls back to `location.reload()`.
+  Web-only; in the APK the file is local.
+- Minor 4 — lucky guesses could clear mistakes: true/false items
+  are 50/50, so two correct exam answers resolved an entry. Design
+  change: the exam only records mistakes, never clears them
+  (`recordCorrect` removed from `applyMockMistakes`; this
+  supersedes the v0.2.1 "exam success clears streaks" behaviour).
+  Clearing stays with review and in-lesson quizzes, where
+  correctness is demonstrated repeatedly; exam-created entries
+  clear through those paths like any other.
+- Minor 5 — a skipped history save (malformed stored history) was
+  silent: the results page now shows "This attempt couldn't be
+  saved to history."
+- Test hygiene: mock-submit test card IDs now use the real
+  `dictId:skill` format (was `dictId-meaning`).

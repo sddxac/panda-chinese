@@ -3,7 +3,7 @@
  * Kept out of the pure mock-exam.ts so that module stays IO-free.
  */
 import { getAllCards, getMeta, setMeta } from '../data/repositories';
-import { recordCorrect, recordWrong } from './mistakes';
+import { recordWrong } from './mistakes';
 import {
   appendHistory, MOCK_HISTORY_KEY, parseMockHistory,
   type MockHistoryEntry, type MockPaper, type MockResult,
@@ -15,7 +15,8 @@ import {
  * open. If the stored value is malformed, do NOT overwrite it —
  * silently replacing all saved history with a single entry is worse
  * than losing this one entry. Returns the saved list, or null when
- * nothing was written.
+ * nothing was written (the results page tells the user — a skipped
+ * save must not be silent).
  */
 export async function persistMockHistory(
   entry: MockHistoryEntry,
@@ -32,13 +33,18 @@ export async function persistMockHistory(
  * Feed exam outcomes into the mistake book (Major 2), without
  * flooding it: only focus words the learner has actually studied
  * (an FSRS card exists) are recorded, and only when the question was
- * answered. Unanswered questions and unstudied words still show in
- * the results review; they just stay out of the mistake book, where
- * they could otherwise sit unresolved forever (exam mistakes create
- * no review cards, by design, so an exam never consumes the daily
- * new-word quota). A studied word answered correctly advances the
- * mistake-book streak via recordCorrect, so exam success can clear
- * entries the exam itself created.
+ * answered wrong. Unanswered questions and unstudied words still
+ * show in the results review; they just stay out of the mistake
+ * book, where they could otherwise sit unresolved forever (exam
+ * mistakes create no review cards, by design, so an exam never
+ * consumes the daily new-word quota).
+ *
+ * Correct exam answers deliberately do NOT clear mistakes (v0.2.2
+ * review Minor 4): true/false items are 50/50, so two lucky guesses
+ * could resolve an entry the learner still gets wrong. Clearing
+ * stays with review and in-lesson quizzes, where correctness is
+ * demonstrated repeatedly — exam-created entries clear through
+ * those paths like any other.
  */
 export async function applyMockMistakes(
   paper: MockPaper,
@@ -47,14 +53,11 @@ export async function applyMockMistakes(
 ): Promise<void> {
   const studied = new Set((await getAllCards()).map((c) => c.dictId));
   for (const [i, q] of paper.questions.entries()) {
+    if (result.correct[i]) continue;
     if (answers[q.id] === undefined || !studied.has(q.focusDictId)) continue;
-    if (result.correct[i]) {
-      await recordCorrect(q.focusDictId).catch(() => {});
-    } else {
-      await recordWrong(q.focusDictId, {
-        kind: q.section === 'listening' ? 'mock-exam-listening' : 'mock-exam-reading',
-        lessonId: null,
-      }).catch(() => {});
-    }
+    await recordWrong(q.focusDictId, {
+      kind: q.section === 'listening' ? 'mock-exam-listening' : 'mock-exam-reading',
+      lessonId: null,
+    }).catch(() => {});
   }
 }

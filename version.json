@@ -1,1 +1,1 @@
-{"comment": "Single source of truth for app version. package.json version must match versionName (build-apk.sh enforces); AndroidManifest versionCode/versionName are substituted from here at build time; the Me page displays versionName from here.", "versionCode": 3, "versionName": "0.2.1"}
+{"comment": "Single source of truth for app version. package.json version must match versionName (build-apk.sh enforces); AndroidManifest versionCode/versionName are substituted from here at build time; the Me page displays versionName from here.", "versionCode": 4, "versionName": "0.2.2"}

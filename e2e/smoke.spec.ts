@@ -131,6 +131,31 @@ test('mock exam: enter from courses, answer, submit, see score', async ({ page }
   await expect(page.getByText(/Quit without submitting/)).toBeVisible();
   await page.getByRole('button', { name: 'Stay' }).click();
   await expect(page.getByText(/Question 1\/40/)).toBeVisible();
+
+  // v0.2.2 Minor 2 (web): browser back / back-gesture changes the
+  // hash directly — it must be pulled back to the exam with the
+  // quit confirmation, not discard the paper.
+  await page.evaluate(() => { location.hash = '#/today'; });
+  await expect(page.getByText(/Quit without submitting/)).toBeVisible();
+  await expect(page.getByText(/Question 1\/40/)).toBeVisible();
+  await expect.poll(() => page.evaluate(() => location.hash)).toBe('#/mock');
+  await page.getByRole('button', { name: 'Stay' }).click();
+  await expect(page.getByText(/Question 1\/40/)).toBeVisible();
+
+  // Choosing Quit releases the guard: normal navigation works again.
+  await page.evaluate(() => { location.hash = '#/today'; });
+  await expect(page.getByText(/Quit without submitting/)).toBeVisible();
+  await page.getByRole('button', { name: 'Quit exam' }).click();
+  await expect(page.getByRole('heading', { name: /HSK 1 Mock Exam/ })).toBeVisible();
+  await expect(page.locator('nav.tabs a.disabled')).toHaveCount(0);
+  await page.locator('nav.tabs a[aria-label="Today"]').click();
+  await expect.poll(() => page.evaluate(() => location.hash)).toBe('#/today');
+  await page.goto('/#/courses');
+  await page.getByRole('link', { name: /Open mock exams/ }).click();
+  await page.getByRole('button', { name: 'Start Mock Exam 1' }).click();
+  await page.getByRole('button', { name: 'Begin exam' }).click();
+  await expect(page.getByText(/Question 1\/40/)).toBeVisible();
+
   await expect(page.getByRole('button', { name: /Play audio \(0\/2\)/ })).toBeVisible();
   await expect(page.locator('.exam-transcript')).toHaveCount(0);
   await shot(page, '08-mock-listening.png');
