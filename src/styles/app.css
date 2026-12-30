@@ -158,3 +158,29 @@ div.row { display: flex; justify-content: space-between; align-items: center; ga
 .culture-note-label { font-size: 12px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: #b45309; }
 .culture-note p { margin: 6px 0 0; line-height: 1.55; }
 .rating-btn:disabled, .primary-btn:disabled, .ghost-btn:disabled { opacity: .55; cursor: default; }
+
+/* HSK 1 mock exam */
+.exam-rules { line-height: 1.6; padding-left: 20px; }
+.exam-topbar { display: flex; justify-content: space-between; align-items: center; gap: 10px; flex-wrap: wrap; }
+.exam-clock { font-weight: 700; font-variant-numeric: tabular-nums; background: #f3f7f6; border-radius: 99px; padding: 6px 12px; }
+.exam-clock.low { background: #fef2f2; color: #b91c1c; }
+.exam-text { display: inline-flex; flex-wrap: wrap; align-items: flex-end; column-gap: 2px; row-gap: 4px; }
+.exam-token { display: inline-flex; flex-direction: column; align-items: center; justify-content: flex-end; min-width: 28px; padding: 2px 2px; }
+.exam-py { font-size: 12px; line-height: 1.2; color: var(--teal); white-space: nowrap; }
+.exam-zh { font-size: 23px; line-height: 1.3; white-space: nowrap; }
+.exam-text.small .exam-zh { font-size: 20px; }
+.exam-text.small .exam-token { min-width: 24px; }
+.exam-stem { background: #f9fafb; border: 1px solid #eef0ee; border-radius: 12px; padding: 10px 12px; margin: 10px 0; }
+.exam-audio { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; margin: 12px 0; }
+.mock-option { display: flex; align-items: center; gap: 10px; }
+.mock-option.selected { border-color: var(--teal); background: #ecfdf5; }
+.exam-opt-letter { font-weight: 700; color: var(--teal); flex: none; }
+.exam-nav { display: flex; gap: 8px; flex-wrap: wrap; margin: 14px 0; }
+.exam-nav .ghost-btn { flex: 1; min-width: 104px; padding: 12px 8px; }
+.exam-grid { display: grid; grid-template-columns: repeat(5, 1fr); gap: 6px; margin: 10px 0 14px; }
+.exam-cell { min-height: 44px; border: 1.5px solid #e5e7eb; background: #fff; border-radius: 10px; font-size: 14px; cursor: pointer; }
+.exam-cell.answered { background: #ecfdf5; border-color: #a7f3d0; }
+.exam-cell.current { border-color: var(--teal); font-weight: 700; }
+.exam-qhead { display: flex; justify-content: space-between; gap: 10px; flex-wrap: wrap; margin-bottom: 6px; }
+.exam-transcript { background: #f3f7f6; border-radius: 12px; padding: 10px 12px; margin: 8px 0; display: flex; flex-direction: column; gap: 6px; align-items: flex-start; }
+.exam-option-static { cursor: default; display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }

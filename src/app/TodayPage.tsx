@@ -87,6 +87,12 @@ export function TodayPage() {
         )}
       </div>
       <div class="card">
+        <h2>HSK 1 Mock Exam · 模拟考</h2>
+        <p class="muted small">Three full practice papers (listening 20 + reading 20,
+          200 points, 120 to pass) in the real HSK 3.0 Level 1 format.</p>
+        <p><a class="primary-link" href="#/mock">Open mock exams →</a></p>
+      </div>
+      <div class="card">
         <h2>Your four skills · 听 说 读 写</h2>
         {stats && SKILLS.map((s) => (
           <div class="skill-row" key={s.key}>

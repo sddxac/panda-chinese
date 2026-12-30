@@ -47,6 +47,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 MANIFEST = ROOT / "content/audio/manifest.json"
 LESSONS = ROOT / "content/lessons"
+MOCK_EXAMS = ROOT / "content/mock-exams.json"
 CACHE_DIR = ROOT / "content/audio/.cache"
 OUT_DIR = ROOT / "public/audio"
 
@@ -74,7 +75,10 @@ def load_manifest() -> dict:
 def speaker_map() -> dict[str, str]:
     """audioId -> speaker name, from authored lesson JSON."""
     out: dict[str, str] = {}
-    for f in sorted(LESSONS.glob("*.json")):
+    files = sorted(LESSONS.glob("*.json"))
+    if MOCK_EXAMS.exists():
+        files.append(MOCK_EXAMS)
+    for f in files:
         def walk(o):
             if isinstance(o, dict):
                 if o.get("audioId") and o.get("speaker"):
@@ -138,7 +142,9 @@ def summarize(planned: list[dict]) -> dict:
     groups: dict[str, list[dict]] = {}
     for p in planned:
         key = ("dictionary words" if is_word(p["audioId"])
-               else "stage0" if "-stage0-" in p["audioId"] else lesson_key)
+               else "stage0" if "-stage0-" in p["audioId"]
+               else "mock exams" if p["audioId"].startswith("aud-mock-")
+               else lesson_key)
         groups.setdefault(key, []).append(p)
     out = {}
     for key, items in groups.items():

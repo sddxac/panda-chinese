@@ -9,11 +9,13 @@ PWA/responsive) delivering Web + Android APK (`com.pandachinese.app`).
 
 Repository: https://github.com/sddxac/panda-chinese
 
-Status: **M1.4 packaging done, real-device tested** (2026-12-29): Stage 0 + lessons 1–3,
-tap-to-define, dual-voice audio pipeline, recording comparison,
-roleplay, stroke tracing, FSRS review loop, backup export/import,
-Android shell + signed APK. Lessons 4–30 are M2. Design docs in
-`docs/`; real-device checklist in `docs/real-device-checklist.md`.
+Status: **M2 complete + HSK 1 mock exams, v0.2.0** (2026-12-30): Stage 0 +
+all 30 HSK 1 lessons (300 words), tap-to-define, dual-voice audio
+(990 clips), recording comparison, roleplay, stroke tracing, FSRS
+review loop, backup export/import, and 3 full mock-exam papers
+(listening 20 + reading 20, 200 points, 120 to pass; see
+`docs/mock-exam-notes.md`). Direct APK + Play AAB channels. Design docs
+in `docs/`; real-device checklist in `docs/real-device-checklist.md`.
 
 ## Commands
 

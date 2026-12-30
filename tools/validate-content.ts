@@ -14,6 +14,7 @@ export interface ContentBundle {
   characters: any[];
   audioManifest: Record<string, unknown>;
   coursePlan?: any;
+  mockExams?: any;
 }
 export interface ValidateOptions { partial: boolean; expectedWordCount?: number }
 
@@ -172,6 +173,89 @@ export function validateContent(bundle: ContentBundle, opts: ValidateOptions): s
     }
   }
 
+  // ---- HSK 1 mock exams: 3 papers x (listening 20 + reading 20) ----
+  if (bundle.mockExams) {
+    const PROPER = new Set(['Anna', '李明', '上海', '英国']);
+    const KIND_ORDER = [
+      ...Array(5).fill('ltf'), ...Array(5).fill('lreply'),
+      ...Array(5).fill('ldlg'), ...Array(5).fill('lstmt'),
+      ...Array(5).fill('rfill'), ...Array(5).fill('rqa'),
+      ...Array(5).fill('rtf'), ...Array(5).fill('rcomp'),
+    ];
+    const papers = bundle.mockExams.papers ?? [];
+    if (papers.length !== 3) errors.push(`mock-exams: expected 3 papers, got ${papers.length}`);
+    const seenAudioText = new Map<string, string>();
+    const checkSentence = (at: string, sent: any) => {
+      if (!sent || typeof sent.zh !== 'string' || !Array.isArray(sent.tokens)) {
+        errors.push(`${at}: malformed sentence`); return;
+      }
+      const joined = sent.tokens.map((t: any) => t.t).join('');
+      if (joined !== sent.zh) errors.push(`${at}: token concatenation "${joined}" !== zh "${sent.zh}"`);
+      for (const t of sent.tokens) {
+        if (t.dictId) {
+          if (!dictIds.has(t.dictId)) errors.push(`${at}: token dictId ${t.dictId} not in 300-word dictionary`);
+        } else if (!PROPER.has(t.t) && !/^[，。？！、：；____]+$/.test(t.t)) {
+          // Vocabulary closure: no bonus/out-of-list words in exam items.
+          errors.push(`${at}: out-of-list token "${t.t}" (no dictId, not a proper noun)`);
+        }
+        if (t.t !== '____' && !/^[，。？！、：；]+$/.test(t.t) && !t.pinyin) {
+          errors.push(`${at}: token "${t.t}" missing pinyin`);
+        }
+      }
+    };
+    for (const paper of papers) {
+      const qs = paper.questions ?? [];
+      if (qs.length !== 40) errors.push(`${paper.paperId}: expected 40 questions, got ${qs.length}`);
+      const focusSeen = new Set<string>();
+      qs.forEach((q: any, i: number) => {
+        const at = `${paper.paperId}/${q.id}`;
+        if (q.number !== i + 1) errors.push(`${at}: number ${q.number} != ${i + 1}`);
+        const wantSection = i < 20 ? 'listening' : 'reading';
+        if (q.section !== wantSection) errors.push(`${at}: section ${q.section} != ${wantSection}`);
+        if (q.kind !== KIND_ORDER[i]) errors.push(`${at}: kind ${q.kind} != ${KIND_ORDER[i]}`);
+        if (!q.explainEn || typeof q.explainEn !== 'string') errors.push(`${at}: missing explainEn`);
+        if (!dictIds.has(q.focusDictId)) errors.push(`${at}: focusDictId ${q.focusDictId} not in dictionary`);
+        if (focusSeen.has(q.focusDictId)) errors.push(`${at}: duplicate focusDictId ${q.focusDictId} in paper`);
+        focusSeen.add(q.focusDictId);
+        const opts = q.options ?? [];
+        const wantOpts = (q.kind === 'ltf' || q.kind === 'rtf') ? 2 : 3;
+        if (opts.length !== wantOpts) errors.push(`${at}: expected ${wantOpts} options, got ${opts.length}`);
+        const optZhs = opts.map((o: any) => o.zh);
+        if (new Set(optZhs).size !== optZhs.length) errors.push(`${at}: duplicate options`);
+        if (!Number.isInteger(q.answerIndex) || q.answerIndex < 0 || q.answerIndex >= opts.length) {
+          errors.push(`${at}: answerIndex ${q.answerIndex} out of range`);
+        }
+        for (const o of opts) checkSentence(at, o);
+        for (const key of ['shown', 'statement', 'question']) {
+          if (q[key]) checkSentence(at, q[key]);
+        }
+        if (q.section === 'listening') {
+          if (!Array.isArray(q.audio) || q.audio.length < 1 || q.audio.length > 2) {
+            errors.push(`${at}: listening question needs 1-2 audio lines`);
+          }
+          for (const line of q.audio ?? []) {
+            checkSentence(at, line);
+            if (!['Anna', '李明'].includes(line.speaker)) {
+              errors.push(`${at}: unknown speaker ${line.speaker}`);
+            }
+            const entry: any = bundle.audioManifest[line.audioId];
+            if (!entry) errors.push(`${at}: audioId ${line.audioId} not in audio manifest`);
+            else {
+              if (entry.text !== line.zh) errors.push(`${at}: manifest text mismatch for ${line.audioId}`);
+              if (entry.speaker !== line.speaker) errors.push(`${at}: manifest speaker mismatch for ${line.audioId}`);
+            }
+            if (seenAudioText.has(line.zh)) {
+              errors.push(`${at}: duplicate listening sentence also in ${seenAudioText.get(line.zh)}`);
+            }
+            seenAudioText.set(line.zh, at);
+          }
+        } else if (q.audio) {
+          errors.push(`${at}: reading question must not carry audio`);
+        }
+      });
+    }
+  }
+
   if (!opts.partial) {
     const expected = opts.expectedWordCount ?? 300;
     if (seenNew.size !== expected) {
@@ -196,6 +280,8 @@ export function loadBundle(contentDir = join(root, 'content')): ContentBundle {
     audioManifest: readJson(join(contentDir, 'audio/manifest.json')).entries,
     coursePlan: existsSync(join(contentDir, 'course-plan.json'))
       ? readJson(join(contentDir, 'course-plan.json')) : undefined,
+    mockExams: existsSync(join(contentDir, 'mock-exams.json'))
+      ? readJson(join(contentDir, 'mock-exams.json')) : undefined,
   };
 }
 
@@ -233,7 +319,8 @@ if (isMain) {
   const errors = [...fileErrors, ...validateContent(bundle, { partial })];
   console.log(`validate-content (${partial ? 'partial' : 'full'}): ` +
     `${bundle.lessons.length} lesson(s), ${bundle.dictEntries.length} dict entries, ` +
-    `${bundle.characters.length} characters`);
+    `${bundle.characters.length} characters, ` +
+    `${bundle.mockExams?.papers?.length ?? 0} mock paper(s)`);
   if (errors.length) {
     for (const e of errors) console.error('ERROR', e);
     process.exit(1);

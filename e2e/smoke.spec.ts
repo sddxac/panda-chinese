@@ -107,3 +107,56 @@ test('mobile smoke: L1 -> tap-define favourite -> review rating -> reload persis
   await expect(page.locator('.sheet').getByRole('button', { name: /In your review queue/ }))
     .toBeVisible();
 });
+
+test('mock exam: enter from courses, answer, submit, see score', async ({ page }) => {
+  await page.goto('/#/courses');
+  await page.getByRole('link', { name: /Open mock exams/ }).click();
+  await expect(page.getByRole('heading', { name: /HSK 1 Mock Exam/ })).toBeVisible();
+  await expect(page.getByText(/not affiliated with CTI/)).toBeVisible();
+  await shot(page, '07-mock-list.png');
+
+  await page.getByRole('button', { name: 'Start Mock Exam 1' }).click();
+  await expect(page.getByText(/before you start/)).toBeVisible();
+  await page.getByRole('button', { name: 'Begin exam' }).click();
+
+  // Listening Q1: play button shows the 2-play rule, transcript hidden.
+  await expect(page.getByText(/Question 1\/40/)).toBeVisible();
+  await expect(page.getByRole('button', { name: /Play audio \(0\/2\)/ })).toBeVisible();
+  await expect(page.locator('.exam-transcript')).toHaveCount(0);
+  await shot(page, '08-mock-listening.png');
+
+  const answerCurrent = async () => {
+    await page.locator('button.mock-option').first().click();
+  };
+  // Listening 1-20 (flag one on the way), then finish the section.
+  for (let q = 1; q <= 20; q++) {
+    await expect(page.getByText(new RegExp(`Question ${q}/40`))).toBeVisible();
+    if (q === 3) await page.getByRole('button', { name: 'Flag', exact: true }).click();
+    await answerCurrent();
+    if (q < 20) await page.getByRole('button', { name: 'Next →' }).click();
+  }
+  await page.getByRole('button', { name: /Finish listening/ }).click();
+  await page.getByRole('button', { name: 'Start reading' }).click();
+
+  // Reading 21-40 with pinyin over characters.
+  await expect(page.getByText(/Question 21\/40/)).toBeVisible();
+  await expect(page.locator('.exam-py').first()).toBeVisible();
+  await shot(page, '09-mock-reading.png');
+  for (let q = 21; q <= 40; q++) {
+    await expect(page.getByText(new RegExp(`Question ${q}/40`))).toBeVisible();
+    await answerCurrent();
+    if (q < 40) await page.getByRole('button', { name: 'Next →' }).click();
+  }
+  await page.getByRole('button', { name: 'Submit exam' }).click();
+  await page.getByRole('button', { name: 'Confirm submit' }).click();
+
+  // Score report + per-question review with transcript now visible.
+  await expect(page.getByRole('heading', { name: /Mock Exam 1 — \d+\/200/ })).toBeVisible();
+  await expect(page.getByText(/Listening \d+\/100/)).toBeVisible();
+  await expect(page.locator('.exam-transcript').first()).toContainText('明天');
+  await shot(page, '10-mock-result.png');
+
+  // History persisted: back on the list, Mock Exam 1 shows an attempt.
+  await page.getByRole('button', { name: 'All mock exams' }).click();
+  await expect(page.getByText(/best \d+\/200 · latest \d+\/200 \(1 attempt\)/)).toBeVisible();
+});

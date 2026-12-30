@@ -9,6 +9,7 @@ import { LessonPlayer } from '../engine/LessonPlayer';
 import { ReviewPage } from '../engine/ReviewPage';
 import { TodayPage } from './TodayPage';
 import { DataCard } from './DataCard';
+import { MockExamPage } from './MockExamPage';
 import { DictPopup } from '../engine/DictPopup';
 import { getBridge, openExternal, type BridgeCallbacks } from '../platform/bridge';
 
@@ -73,13 +74,13 @@ export function App() {
   };
 
   const lessonMatch = route.match(/^lesson\/(.+)$/);
-  const tab = lessonMatch ? 'courses' : route;
+  const tab = lessonMatch || route === 'mock' ? 'courses' : route;
 
   // Android hardware back button (native shell calls window.__back):
   // lesson -> course list, credits -> Me, other tabs -> Today, Today -> exit.
   useEffect(() => {
     (globalThis as BridgeCallbacks).__back = () => {
-      if (lessonMatch) location.hash = '#/courses';
+      if (lessonMatch || route === 'mock') location.hash = '#/courses';
       else if (route === 'credits' || route === 'privacy') location.hash = '#/me';
       else if (route !== 'today') location.hash = '#/today';
       else getBridge()?.exitApp?.();
@@ -97,10 +98,13 @@ export function App() {
         {lessonMatch ? (
           <LessonPlayer lessonId={lessonMatch[1]} settings={settings}
             onWord={setPopupWord} onExit={() => { location.hash = '#/courses'; }} />
+        ) : route === 'mock' ? (
+          <MockExamPage />
         ) : route === 'today' ? (
           <TodayPage />
         ) : route === 'courses' ? (
-          course.stages.map((s: any) => (
+          <>
+          {course.stages.map((s: any) => (
             <div class="card" key={s.stage}>
               <h2>{s.titleEn}</h2>
               {s.lessons.map((l: any) => {
@@ -126,7 +130,14 @@ export function App() {
                 );
               })}
             </div>
-          ))
+          ))}
+          <div class="card">
+            <h2>HSK 1 Mock Exam · 模拟考</h2>
+            <p class="muted small">Three full practice papers: listening 20 + reading 20,
+              scored out of 200, 120 to pass. Best attempted after the 30 lessons.</p>
+            <p><a class="primary-link" href="#/mock">Open mock exams →</a></p>
+          </div>
+          </>
         ) : route === 'dictionary' ? (
           <div class="card">
             <h2>Dictionary · 词典</h2>

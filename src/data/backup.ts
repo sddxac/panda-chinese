@@ -14,6 +14,7 @@
  * an import, so restoring an old backup cannot un-seed current content.
  */
 import { dictById } from './content';
+import { MOCK_HISTORY_KEY, parseMockHistory } from '../engine/mock-exam';
 import { getDb } from './db';
 
 export interface Backup {
@@ -338,6 +339,15 @@ export function validateBackup(rawInput: unknown): Backup {
   for (const row of settings) {
     if (row.key === 'app') validateSettingsValue(row.value, 'App');
   }
+  const meta = kv('meta');
+  for (const row of meta) {
+    // Mock-exam history rides in meta (no new store / backup version).
+    // If present it must be strictly well-formed; older backups without
+    // the key import unchanged (meta merge keeps current history).
+    if (row.key === MOCK_HISTORY_KEY && parseMockHistory(row.value) === null) {
+      throw new BackupError('Backup mock-exam history is malformed.');
+    }
+  }
   return {
     backupVersion: 1,
     exportedAt: raw.exportedAt as string,
@@ -346,7 +356,7 @@ export function validateBackup(rawInput: unknown): Backup {
     progress,
     mistakes,
     settings,
-    meta: kv('meta'),
+    meta,
   };
 }
 

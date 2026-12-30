@@ -3660,6 +3660,306 @@
   "aud-hsk1-30-ls-03": {
    "file": "audio/aud-hsk1-30-ls-03.mp3",
    "durationSec": 2.9
+  },
+  "aud-mock-p1-l01": {
+   "file": "audio/aud-mock-p1-l01.mp3",
+   "durationSec": 2.71
+  },
+  "aud-mock-p1-l02": {
+   "file": "audio/aud-mock-p1-l02.mp3",
+   "durationSec": 3.33
+  },
+  "aud-mock-p1-l03": {
+   "file": "audio/aud-mock-p1-l03.mp3",
+   "durationSec": 3.62
+  },
+  "aud-mock-p1-l04": {
+   "file": "audio/aud-mock-p1-l04.mp3",
+   "durationSec": 2.81
+  },
+  "aud-mock-p1-l05": {
+   "file": "audio/aud-mock-p1-l05.mp3",
+   "durationSec": 3.07
+  },
+  "aud-mock-p1-l06": {
+   "file": "audio/aud-mock-p1-l06.mp3",
+   "durationSec": 2.01
+  },
+  "aud-mock-p1-l07": {
+   "file": "audio/aud-mock-p1-l07.mp3",
+   "durationSec": 2.09
+  },
+  "aud-mock-p1-l08": {
+   "file": "audio/aud-mock-p1-l08.mp3",
+   "durationSec": 2.35
+  },
+  "aud-mock-p1-l09": {
+   "file": "audio/aud-mock-p1-l09.mp3",
+   "durationSec": 1.89
+  },
+  "aud-mock-p1-l10": {
+   "file": "audio/aud-mock-p1-l10.mp3",
+   "durationSec": 2.13
+  },
+  "aud-mock-p1-l11a": {
+   "file": "audio/aud-mock-p1-l11a.mp3",
+   "durationSec": 2.45
+  },
+  "aud-mock-p1-l11b": {
+   "file": "audio/aud-mock-p1-l11b.mp3",
+   "durationSec": 2.21
+  },
+  "aud-mock-p1-l12a": {
+   "file": "audio/aud-mock-p1-l12a.mp3",
+   "durationSec": 2.25
+  },
+  "aud-mock-p1-l12b": {
+   "file": "audio/aud-mock-p1-l12b.mp3",
+   "durationSec": 2.47
+  },
+  "aud-mock-p1-l13a": {
+   "file": "audio/aud-mock-p1-l13a.mp3",
+   "durationSec": 1.99
+  },
+  "aud-mock-p1-l13b": {
+   "file": "audio/aud-mock-p1-l13b.mp3",
+   "durationSec": 1.89
+  },
+  "aud-mock-p1-l14a": {
+   "file": "audio/aud-mock-p1-l14a.mp3",
+   "durationSec": 1.99
+  },
+  "aud-mock-p1-l14b": {
+   "file": "audio/aud-mock-p1-l14b.mp3",
+   "durationSec": 2.93
+  },
+  "aud-mock-p1-l15a": {
+   "file": "audio/aud-mock-p1-l15a.mp3",
+   "durationSec": 2.25
+  },
+  "aud-mock-p1-l15b": {
+   "file": "audio/aud-mock-p1-l15b.mp3",
+   "durationSec": 2.28
+  },
+  "aud-mock-p1-l16": {
+   "file": "audio/aud-mock-p1-l16.mp3",
+   "durationSec": 3.41
+  },
+  "aud-mock-p1-l17": {
+   "file": "audio/aud-mock-p1-l17.mp3",
+   "durationSec": 3.24
+  },
+  "aud-mock-p1-l18": {
+   "file": "audio/aud-mock-p1-l18.mp3",
+   "durationSec": 4.1
+  },
+  "aud-mock-p1-l19": {
+   "file": "audio/aud-mock-p1-l19.mp3",
+   "durationSec": 3.17
+  },
+  "aud-mock-p1-l20": {
+   "file": "audio/aud-mock-p1-l20.mp3",
+   "durationSec": 3.43
+  },
+  "aud-mock-p2-l01": {
+   "file": "audio/aud-mock-p2-l01.mp3",
+   "durationSec": 2.81
+  },
+  "aud-mock-p2-l02": {
+   "file": "audio/aud-mock-p2-l02.mp3",
+   "durationSec": 3.45
+  },
+  "aud-mock-p2-l03": {
+   "file": "audio/aud-mock-p2-l03.mp3",
+   "durationSec": 3.29
+  },
+  "aud-mock-p2-l04": {
+   "file": "audio/aud-mock-p2-l04.mp3",
+   "durationSec": 3.31
+  },
+  "aud-mock-p2-l05": {
+   "file": "audio/aud-mock-p2-l05.mp3",
+   "durationSec": 3.33
+  },
+  "aud-mock-p2-l06": {
+   "file": "audio/aud-mock-p2-l06.mp3",
+   "durationSec": 1.89
+  },
+  "aud-mock-p2-l07": {
+   "file": "audio/aud-mock-p2-l07.mp3",
+   "durationSec": 2.18
+  },
+  "aud-mock-p2-l08": {
+   "file": "audio/aud-mock-p2-l08.mp3",
+   "durationSec": 1.92
+  },
+  "aud-mock-p2-l09": {
+   "file": "audio/aud-mock-p2-l09.mp3",
+   "durationSec": 2.01
+  },
+  "aud-mock-p2-l10": {
+   "file": "audio/aud-mock-p2-l10.mp3",
+   "durationSec": 1.92
+  },
+  "aud-mock-p2-l11a": {
+   "file": "audio/aud-mock-p2-l11a.mp3",
+   "durationSec": 2.25
+  },
+  "aud-mock-p2-l11b": {
+   "file": "audio/aud-mock-p2-l11b.mp3",
+   "durationSec": 1.89
+  },
+  "aud-mock-p2-l12a": {
+   "file": "audio/aud-mock-p2-l12a.mp3",
+   "durationSec": 2.71
+  },
+  "aud-mock-p2-l12b": {
+   "file": "audio/aud-mock-p2-l12b.mp3",
+   "durationSec": 2.18
+  },
+  "aud-mock-p2-l13a": {
+   "file": "audio/aud-mock-p2-l13a.mp3",
+   "durationSec": 3.5
+  },
+  "aud-mock-p2-l13b": {
+   "file": "audio/aud-mock-p2-l13b.mp3",
+   "durationSec": 1.99
+  },
+  "aud-mock-p2-l14a": {
+   "file": "audio/aud-mock-p2-l14a.mp3",
+   "durationSec": 1.89
+  },
+  "aud-mock-p2-l14b": {
+   "file": "audio/aud-mock-p2-l14b.mp3",
+   "durationSec": 2.23
+  },
+  "aud-mock-p2-l15a": {
+   "file": "audio/aud-mock-p2-l15a.mp3",
+   "durationSec": 2.37
+  },
+  "aud-mock-p2-l15b": {
+   "file": "audio/aud-mock-p2-l15b.mp3",
+   "durationSec": 2.42
+  },
+  "aud-mock-p2-l16": {
+   "file": "audio/aud-mock-p2-l16.mp3",
+   "durationSec": 2.69
+  },
+  "aud-mock-p2-l17": {
+   "file": "audio/aud-mock-p2-l17.mp3",
+   "durationSec": 4.08
+  },
+  "aud-mock-p2-l18": {
+   "file": "audio/aud-mock-p2-l18.mp3",
+   "durationSec": 4.08
+  },
+  "aud-mock-p2-l19": {
+   "file": "audio/aud-mock-p2-l19.mp3",
+   "durationSec": 3.79
+  },
+  "aud-mock-p2-l20": {
+   "file": "audio/aud-mock-p2-l20.mp3",
+   "durationSec": 4.1
+  },
+  "aud-mock-p3-l01": {
+   "file": "audio/aud-mock-p3-l01.mp3",
+   "durationSec": 3.26
+  },
+  "aud-mock-p3-l02": {
+   "file": "audio/aud-mock-p3-l02.mp3",
+   "durationSec": 2.83
+  },
+  "aud-mock-p3-l03": {
+   "file": "audio/aud-mock-p3-l03.mp3",
+   "durationSec": 2.69
+  },
+  "aud-mock-p3-l04": {
+   "file": "audio/aud-mock-p3-l04.mp3",
+   "durationSec": 2.95
+  },
+  "aud-mock-p3-l05": {
+   "file": "audio/aud-mock-p3-l05.mp3",
+   "durationSec": 2.93
+  },
+  "aud-mock-p3-l06": {
+   "file": "audio/aud-mock-p3-l06.mp3",
+   "durationSec": 2.09
+  },
+  "aud-mock-p3-l07": {
+   "file": "audio/aud-mock-p3-l07.mp3",
+   "durationSec": 1.89
+  },
+  "aud-mock-p3-l08": {
+   "file": "audio/aud-mock-p3-l08.mp3",
+   "durationSec": 1.97
+  },
+  "aud-mock-p3-l09": {
+   "file": "audio/aud-mock-p3-l09.mp3",
+   "durationSec": 2.66
+  },
+  "aud-mock-p3-l10": {
+   "file": "audio/aud-mock-p3-l10.mp3",
+   "durationSec": 2.21
+  },
+  "aud-mock-p3-l11a": {
+   "file": "audio/aud-mock-p3-l11a.mp3",
+   "durationSec": 1.89
+  },
+  "aud-mock-p3-l11b": {
+   "file": "audio/aud-mock-p3-l11b.mp3",
+   "durationSec": 2.54
+  },
+  "aud-mock-p3-l12a": {
+   "file": "audio/aud-mock-p3-l12a.mp3",
+   "durationSec": 2.21
+  },
+  "aud-mock-p3-l12b": {
+   "file": "audio/aud-mock-p3-l12b.mp3",
+   "durationSec": 2.71
+  },
+  "aud-mock-p3-l13a": {
+   "file": "audio/aud-mock-p3-l13a.mp3",
+   "durationSec": 1.89
+  },
+  "aud-mock-p3-l13b": {
+   "file": "audio/aud-mock-p3-l13b.mp3",
+   "durationSec": 3.31
+  },
+  "aud-mock-p3-l14a": {
+   "file": "audio/aud-mock-p3-l14a.mp3",
+   "durationSec": 2.85
+  },
+  "aud-mock-p3-l14b": {
+   "file": "audio/aud-mock-p3-l14b.mp3",
+   "durationSec": 2.64
+  },
+  "aud-mock-p3-l15a": {
+   "file": "audio/aud-mock-p3-l15a.mp3",
+   "durationSec": 3.05
+  },
+  "aud-mock-p3-l15b": {
+   "file": "audio/aud-mock-p3-l15b.mp3",
+   "durationSec": 2.54
+  },
+  "aud-mock-p3-l16": {
+   "file": "audio/aud-mock-p3-l16.mp3",
+   "durationSec": 3.29
+  },
+  "aud-mock-p3-l17": {
+   "file": "audio/aud-mock-p3-l17.mp3",
+   "durationSec": 3.17
+  },
+  "aud-mock-p3-l18": {
+   "file": "audio/aud-mock-p3-l18.mp3",
+   "durationSec": 3.21
+  },
+  "aud-mock-p3-l19": {
+   "file": "audio/aud-mock-p3-l19.mp3",
+   "durationSec": 4.05
+  },
+  "aud-mock-p3-l20": {
+   "file": "audio/aud-mock-p3-l20.mp3",
+   "durationSec": 3.26
   }
  }
 }
