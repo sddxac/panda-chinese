@@ -1,0 +1,48 @@
+name: Deploy web version to GitHub Pages
+
+# Publishes the Web/PWA build (dist/, including privacy.html) to
+# https://sddxac.github.io/panda-chinese/ so the Google Play listing
+# can link to https://sddxac.github.io/panda-chinese/privacy.html
+# One-time setup: repo Settings -> Pages -> Build and deployment ->
+# Source: GitHub Actions. Vite base is './' (relative), so assets work
+# under the /panda-chinese/ sub-path and in the APK alike.
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci
+      - run: npm run build:web
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: dist
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
