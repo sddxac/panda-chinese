@@ -266,8 +266,13 @@ export function validateContent(bundle: ContentBundle, opts: ValidateOptions): s
     let lines = 0;
     for (const d of ds) {
       if (!d.titleEn || !d.titleZh) errors.push(`bonus-dialogues/${d.id}: missing title`);
-      if (!(d.fullAudioId in bundle.audioManifest)) {
+      const fullEntry: any = bundle.audioManifest[d.fullAudioId];
+      if (!fullEntry) {
         errors.push(`bonus-dialogues/${d.id}: fullAudioId ${d.fullAudioId} not in audio manifest`);
+      } else if (!fullEntry.doNotRegenerate) {
+        // Concatenated multi-voice read: without the marker gen-audio
+        // --force would re-synthesize it in a single voice.
+        errors.push(`bonus-dialogues/${d.id}: fullAudioId ${d.fullAudioId} lacks doNotRegenerate marker`);
       }
       for (const l of d.lines ?? []) {
         lines++;
@@ -287,6 +292,9 @@ export function validateContent(bundle: ContentBundle, opts: ValidateOptions): s
     const groups = new Set(['tones', 'initials-jqx', 'initials-zhchsh', 'initials-zcs']);
     for (const it of items) {
       if (!groups.has(it.group)) errors.push(`tone-drill: unknown group ${it.group}`);
+      if (!it.hanzi || !it.pinyin || !it.en) {
+        errors.push(`tone-drill/${it.hanzi ?? '?'}: missing hanzi/pinyin/en`);
+      }
       for (const key of ['audioFemale', 'audioMale']) {
         const entry: any = bundle.audioManifest[it[key]];
         if (!entry) errors.push(`tone-drill/${it.hanzi}: ${key} ${it[key]} not in audio manifest`);
@@ -303,8 +311,13 @@ export function validateContent(bundle: ContentBundle, opts: ValidateOptions): s
       if (!dictIds.has(dictId)) errors.push(`word-audio-male: unknown dictId ${dictId}`);
       const entry: any = bundle.audioManifest[audioId as string];
       if (!entry) errors.push(`word-audio-male/${dictId}: audioId ${audioId} not in audio manifest`);
-      else if (entry.voice !== 'zh-CN-YunxiNeural') {
+      else if (entry.voice !== 'zh-CN-YunxiNeural' &&
+               entry.voice !== 'avocado_v2:MAI_03_zh_cn_033d776d') {
+        // Male word audio: Azure Yunxi, except single-char tone-3
+        // clips re-synthesized with Muse (synthetic voice).
         errors.push(`word-audio-male/${dictId}: voice ${entry.voice} is not the male voice`);
+      } else if (entry.provider === 'muse-tts' && !entry.doNotRegenerate) {
+        errors.push(`word-audio-male/${dictId}: muse-tts clip lacks doNotRegenerate marker`);
       }
     }
   }

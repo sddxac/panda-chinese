@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "note": "Tone and easily-confused-initial minimal pairs, dual voice. Audio: Azure S0 synthetic voices Xiaoxiao/Yunxi.",
+ "note": "Tone and easily-confused-initial minimal pairs, dual voice. Audio: single-char synthetic voices generated with Muse (切 qie4 kept Azure phoneme-forced).",
  "items": [
   {
    "group": "tones",
@@ -412,7 +412,7 @@
    "set": "jie4-qie4-xie4",
    "hanzi": "切",
    "pinyin": "qiè",
-   "en": "to cut",
+   "en": "close; intimate (as in 亲切 qīnqiè)",
    "audioFemale": "aud-drill-initials-jqx-jie4-qie4-xie4-qie4-female",
    "audioMale": "aud-drill-initials-jqx-jie4-qie4-xie4-qie4-male"
   },

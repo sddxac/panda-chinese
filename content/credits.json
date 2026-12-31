@@ -29,10 +29,10 @@
    "url": "github.com/open-spaced-repetition/ts-fsrs"
   },
   {
-   "credit": "Pronunciation audio in this app is generated with synthetic text-to-speech voices (Microsoft Azure AI Speech, prebuilt neural voices zh-CN-XiaoxiaoNeural and zh-CN-YunxiNeural). These are AI-generated voices, not recordings of real people.",
-   "license": "Microsoft Product Terms (paid tier TTS output use)",
+   "credit": "Pronunciation audio in this app is generated with synthetic text-to-speech voices. Sentence and dialogue audio uses Microsoft Azure AI Speech prebuilt neural voices (zh-CN-XiaoxiaoNeural and zh-CN-YunxiNeural); single-character pronunciation audio uses synthetic voices generated with Muse. These are AI-generated voices, not recordings of real people.",
+   "license": "Microsoft Product Terms (paid tier TTS output use) for the Azure audio; Muse-generated single-character audio is disclosed here as synthetic voice",
    "name": "Pronunciation audio (synthetic voices)",
-   "note": "Generated on the paid Standard (S0) tier only; the Product Terms grant paid-tier customers use of prebuilt-neural-voice output including for commercial purposes. Free tier F0 audio is never shipped. Until generation runs, the app uses a clearly labelled temporary device voice.",
+   "note": "Azure audio generated on the paid Standard (S0) tier only; the Product Terms grant paid-tier customers use of prebuilt-neural-voice output including for commercial purposes. Free tier F0 audio is never shipped. Single-character clips (tone drill and tone-3 dictionary words) are synthetic voices generated with Muse and labelled as such; no explicit licence terms are claimed for that portion.",
    "url": "www.microsoft.com/licensing/terms/product/MicrosoftAzureServices/all"
   },
   {

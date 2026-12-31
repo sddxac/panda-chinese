@@ -2,9 +2,12 @@ import { useEffect, useState } from 'preact/hooks';
 import { player, AUDIO_NOTE, type PlayerState } from './audio';
 
 /** Play / replay / 0.75x-1x controls for one clip. Compact = dialogue
- *  lines; full = roleplay NPC + speaking shadowing. */
-export function PlayControls({ audioId, zh, compact = false }: {
-  audioId?: string | null; zh: string; compact?: boolean;
+ *  lines; full = roleplay NPC + speaking shadowing. `label` overrides
+ *  the play button's accessible name (e.g. "Play female voice for 马"
+ *  where two buttons sit side by side); while playing it becomes the
+ *  matching "Stop …" name. Default stays "Play audio" / "Playing". */
+export function PlayControls({ audioId, zh, compact = false, label }: {
+  audioId?: string | null; zh: string; compact?: boolean; label?: string;
 }) {
   const [rate, setRate] = useState(1);
   const [ps, setPs] = useState<PlayerState>(player.state);
@@ -22,7 +25,10 @@ export function PlayControls({ audioId, zh, compact = false }: {
 
   return (
     <span class="play-wrap">
-      <button class="play-btn" aria-label={mine ? 'Playing' : 'Play audio'}
+      <button class="play-btn"
+        aria-label={mine
+          ? (label ? label.replace(/^Play /, 'Stop ') : 'Playing')
+          : (label ?? 'Play audio')}
         onClick={() => (mine ? player.stop() : play())}>{mine ? '■' : '▶'}</button>
       {!compact && (
         <button class="chip-btn" aria-label="Replay" onClick={() => play()}>↺ Replay</button>

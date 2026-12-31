@@ -11,7 +11,7 @@ import { Recorder, recorderTransition } from '../src/engine/recorder';
 import { AudioPlayer, type AudioDeps } from '../src/engine/audio';
 import { hapticTap } from '../src/platform/haptics';
 // @ts-ignore -- plain .mjs build helper
-import { collectPrecache, precacheVersion, renderServiceWorker } from '../tools/precache.mjs';
+import { collectPrecache, precacheVersion, renderServiceWorker, audioFingerprint } from '../tools/precache.mjs';
 
 const DAY1 = new Date('2026-12-29T09:00:00Z');
 const DAY2 = new Date('2026-12-30T09:00:00Z');
@@ -287,6 +287,27 @@ describe('M7/M8 PWA precache generation', () => {
     expect(precache.some((u: string) => u.endsWith('.mp3'))).toBe(false);
     expect(precacheVersion(precache, {})).not.toBe(
       precacheVersion([...precache, './assets/new.js'], {}));
+  });
+  it('audio-only correction busts the cache version (stale clip regression)', () => {
+    const precache = collectPrecache(['index.html', 'assets/index-AbC123.js']);
+    const before = audioFingerprint([['audio/aud-ma3.mp3', Buffer.from('old-bytes')]]);
+    const after = audioFingerprint([['audio/aud-ma3.mp3', Buffer.from('new-bytes')]]);
+    // Same filename, same size, different bytes: version must change
+    // or cache-first fetch keeps serving the old recording.
+    expect(before).not.toBe(after);
+    expect(precacheVersion(precache, {}, before)).not.toBe(
+      precacheVersion(precache, {}, after));
+    expect(audioFingerprint([['audio/aud-ma3.mp3', Buffer.from('old-bytes')]])).toBe(before);
+  });
+  it('native clip cache is content-addressed, shell is no-store', () => {
+    const java = readFileSync(
+      'android/app/src/main/java/com/pandachinese/app/MainActivity.java', 'utf8');
+    // Cache dir survives overwrite installs: keying extracted clips
+    // by filename alone pinned the previous build's audio.
+    expect(java).toContain('MessageDigest.getInstance("SHA-256")');
+    expect(java).toContain('"clip-" + hex.substring(0, 16)');
+    expect(java).not.toContain('new File(getCacheDir(), "clip-" + path');
+    expect(java).toContain('headers.put("Cache-Control", "no-store")');
   });
   it('generated SW never caches 206 and slices Range from cache', () => {
     const sw = renderServiceWorker(['./', './index.html'], 'abc123');

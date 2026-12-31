@@ -17,6 +17,16 @@ Design:
 - Dual voices: dialogue/roleplay speakers map to two voices
   (speaker A female / speaker B male); single dictionary words and
   narration use the clear female voice. All configurable below / CLI.
+- Per-output completion: a hash group is not "done" just because one
+  sibling output exists. Missing/stale outputs are filled by copying a
+  trusted same-hash sibling output byte-for-byte (no API call); only a
+  hash with no cache and no trusted sibling output is synthesized.
+- Protected entries: manifest entries marked doNotRegenerate (the
+  concatenated multi-voice bonus-dialogue "full" reads, whose text is
+  the joined transcript) are never synthesized or overwritten -- not
+  even with --force or --only. Rebuild those via
+  tools/import-hsk1-bonus.py from the backlog assets; to truly
+  regenerate one, remove the marker from the manifest by hand first.
 - Post: ffmpeg loudnorm to -16 LUFS, mono 24 kHz, ~40 kbps MP3,
   written to public/audio/<audioId>.mp3 (ASCII names only) plus a
   runtime manifest public/audio/manifest.json the player lazy-loads.
@@ -107,18 +117,114 @@ def plan_entries(manifest: dict) -> list[dict]:
         # Optional per-entry SSML override (e.g. force 一 -> yao in phone
         # numbers) lives in the manifest as ssmlText; hash covers it.
         ssml_text = e.get("ssmlText") or e["text"]
+        provider = e.get("provider") or PROVIDER
         digest = hashlib.sha256(
-            "|".join([PROVIDER, voice, rate, FORMAT, ssml_text]).encode("utf-8")
+            "|".join([provider, voice, rate, FORMAT, ssml_text]).encode("utf-8")
         ).hexdigest()[:20]
         planned.append({
             "audioId": audio_id, "text": e["text"], "ssmlText": ssml_text,
             "spokenPinyin": e.get("spokenPinyin"), "speaker": speaker,
             "voice": voice, "rate": rate, "hash": digest,
+            "provider": provider,
             "cacheFile": CACHE_DIR / f"{digest}.mp3",
             "outFile": OUT_DIR / f"{audio_id}.mp3",
             "prevHash": e.get("hash"), "prevStatus": e.get("status"),
+            # Concatenated multi-voice reads (bonus "full" clips) must
+            # never be re-synthesized as one voice; see plan_work.
+            "doNotRegenerate": bool(e.get("doNotRegenerate")
+                                    or e.get("concatenated")),
         })
     return planned
+
+
+def _trusted_output(p: dict, exists) -> bool:
+    """Existing output that provably matches the planned hash: it was
+    marked generated for exactly this text/voice/rate. Such a file can
+    fill same-hash siblings byte-for-byte with no API call."""
+    return (p["prevStatus"] == "generated" and p["prevHash"] == p["hash"]
+            and exists(p["outFile"]))
+
+
+def plan_work(planned: list[dict], force: bool = False,
+              exists=lambda path: Path(path).exists()) -> dict:
+    """Decide, per output file, what a run must do (pure, testable).
+
+    Returns:
+      synth:       representative entries to synthesize (one per hash;
+                   Azure bills these characters, deduped by hash)
+      copy:        (source entry, dest entry) pairs filling a missing
+                   or stale output from a trusted same-hash sibling
+      post:        entries to post-process from the raw cache
+      protected:   doNotRegenerate entries present with their file
+                   (skipped even under force/only)
+      protected_missing: doNotRegenerate entries whose file is missing
+                   and cannot be copy-filled -- never synthesized;
+                   restore via the importer instead
+      billable_chars: characters the synth set would bill
+
+    Rules: --force re-synthesizes and re-posts every non-protected
+    hash. Otherwise a hash is synthesized only when it has neither a
+    raw cache file nor a trusted sibling output; with a cache file,
+    missing/stale outputs post from cache; with only a trusted
+    sibling, missing/stale outputs copy from it. A protected entry is
+    never synthesized or post-processed over, but a missing protected
+    output may still be copy-filled from a trusted same-hash sibling.
+    """
+    by_hash: dict[str, list[dict]] = {}
+    for p in planned:
+        by_hash.setdefault(p["hash"], []).append(p)
+
+    synth: dict[str, dict] = {}
+    copy_jobs: list[tuple[dict, dict]] = []
+    post: list[dict] = []
+    protected: list[dict] = []
+    protected_missing: list[dict] = []
+
+    for digest, group in by_hash.items():
+        normal = [p for p in group if not p.get("doNotRegenerate")]
+        guarded = [p for p in group if p.get("doNotRegenerate")]
+        cache_exists = exists(group[0]["cacheFile"])
+        trusted = next((p for p in group if _trusted_output(p, exists)),
+                       None)
+
+        def stale(p: dict) -> bool:
+            return not _trusted_output(p, exists)
+
+        if force:
+            if normal:
+                synth[digest] = normal[0]
+                post.extend(normal)
+        elif cache_exists:
+            # Post only outputs that are missing or no longer match
+            # the planned hash; trusted outputs stay untouched.
+            post.extend(p for p in normal if stale(p))
+        elif trusted is not None:
+            # No cache, but a sibling output is already the exact
+            # audio for this hash: fill the rest by copying it.
+            copy_jobs.extend((trusted, p) for p in normal if stale(p))
+        elif normal:
+            synth[digest] = normal[0]
+            post.extend(normal)
+
+        for p in guarded:
+            if exists(p["outFile"]):
+                # Present (even if hash/status drifted): the file is
+                # the concatenated read and stays authoritative; never
+                # overwrite it, not even from a same-hash sibling.
+                protected.append(p)
+            elif trusted is not None and trusted is not p:
+                copy_jobs.append((trusted, p))
+            else:
+                protected_missing.append(p)
+
+    return {
+        "synth": list(synth.values()),
+        "copy": copy_jobs,
+        "post": post,
+        "protected": protected,
+        "protected_missing": protected_missing,
+        "billable_chars": sum(len(p["text"]) for p in synth.values()),
+    }
 
 
 def est_seconds(text: str) -> float:
@@ -144,6 +250,8 @@ def summarize(planned: list[dict]) -> dict:
         key = ("dictionary words" if is_word(p["audioId"])
                else "stage0" if "-stage0-" in p["audioId"]
                else "mock exams" if p["audioId"].startswith("aud-mock-")
+               else "bonus dialogues" if p["audioId"].startswith("aud-bonus-")
+               else "tone drill" if p["audioId"].startswith("aud-drill-")
                else lesson_key)
         groups.setdefault(key, []).append(p)
     out = {}
@@ -167,10 +275,16 @@ def enrich_manifest(manifest: dict, planned: list[dict]) -> dict:
     by_id = {p["audioId"]: p for p in planned}
     for audio_id, e in manifest["entries"].items():
         p = by_id[audio_id]
-        e.update({"provider": PROVIDER, "voice": p["voice"],
+        e.update({"provider": p.get("provider") or PROVIDER,
+                  "voice": p["voice"],
                   "speaker": p["speaker"], "rate": p["rate"],
                   "format": FORMAT, "hash": p["hash"]})
-        if e.get("status") != "generated" or p["prevHash"] != p["hash"]:
+        if p.get("doNotRegenerate"):
+            # Concatenated read: the shipped file is authoritative even
+            # if the descriptive text/hash drifted; never un-mark it.
+            if e.get("status") == "generated":
+                e["file"] = e.get("file") or f"audio/{audio_id}.mp3"
+        elif e.get("status") != "generated" or p["prevHash"] != p["hash"]:
             e["status"] = "planned"
             e["file"] = None
     manifest["spec"] = (
@@ -179,7 +293,10 @@ def enrich_manifest(manifest: dict, planned: list[dict]) -> dict:
         "(paid tier only, F0 excluded; disclose synthetic voice in credits). "
         "Dual voices: A/female zh-CN-XiaoxiaoNeural, B/male "
         "zh-CN-YunxiNeural (configurable in tools/gen-audio.py); dictionary "
-        "words female at -10%. One MP3 per audioId, mono 40kbps 24kHz, "
+        "words female at -10%. Single-character drill/tone-3 clips are "
+        "Muse synthetic voices marked doNotRegenerate (provider "
+        "muse-tts), never re-synthesized here. One MP3 per audioId, "
+        "mono 40kbps 24kHz, "
         "-16 LUFS. Hash = sha256(provider|voice|rate|format|text); raw "
         "cache in content/audio/.cache/. Generate: python3 "
         "tools/gen-audio.py --dry-run first.")
@@ -284,22 +401,26 @@ def main() -> int:
     cache_hits = [p for p in planned if p["cacheFile"].exists() and not args.force]
     unique_hashes = {p["hash"] for p in planned}
     cached_hashes = {p["hash"] for p in cache_hits}
-    # Imported clips (bonus/drill/male, tools/import-hsk1-bonus.py) have
-    # no raw cache file but ship as generated outputs with a matching
-    # hash: count them done so a rerun never re-bills Azure for them.
-    done_hashes = {p["hash"] for p in planned
-                   if p["prevStatus"] == "generated"
-                   and p["prevHash"] == p["hash"] and p["outFile"].exists()}
-    todo_hashes = unique_hashes - cached_hashes - (done_hashes if not args.force else set())
-    todo = [p for p in planned if p["hash"] in todo_hashes]
-    # Azure bills submitted characters; dedupe identical text+voice.
-    billable_chars = sum(len(p["text"]) for p in
-                         {p["hash"]: p for p in todo}.values())
+    # Per-output work plan (see plan_work): imported clips with no raw
+    # cache count done only for outputs that actually exist and match;
+    # missing same-hash siblings copy-fill instead of re-billing, and
+    # doNotRegenerate (concatenated full reads) never synthesize.
+    work = plan_work(planned, force=args.force)
+    todo = work["synth"]
 
     print(f"entries: {len(planned)}  unique(text+voice): {len(unique_hashes)}  "
           f"cache hits: {len(cache_hits)} entries / {len(cached_hashes)} unique")
-    print(f"to synthesize: {len(todo_hashes)} unique clips, "
-          f"~{billable_chars} billable characters")
+    print(f"to synthesize: {len(todo)} unique clips, "
+          f"~{work['billable_chars']} billable characters")
+    print(f"to copy-fill from same-hash sibling: {len(work['copy'])} outputs; "
+          f"to post-process from cache: {len(work['post'])} outputs")
+    if work["protected"]:
+        print(f"protected (doNotRegenerate, skipped even with --force/--only): "
+              f"{len(work['protected'])} entries")
+    for p in work["protected_missing"]:
+        print(f"WARNING: protected entry {p['audioId']} is missing its file "
+              f"and will NOT be synthesized; restore it via "
+              f"tools/import-hsk1-bonus.py", file=sys.stderr)
     voices: dict[str, int] = {}
     for p in planned:
         voices[p["voice"]] = voices.get(p["voice"], 0) + 1
@@ -311,7 +432,15 @@ def main() -> int:
         for p in todo[:15]:
             print(f"  would generate {p['audioId']} [{p['voice']} {p['rate']}] {p['text']}")
         if len(todo) > 15:
-            print(f"  ... and {len(todo) - 15} more entries")
+            print(f"  ... and {len(todo) - 15} more unique clips")
+        for src, dst in work["copy"][:15]:
+            print(f"  would copy-fill {dst['audioId']} from {src['audioId']} (no API call)")
+        if len(work["copy"]) > 15:
+            print(f"  ... and {len(work['copy']) - 15} more copy-fills")
+        for p in work["protected"][:15]:
+            print(f"  skip protected {p['audioId']} (doNotRegenerate)")
+        if len(work["protected"]) > 15:
+            print(f"  ... and {len(work['protected']) - 15} more protected entries")
         print("dry-run: no API called, nothing written.")
         return 0
     if args.write_manifest:
@@ -330,8 +459,8 @@ def main() -> int:
     # Resumable + deduped: synthesize each missing unique hash once,
     # in parallel; cache + existing outputs are skipped on rerun.
     from concurrent.futures import ThreadPoolExecutor, as_completed
-    synth_todo = {p["hash"]: p for p in planned
-                  if p["hash"] in todo_hashes}
+    synth_todo = {p["hash"]: p for p in work["synth"]}
+    failed_hashes: set[str] = set()
 
     def do_synth(p):
         p["cacheFile"].write_bytes(azure_synthesize(p))
@@ -344,16 +473,41 @@ def main() -> int:
             try:
                 print(f"synthesized {fut.result()}", flush=True)
             except Exception as exc:  # keep going; rerun resumes
+                failed_hashes.add(p["hash"])
                 failures.append((p["audioId"], str(exc)[:200]))
                 print(f"FAILED {p['audioId']}: {str(exc)[:200]}",
                       file=sys.stderr, flush=True)
 
+    # Copy-fill missing/stale outputs from a trusted same-hash sibling
+    # (byte-identical audio, no API call). Sources are never outputs
+    # being overwritten in this run: copy groups have no cache file,
+    # so they are disjoint from the post-process set below.
+    import shutil
+    for src, dst in work["copy"]:
+        try:
+            dst["outFile"].parent.mkdir(parents=True, exist_ok=True)
+            shutil.copyfile(src["outFile"], dst["outFile"])
+            e = manifest["entries"][dst["audioId"]]
+            e.update({"status": "generated",
+                      "file": f"audio/{dst['audioId']}.mp3",
+                      "durationSec": probe_seconds(dst["outFile"]),
+                      "sizeBytes": dst["outFile"].stat().st_size})
+            print(f"copy-filled {dst['audioId']} from {src['audioId']}",
+                  flush=True)
+        except Exception as exc:
+            failures.append((dst["audioId"], str(exc)[:200]))
+            print(f"FAILED {dst['audioId']}: {str(exc)[:200]}",
+                  file=sys.stderr, flush=True)
+
     def do_post(p):
-        if args.force or not p["outFile"].exists() or p["prevHash"] != p["hash"]:
-            post_process(p["cacheFile"], p["outFile"])
+        post_process(p["cacheFile"], p["outFile"])
         return p["audioId"]
 
-    post_todo = [p for p in planned if p["cacheFile"].exists()]
+    # Only outputs the plan selected, whose cache is present and whose
+    # synthesis (if any) succeeded -- a failed --force re-synthesis must
+    # not silently re-post the stale cache as if it were fresh.
+    post_todo = [p for p in work["post"]
+                 if p["cacheFile"].exists() and p["hash"] not in failed_hashes]
     with ThreadPoolExecutor(max_workers=max(1, args.jobs)) as pool:
         futs = {pool.submit(do_post, p): p for p in post_todo}
         for fut in as_completed(futs):
@@ -374,9 +528,13 @@ def main() -> int:
     enrich_manifest(manifest, full_plan)
     # enrich resets non-generated; restore generated marks from disk truth
     # (full plan, so a partial --only run never un-marks other entries)
+    planned_by_id = {p["audioId"]: p for p in full_plan}
     for audio_id, e in manifest["entries"].items():
         f = OUT_DIR / f"{audio_id}.mp3"
-        if f.exists() and e.get("hash") == by_hash(full_plan, audio_id):
+        # Protected concatenated reads: an existing file is generated
+        # truth even if the descriptive hash drifted.
+        if f.exists() and (e.get("hash") == by_hash(full_plan, audio_id)
+                           or planned_by_id[audio_id].get("doNotRegenerate")):
             e["status"] = "generated"; e["file"] = f"audio/{audio_id}.mp3"
             e["sizeBytes"] = f.stat().st_size
             e["durationSec"] = probe_seconds(f)

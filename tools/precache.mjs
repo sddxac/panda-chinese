@@ -25,14 +25,31 @@ export function collectPrecache(distFiles) {
   return [...SHELL, ...assets];
 }
 
-/** Cache version from precache contents: any asset change busts it. */
-export function precacheVersion(precache, contents = {}) {
+/**
+ * Cache version from precache contents: any asset change busts it.
+ * `extra` carries a fingerprint of runtime-cached audio (mp3 bytes):
+ * audio lives in the same versioned cache, so a clip corrected under
+ * the same filename must bust the version too, or the old worker
+ * keeps serving the stale recording from cache-first fetch.
+ */
+export function precacheVersion(precache, contents = {}, extra = '') {
   const h = createHash('sha256');
   for (const url of precache) {
     h.update(url);
     if (contents[url]) h.update(contents[url]);
   }
+  if (extra) h.update(extra);
   return h.digest('hex').slice(0, 12);
+}
+
+/** Fingerprint of runtime-cached audio files: name + content hash. */
+export function audioFingerprint(entries) {
+  const h = createHash('sha256');
+  for (const [name, bytes] of [...entries].sort((a, b) => a[0].localeCompare(b[0]))) {
+    h.update(name);
+    h.update(bytes);
+  }
+  return h.digest('hex');
 }
 
 export function renderServiceWorker(precache, version) {

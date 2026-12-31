@@ -42,6 +42,9 @@ import java.util.HashSet;
 import java.util.Set;
 import java.util.concurrent.ExecutorService;
 import java.util.concurrent.Executors;
+import java.security.MessageDigest;
+import java.util.HashMap;
+import java.util.Map;
 import java.net.HttpURLConnection;
 import java.net.URL;
 
@@ -144,7 +147,13 @@ public class MainActivity extends Activity {
                     // a cached shell could pin stale UI across updates.
                     if ("/sw.js".equals(path)) return notFound();
                     try {
+                        // Assets ship inside the APK; never let the
+                        // WebView HTTP cache pin a previous build's
+                        // shell/manifest across an overwrite install.
+                        Map<String, String> headers = new HashMap<>();
+                        headers.put("Cache-Control", "no-store");
                         return new WebResourceResponse(mime(path), "utf-8",
+                                200, "OK", headers,
                                 getAssets().open("www" + path));
                     } catch (Exception e) {
                         return notFound();
@@ -451,13 +460,31 @@ public class MainActivity extends Activity {
             try (AssetFileDescriptor afd = getAssets().openFd("www/" + path)) {
                 player.setDataSource(afd.getFileDescriptor(), afd.getStartOffset(), afd.getLength());
             } catch (Exception compressed) {
-                // Asset stored compressed (openFd refuses): copy to cache once.
-                File f = new File(getCacheDir(), "clip-" + path.replace('/', '_'));
-                if (!f.isFile() || f.length() == 0) {
-                    try (InputStream in = getAssets().open("www/" + path);
-                         FileOutputStream out = new FileOutputStream(f)) {
-                        byte[] buf = new byte[8192]; int n;
-                        while ((n = in.read(buf)) > 0) out.write(buf, 0, n);
+                // Asset stored compressed (openFd refuses): extract to
+                // cache. The cache file is CONTENT-ADDRESSED (SHA-256
+                // of the asset bytes in the name): the cache dir
+                // survives overwrite installs, so a name-only cache
+                // kept serving the previous build's clip after an
+                // audio correction shipped under the same filename
+                // (and same versionCode, for test builds). Hashing a
+                // ~10KB clip per play is trivial; a changed clip
+                // simply lands under a new name.
+                byte[] bytes;
+                try (InputStream in = getAssets().open("www/" + path);
+                     ByteArrayOutputStream bos = new ByteArrayOutputStream()) {
+                    byte[] buf = new byte[8192]; int n;
+                    while ((n = in.read(buf)) > 0) bos.write(buf, 0, n);
+                    bytes = bos.toByteArray();
+                }
+                StringBuilder hex = new StringBuilder();
+                for (byte b : MessageDigest.getInstance("SHA-256").digest(bytes)) {
+                    hex.append(String.format("%02x", b));
+                }
+                File f = new File(getCacheDir(),
+                        "clip-" + hex.substring(0, 16) + "-" + path.replace('/', '_'));
+                if (!f.isFile() || f.length() != bytes.length) {
+                    try (FileOutputStream out = new FileOutputStream(f)) {
+                        out.write(bytes);
                     }
                 }
                 player.setDataSource(f.getAbsolutePath());

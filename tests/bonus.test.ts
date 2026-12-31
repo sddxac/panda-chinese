@@ -27,6 +27,14 @@ describe('v0.3.0 bonus content', () => {
     expect(existsSync(join(process.cwd(), 'public/icons/icon-512.png'))).toBe(true);
   });
 
+  it('切 in the jie4/qie4/xie4 set is qiè "close; intimate", not qiē "to cut"', () => {
+    const qie = toneDrillItems.find((it: any) => it.hanzi === '切');
+    expect(qie.set).toBe('jie4-qie4-xie4');
+    expect(qie.pinyin).toBe('qiè');
+    expect(qie.en).toContain('亲切');
+    expect(qie.en).not.toContain('to cut');
+  });
+
   it('male voice covers all 300 words; female stays the default', () => {
     expect(DEFAULT_SETTINGS.wordVoice).toBe('female');
     for (const e of dictEntries) {

@@ -6,12 +6,16 @@ import { player } from '../engine/audio';
 /** v0.3.0 bonus content pages: life dialogues + tone drill.
  *  Outside the 30 lessons and FSRS; bonus colloquial words allowed. */
 
-function useStopOnLeave() {
-  useEffect(() => () => player.stop(), []);
+/** Stop playback on unmount AND whenever `key` changes. The dialogue
+ *  list and detail are the same component instance (route prop change,
+ *  no unmount), so an unmount-only cleanup left audio playing after
+ *  "← All dialogues". Pass the route identity as `key`. */
+function useStopOnLeave(key?: string) {
+  useEffect(() => () => player.stop(), [key]);
 }
 
 export function BonusDialoguesPage({ dialogueId }: { dialogueId?: string }) {
-  useStopOnLeave();
+  useStopOnLeave(dialogueId);
   const dialogue = dialogueId
     ? bonusDialogues.find((d) => d.id === dialogueId)
     : undefined;
@@ -30,7 +34,7 @@ export function BonusDialoguesPage({ dialogueId }: { dialogueId?: string }) {
     return (
       <div class="card">
         <h2>Bonus Dialogues · 生活对话</h2>
-        <p class="muted small">18 everyday scenes the way people actually talk —
+        <p class="muted small">{bonusDialogues.length} everyday scenes the way people actually talk —
           ordering, paying, taxis, hotels and more. Listen line by line or
           play the whole conversation.</p>
         {bonusDialogues.map((d) => (
@@ -95,9 +99,11 @@ export function ToneDrillPage() {
               <span class="drill-en muted small">{it.en}</span>
               <span class="drill-voices">
                 <span class="drill-voice-label" aria-hidden="true">♀</span>
-                <PlayControls audioId={it.audioFemale} zh={it.hanzi} compact />
+                <PlayControls audioId={it.audioFemale} zh={it.hanzi} compact
+                  label={`Play female voice for ${it.hanzi}`} />
                 <span class="drill-voice-label" aria-hidden="true">♂</span>
-                <PlayControls audioId={it.audioMale} zh={it.hanzi} compact />
+                <PlayControls audioId={it.audioMale} zh={it.hanzi} compact
+                  label={`Play male voice for ${it.hanzi}`} />
               </span>
             </div>
           ))}

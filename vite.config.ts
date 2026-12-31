@@ -2,7 +2,7 @@ import { defineConfig, type Plugin } from 'vite';
 import { readdirSync, readFileSync, writeFileSync, statSync } from 'node:fs';
 import { join, relative } from 'node:path';
 // @ts-ignore -- plain .mjs build helper, unit-tested in tests/review-fixes.test.ts
-import { collectPrecache, precacheVersion, renderServiceWorker } from './tools/precache.mjs';
+import { collectPrecache, precacheVersion, renderServiceWorker, audioFingerprint } from './tools/precache.mjs';
 
 /**
  * M7: after the bundle is written, generate dist/sw.js with a
@@ -29,7 +29,11 @@ function precachePlugin(): Plugin {
         if (url === './') continue;
         try { contents[url] = readFileSync(join(dist, url.slice(2)), 'utf8'); } catch { /* shell file */ }
       }
-      const version = precacheVersion(precache, contents);
+      // Runtime-cached mp3s share the versioned cache: fingerprint
+      // their bytes so an audio-only correction busts the version.
+      const audio = files.filter((f) => f.startsWith('audio/') && f.endsWith('.mp3'))
+        .map((f) => [f, readFileSync(join(dist, f))] as [string, Buffer]);
+      const version = precacheVersion(precache, contents, audioFingerprint(audio));
       writeFileSync(join(dist, 'sw.js'), renderServiceWorker(precache, version));
     },
   };

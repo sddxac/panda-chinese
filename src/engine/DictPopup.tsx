@@ -3,23 +3,30 @@ import { charByChar, dictById, wordAudioId } from '../data/content';
 import { getCardsForWord, getSettings } from '../data/repositories';
 import { favouriteWord } from './favorites';
 import { PlayControls } from './PlayControls';
-import { toneClass } from './TokenText';
 
-interface Props { dictId: string; onClose: () => void; }
+interface Props {
+  dictId: string; onClose: () => void;
+  /** Word voice from App's already-loaded settings; when omitted the
+   *  popup reads settings itself (standalone use). */
+  wordVoice?: 'female' | 'male';
+}
 
 /** Bottom-sheet dictionary popup; favourite button fixed at the bottom
  *  for thumb reach. */
-export function DictPopup({ dictId, onClose }: Props) {
+export function DictPopup({ dictId, onClose, wordVoice }: Props) {
   const entry = dictById.get(dictId);
   const [saved, setSaved] = useState<boolean | null>(null);
   const [busy, setBusy] = useState(false);
-  const [voice, setVoice] = useState<'female' | 'male'>('female');
-  useEffect(() => { getSettings().then((s) => setVoice(s.wordVoice)).catch(() => {}); }, []);
+  const [fetchedVoice, setFetchedVoice] = useState<'female' | 'male'>('female');
+  useEffect(() => {
+    if (wordVoice) return;
+    getSettings().then((s) => setFetchedVoice(s.wordVoice)).catch(() => {});
+  }, [wordVoice]);
+  const voice = wordVoice ?? fetchedVoice;
   useEffect(() => {
     getCardsForWord(dictId).then((c) => setSaved(c.length > 0)).catch(() => setSaved(false));
   }, [dictId]);
   if (!entry) return null;
-  const tones = entry.pinyin.split(' ').map(() => 0);
   const save = async () => {
     setBusy(true);
     try { await favouriteWord(dictId); setSaved(true); } finally { setBusy(false); }

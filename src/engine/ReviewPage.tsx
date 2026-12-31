@@ -39,7 +39,6 @@ export function ReviewPage({ onWord }: { onWord: (dictId: string) => void }) {
   const [doneCount, setDoneCount] = useState(0);
   const [revealed, setRevealed] = useState(false);
   const [wordVoice, setWordVoice] = useState<'female' | 'male'>('female');
-  useEffect(() => { getSettings().then((s) => setWordVoice(s.wordVoice)).catch(() => {}); }, []);
   const [picked, setPicked] = useState<string | null>(null);
   const [written, setWritten] = useState<Set<string>>(new Set());
   const [forecast, setForecast] = useState<{ date: string; count: number }[]>([]);
@@ -57,6 +56,7 @@ export function ReviewPage({ onWord }: { onWord: (dictId: string) => void }) {
       getAllCards(), getSettings(), getAllReviewLog(),
     ]);
     const now = new Date();
+    setWordVoice(settings.wordVoice);
     setHapticsOn(settings.haptics);
     const q = queueFromCards(cards, now, settings.dailyNewWords, log as ReviewLogEntry[]);
     setQueue(q.queue);

@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'preact/hooks';
 import credits from '../../content/credits.json';
-import { course, ensureSeeded } from '../data/content';
+import { bonusDialogues, course, ensureSeeded } from '../data/content';
 import {
   getAllProgress, getSettings, saveSettings, searchDictionary,
 } from '../data/repositories';
@@ -167,7 +167,7 @@ export function App() {
           </div>
           <div class="card">
             <h2>Bonus Dialogues · 生活对话</h2>
-            <p class="muted small">18 everyday scenes — ordering food, paying by
+            <p class="muted small">{bonusDialogues.length} everyday scenes — ordering food, paying by
               QR code, taxis, hotels, bargaining and more, the way people
               actually talk.</p>
             <p><a class="primary-link" href="#/bonus">Open bonus dialogues →</a></p>
@@ -270,7 +270,8 @@ export function App() {
           </a>
         ))}
       </nav>
-      {popupWord && <DictPopup dictId={popupWord} onClose={() => { setPopupWord(null); refresh(); }} />}
+      {popupWord && <DictPopup dictId={popupWord} wordVoice={settings.wordVoice}
+        onClose={() => { setPopupWord(null); refresh(); }} />}
     </div>
   );
 }

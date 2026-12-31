@@ -210,10 +210,31 @@ test('v0.3.0 bonus dialogues, tone drill and word voice setting', async ({ page 
   await expect(page.locator('.bonus-line .play-btn').first()).toBeVisible();
   await shot(page, '11-bonus-dialogue.png');
 
+  // Regression: list/detail reuse one component instance, so leaving
+  // the detail must stop playback (not just unmounting). Play the
+  // ~20s full read, go back to the list, re-enter: the button must
+  // be back to ▶ / "Play audio", not still ■ / "Playing".
+  const fullPlay = page.locator('.bonus-full .play-btn');
+  await fullPlay.click();
+  await expect(fullPlay).toHaveAttribute('aria-label', 'Playing');
+  await page.getByRole('link', { name: /All dialogues/ }).click();
+  await expect(page.locator('a.lesson-row')).toHaveCount(18);
+  await page.locator('a.lesson-row', { hasText: 'Ordering at a restaurant' }).click();
+  await expect(page.locator('.bonus-full .play-btn'))
+    .toHaveAttribute('aria-label', 'Play audio');
+  await expect(page.locator('.bonus-full .play-btn')).toHaveText('▶');
+
   await page.goto('/#/drill');
   await expect(page.getByRole('heading', { name: /Four tones/ })).toBeVisible();
   await expect(page.locator('.drill-row')).toHaveCount(77);
   await expect(page.locator('.drill-row .play-btn').first()).toBeVisible();
+  // Female/male buttons carry distinct accessible names.
+  await expect(page.getByRole('button', { name: 'Play female voice for 妈' }))
+    .toBeVisible();
+  await expect(page.getByRole('button', { name: 'Play male voice for 妈' }))
+    .toBeVisible();
+  await expect(page.getByRole('button', { name: 'Play audio', exact: true }))
+    .toHaveCount(0);
   await shot(page, '12-tone-drill.png');
 
   await page.goto('/#/me');
