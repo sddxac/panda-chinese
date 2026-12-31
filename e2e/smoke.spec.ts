@@ -223,3 +223,33 @@ test('v0.3.0 bonus dialogues, tone drill and word voice setting', async ({ page 
   await page.reload();
   await expect(page.locator('select').first()).toHaveValue('male');
 });
+
+test('native inset vars lift the tab bar clear of the system nav bar', async ({ page }) => {
+  // Regression: on the Realme GT6 (3-button nav) the fixed tab bar slid
+  // under the system navigation bar because env() is 0 in Android
+  // WebView and the shell only listened for insets on targetSdk>=35.
+  // The shell now injects --native-inset-bottom; simulate that here.
+  await page.goto('/#/today');
+  const nav = page.locator('nav.tabs');
+  await expect(nav).toBeVisible();
+  const before = await nav.evaluate((el) => el.getBoundingClientRect().height);
+  await page.evaluate(() => {
+    document.documentElement.style.setProperty('--native-inset-bottom', '48px');
+    document.documentElement.style.setProperty('--native-inset-top', '24px');
+  });
+  const after = await nav.evaluate((el) => ({
+    height: el.getBoundingClientRect().height,
+    paddingBottom: getComputedStyle(el).paddingBottom,
+  }));
+  expect(after.paddingBottom).toBe('48px');
+  expect(after.height).toBeCloseTo(before + 48, 0);
+  // Tab labels must end at least 48px above the viewport bottom.
+  const labelBottom = await page.locator('nav.tabs a .tab-label').first()
+    .evaluate((el) => el.getBoundingClientRect().bottom);
+  const viewportH = page.viewportSize()!.height;
+  expect(viewportH - labelBottom).toBeGreaterThanOrEqual(48);
+  // Header gains the top inset too.
+  const headerPad = await page.locator('header')
+    .evaluate((el) => getComputedStyle(el).paddingTop);
+  expect(headerPad).toBe('52px'); // 28 base + 24 injected
+});

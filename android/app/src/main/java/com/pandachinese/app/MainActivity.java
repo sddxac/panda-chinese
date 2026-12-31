@@ -87,6 +87,11 @@ public class MainActivity extends Activity {
             "raw.githubusercontent.com", "github.com", "gitee.com"));
 
     private WebView webView;
+    // Latest system-bar insets in CSS px (dp), injected into the page
+    // as --native-inset-top/bottom. Stored because the insets callback
+    // can fire before the page (and its CSS) exists.
+    private volatile float insetTopDp = 0f;
+    private volatile float insetBottomDp = 0f;
     private final Handler ui = new Handler(Looper.getMainLooper());
     private final ExecutorService io = Executors.newSingleThreadExecutor();
     private MediaPlayer player;
@@ -150,6 +155,11 @@ public class MainActivity extends Activity {
                         null, new ByteArrayInputStream(new byte[0]));
             }
 
+            @Override public void onPageFinished(WebView v, String url) {
+                // Insets may have arrived before the page existed.
+                injectInsets();
+            }
+
             @Override public boolean shouldOverrideUrlLoading(
                     WebView v, WebResourceRequest req) {
                 Uri u = req.getUrl();
@@ -159,18 +169,34 @@ public class MainActivity extends Activity {
             }
         });
         webView.addJavascriptInterface(new Bridge(), "AndroidBridge");
-        // targetSdk 35+ (play channel, API 36) enforces edge-to-edge:
-        // content would draw under the status/navigation bars. Pad the
-        // WebView by the system-bar insets so the header and tab bar stay
-        // clear. Gated on targetSdk so the direct (34) build, where the
-        // decor already fits system windows, is not double-padded.
-        if (getApplicationInfo().targetSdkVersion >= 35) {
-            webView.setOnApplyWindowInsetsListener((v, insets) -> {
-                v.setPadding(0, insets.getSystemWindowInsetTop(), 0,
-                        insets.getSystemWindowInsetBottom());
-                return insets;
-            });
-        }
+        // Edge-to-edge: targetSdk 35+ enforces it, and some OEM builds
+        // (seen on Realme GT6 with the direct targetSdk-34 APK) draw
+        // under the system bars regardless. The old fix gated the
+        // insets listener on targetSdk>=35 and padded the WebView, so
+        // the direct build got no avoidance at all and the fixed tab
+        // bar slid under the 3-button navigation bar (env() safe-area
+        // is 0 inside Android WebView). Now: always listen, read the
+        // modern systemBars insets, and hand them to the page as CSS
+        // variables --native-inset-top/bottom (app.css takes the max
+        // with env()). Where the decor still fits system windows the
+        // delivered insets are 0, so nothing double-pads.
+        webView.setOnApplyWindowInsetsListener((v, insets) -> {
+            int top, bottom;
+            if (Build.VERSION.SDK_INT >= 30) {
+                android.graphics.Insets bars =
+                        insets.getInsets(WindowInsets.Type.systemBars());
+                top = bars.top;
+                bottom = bars.bottom;
+            } else {
+                top = insets.getSystemWindowInsetTop();
+                bottom = insets.getSystemWindowInsetBottom();
+            }
+            float density = getResources().getDisplayMetrics().density;
+            insetTopDp = top / density;
+            insetBottomDp = bottom / density;
+            injectInsets();
+            return insets;
+        });
         // Predictive back (default on targetSdk 36): KEYCODE_BACK /
         // onBackPressed are no longer the delivery path, so register an
         // OnBackInvokedCallback (API 33+) that drives the same JS __back
@@ -184,6 +210,16 @@ public class MainActivity extends Activity {
         }
         setContentView(webView);
         webView.loadUrl("https://" + LOCAL_HOST + "/index.html");
+    }
+
+    /** Push system-bar insets (CSS px) into the page; see app.css. */
+    private void injectInsets() {
+        if (webView == null) return;
+        String script = "document.documentElement.style.setProperty("
+                + "'--native-inset-top','" + insetTopDp + "px');"
+                + "document.documentElement.style.setProperty("
+                + "'--native-inset-bottom','" + insetBottomDp + "px');";
+        ui.post(() -> webView.evaluateJavascript(script, null));
     }
 
     private WebResourceResponse notFound() {
