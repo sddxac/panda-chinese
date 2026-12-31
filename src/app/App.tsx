@@ -10,6 +10,7 @@ import { ReviewPage } from '../engine/ReviewPage';
 import { TodayPage } from './TodayPage';
 import { DataCard } from './DataCard';
 import { MockExamPage } from './MockExamPage';
+import { BonusDialoguesPage, ToneDrillPage } from './BonusPages';
 import { examInProgress, requestExamExit, subscribeExamGuard } from '../engine/mock-exam';
 import { DictPopup } from '../engine/DictPopup';
 import { getBridge, openExternal, type BridgeCallbacks } from '../platform/bridge';
@@ -92,7 +93,8 @@ export function App() {
   };
 
   const lessonMatch = route.match(/^lesson\/(.+)$/);
-  const tab = lessonMatch || route === 'mock' ? 'courses' : route;
+  const bonusMatch = route.match(/^bonus(?:\/(.+))?$/);
+  const tab = lessonMatch || bonusMatch || route === 'mock' || route === 'drill' ? 'courses' : route;
 
   // Android hardware back button (native shell calls window.__back):
   // lesson -> course list, credits -> Me, other tabs -> Today, Today -> exit.
@@ -101,7 +103,8 @@ export function App() {
       // Exam in progress: back opens the quit confirmation, never
       // silently discards the paper (review Major 1).
       if (route === 'mock' && requestExamExit()) return true;
-      if (lessonMatch || route === 'mock') location.hash = '#/courses';
+      if (bonusMatch?.[1]) location.hash = '#/bonus';
+      else if (lessonMatch || bonusMatch || route === 'mock' || route === 'drill') location.hash = '#/courses';
       else if (route === 'credits' || route === 'privacy') location.hash = '#/me';
       else if (route !== 'today') location.hash = '#/today';
       else getBridge()?.exitApp?.();
@@ -121,6 +124,10 @@ export function App() {
             onWord={setPopupWord} onExit={() => { location.hash = '#/courses'; }} />
         ) : route === 'mock' ? (
           <MockExamPage />
+        ) : bonusMatch ? (
+          <BonusDialoguesPage dialogueId={bonusMatch[1]} />
+        ) : route === 'drill' ? (
+          <ToneDrillPage />
         ) : route === 'today' ? (
           <TodayPage />
         ) : route === 'courses' ? (
@@ -157,6 +164,19 @@ export function App() {
             <p class="muted small">Three full practice papers: listening 20 + reading 20,
               scored out of 200, 120 to pass. Best attempted after the 30 lessons.</p>
             <p><a class="primary-link" href="#/mock">Open mock exams →</a></p>
+          </div>
+          <div class="card">
+            <h2>Bonus Dialogues · 生活对话</h2>
+            <p class="muted small">18 everyday scenes — ordering food, paying by
+              QR code, taxis, hotels, bargaining and more, the way people
+              actually talk.</p>
+            <p><a class="primary-link" href="#/bonus">Open bonus dialogues →</a></p>
+          </div>
+          <div class="card">
+            <h2>Tone Drill · 声调练习</h2>
+            <p class="muted small">Four tones and the tricky initials j/q/x,
+              zh/ch/sh, z/c/s — minimal pairs in female and male voices.</p>
+            <p><a class="primary-link" href="#/drill">Open tone drill →</a></p>
           </div>
           </>
         ) : route === 'dictionary' ? (
@@ -214,6 +234,13 @@ export function App() {
               <label class="row"><span>Gentle vibration (writing done / review cleared)</span>
                 <input type="checkbox" checked={settings.haptics}
                   onChange={(e) => update({ haptics: (e.target as HTMLInputElement).checked })} />
+              </label>
+              <label class="row"><span>Dictionary word voice</span>
+                <select value={settings.wordVoice}
+                  onChange={(e) => update({ wordVoice: (e.target as HTMLSelectElement).value as Settings['wordVoice'] })}>
+                  <option value="female">Female ♀</option>
+                  <option value="male">Male ♂</option>
+                </select>
               </label>
               <label class="row"><span>Pinyin display</span>
                 <select value={settings.pinyinMode}

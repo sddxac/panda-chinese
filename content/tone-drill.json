@@ -1,0 +1,699 @@
+{
+ "schemaVersion": 1,
+ "note": "Tone and easily-confused-initial minimal pairs, dual voice. Audio: Azure S0 synthetic voices Xiaoxiao/Yunxi.",
+ "items": [
+  {
+   "group": "tones",
+   "set": "ma",
+   "hanzi": "妈",
+   "pinyin": "mā",
+   "en": "mom",
+   "audioFemale": "aud-drill-tones-ma-ma1-female",
+   "audioMale": "aud-drill-tones-ma-ma1-male"
+  },
+  {
+   "group": "tones",
+   "set": "ma",
+   "hanzi": "麻",
+   "pinyin": "má",
+   "en": "hemp; numb",
+   "audioFemale": "aud-drill-tones-ma-ma2-female",
+   "audioMale": "aud-drill-tones-ma-ma2-male"
+  },
+  {
+   "group": "tones",
+   "set": "ma",
+   "hanzi": "马",
+   "pinyin": "mǎ",
+   "en": "horse",
+   "audioFemale": "aud-drill-tones-ma-ma3-female",
+   "audioMale": "aud-drill-tones-ma-ma3-male"
+  },
+  {
+   "group": "tones",
+   "set": "ma",
+   "hanzi": "骂",
+   "pinyin": "mà",
+   "en": "to scold",
+   "audioFemale": "aud-drill-tones-ma-ma4-female",
+   "audioMale": "aud-drill-tones-ma-ma4-male"
+  },
+  {
+   "group": "tones",
+   "set": "mai",
+   "hanzi": "买",
+   "pinyin": "mǎi",
+   "en": "to buy",
+   "audioFemale": "aud-drill-tones-mai-mai3-female",
+   "audioMale": "aud-drill-tones-mai-mai3-male"
+  },
+  {
+   "group": "tones",
+   "set": "mai",
+   "hanzi": "卖",
+   "pinyin": "mài",
+   "en": "to sell",
+   "audioFemale": "aud-drill-tones-mai-mai4-female",
+   "audioMale": "aud-drill-tones-mai-mai4-male"
+  },
+  {
+   "group": "tones",
+   "set": "shui",
+   "hanzi": "水",
+   "pinyin": "shuǐ",
+   "en": "water",
+   "audioFemale": "aud-drill-tones-shui-shui3-female",
+   "audioMale": "aud-drill-tones-shui-shui3-male"
+  },
+  {
+   "group": "tones",
+   "set": "shui",
+   "hanzi": "睡",
+   "pinyin": "shuì",
+   "en": "to sleep",
+   "audioFemale": "aud-drill-tones-shui-shui4-female",
+   "audioMale": "aud-drill-tones-shui-shui4-male"
+  },
+  {
+   "group": "tones",
+   "set": "wen",
+   "hanzi": "闻",
+   "pinyin": "wén",
+   "en": "to smell",
+   "audioFemale": "aud-drill-tones-wen-wen2-female",
+   "audioMale": "aud-drill-tones-wen-wen2-male"
+  },
+  {
+   "group": "tones",
+   "set": "wen",
+   "hanzi": "吻",
+   "pinyin": "wěn",
+   "en": "to kiss",
+   "audioFemale": "aud-drill-tones-wen-wen3-female",
+   "audioMale": "aud-drill-tones-wen-wen3-male"
+  },
+  {
+   "group": "tones",
+   "set": "wen",
+   "hanzi": "问",
+   "pinyin": "wèn",
+   "en": "to ask",
+   "audioFemale": "aud-drill-tones-wen-wen4-female",
+   "audioMale": "aud-drill-tones-wen-wen4-male"
+  },
+  {
+   "group": "tones",
+   "set": "shi",
+   "hanzi": "诗",
+   "pinyin": "shī",
+   "en": "poem",
+   "audioFemale": "aud-drill-tones-shi-shi1-female",
+   "audioMale": "aud-drill-tones-shi-shi1-male"
+  },
+  {
+   "group": "tones",
+   "set": "shi",
+   "hanzi": "十",
+   "pinyin": "shí",
+   "en": "ten",
+   "audioFemale": "aud-drill-tones-shi-shi2-female",
+   "audioMale": "aud-drill-tones-shi-shi2-male"
+  },
+  {
+   "group": "tones",
+   "set": "shi",
+   "hanzi": "是",
+   "pinyin": "shì",
+   "en": "to be",
+   "audioFemale": "aud-drill-tones-shi-shi4-female",
+   "audioMale": "aud-drill-tones-shi-shi4-male"
+  },
+  {
+   "group": "tones",
+   "set": "tang",
+   "hanzi": "汤",
+   "pinyin": "tāng",
+   "en": "soup",
+   "audioFemale": "aud-drill-tones-tang-tang1-female",
+   "audioMale": "aud-drill-tones-tang-tang1-male"
+  },
+  {
+   "group": "tones",
+   "set": "tang",
+   "hanzi": "糖",
+   "pinyin": "táng",
+   "en": "sugar; candy",
+   "audioFemale": "aud-drill-tones-tang-tang2-female",
+   "audioMale": "aud-drill-tones-tang-tang2-male"
+  },
+  {
+   "group": "tones",
+   "set": "tang",
+   "hanzi": "躺",
+   "pinyin": "tǎng",
+   "en": "to lie down",
+   "audioFemale": "aud-drill-tones-tang-tang3-female",
+   "audioMale": "aud-drill-tones-tang-tang3-male"
+  },
+  {
+   "group": "tones",
+   "set": "tang",
+   "hanzi": "烫",
+   "pinyin": "tàng",
+   "en": "scalding hot",
+   "audioFemale": "aud-drill-tones-tang-tang4-female",
+   "audioMale": "aud-drill-tones-tang-tang4-male"
+  },
+  {
+   "group": "tones",
+   "set": "qian",
+   "hanzi": "千",
+   "pinyin": "qiān",
+   "en": "thousand",
+   "audioFemale": "aud-drill-tones-qian-qian1-female",
+   "audioMale": "aud-drill-tones-qian-qian1-male"
+  },
+  {
+   "group": "tones",
+   "set": "qian",
+   "hanzi": "钱",
+   "pinyin": "qián",
+   "en": "money",
+   "audioFemale": "aud-drill-tones-qian-qian2-female",
+   "audioMale": "aud-drill-tones-qian-qian2-male"
+  },
+  {
+   "group": "tones",
+   "set": "qian",
+   "hanzi": "浅",
+   "pinyin": "qiǎn",
+   "en": "shallow",
+   "audioFemale": "aud-drill-tones-qian-qian3-female",
+   "audioMale": "aud-drill-tones-qian-qian3-male"
+  },
+  {
+   "group": "tones",
+   "set": "qian",
+   "hanzi": "欠",
+   "pinyin": "qiàn",
+   "en": "to owe",
+   "audioFemale": "aud-drill-tones-qian-qian4-female",
+   "audioMale": "aud-drill-tones-qian-qian4-male"
+  },
+  {
+   "group": "tones",
+   "set": "xiang",
+   "hanzi": "香",
+   "pinyin": "xiāng",
+   "en": "fragrant",
+   "audioFemale": "aud-drill-tones-xiang-xiang1-female",
+   "audioMale": "aud-drill-tones-xiang-xiang1-male"
+  },
+  {
+   "group": "tones",
+   "set": "xiang",
+   "hanzi": "想",
+   "pinyin": "xiǎng",
+   "en": "to think; to want",
+   "audioFemale": "aud-drill-tones-xiang-xiang3-female",
+   "audioMale": "aud-drill-tones-xiang-xiang3-male"
+  },
+  {
+   "group": "tones",
+   "set": "xiang",
+   "hanzi": "象",
+   "pinyin": "xiàng",
+   "en": "elephant",
+   "audioFemale": "aud-drill-tones-xiang-xiang4-female",
+   "audioMale": "aud-drill-tones-xiang-xiang4-male"
+  },
+  {
+   "group": "tones",
+   "set": "bao",
+   "hanzi": "包",
+   "pinyin": "bāo",
+   "en": "bag",
+   "audioFemale": "aud-drill-tones-bao-bao1-female",
+   "audioMale": "aud-drill-tones-bao-bao1-male"
+  },
+  {
+   "group": "tones",
+   "set": "bao",
+   "hanzi": "饱",
+   "pinyin": "bǎo",
+   "en": "full (after eating)",
+   "audioFemale": "aud-drill-tones-bao-bao3-female",
+   "audioMale": "aud-drill-tones-bao-bao3-male"
+  },
+  {
+   "group": "tones",
+   "set": "bao",
+   "hanzi": "报",
+   "pinyin": "bào",
+   "en": "newspaper; to report",
+   "audioFemale": "aud-drill-tones-bao-bao4-female",
+   "audioMale": "aud-drill-tones-bao-bao4-male"
+  },
+  {
+   "group": "tones",
+   "set": "wu",
+   "hanzi": "屋",
+   "pinyin": "wū",
+   "en": "room; house",
+   "audioFemale": "aud-drill-tones-wu-wu1-female",
+   "audioMale": "aud-drill-tones-wu-wu1-male"
+  },
+  {
+   "group": "tones",
+   "set": "wu",
+   "hanzi": "无",
+   "pinyin": "wú",
+   "en": "without; none",
+   "audioFemale": "aud-drill-tones-wu-wu2-female",
+   "audioMale": "aud-drill-tones-wu-wu2-male"
+  },
+  {
+   "group": "tones",
+   "set": "wu",
+   "hanzi": "五",
+   "pinyin": "wǔ",
+   "en": "five",
+   "audioFemale": "aud-drill-tones-wu-wu3-female",
+   "audioMale": "aud-drill-tones-wu-wu3-male"
+  },
+  {
+   "group": "tones",
+   "set": "wu",
+   "hanzi": "雾",
+   "pinyin": "wù",
+   "en": "fog",
+   "audioFemale": "aud-drill-tones-wu-wu4-female",
+   "audioMale": "aud-drill-tones-wu-wu4-male"
+  },
+  {
+   "group": "initials-jqx",
+   "set": "ji-qi-xi",
+   "hanzi": "鸡",
+   "pinyin": "jī",
+   "en": "chicken",
+   "audioFemale": "aud-drill-initials-jqx-ji-qi-xi-ji1-female",
+   "audioMale": "aud-drill-initials-jqx-ji-qi-xi-ji1-male"
+  },
+  {
+   "group": "initials-jqx",
+   "set": "ji-qi-xi",
+   "hanzi": "七",
+   "pinyin": "qī",
+   "en": "seven",
+   "audioFemale": "aud-drill-initials-jqx-ji-qi-xi-qi1-female",
+   "audioMale": "aud-drill-initials-jqx-ji-qi-xi-qi1-male"
+  },
+  {
+   "group": "initials-jqx",
+   "set": "ji-qi-xi",
+   "hanzi": "西",
+   "pinyin": "xī",
+   "en": "west",
+   "audioFemale": "aud-drill-initials-jqx-ji-qi-xi-xi1-female",
+   "audioMale": "aud-drill-initials-jqx-ji-qi-xi-xi1-male"
+  },
+  {
+   "group": "initials-jqx",
+   "set": "jia-qia-xia",
+   "hanzi": "家",
+   "pinyin": "jiā",
+   "en": "home; family",
+   "audioFemale": "aud-drill-initials-jqx-jia-qia-xia-jia1-female",
+   "audioMale": "aud-drill-initials-jqx-jia-qia-xia-jia1-male"
+  },
+  {
+   "group": "initials-jqx",
+   "set": "jia-qia-xia",
+   "hanzi": "掐",
+   "pinyin": "qiā",
+   "en": "to pinch",
+   "audioFemale": "aud-drill-initials-jqx-jia-qia-xia-qia1-female",
+   "audioMale": "aud-drill-initials-jqx-jia-qia-xia-qia1-male"
+  },
+  {
+   "group": "initials-jqx",
+   "set": "jia-qia-xia",
+   "hanzi": "虾",
+   "pinyin": "xiā",
+   "en": "shrimp",
+   "audioFemale": "aud-drill-initials-jqx-jia-qia-xia-xia1-female",
+   "audioMale": "aud-drill-initials-jqx-jia-qia-xia-xia1-male"
+  },
+  {
+   "group": "initials-jqx",
+   "set": "jiu-qiu-xiu",
+   "hanzi": "九",
+   "pinyin": "jiǔ",
+   "en": "nine",
+   "audioFemale": "aud-drill-initials-jqx-jiu-qiu-xiu-jiu3-female",
+   "audioMale": "aud-drill-initials-jqx-jiu-qiu-xiu-jiu3-male"
+  },
+  {
+   "group": "initials-jqx",
+   "set": "jiu-qiu-xiu",
+   "hanzi": "球",
+   "pinyin": "qiú",
+   "en": "ball",
+   "audioFemale": "aud-drill-initials-jqx-jiu-qiu-xiu-qiu2-female",
+   "audioMale": "aud-drill-initials-jqx-jiu-qiu-xiu-qiu2-male"
+  },
+  {
+   "group": "initials-jqx",
+   "set": "jiu-qiu-xiu",
+   "hanzi": "修",
+   "pinyin": "xiū",
+   "en": "to repair",
+   "audioFemale": "aud-drill-initials-jqx-jiu-qiu-xiu-xiu1-female",
+   "audioMale": "aud-drill-initials-jqx-jiu-qiu-xiu-xiu1-male"
+  },
+  {
+   "group": "initials-jqx",
+   "set": "jie-qie-xie",
+   "hanzi": "姐",
+   "pinyin": "jiě",
+   "en": "older sister",
+   "audioFemale": "aud-drill-initials-jqx-jie-qie-xie-jie3-female",
+   "audioMale": "aud-drill-initials-jqx-jie-qie-xie-jie3-male"
+  },
+  {
+   "group": "initials-jqx",
+   "set": "jie-qie-xie",
+   "hanzi": "茄",
+   "pinyin": "qié",
+   "en": "eggplant",
+   "audioFemale": "aud-drill-initials-jqx-jie-qie-xie-qie2-female",
+   "audioMale": "aud-drill-initials-jqx-jie-qie-xie-qie2-male"
+  },
+  {
+   "group": "initials-jqx",
+   "set": "jie-qie-xie",
+   "hanzi": "鞋",
+   "pinyin": "xié",
+   "en": "shoes",
+   "audioFemale": "aud-drill-initials-jqx-jie-qie-xie-xie2-female",
+   "audioMale": "aud-drill-initials-jqx-jie-qie-xie-xie2-male"
+  },
+  {
+   "group": "initials-jqx",
+   "set": "jie4-qie4-xie4",
+   "hanzi": "借",
+   "pinyin": "jiè",
+   "en": "to borrow; to lend",
+   "audioFemale": "aud-drill-initials-jqx-jie4-qie4-xie4-jie4-female",
+   "audioMale": "aud-drill-initials-jqx-jie4-qie4-xie4-jie4-male"
+  },
+  {
+   "group": "initials-jqx",
+   "set": "jie4-qie4-xie4",
+   "hanzi": "切",
+   "pinyin": "qiè",
+   "en": "to cut",
+   "audioFemale": "aud-drill-initials-jqx-jie4-qie4-xie4-qie4-female",
+   "audioMale": "aud-drill-initials-jqx-jie4-qie4-xie4-qie4-male"
+  },
+  {
+   "group": "initials-jqx",
+   "set": "jie4-qie4-xie4",
+   "hanzi": "谢",
+   "pinyin": "xiè",
+   "en": "to thank",
+   "audioFemale": "aud-drill-initials-jqx-jie4-qie4-xie4-xie4-female",
+   "audioMale": "aud-drill-initials-jqx-jie4-qie4-xie4-xie4-male"
+  },
+  {
+   "group": "initials-zhchsh",
+   "set": "zhi-chi-shi",
+   "hanzi": "知",
+   "pinyin": "zhī",
+   "en": "to know",
+   "audioFemale": "aud-drill-initials-zhchsh-zhi-chi-shi-zhi1-female",
+   "audioMale": "aud-drill-initials-zhchsh-zhi-chi-shi-zhi1-male"
+  },
+  {
+   "group": "initials-zhchsh",
+   "set": "zhi-chi-shi",
+   "hanzi": "吃",
+   "pinyin": "chī",
+   "en": "to eat",
+   "audioFemale": "aud-drill-initials-zhchsh-zhi-chi-shi-chi1-female",
+   "audioMale": "aud-drill-initials-zhchsh-zhi-chi-shi-chi1-male"
+  },
+  {
+   "group": "initials-zhchsh",
+   "set": "zhi-chi-shi",
+   "hanzi": "师",
+   "pinyin": "shī",
+   "en": "teacher; master",
+   "audioFemale": "aud-drill-initials-zhchsh-zhi-chi-shi-shi1-female",
+   "audioMale": "aud-drill-initials-zhchsh-zhi-chi-shi-shi1-male"
+  },
+  {
+   "group": "initials-zhchsh",
+   "set": "zhu-chu-shu",
+   "hanzi": "猪",
+   "pinyin": "zhū",
+   "en": "pig",
+   "audioFemale": "aud-drill-initials-zhchsh-zhu-chu-shu-zhu1-female",
+   "audioMale": "aud-drill-initials-zhchsh-zhu-chu-shu-zhu1-male"
+  },
+  {
+   "group": "initials-zhchsh",
+   "set": "zhu-chu-shu",
+   "hanzi": "出",
+   "pinyin": "chū",
+   "en": "to go out",
+   "audioFemale": "aud-drill-initials-zhchsh-zhu-chu-shu-chu1-female",
+   "audioMale": "aud-drill-initials-zhchsh-zhu-chu-shu-chu1-male"
+  },
+  {
+   "group": "initials-zhchsh",
+   "set": "zhu-chu-shu",
+   "hanzi": "书",
+   "pinyin": "shū",
+   "en": "book",
+   "audioFemale": "aud-drill-initials-zhchsh-zhu-chu-shu-shu1-female",
+   "audioMale": "aud-drill-initials-zhchsh-zhu-chu-shu-shu1-male"
+  },
+  {
+   "group": "initials-zhchsh",
+   "set": "zhao-chao-shao",
+   "hanzi": "找",
+   "pinyin": "zhǎo",
+   "en": "to look for",
+   "audioFemale": "aud-drill-initials-zhchsh-zhao-chao-shao-zhao3-female",
+   "audioMale": "aud-drill-initials-zhchsh-zhao-chao-shao-zhao3-male"
+  },
+  {
+   "group": "initials-zhchsh",
+   "set": "zhao-chao-shao",
+   "hanzi": "吵",
+   "pinyin": "chǎo",
+   "en": "noisy; to quarrel",
+   "audioFemale": "aud-drill-initials-zhchsh-zhao-chao-shao-chao3-female",
+   "audioMale": "aud-drill-initials-zhchsh-zhao-chao-shao-chao3-male"
+  },
+  {
+   "group": "initials-zhchsh",
+   "set": "zhao-chao-shao",
+   "hanzi": "少",
+   "pinyin": "shǎo",
+   "en": "few; little",
+   "audioFemale": "aud-drill-initials-zhchsh-zhao-chao-shao-shao3-female",
+   "audioMale": "aud-drill-initials-zhchsh-zhao-chao-shao-shao3-male"
+  },
+  {
+   "group": "initials-zhchsh",
+   "set": "zhu-chu-shu-tones",
+   "hanzi": "住",
+   "pinyin": "zhù",
+   "en": "to live; to stay",
+   "audioFemale": "aud-drill-initials-zhchsh-zhu-chu-shu-tones-zhu4-female",
+   "audioMale": "aud-drill-initials-zhchsh-zhu-chu-shu-tones-zhu4-male"
+  },
+  {
+   "group": "initials-zhchsh",
+   "set": "zhu-chu-shu-tones",
+   "hanzi": "初",
+   "pinyin": "chū",
+   "en": "beginning; first",
+   "audioFemale": "aud-drill-initials-zhchsh-zhu-chu-shu-tones-chu1-female",
+   "audioMale": "aud-drill-initials-zhchsh-zhu-chu-shu-tones-chu1-male"
+  },
+  {
+   "group": "initials-zhchsh",
+   "set": "zhu-chu-shu-tones",
+   "hanzi": "树",
+   "pinyin": "shù",
+   "en": "tree",
+   "audioFemale": "aud-drill-initials-zhchsh-zhu-chu-shu-tones-shu4-female",
+   "audioMale": "aud-drill-initials-zhchsh-zhu-chu-shu-tones-shu4-male"
+  },
+  {
+   "group": "initials-zhchsh",
+   "set": "zhuo-chuo-shuo",
+   "hanzi": "桌",
+   "pinyin": "zhuō",
+   "en": "table",
+   "audioFemale": "aud-drill-initials-zhchsh-zhuo-chuo-shuo-zhuo1-female",
+   "audioMale": "aud-drill-initials-zhchsh-zhuo-chuo-shuo-zhuo1-male"
+  },
+  {
+   "group": "initials-zhchsh",
+   "set": "zhuo-chuo-shuo",
+   "hanzi": "戳",
+   "pinyin": "chuō",
+   "en": "to poke",
+   "audioFemale": "aud-drill-initials-zhchsh-zhuo-chuo-shuo-chuo1-female",
+   "audioMale": "aud-drill-initials-zhchsh-zhuo-chuo-shuo-chuo1-male"
+  },
+  {
+   "group": "initials-zhchsh",
+   "set": "zhuo-chuo-shuo",
+   "hanzi": "说",
+   "pinyin": "shuō",
+   "en": "to speak",
+   "audioFemale": "aud-drill-initials-zhchsh-zhuo-chuo-shuo-shuo1-female",
+   "audioMale": "aud-drill-initials-zhchsh-zhuo-chuo-shuo-shuo1-male"
+  },
+  {
+   "group": "initials-zcs",
+   "set": "zao-cao-sao",
+   "hanzi": "早",
+   "pinyin": "zǎo",
+   "en": "early; morning",
+   "audioFemale": "aud-drill-initials-zcs-zao-cao-sao-zao3-female",
+   "audioMale": "aud-drill-initials-zcs-zao-cao-sao-zao3-male"
+  },
+  {
+   "group": "initials-zcs",
+   "set": "zao-cao-sao",
+   "hanzi": "草",
+   "pinyin": "cǎo",
+   "en": "grass",
+   "audioFemale": "aud-drill-initials-zcs-zao-cao-sao-cao3-female",
+   "audioMale": "aud-drill-initials-zcs-zao-cao-sao-cao3-male"
+  },
+  {
+   "group": "initials-zcs",
+   "set": "zao-cao-sao",
+   "hanzi": "扫",
+   "pinyin": "sǎo",
+   "en": "to sweep",
+   "audioFemale": "aud-drill-initials-zcs-zao-cao-sao-sao3-female",
+   "audioMale": "aud-drill-initials-zcs-zao-cao-sao-sao3-male"
+  },
+  {
+   "group": "initials-zcs",
+   "set": "zai-cai-sai",
+   "hanzi": "在",
+   "pinyin": "zài",
+   "en": "at; in; to be present",
+   "audioFemale": "aud-drill-initials-zcs-zai-cai-sai-zai4-female",
+   "audioMale": "aud-drill-initials-zcs-zai-cai-sai-zai4-male"
+  },
+  {
+   "group": "initials-zcs",
+   "set": "zai-cai-sai",
+   "hanzi": "菜",
+   "pinyin": "cài",
+   "en": "dish; vegetable",
+   "audioFemale": "aud-drill-initials-zcs-zai-cai-sai-cai4-female",
+   "audioMale": "aud-drill-initials-zcs-zai-cai-sai-cai4-male"
+  },
+  {
+   "group": "initials-zcs",
+   "set": "zai-cai-sai",
+   "hanzi": "赛",
+   "pinyin": "sài",
+   "en": "competition; to compete",
+   "audioFemale": "aud-drill-initials-zcs-zai-cai-sai-sai4-female",
+   "audioMale": "aud-drill-initials-zcs-zai-cai-sai-sai4-male"
+  },
+  {
+   "group": "initials-zcs",
+   "set": "zi-ci-si",
+   "hanzi": "字",
+   "pinyin": "zì",
+   "en": "character; word",
+   "audioFemale": "aud-drill-initials-zcs-zi-ci-si-zi4-female",
+   "audioMale": "aud-drill-initials-zcs-zi-ci-si-zi4-male"
+  },
+  {
+   "group": "initials-zcs",
+   "set": "zi-ci-si",
+   "hanzi": "次",
+   "pinyin": "cì",
+   "en": "time (occurrence)",
+   "audioFemale": "aud-drill-initials-zcs-zi-ci-si-ci4-female",
+   "audioMale": "aud-drill-initials-zcs-zi-ci-si-ci4-male"
+  },
+  {
+   "group": "initials-zcs",
+   "set": "zi-ci-si",
+   "hanzi": "四",
+   "pinyin": "sì",
+   "en": "four",
+   "audioFemale": "aud-drill-initials-zcs-zi-ci-si-si4-female",
+   "audioMale": "aud-drill-initials-zcs-zi-ci-si-si4-male"
+  },
+  {
+   "group": "initials-zcs",
+   "set": "zu-cu-su",
+   "hanzi": "租",
+   "pinyin": "zū",
+   "en": "to rent",
+   "audioFemale": "aud-drill-initials-zcs-zu-cu-su-zu1-female",
+   "audioMale": "aud-drill-initials-zcs-zu-cu-su-zu1-male"
+  },
+  {
+   "group": "initials-zcs",
+   "set": "zu-cu-su",
+   "hanzi": "粗",
+   "pinyin": "cū",
+   "en": "thick; coarse",
+   "audioFemale": "aud-drill-initials-zcs-zu-cu-su-cu1-female",
+   "audioMale": "aud-drill-initials-zcs-zu-cu-su-cu1-male"
+  },
+  {
+   "group": "initials-zcs",
+   "set": "zu-cu-su",
+   "hanzi": "苏",
+   "pinyin": "sū",
+   "en": "Su (surname)",
+   "audioFemale": "aud-drill-initials-zcs-zu-cu-su-su1-female",
+   "audioMale": "aud-drill-initials-zcs-zu-cu-su-su1-male"
+  },
+  {
+   "group": "initials-zcs",
+   "set": "zui-cui-sui",
+   "hanzi": "嘴",
+   "pinyin": "zuǐ",
+   "en": "mouth",
+   "audioFemale": "aud-drill-initials-zcs-zui-cui-sui-zui3-female",
+   "audioMale": "aud-drill-initials-zcs-zui-cui-sui-zui3-male"
+  },
+  {
+   "group": "initials-zcs",
+   "set": "zui-cui-sui",
+   "hanzi": "脆",
+   "pinyin": "cuì",
+   "en": "crispy; brittle",
+   "audioFemale": "aud-drill-initials-zcs-zui-cui-sui-cui4-female",
+   "audioMale": "aud-drill-initials-zcs-zui-cui-sui-cui4-male"
+  },
+  {
+   "group": "initials-zcs",
+   "set": "zui-cui-sui",
+   "hanzi": "岁",
+   "pinyin": "suì",
+   "en": "years old",
+   "audioFemale": "aud-drill-initials-zcs-zui-cui-sui-sui4-female",
+   "audioMale": "aud-drill-initials-zcs-zui-cui-sui-sui4-male"
+  }
+ ]
+}

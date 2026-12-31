@@ -196,3 +196,30 @@ test('mock exam: enter from courses, answer, submit, see score', async ({ page }
   await page.getByRole('button', { name: 'All mock exams' }).click();
   await expect(page.getByText(/best \d+\/200 · latest \d+\/200 \(1 attempt\)/)).toBeVisible();
 });
+
+test('v0.3.0 bonus dialogues, tone drill and word voice setting', async ({ page }) => {
+  await page.goto('/#/courses');
+  await expect(page.getByRole('heading', { name: /Bonus Dialogues/ })).toBeVisible();
+  await expect(page.getByRole('heading', { name: /Tone Drill/ })).toBeVisible();
+
+  await page.getByRole('link', { name: /Open bonus dialogues/ }).click();
+  await expect(page.locator('a.lesson-row')).toHaveCount(18);
+  await page.locator('a.lesson-row', { hasText: 'Ordering at a restaurant' }).click();
+  await expect(page.getByText('你好，我们两个人，有位子吗？')).toBeVisible();
+  await expect(page.getByText(/Play the whole conversation/)).toBeVisible();
+  await expect(page.locator('.bonus-line .play-btn').first()).toBeVisible();
+  await shot(page, '11-bonus-dialogue.png');
+
+  await page.goto('/#/drill');
+  await expect(page.getByRole('heading', { name: /Four tones/ })).toBeVisible();
+  await expect(page.locator('.drill-row')).toHaveCount(77);
+  await expect(page.locator('.drill-row .play-btn').first()).toBeVisible();
+  await shot(page, '12-tone-drill.png');
+
+  await page.goto('/#/me');
+  const voice = page.locator('select').first();
+  await expect(voice).toHaveValue('female');
+  await voice.selectOption('male');
+  await page.reload();
+  await expect(page.locator('select').first()).toHaveValue('male');
+});

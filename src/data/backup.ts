@@ -186,6 +186,7 @@ function validateSettingsValue(value: unknown, label: string) {
     speechRate: (v) => isNumIn(v, 0.5, 1.5),
     theme: (v) => ['light', 'dark', 'system'].includes(v as string),
     haptics: (v) => typeof v === 'boolean',
+    wordVoice: (v) => ['female', 'male'].includes(v as string),
   };
   for (const [k, v] of Object.entries(value)) {
     const check = allowed[k];

@@ -1,6 +1,9 @@
 import courseJson from '../../content/course.json';
 import dictJson from '../../content/dict/hsk1-dict.json';
 import charsJson from '../../content/dict/characters.json';
+import bonusJson from '../../content/bonus-dialogues.json';
+import drillJson from '../../content/tone-drill.json';
+import maleJson from '../../content/word-audio-male.json';
 import type { DictEntry, Lesson, StrokeData } from './types';
 import { getMeta, setMeta, replaceDictionary, replaceCharacters, getLesson, putLesson, putCharacterStrokes, getCharacter } from './repositories';
 
@@ -10,6 +13,17 @@ export const dictEntries = (dictJson as any).entries as DictEntry[];
 export const dictById = new Map(dictEntries.map((e) => [e.dictId, e]));
 export const characterEntries = (charsJson as any).characters as any[];
 export const charByChar = new Map(characterEntries.map((c) => [c.char, c]));
+
+/** v0.3.0 bonus content: 18 life dialogues + tone drill (outside FSRS). */
+export const bonusDialogues = (bonusJson as any).dialogues as any[];
+export const toneDrillItems = (drillJson as any).items as any[];
+const maleAudioByDictId = (maleJson as any).entries as Record<string, string>;
+
+/** Word clip for the chosen dictionary voice (female = entry.audioId). */
+export function wordAudioId(entry: DictEntry, voice: 'female' | 'male'): string | null {
+  if (voice === 'male') return maleAudioByDictId[entry.dictId] ?? entry.audioId ?? null;
+  return entry.audioId ?? null;
+}
 
 // Lesson JSON is lazy-loaded per lesson (code-split by Vite glob).
 const lessonModules = import.meta.glob('../../content/lessons/*.json');

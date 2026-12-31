@@ -15,6 +15,9 @@ export interface ContentBundle {
   audioManifest: Record<string, unknown>;
   coursePlan?: any;
   mockExams?: any;
+  bonusDialogues?: any;
+  toneDrill?: any;
+  wordAudioMale?: any;
 }
 export interface ValidateOptions { partial: boolean; expectedWordCount?: number }
 
@@ -256,6 +259,56 @@ export function validateContent(bundle: ContentBundle, opts: ValidateOptions): s
     }
   }
 
+  // ---- v0.3.0 bonus dialogues / tone drill / male word voice ----
+  if (bundle.bonusDialogues) {
+    const ds = bundle.bonusDialogues.dialogues ?? [];
+    if (ds.length !== 18) errors.push(`bonus-dialogues: expected 18 dialogues, got ${ds.length}`);
+    let lines = 0;
+    for (const d of ds) {
+      if (!d.titleEn || !d.titleZh) errors.push(`bonus-dialogues/${d.id}: missing title`);
+      if (!(d.fullAudioId in bundle.audioManifest)) {
+        errors.push(`bonus-dialogues/${d.id}: fullAudioId ${d.fullAudioId} not in audio manifest`);
+      }
+      for (const l of d.lines ?? []) {
+        lines++;
+        if (!l.zh || !l.pinyin || !l.en || !l.role) {
+          errors.push(`bonus-dialogues/${d.id}: line missing zh/pinyin/en/role`);
+        }
+        const entry: any = bundle.audioManifest[l.audioId];
+        if (!entry) errors.push(`bonus-dialogues/${d.id}: audioId ${l.audioId} not in audio manifest`);
+        else if (entry.text !== l.zh) errors.push(`bonus-dialogues/${d.id}: manifest text mismatch for ${l.audioId}`);
+      }
+    }
+    if (lines !== 92) errors.push(`bonus-dialogues: expected 92 lines, got ${lines}`);
+  }
+  if (bundle.toneDrill) {
+    const items = bundle.toneDrill.items ?? [];
+    if (items.length !== 77) errors.push(`tone-drill: expected 77 items, got ${items.length}`);
+    const groups = new Set(['tones', 'initials-jqx', 'initials-zhchsh', 'initials-zcs']);
+    for (const it of items) {
+      if (!groups.has(it.group)) errors.push(`tone-drill: unknown group ${it.group}`);
+      for (const key of ['audioFemale', 'audioMale']) {
+        const entry: any = bundle.audioManifest[it[key]];
+        if (!entry) errors.push(`tone-drill/${it.hanzi}: ${key} ${it[key]} not in audio manifest`);
+        else if (entry.text !== it.hanzi) errors.push(`tone-drill/${it.hanzi}: manifest text mismatch for ${it[key]}`);
+      }
+    }
+  }
+  if (bundle.wordAudioMale) {
+    const entries = bundle.wordAudioMale.entries ?? {};
+    if (Object.keys(entries).length !== dictIds.size) {
+      errors.push(`word-audio-male: covers ${Object.keys(entries).length} words, expected ${dictIds.size}`);
+    }
+    for (const [dictId, audioId] of Object.entries(entries)) {
+      if (!dictIds.has(dictId)) errors.push(`word-audio-male: unknown dictId ${dictId}`);
+      const entry: any = bundle.audioManifest[audioId as string];
+      if (!entry) errors.push(`word-audio-male/${dictId}: audioId ${audioId} not in audio manifest`);
+      else if (entry.voice !== 'zh-CN-YunxiNeural') {
+        errors.push(`word-audio-male/${dictId}: voice ${entry.voice} is not the male voice`);
+      }
+    }
+  }
+
   if (!opts.partial) {
     const expected = opts.expectedWordCount ?? 300;
     if (seenNew.size !== expected) {
@@ -282,6 +335,12 @@ export function loadBundle(contentDir = join(root, 'content')): ContentBundle {
       ? readJson(join(contentDir, 'course-plan.json')) : undefined,
     mockExams: existsSync(join(contentDir, 'mock-exams.json'))
       ? readJson(join(contentDir, 'mock-exams.json')) : undefined,
+    bonusDialogues: existsSync(join(contentDir, 'bonus-dialogues.json'))
+      ? readJson(join(contentDir, 'bonus-dialogues.json')) : undefined,
+    toneDrill: existsSync(join(contentDir, 'tone-drill.json'))
+      ? readJson(join(contentDir, 'tone-drill.json')) : undefined,
+    wordAudioMale: existsSync(join(contentDir, 'word-audio-male.json'))
+      ? readJson(join(contentDir, 'word-audio-male.json')) : undefined,
   };
 }
 
@@ -320,7 +379,9 @@ if (isMain) {
   console.log(`validate-content (${partial ? 'partial' : 'full'}): ` +
     `${bundle.lessons.length} lesson(s), ${bundle.dictEntries.length} dict entries, ` +
     `${bundle.characters.length} characters, ` +
-    `${bundle.mockExams?.papers?.length ?? 0} mock paper(s)`);
+    `${bundle.mockExams?.papers?.length ?? 0} mock paper(s), ` +
+    `${bundle.bonusDialogues?.dialogues?.length ?? 0} bonus dialogue(s), ` +
+    `${bundle.toneDrill?.items?.length ?? 0} tone-drill item(s)`);
   if (errors.length) {
     for (const e of errors) console.error('ERROR', e);
     process.exit(1);

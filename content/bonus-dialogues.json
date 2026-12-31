@@ -1,0 +1,886 @@
+{
+ "schemaVersion": 1,
+ "note": "HSK 1 bonus life dialogues (original content, bonus colloquial words allowed; outside the 300-word list and FSRS). Audio: Azure S0 synthetic voices Xiaoxiao/Yunxi.",
+ "dialogues": [
+  {
+   "id": "d01-restaurant",
+   "titleZh": "餐厅点餐",
+   "titleEn": "Ordering at a restaurant",
+   "fullAudioId": "aud-bonus-d01-full",
+   "lines": [
+    {
+     "role": "Anna",
+     "gender": "female",
+     "zh": "你好，我们两个人，有位子吗？",
+     "pinyin": "Nǐ hǎo, wǒmen liǎng gè rén, yǒu wèizi ma?",
+     "en": "Hi, there are two of us. Do you have a table?",
+     "audioId": "aud-bonus-d01-s01"
+    },
+    {
+     "role": "Waiter",
+     "gender": "male",
+     "zh": "有的，这边请。想吃点儿什么？",
+     "pinyin": "Yǒu de, zhèbiān qǐng. Xiǎng chī diǎnr shénme?",
+     "en": "Yes, this way please. What would you like to eat?",
+     "audioId": "aud-bonus-d01-s02"
+    },
+    {
+     "role": "Anna",
+     "gender": "female",
+     "zh": "来一份宫保鸡丁，少辣，再来两碗米饭。",
+     "pinyin": "Lái yí fèn gōngbǎo jīdīng, shǎo là, zài lái liǎng wǎn mǐfàn.",
+     "en": "Kung Pao chicken, not too spicy, and two bowls of rice.",
+     "audioId": "aud-bonus-d01-s03"
+    },
+    {
+     "role": "Waiter",
+     "gender": "male",
+     "zh": "喝点儿什么？茶还是可乐？",
+     "pinyin": "Hē diǎnr shénme? Chá háishi kělè?",
+     "en": "Something to drink? Tea or cola?",
+     "audioId": "aud-bonus-d01-s04"
+    },
+    {
+     "role": "Anna",
+     "gender": "female",
+     "zh": "两杯茶就行，谢谢。",
+     "pinyin": "Liǎng bēi chá jiù xíng, xièxie.",
+     "en": "Two teas will be fine, thanks.",
+     "audioId": "aud-bonus-d01-s05"
+    }
+   ]
+  },
+  {
+   "id": "d02-takeout",
+   "titleZh": "点外卖",
+   "titleEn": "Ordering takeout",
+   "fullAudioId": "aud-bonus-d02-full",
+   "lines": [
+    {
+     "role": "Anna",
+     "gender": "female",
+     "zh": "你好，我想点个外卖。",
+     "pinyin": "Nǐ hǎo, wǒ xiǎng diǎn gè wàimài.",
+     "en": "Hi, I'd like to order takeout.",
+     "audioId": "aud-bonus-d02-s01"
+    },
+    {
+     "role": "Restaurant staff",
+     "gender": "male",
+     "zh": "好的，您想吃点儿什么？",
+     "pinyin": "Hǎo de, nín xiǎng chī diǎnr shénme?",
+     "en": "Sure, what would you like?",
+     "audioId": "aud-bonus-d02-s02"
+    },
+    {
+     "role": "Anna",
+     "gender": "female",
+     "zh": "一份牛肉面，不要香菜。",
+     "pinyin": "Yí fèn niúròu miàn, bú yào xiāngcài.",
+     "en": "One beef noodle soup, no coriander please.",
+     "audioId": "aud-bonus-d02-s03"
+    },
+    {
+     "role": "Restaurant staff",
+     "gender": "male",
+     "zh": "地址是哪里？大概三十分钟送到。",
+     "pinyin": "Dìzhǐ shì nǎlǐ? Dàgài sānshí fēnzhōng sòng dào.",
+     "en": "What's the address? It'll take about thirty minutes.",
+     "audioId": "aud-bonus-d02-s04"
+    },
+    {
+     "role": "Anna",
+     "gender": "female",
+     "zh": "幸福小区三号楼，我在楼下等。",
+     "pinyin": "Xìngfú Xiǎoqū sān hào lóu, wǒ zài lóuxià děng.",
+     "en": "Building 3, Xingfu Compound. I'll wait downstairs.",
+     "audioId": "aud-bonus-d02-s05"
+    }
+   ]
+  },
+  {
+   "id": "d03-scan-pay",
+   "titleZh": "扫码支付",
+   "titleEn": "Paying by QR code",
+   "fullAudioId": "aud-bonus-d03-full",
+   "lines": [
+    {
+     "role": "Anna",
+     "gender": "female",
+     "zh": "你好，这个多少钱？",
+     "pinyin": "Nǐ hǎo, zhège duōshao qián?",
+     "en": "Hi, how much is this?",
+     "audioId": "aud-bonus-d03-s01"
+    },
+    {
+     "role": "Shopkeeper",
+     "gender": "male",
+     "zh": "三十五块。扫码还是现金？",
+     "pinyin": "Sānshíwǔ kuài. Sǎomǎ háishi xiànjīn?",
+     "en": "Thirty-five yuan. QR code or cash?",
+     "audioId": "aud-bonus-d03-s02"
+    },
+    {
+     "role": "Anna",
+     "gender": "female",
+     "zh": "扫码吧，我用微信付。",
+     "pinyin": "Sǎomǎ ba, wǒ yòng Wēixìn fù.",
+     "en": "QR code, I'll pay with WeChat.",
+     "audioId": "aud-bonus-d03-s03"
+    },
+    {
+     "role": "Shopkeeper",
+     "gender": "male",
+     "zh": "好的，扫这个码就行。",
+     "pinyin": "Hǎo de, sǎo zhège mǎ jiù xíng.",
+     "en": "OK, just scan this code.",
+     "audioId": "aud-bonus-d03-s04"
+    },
+    {
+     "role": "Anna",
+     "gender": "female",
+     "zh": "付好了，你看一下。",
+     "pinyin": "Fù hǎo le, nǐ kàn yíxià.",
+     "en": "Done, please check.",
+     "audioId": "aud-bonus-d03-s05"
+    }
+   ]
+  },
+  {
+   "id": "d04-directions",
+   "titleZh": "问路",
+   "titleEn": "Asking for directions",
+   "fullAudioId": "aud-bonus-d04-full",
+   "lines": [
+    {
+     "role": "Anna",
+     "gender": "female",
+     "zh": "不好意思，请问地铁站怎么走？",
+     "pinyin": "Bù hǎoyìsi, qǐngwèn dìtiězhàn zěnme zǒu?",
+     "en": "Excuse me, how do I get to the subway station?",
+     "audioId": "aud-bonus-d04-s01"
+    },
+    {
+     "role": "Passer-by",
+     "gender": "male",
+     "zh": "一直往前走，到路口右转。",
+     "pinyin": "Yìzhí wǎng qián zǒu, dào lùkǒu yòu zhuǎn.",
+     "en": "Keep going straight, then turn right at the intersection.",
+     "audioId": "aud-bonus-d04-s02"
+    },
+    {
+     "role": "Anna",
+     "gender": "female",
+     "zh": "远吗？要走多久？",
+     "pinyin": "Yuǎn ma? Yào zǒu duōjiǔ?",
+     "en": "Is it far? How long does it take?",
+     "audioId": "aud-bonus-d04-s03"
+    },
+    {
+     "role": "Passer-by",
+     "gender": "male",
+     "zh": "不远，五分钟就到。",
+     "pinyin": "Bù yuǎn, wǔ fēnzhōng jiù dào.",
+     "en": "Not far, five minutes and you're there.",
+     "audioId": "aud-bonus-d04-s04"
+    },
+    {
+     "role": "Anna",
+     "gender": "female",
+     "zh": "谢谢你！",
+     "pinyin": "Xièxie nǐ!",
+     "en": "Thank you!",
+     "audioId": "aud-bonus-d04-s05"
+    }
+   ]
+  },
+  {
+   "id": "d05-taxi",
+   "titleZh": "打车",
+   "titleEn": "Taking a taxi",
+   "fullAudioId": "aud-bonus-d05-full",
+   "lines": [
+    {
+     "role": "Anna",
+     "gender": "female",
+     "zh": "师傅，去机场，麻烦快一点儿。",
+     "pinyin": "Shīfu, qù jīchǎng, máfan kuài yìdiǎnr.",
+     "en": "To the airport please, as fast as you can.",
+     "audioId": "aud-bonus-d05-s01"
+    },
+    {
+     "role": "Taxi driver",
+     "gender": "male",
+     "zh": "好的，您系好安全带。",
+     "pinyin": "Hǎo de, nín xì hǎo ānquándài.",
+     "en": "Sure, please fasten your seatbelt.",
+     "audioId": "aud-bonus-d05-s02"
+    },
+    {
+     "role": "Anna",
+     "gender": "female",
+     "zh": "大概要多久？会堵车吗？",
+     "pinyin": "Dàgài yào duōjiǔ? Huì dǔchē ma?",
+     "en": "How long will it take? Will there be traffic?",
+     "audioId": "aud-bonus-d05-s03"
+    },
+    {
+     "role": "Taxi driver",
+     "gender": "male",
+     "zh": "不堵的话，四十分钟左右。",
+     "pinyin": "Bù dǔ de huà, sìshí fēnzhōng zuǒyòu.",
+     "en": "About forty minutes if traffic is OK.",
+     "audioId": "aud-bonus-d05-s04"
+    },
+    {
+     "role": "Anna",
+     "gender": "female",
+     "zh": "好的，到了叫我一声。",
+     "pinyin": "Hǎo de, dào le jiào wǒ yì shēng.",
+     "en": "OK, let me know when we arrive.",
+     "audioId": "aud-bonus-d05-s05"
+    }
+   ]
+  },
+  {
+   "id": "d06-bargaining",
+   "titleZh": "买东西砍价",
+   "titleEn": "Bargaining at a market",
+   "fullAudioId": "aud-bonus-d06-full",
+   "lines": [
+    {
+     "role": "Anna",
+     "gender": "female",
+     "zh": "老板，这个包多少钱？",
+     "pinyin": "Lǎobǎn, zhège bāo duōshao qián?",
+     "en": "How much is this bag?",
+     "audioId": "aud-bonus-d06-s01"
+    },
+    {
+     "role": "Shopkeeper",
+     "gender": "male",
+     "zh": "一百八，质量很好的。",
+     "pinyin": "Yìbǎi bā, zhìliàng hěn hǎo de.",
+     "en": "One eighty. The quality is really good.",
+     "audioId": "aud-bonus-d06-s02"
+    },
+    {
+     "role": "Anna",
+     "gender": "female",
+     "zh": "太贵了，便宜一点儿吧，八十行吗？",
+     "pinyin": "Tài guì le, piányi yìdiǎnr ba, bāshí xíng ma?",
+     "en": "That's too expensive. How about eighty?",
+     "audioId": "aud-bonus-d06-s03"
+    },
+    {
+     "role": "Shopkeeper",
+     "gender": "male",
+     "zh": "八十不行，最低一百二。",
+     "pinyin": "Bāshí bù xíng, zuìdī yìbǎi èr.",
+     "en": "Eighty won't work. One twenty is my lowest.",
+     "audioId": "aud-bonus-d06-s04"
+    },
+    {
+     "role": "Anna",
+     "gender": "female",
+     "zh": "一百吧，我马上付钱。",
+     "pinyin": "Yìbǎi ba, wǒ mǎshàng fù qián.",
+     "en": "Make it a hundred and I'll pay right now.",
+     "audioId": "aud-bonus-d06-s05"
+    },
+    {
+     "role": "Shopkeeper",
+     "gender": "male",
+     "zh": "行行行，卖给你了。",
+     "pinyin": "Xíng xíng xíng, mài gěi nǐ le.",
+     "en": "Fine, fine — it's yours.",
+     "audioId": "aud-bonus-d06-s06"
+    }
+   ]
+  },
+  {
+   "id": "d07-hotel",
+   "titleZh": "酒店入住",
+   "titleEn": "Checking in at a hotel",
+   "fullAudioId": "aud-bonus-d07-full",
+   "lines": [
+    {
+     "role": "Anna",
+     "gender": "female",
+     "zh": "你好，我在网上订了房间。",
+     "pinyin": "Nǐ hǎo, wǒ zài wǎngshàng dìng le fángjiān.",
+     "en": "Hi, I booked a room online.",
+     "audioId": "aud-bonus-d07-s01"
+    },
+    {
+     "role": "Front desk",
+     "gender": "male",
+     "zh": "好的，请出示一下护照。",
+     "pinyin": "Hǎo de, qǐng chūshì yíxià hùzhào.",
+     "en": "Sure, may I see your passport?",
+     "audioId": "aud-bonus-d07-s02"
+    },
+    {
+     "role": "Anna",
+     "gender": "female",
+     "zh": "给你。房间在几楼？",
+     "pinyin": "Gěi nǐ. Fángjiān zài jǐ lóu?",
+     "en": "Here you go. Which floor is the room on?",
+     "audioId": "aud-bonus-d07-s03"
+    },
+    {
+     "role": "Front desk",
+     "gender": "male",
+     "zh": "十二楼，这是房卡。早餐七点开始。",
+     "pinyin": "Shí'èr lóu, zhè shì fángkǎ. Zǎocān qī diǎn kāishǐ.",
+     "en": "The twelfth floor, here's your key card. Breakfast starts at seven.",
+     "audioId": "aud-bonus-d07-s04"
+    },
+    {
+     "role": "Anna",
+     "gender": "female",
+     "zh": "谢谢，电梯在哪边？",
+     "pinyin": "Xièxie, diàntī zài nǎbiān?",
+     "en": "Thanks. Where's the elevator?",
+     "audioId": "aud-bonus-d07-s05"
+    }
+   ]
+  },
+  {
+   "id": "d08-wechat",
+   "titleZh": "加微信",
+   "titleEn": "Adding each other on WeChat",
+   "fullAudioId": "aud-bonus-d08-full",
+   "lines": [
+    {
+     "role": "Anna",
+     "gender": "female",
+     "zh": "认识你很高兴，我们加个微信吧。",
+     "pinyin": "Rènshi nǐ hěn gāoxìng, wǒmen jiā gè Wēixìn ba.",
+     "en": "Great meeting you. Let's add each other on WeChat.",
+     "audioId": "aud-bonus-d08-s01"
+    },
+    {
+     "role": "Li Ming",
+     "gender": "male",
+     "zh": "好啊，你扫我还是我扫你？",
+     "pinyin": "Hǎo a, nǐ sǎo wǒ háishi wǒ sǎo nǐ?",
+     "en": "Sure. Do you scan me, or do I scan you?",
+     "audioId": "aud-bonus-d08-s02"
+    },
+    {
+     "role": "Anna",
+     "gender": "female",
+     "zh": "我扫你吧。好了，你通过一下。",
+     "pinyin": "Wǒ sǎo nǐ ba. Hǎo le, nǐ tōngguò yíxià.",
+     "en": "I'll scan you. Done — please accept the request.",
+     "audioId": "aud-bonus-d08-s03"
+    },
+    {
+     "role": "Li Ming",
+     "gender": "male",
+     "zh": "通过了。以后常联系！",
+     "pinyin": "Tōngguò le. Yǐhòu cháng liánxì!",
+     "en": "Accepted. Let's keep in touch!",
+     "audioId": "aud-bonus-d08-s04"
+    },
+    {
+     "role": "Anna",
+     "gender": "female",
+     "zh": "没问题，回头聊！",
+     "pinyin": "Méi wèntí, huítóu liáo!",
+     "en": "Of course, talk soon!",
+     "audioId": "aud-bonus-d08-s05"
+    }
+   ]
+  },
+  {
+   "id": "d09-bill",
+   "titleZh": "买单",
+   "titleEn": "Getting the bill",
+   "fullAudioId": "aud-bonus-d09-full",
+   "lines": [
+    {
+     "role": "Anna",
+     "gender": "female",
+     "zh": "服务员，买单！",
+     "pinyin": "Fúwùyuán, mǎidān!",
+     "en": "Waiter, the bill please!",
+     "audioId": "aud-bonus-d09-s01"
+    },
+    {
+     "role": "Waiter",
+     "gender": "male",
+     "zh": "好的，一共一百二十六。",
+     "pinyin": "Hǎo de, yígòng yìbǎi èrshíliù.",
+     "en": "Sure, that's one hundred twenty-six in total.",
+     "audioId": "aud-bonus-d09-s02"
+    },
+    {
+     "role": "Anna",
+     "gender": "female",
+     "zh": "可以刷卡吗？",
+     "pinyin": "Kěyǐ shuākǎ ma?",
+     "en": "Can I pay by card?",
+     "audioId": "aud-bonus-d09-s03"
+    },
+    {
+     "role": "Waiter",
+     "gender": "male",
+     "zh": "可以，也可以扫码。",
+     "pinyin": "Kěyǐ, yě kěyǐ sǎomǎ.",
+     "en": "Yes, or you can scan to pay.",
+     "audioId": "aud-bonus-d09-s04"
+    },
+    {
+     "role": "Anna",
+     "gender": "female",
+     "zh": "那我扫码。菜很好吃，谢谢！",
+     "pinyin": "Nà wǒ sǎomǎ. Cài hěn hǎochī, xièxie!",
+     "en": "I'll scan then. The food was delicious, thank you!",
+     "audioId": "aud-bonus-d09-s05"
+    }
+   ]
+  },
+  {
+   "id": "d10-subway-transfer",
+   "titleZh": "地铁换乘",
+   "titleEn": "Transferring on the subway",
+   "fullAudioId": "aud-bonus-d10-full",
+   "lines": [
+    {
+     "role": "Anna",
+     "gender": "female",
+     "zh": "请问，去火车站要换乘吗？",
+     "pinyin": "Qǐngwèn, qù huǒchēzhàn yào huànchéng ma?",
+     "en": "Excuse me, do I need to transfer to get to the train station?",
+     "audioId": "aud-bonus-d10-s01"
+    },
+    {
+     "role": "Station staff",
+     "gender": "male",
+     "zh": "要的，坐二号线到人民广场换四号线。",
+     "pinyin": "Yào de, zuò èr hào xiàn dào Rénmín Guǎngchǎng huàn sì hào xiàn.",
+     "en": "Yes. Take Line 2 to People's Square, then change to Line 4.",
+     "audioId": "aud-bonus-d10-s02"
+    },
+    {
+     "role": "Anna",
+     "gender": "female",
+     "zh": "在哪边换？要走很远吗？",
+     "pinyin": "Zài nǎbiān huàn? Yào zǒu hěn yuǎn ma?",
+     "en": "Where do I change? Is it a long walk?",
+     "audioId": "aud-bonus-d10-s03"
+    },
+    {
+     "role": "Station staff",
+     "gender": "male",
+     "zh": "跟着指示牌走，不远。",
+     "pinyin": "Gēnzhe zhǐshìpái zǒu, bù yuǎn.",
+     "en": "Just follow the signs, it's not far.",
+     "audioId": "aud-bonus-d10-s04"
+    },
+    {
+     "role": "Anna",
+     "gender": "female",
+     "zh": "明白了，谢谢！",
+     "pinyin": "Míngbai le, xièxie!",
+     "en": "Got it, thank you!",
+     "audioId": "aud-bonus-d10-s05"
+    }
+   ]
+  },
+  {
+   "id": "d11-convenience-store",
+   "titleZh": "便利店买东西",
+   "titleEn": "At a convenience store",
+   "fullAudioId": "aud-bonus-d11-full",
+   "lines": [
+    {
+     "role": "Anna",
+     "gender": "female",
+     "zh": "你好，有矿泉水吗？",
+     "pinyin": "Nǐ hǎo, yǒu kuàngquánshuǐ ma?",
+     "en": "Hi, do you have bottled water?",
+     "audioId": "aud-bonus-d11-s01"
+    },
+    {
+     "role": "Clerk",
+     "gender": "male",
+     "zh": "有，在那边冰柜里。",
+     "pinyin": "Yǒu, zài nàbiān bīngguì lǐ.",
+     "en": "Yes, in the fridge over there.",
+     "audioId": "aud-bonus-d11-s02"
+    },
+    {
+     "role": "Anna",
+     "gender": "female",
+     "zh": "再来一个面包。能加热吗？",
+     "pinyin": "Zài lái yí gè miànbāo. Néng jiārè ma?",
+     "en": "And a bread roll. Can you heat it up?",
+     "audioId": "aud-bonus-d11-s03"
+    },
+    {
+     "role": "Clerk",
+     "gender": "male",
+     "zh": "可以，稍等一下。一共九块五。",
+     "pinyin": "Kěyǐ, shāo děng yíxià. Yígòng jiǔ kuài wǔ.",
+     "en": "Sure, one moment. That's nine fifty in total.",
+     "audioId": "aud-bonus-d11-s04"
+    },
+    {
+     "role": "Anna",
+     "gender": "female",
+     "zh": "扫码付，谢谢。",
+     "pinyin": "Sǎomǎ fù, xièxie.",
+     "en": "I'll pay by QR code, thanks.",
+     "audioId": "aud-bonus-d11-s05"
+    }
+   ]
+  },
+  {
+   "id": "d12-wifi-charging",
+   "titleZh": "问 Wi-Fi 和充电",
+   "titleEn": "Wi-Fi and charging",
+   "fullAudioId": "aud-bonus-d12-full",
+   "lines": [
+    {
+     "role": "Anna",
+     "gender": "female",
+     "zh": "你好，这里有 Wi-Fi 吗？",
+     "pinyin": "Nǐ hǎo, zhèlǐ yǒu Wi-Fi ma?",
+     "en": "Hi, is there Wi-Fi here?",
+     "audioId": "aud-bonus-d12-s01"
+    },
+    {
+     "role": "Cafe staff",
+     "gender": "male",
+     "zh": "有，密码在桌子上。",
+     "pinyin": "Yǒu, mìmǎ zài zhuōzi shàng.",
+     "en": "Yes, the password is on the table.",
+     "audioId": "aud-bonus-d12-s02"
+    },
+    {
+     "role": "Anna",
+     "gender": "female",
+     "zh": "我的手机没电了，能充电吗？",
+     "pinyin": "Wǒ de shǒujī méi diàn le, néng chōngdiàn ma?",
+     "en": "My phone is out of battery. Can I charge it?",
+     "audioId": "aud-bonus-d12-s03"
+    },
+    {
+     "role": "Cafe staff",
+     "gender": "male",
+     "zh": "墙边有插座，你用吧。",
+     "pinyin": "Qiáng biān yǒu chāzuò, nǐ yòng ba.",
+     "en": "There's a socket by the wall, go ahead.",
+     "audioId": "aud-bonus-d12-s04"
+    },
+    {
+     "role": "Anna",
+     "gender": "female",
+     "zh": "太好了，谢谢你！",
+     "pinyin": "Tài hǎo le, xièxie nǐ!",
+     "en": "Great, thank you!",
+     "audioId": "aud-bonus-d12-s05"
+    }
+   ]
+  },
+  {
+   "id": "d13-pharmacy",
+   "titleZh": "药店买药",
+   "titleEn": "At the pharmacy",
+   "fullAudioId": "aud-bonus-d13-full",
+   "lines": [
+    {
+     "role": "Anna",
+     "gender": "female",
+     "zh": "你好，我有点儿感冒，嗓子疼。",
+     "pinyin": "Nǐ hǎo, wǒ yǒudiǎnr gǎnmào, sǎngzi téng.",
+     "en": "Hi, I have a bit of a cold and my throat hurts.",
+     "audioId": "aud-bonus-d13-s01"
+    },
+    {
+     "role": "Pharmacist",
+     "gender": "male",
+     "zh": "发烧吗？吃过药吗？",
+     "pinyin": "Fāshāo ma? Chī guo yào ma?",
+     "en": "Do you have a fever? Have you taken any medicine?",
+     "audioId": "aud-bonus-d13-s02"
+    },
+    {
+     "role": "Anna",
+     "gender": "female",
+     "zh": "不发烧，还没吃药。",
+     "pinyin": "Bù fāshāo, hái méi chī yào.",
+     "en": "No fever, and I haven't taken anything yet.",
+     "audioId": "aud-bonus-d13-s03"
+    },
+    {
+     "role": "Pharmacist",
+     "gender": "male",
+     "zh": "这个药一天三次，一次一片。",
+     "pinyin": "Zhège yào yì tiān sān cì, yí cì yí piàn.",
+     "en": "Take this three times a day, one tablet each time.",
+     "audioId": "aud-bonus-d13-s04"
+    },
+    {
+     "role": "Anna",
+     "gender": "female",
+     "zh": "好的，饭前还是饭后吃？",
+     "pinyin": "Hǎo de, fàn qián háishi fàn hòu chī?",
+     "en": "OK. Before or after meals?",
+     "audioId": "aud-bonus-d13-s05"
+    },
+    {
+     "role": "Pharmacist",
+     "gender": "male",
+     "zh": "饭后吃，多喝水。",
+     "pinyin": "Fàn hòu chī, duō hē shuǐ.",
+     "en": "After meals, and drink plenty of water.",
+     "audioId": "aud-bonus-d13-s06"
+    }
+   ]
+  },
+  {
+   "id": "d14-train-ticket",
+   "titleZh": "高铁站改签",
+   "titleEn": "Changing a train ticket",
+   "fullAudioId": "aud-bonus-d14-full",
+   "lines": [
+    {
+     "role": "Anna",
+     "gender": "female",
+     "zh": "你好，我想改签，明天的票能改到今天吗？",
+     "pinyin": "Nǐ hǎo, wǒ xiǎng gǎiqiān, míngtiān de piào néng gǎi dào jīntiān ma?",
+     "en": "Hi, I'd like to change my ticket. Can tomorrow's ticket be moved to today?",
+     "audioId": "aud-bonus-d14-s01"
+    },
+    {
+     "role": "Ticket staff",
+     "gender": "male",
+     "zh": "可以，今天下午还有票。身份证给我看一下。",
+     "pinyin": "Kěyǐ, jīntiān xiàwǔ hái yǒu piào. Shēnfènzhèng gěi wǒ kàn yíxià.",
+     "en": "Yes, there are still tickets this afternoon. May I see your ID?",
+     "audioId": "aud-bonus-d14-s02"
+    },
+    {
+     "role": "Anna",
+     "gender": "female",
+     "zh": "给你。几点出发？",
+     "pinyin": "Gěi nǐ. Jǐ diǎn chūfā?",
+     "en": "Here you go. What time does it leave?",
+     "audioId": "aud-bonus-d14-s03"
+    },
+    {
+     "role": "Ticket staff",
+     "gender": "male",
+     "zh": "下午三点二十，在二楼候车。",
+     "pinyin": "Xiàwǔ sān diǎn èrshí, zài èr lóu hòuchē.",
+     "en": "Three twenty in the afternoon. Wait on the second floor.",
+     "audioId": "aud-bonus-d14-s04"
+    },
+    {
+     "role": "Anna",
+     "gender": "female",
+     "zh": "好的，谢谢！",
+     "pinyin": "Hǎo de, xièxie!",
+     "en": "OK, thank you!",
+     "audioId": "aud-bonus-d14-s05"
+    }
+   ]
+  },
+  {
+   "id": "d15-luggage",
+   "titleZh": "寄存行李",
+   "titleEn": "Storing luggage",
+   "fullAudioId": "aud-bonus-d15-full",
+   "lines": [
+    {
+     "role": "Anna",
+     "gender": "female",
+     "zh": "你好，这里能寄存行李吗？",
+     "pinyin": "Nǐ hǎo, zhèlǐ néng jìcún xíngli ma?",
+     "en": "Hi, can I store my luggage here?",
+     "audioId": "aud-bonus-d15-s01"
+    },
+    {
+     "role": "Staff",
+     "gender": "male",
+     "zh": "能，一个箱子二十块一天。",
+     "pinyin": "Néng, yí gè xiāngzi èrshí kuài yì tiān.",
+     "en": "Yes, twenty yuan per suitcase per day.",
+     "audioId": "aud-bonus-d15-s02"
+    },
+    {
+     "role": "Anna",
+     "gender": "female",
+     "zh": "我晚上八点来拿，可以吗？",
+     "pinyin": "Wǒ wǎnshang bā diǎn lái ná, kěyǐ ma?",
+     "en": "I'll pick it up at eight tonight, is that OK?",
+     "audioId": "aud-bonus-d15-s03"
+    },
+    {
+     "role": "Staff",
+     "gender": "male",
+     "zh": "可以，这是号码牌，别弄丢了。",
+     "pinyin": "Kěyǐ, zhè shì hàomǎpái, bié nòng diū le.",
+     "en": "Sure. Here's your claim tag, don't lose it.",
+     "audioId": "aud-bonus-d15-s04"
+    },
+    {
+     "role": "Anna",
+     "gender": "female",
+     "zh": "好的，谢谢！",
+     "pinyin": "Hǎo de, xièxie!",
+     "en": "OK, thank you!",
+     "audioId": "aud-bonus-d15-s05"
+    }
+   ]
+  },
+  {
+   "id": "d16-exchange",
+   "titleZh": "退换货",
+   "titleEn": "Exchanging an item",
+   "fullAudioId": "aud-bonus-d16-full",
+   "lines": [
+    {
+     "role": "Anna",
+     "gender": "female",
+     "zh": "你好，这件衣服有点儿小，能换大一号吗？",
+     "pinyin": "Nǐ hǎo, zhè jiàn yīfu yǒudiǎnr xiǎo, néng huàn dà yí hào ma?",
+     "en": "Hi, this is a bit small. Can I exchange it for a size up?",
+     "audioId": "aud-bonus-d16-s01"
+    },
+    {
+     "role": "Shop assistant",
+     "gender": "male",
+     "zh": "可以，小票带了吗？",
+     "pinyin": "Kěyǐ, xiǎopiào dài le ma?",
+     "en": "Sure. Do you have the receipt?",
+     "audioId": "aud-bonus-d16-s02"
+    },
+    {
+     "role": "Anna",
+     "gender": "female",
+     "zh": "带了，给你。",
+     "pinyin": "Dài le, gěi nǐ.",
+     "en": "Yes, here it is.",
+     "audioId": "aud-bonus-d16-s03"
+    },
+    {
+     "role": "Shop assistant",
+     "gender": "male",
+     "zh": "好的，我给你拿一件大的。",
+     "pinyin": "Hǎo de, wǒ gěi nǐ ná yí jiàn dà de.",
+     "en": "OK, I'll get you a bigger one.",
+     "audioId": "aud-bonus-d16-s04"
+    },
+    {
+     "role": "Anna",
+     "gender": "female",
+     "zh": "谢谢，麻烦你了。",
+     "pinyin": "Xièxie, máfan nǐ le.",
+     "en": "Thank you, sorry for the trouble.",
+     "audioId": "aud-bonus-d16-s05"
+    }
+   ]
+  },
+  {
+   "id": "d17-reschedule",
+   "titleZh": "约朋友见面改时间",
+   "titleEn": "Rescheduling with a friend",
+   "fullAudioId": "aud-bonus-d17-full",
+   "lines": [
+    {
+     "role": "Anna",
+     "gender": "female",
+     "zh": "李明，明天晚上一起吃饭吧？",
+     "pinyin": "Lǐ Míng, míngtiān wǎnshang yìqǐ chīfàn ba?",
+     "en": "Li Ming, let's have dinner tomorrow night?",
+     "audioId": "aud-bonus-d17-s01"
+    },
+    {
+     "role": "Li Ming",
+     "gender": "male",
+     "zh": "明天我加班，可能没时间。",
+     "pinyin": "Míngtiān wǒ jiābān, kěnéng méi shíjiān.",
+     "en": "I'm working late tomorrow, I might not have time.",
+     "audioId": "aud-bonus-d17-s02"
+    },
+    {
+     "role": "Anna",
+     "gender": "female",
+     "zh": "那周六怎么样？",
+     "pinyin": "Nà Zhōuliù zěnmeyàng?",
+     "en": "How about Saturday then?",
+     "audioId": "aud-bonus-d17-s03"
+    },
+    {
+     "role": "Li Ming",
+     "gender": "male",
+     "zh": "周六可以，七点在老地方见。",
+     "pinyin": "Zhōuliù kěyǐ, qī diǎn zài lǎo dìfang jiàn.",
+     "en": "Saturday works. Seven o'clock at the usual place.",
+     "audioId": "aud-bonus-d17-s04"
+    },
+    {
+     "role": "Anna",
+     "gender": "female",
+     "zh": "好，到时候见！",
+     "pinyin": "Hǎo, dào shíhou jiàn!",
+     "en": "Great, see you then!",
+     "audioId": "aud-bonus-d17-s05"
+    }
+   ]
+  },
+  {
+   "id": "d18-restroom-help",
+   "titleZh": "找厕所/紧急求助",
+   "titleEn": "Finding a restroom / asking for help",
+   "fullAudioId": "aud-bonus-d18-full",
+   "lines": [
+    {
+     "role": "Anna",
+     "gender": "female",
+     "zh": "不好意思，请问厕所在哪里？",
+     "pinyin": "Bù hǎoyìsi, qǐngwèn cèsuǒ zài nǎlǐ?",
+     "en": "Excuse me, where is the restroom?",
+     "audioId": "aud-bonus-d18-s01"
+    },
+    {
+     "role": "Staff",
+     "gender": "male",
+     "zh": "往前走，左手边就是。",
+     "pinyin": "Wǎng qián zǒu, zuǒshǒubiān jiù shì.",
+     "en": "Go straight ahead, it's on your left.",
+     "audioId": "aud-bonus-d18-s02"
+    },
+    {
+     "role": "Anna",
+     "gender": "female",
+     "zh": "谢谢！还有，我的钱包找不到了。",
+     "pinyin": "Xièxie! Hái yǒu, wǒ de qiánbāo zhǎo bú dào le.",
+     "en": "Thanks! Also, I can't find my wallet.",
+     "audioId": "aud-bonus-d18-s03"
+    },
+    {
+     "role": "Staff",
+     "gender": "male",
+     "zh": "别着急，去服务台问一下吧。",
+     "pinyin": "Bié zháojí, qù fúwùtái wèn yíxià ba.",
+     "en": "Don't worry, ask at the service desk.",
+     "audioId": "aud-bonus-d18-s04"
+    },
+    {
+     "role": "Anna",
+     "gender": "female",
+     "zh": "好的，太感谢了！",
+     "pinyin": "Hǎo de, tài gǎnxiè le!",
+     "en": "OK, thank you so much!",
+     "audioId": "aud-bonus-d18-s05"
+    }
+   ]
+  }
+ ]
+}

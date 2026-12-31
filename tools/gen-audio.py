@@ -102,8 +102,8 @@ def plan_entries(manifest: dict) -> list[dict]:
     planned = []
     for audio_id, e in sorted(manifest["entries"].items()):
         speaker = e.get("speaker") or speakers.get(audio_id)
-        voice = SPEAKER_VOICE.get(speaker, VOICE_FEMALE) if speaker else VOICE_FEMALE
-        rate = RATE_WORD if is_word(audio_id) else RATE_SENTENCE
+        voice = e.get("voice") or (SPEAKER_VOICE.get(speaker, VOICE_FEMALE) if speaker else VOICE_FEMALE)
+        rate = e.get("rate") or (RATE_WORD if is_word(audio_id) else RATE_SENTENCE)
         # Optional per-entry SSML override (e.g. force 一 -> yao in phone
         # numbers) lives in the manifest as ssmlText; hash covers it.
         ssml_text = e.get("ssmlText") or e["text"]
@@ -284,7 +284,13 @@ def main() -> int:
     cache_hits = [p for p in planned if p["cacheFile"].exists() and not args.force]
     unique_hashes = {p["hash"] for p in planned}
     cached_hashes = {p["hash"] for p in cache_hits}
-    todo_hashes = unique_hashes - cached_hashes
+    # Imported clips (bonus/drill/male, tools/import-hsk1-bonus.py) have
+    # no raw cache file but ship as generated outputs with a matching
+    # hash: count them done so a rerun never re-bills Azure for them.
+    done_hashes = {p["hash"] for p in planned
+                   if p["prevStatus"] == "generated"
+                   and p["prevHash"] == p["hash"] and p["outFile"].exists()}
+    todo_hashes = unique_hashes - cached_hashes - (done_hashes if not args.force else set())
     todo = [p for p in planned if p["hash"] in todo_hashes]
     # Azure bills submitted characters; dedupe identical text+voice.
     billable_chars = sum(len(p["text"]) for p in
@@ -325,7 +331,7 @@ def main() -> int:
     # in parallel; cache + existing outputs are skipped on rerun.
     from concurrent.futures import ThreadPoolExecutor, as_completed
     synth_todo = {p["hash"]: p for p in planned
-                  if args.force or not p["cacheFile"].exists()}
+                  if p["hash"] in todo_hashes}
 
     def do_synth(p):
         p["cacheFile"].write_bytes(azure_synthesize(p))

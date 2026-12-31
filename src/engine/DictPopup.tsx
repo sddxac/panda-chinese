@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'preact/hooks';
-import { charByChar, dictById } from '../data/content';
-import { getCardsForWord } from '../data/repositories';
+import { charByChar, dictById, wordAudioId } from '../data/content';
+import { getCardsForWord, getSettings } from '../data/repositories';
 import { favouriteWord } from './favorites';
 import { PlayControls } from './PlayControls';
 import { toneClass } from './TokenText';
@@ -13,6 +13,8 @@ export function DictPopup({ dictId, onClose }: Props) {
   const entry = dictById.get(dictId);
   const [saved, setSaved] = useState<boolean | null>(null);
   const [busy, setBusy] = useState(false);
+  const [voice, setVoice] = useState<'female' | 'male'>('female');
+  useEffect(() => { getSettings().then((s) => setVoice(s.wordVoice)).catch(() => {}); }, []);
   useEffect(() => {
     getCardsForWord(dictId).then((c) => setSaved(c.length > 0)).catch(() => setSaved(false));
   }, [dictId]);
@@ -29,7 +31,7 @@ export function DictPopup({ dictId, onClose }: Props) {
         <div class="dict-head">
           <span class="dict-hanzi">{entry.hanzi}</span>
           <span class="dict-pinyin">{entry.pinyin}</span>
-          <PlayControls audioId={entry.audioId} zh={entry.hanzi} compact />
+          <PlayControls audioId={wordAudioId(entry, voice)} zh={entry.hanzi} compact />
         </div>
         <div class="dict-senses">{entry.senses.join('; ')}</div>
         <div class="muted small">

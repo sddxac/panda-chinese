@@ -1,5 +1,5 @@
 import { useEffect, useMemo, useRef, useState } from 'preact/hooks';
-import { dictById, dictEntries } from '../data/content';
+import { dictById, dictEntries, wordAudioId } from '../data/content';
 import { getAllCards, getAllMistakes, getAllReviewLog, getSettings } from '../data/repositories';
 import type { ReviewLogEntry } from '../data/types';
 import { hapticTap } from '../platform/haptics';
@@ -38,6 +38,8 @@ export function ReviewPage({ onWord }: { onWord: (dictId: string) => void }) {
   const [total, setTotal] = useState(0);
   const [doneCount, setDoneCount] = useState(0);
   const [revealed, setRevealed] = useState(false);
+  const [wordVoice, setWordVoice] = useState<'female' | 'male'>('female');
+  useEffect(() => { getSettings().then((s) => setWordVoice(s.wordVoice)).catch(() => {}); }, []);
   const [picked, setPicked] = useState<string | null>(null);
   const [written, setWritten] = useState<Set<string>>(new Set());
   const [forecast, setForecast] = useState<{ date: string; count: number }[]>([]);
@@ -152,7 +154,7 @@ export function ReviewPage({ onWord }: { onWord: (dictId: string) => void }) {
             {card.skill === 'listening' && (
               <>
                 <div class="review-listen">
-                  <PlayControls audioId={entry.audioId} zh={entry.hanzi} />
+                  <PlayControls audioId={wordAudioId(entry, wordVoice)} zh={entry.hanzi} />
                   <span class="muted small">Listen, then choose the meaning.</span>
                 </div>
                 <div class="options">

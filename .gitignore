@@ -35,3 +35,6 @@ blob-report/
 *.log
 __pycache__/
 .gh-push-cache.json
+
+# Local audio backlog (not shipped, not committed)
+assets-backlog/

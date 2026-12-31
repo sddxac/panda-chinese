@@ -61,6 +61,8 @@ export interface Settings {
   /** Gentle haptic taps at two moments only (writing complete,
    *  review queue cleared). Default on, very light. */
   haptics: boolean;
+  /** Dictionary word pronunciation voice (v0.3.0). */
+  wordVoice: 'female' | 'male';
 }
 
 export const DEFAULT_SETTINGS: Settings = {
@@ -70,6 +72,7 @@ export const DEFAULT_SETTINGS: Settings = {
   speechRate: 1,
   theme: 'system',
   haptics: true,
+  wordVoice: 'female',
 };
 
 // ---- Lesson content types (mirror schema/lesson.schema.json) ----
