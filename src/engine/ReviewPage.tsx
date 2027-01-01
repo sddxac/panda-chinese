@@ -57,10 +57,15 @@ export function ReviewPage({ onWord }: { onWord: (dictId: string) => void }) {
   const ownGen = useRef<number | null>(null);
   const requeues = useMemo(() => new Map<string, number>(), []);
 
+  const loadSeq = useRef(0);
   const load = async () => {
+    const seq = ++loadSeq.current;
     const [cards, settings, log] = await Promise.all([
       getAllCards(), getSettings(), getAllReviewLog(),
     ]);
+    // Stale load (review8 audit): a retry/newer load superseded
+    // this one; applying it would resurrect an old queue.
+    if (seq !== loadSeq.current) return;
     const now = new Date();
     setWordVoice(settings.wordVoice);
     setHapticsOn(settings.haptics);
@@ -75,8 +80,11 @@ export function ReviewPage({ onWord }: { onWord: (dictId: string) => void }) {
   // with a retry instead of a false "Nothing due".
   const loadWithError = () => {
     setLoadError('');
-    load().catch((e) => setLoadError(
-      `Could not load your review queue (${String(e)}). Your data is still on this device.`));
+    const seq = loadSeq.current + 1;
+    load().catch((e) => {
+      if (seq === loadSeq.current) setLoadError(
+        `Could not load your review queue (${String(e)}). Your data is still on this device.`);
+    });
   };
   useEffect(() => { loadWithError(); }, []);
   // Leaving the review page stops ITS audio (review5 #5, review6 #5).
@@ -116,8 +124,11 @@ export function ReviewPage({ onWord }: { onWord: (dictId: string) => void }) {
       if (rest.length === 0) {
         // Today's queue fully cleared: one gentle tap (M2 spec).
         hapticTap(hapticsOn);
+        const seq = loadSeq.current;
         const cards = await getAllCards();
-        setForecast(forecastDue(cards, new Date(), 7));
+        if (seq === loadSeq.current) {
+          setForecast(forecastDue(cards, new Date(), 7));
+        }
       }
     } catch (e) {
       // Explicit failure: keep the card on screen so the learner can
@@ -257,9 +268,17 @@ export function ReviewPage({ onWord }: { onWord: (dictId: string) => void }) {
 
 export function MistakesCard({ onWord }: { onWord: (dictId: string) => void }) {
   const [mistakes, setMistakes] = useState<Mistake[]>([]);
-  const load = () => getAllMistakes()
-    .then((rows) => setMistakes((rows as Mistake[]).sort((a, b) => b.lastAt.localeCompare(a.lastAt))))
-    .catch(() => {});
+  const loadSeq = useRef(0);
+  const load = () => {
+    const seq = ++loadSeq.current;
+    return getAllMistakes()
+      .then((rows) => {
+        if (seq === loadSeq.current) {
+          setMistakes((rows as Mistake[]).sort((a, b) => b.lastAt.localeCompare(a.lastAt)));
+        }
+      })
+      .catch(() => {});
+  };
   useEffect(() => { load(); }, []);
   const open = mistakes.filter((m) => !m.resolved);
   const resolved = mistakes.filter((m) => m.resolved);
@@ -275,7 +294,7 @@ export function MistakesCard({ onWord }: { onWord: (dictId: string) => void }) {
             {!m.resolved && m.correctStreak > 0 ? ` · ${m.correctStreak}/2 correct` : ''}</span>
         </button>
         {m.resolved && (
-          <button class="chip-btn" onClick={() => reopenMistake(m).then(load)}>Move back</button>
+          <button class="chip-btn" onClick={() => { void reopenMistake(m).then(load).catch(() => {}); }}>Move back</button>
         )}
       </div>
     );

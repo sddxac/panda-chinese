@@ -18,7 +18,18 @@ import {
  * nothing was written (the results page tells the user — a skipped
  * save must not be silent).
  */
-export async function persistMockHistory(
+let historyChain: Promise<unknown> = Promise.resolve();
+export function persistMockHistory(
+  entry: MockHistoryEntry,
+): Promise<MockHistoryEntry[] | null> {
+  // Serialise the read-modify-write (review8 audit): two submits
+  // overlapping could otherwise read the same stored list and the
+  // later write would drop the earlier entry.
+  const run = historyChain.then(() => persistMockHistoryOnce(entry));
+  historyChain = run.then(() => {}, () => {});
+  return run;
+}
+async function persistMockHistoryOnce(
   entry: MockHistoryEntry,
 ): Promise<MockHistoryEntry[] | null> {
   const stored = await getMeta(MOCK_HISTORY_KEY);

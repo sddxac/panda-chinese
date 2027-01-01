@@ -62,6 +62,10 @@ interface NativeRecHandlers {
   stopped: (reason: string) => void;
 }
 const nativePending = new Map<string, NativeRecHandlers>();
+/** Native own-recording playback ids (review8 audit): playMine
+ *  must know when ITS playback finished/was replaced, or a later
+ *  clearRecording() would stopAudio() an unrelated newer clip. */
+const nativePlayPending = new Map<string, () => void>();
 let nativeOwner: Recorder | null = null;
 let dispatchersInstalled = false;
 
@@ -79,6 +83,16 @@ function installDispatchers() {
     const h = nativePending.get(id);
     nativePending.delete(id);
     h?.done(ok, durationMs);
+  };
+  const prevClipDone = w.__clipDone;
+  w.__clipDone = (ok, requestId) => {
+    const done = nativePlayPending.get(requestId);
+    if (done) {
+      nativePlayPending.delete(requestId);
+      done();
+      return; // own-recording playback: not the AudioPlayer's clip
+    }
+    prevClipDone?.(ok, requestId);
   };
   w.__recStopped = (reason, requestId) => {
     if (requestId) {
@@ -190,7 +204,14 @@ export class Recorder {
       }
     }
     if (this.media) {
-      try { this.media.onstop = null; this.media.stop(); } catch { /* ignore */ }
+      // Detach ALL handlers: a late ondataavailable from the old
+      // recorder must not push chunks into a newer take.
+      try {
+        this.media.onstop = null;
+        this.media.ondataavailable = null;
+        this.media.onerror = null;
+        this.media.stop();
+      } catch { /* ignore */ }
       this.media = null;
     }
     this.stream?.getTracks?.().forEach((t: any) => { try { t.stop(); } catch { /* ignore */ } });
@@ -218,6 +239,7 @@ export class Recorder {
    *  the take is replaced/disposed (review5 #10). */
   private playbackEl: any = null;
   private playingMineNative = false;
+  private playingMineId = '';
 
   /** Drop the current take: stop its playback and revoke its Blob
    *  URL (review5 #10 -- overwriting `recording` without revoking
@@ -228,7 +250,13 @@ export class Recorder {
       this.playbackEl = null;
     }
     if (this.playingMineNative) {
+      // Only stop while OUR playback is still the native one:
+      // its __clipDone (natural end or replacement by another
+      // clip) clears the flag, so this cannot kill a newer
+      // unrelated clip (review8 audit).
       this.playingMineNative = false;
+      nativePlayPending.delete(this.playingMineId);
+      this.playingMineId = '';
       try { getBridge()?.stopAudio?.(); } catch { /* ignore */ }
     }
     if (this.recording?.url) {
@@ -239,6 +267,13 @@ export class Recorder {
 
   async start(): Promise<RecorderState> {
     this.disposed = false;
+    // Re-starting while starting/recording: end the old operation
+    // first (web mic/stream and native request alike) instead of
+    // leaking it under the new generation (review8 audit).
+    if (this.state === 'starting' || this.state === 'recording') {
+      this.cancelActive();
+    }
+    if (this.requestId) nativePending.delete(this.requestId);
     this.clearRecording();
     const gen = ++this.generation;
     // Unique owner: a new start explicitly ends the previous
@@ -328,10 +363,28 @@ export class Recorder {
       return this.state;
     }
     this.stream = stream;
-    this.chunks = [];
-    this.media = new MR(this.stream);
-    this.media.ondataavailable = (ev: any) => { if (ev.data?.size) this.chunks.push(ev.data); };
-    this.media.start();
+    const chunks: Blob[] = [];
+    this.chunks = chunks;
+    try {
+      this.media = new MR(this.stream);
+      const media = this.media;
+      // Capture THIS take's chunk array: a late data event from a
+      // superseded recorder cannot contaminate a newer take.
+      media.ondataavailable = (ev: any) => { if (ev.data?.size) chunks.push(ev.data); };
+      media.onerror = () => {
+        if (this.media !== media || gen !== this.generation || this.disposed) return;
+        this.cancelActive();
+        this.setState(recorderTransition(this.state, 'error'));
+      };
+      media.start();
+    } catch {
+      stream?.getTracks?.().forEach((t: any) => { try { t.stop(); } catch { /* ignore */ } });
+      if (this.stream === stream) this.stream = null;
+      this.media = null;
+      if (nativeOwner === this) nativeOwner = null;
+      this.setState(recorderTransition(this.state, 'error'));
+      return this.state;
+    }
     this.startedAt = Date.now();
     this.setState(recorderTransition(this.state, 'started'));
     return this.state;
@@ -368,7 +421,12 @@ export class Recorder {
       const durationMs = result.durationMs;
       if (result.cancelled) {
         nativePending.delete(requestId);
-        if (nativeOwner === this) nativeOwner = null;
+        // Only release ownership if this stop is still the current
+        // operation: a same-recorder restart during the stop owns
+        // nativeOwner now, and clearing it would orphan the new
+        // recording's callbacks (review8 audit).
+        if (gen === this.generation && this.requestId === requestId
+          && nativeOwner === this) nativeOwner = null;
         return null; // cancelled while stopping: never 'ready'
       }
       if (gen !== this.generation || this.requestId !== requestId
@@ -441,8 +499,17 @@ export class Recorder {
     if (!this.recording || this.recording.recordingId !== this.recordingId) return false;
     const bridge = getBridge();
     if (this.recording.native && bridge?.playRecording) {
+      installDispatchers();
+      const playId = nextRequestId('recplay');
       this.playingMineNative = true;
-      bridge.playRecording(rate, nextRequestId('recplay'), this.recordingId);
+      this.playingMineId = playId;
+      nativePlayPending.set(playId, () => {
+        if (this.playingMineId === playId) {
+          this.playingMineNative = false;
+          this.playingMineId = '';
+        }
+      });
+      bridge.playRecording(rate, playId, this.recordingId);
       return true;
     }
     if (this.recording.url) {
@@ -452,7 +519,9 @@ export class Recorder {
       (el as any).preservesPitch = true;
       el.onended = () => { if (this.playbackEl === el) this.playbackEl = null; };
       this.playbackEl = el;
-      void el.play().catch(() => {});
+      void Promise.resolve(el.play()).catch(() => {
+        if (this.playbackEl === el) this.playbackEl = null;
+      });
       return true;
     }
     return false;

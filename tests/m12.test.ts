@@ -66,8 +66,12 @@ describe('AudioPlayer', () => {
     });
     const p = new AudioPlayer(deps);
     await p.play({ audioId: 'aud-a', zh: '一' });
+    const staleEnded = elements[0].onended;
     await p.play({ audioId: 'aud-b', zh: '二' });
-    elements[0].onended(); // stale
+    // Superseded element's handlers are detached (review8 audit),
+    // and even invoking the captured stale handler is inert.
+    expect(elements[0].onended).toBeNull();
+    staleEnded();
     expect(p.state.status).toBe('playing');
     expect(p.state.audioId).toBe('aud-b');
     elements[1].onended();

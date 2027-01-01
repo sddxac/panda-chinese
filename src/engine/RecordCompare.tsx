@@ -36,17 +36,21 @@ export function RecordCompare({ sentence, lessonId, onDone, onPlay }: {
 
   const start = async () => setState(await recorder.start());
   const stop = async () => {
+    const forRecordingId = recordingId;
     const rec = await recorder.stop();
     setState(recorder.state);
-    if (rec?.blob) {
+    // Identity guard (review8 audit): only persist/note results
+    // that belong to the sentence still on screen.
+    if (rec?.blob && rec.recordingId === forRecordingId) {
       putRecording({
-        recordingId: `${lessonId}:${sentence.id}:${Date.now()}`,
+        recordingId: `${forRecordingId}:${Date.now()}`,
         lessonId, sentenceId: sentence.id, blob: rec.blob,
         durationMs: rec.durationMs, createdAt: new Date().toISOString(),
       }).catch(() => {});
     }
     const asr = await recognize();
-    if (asr.status === 'unavailable') setAsrNote(asr.reason);
+    if (asr.status === 'unavailable'
+      && recorder.id === forRecordingId) setAsrNote(asr.reason);
   };
   const rate = (r: SelfRating) => {
     setRating(r);

@@ -54,8 +54,11 @@ export function App() {
   const [results, setResults] = useState<DictEntry[]>([]);
   const [examActive, setExamActive] = useState(examInProgress());
 
+  const refreshSeq = useRef(0);
   const refresh = () => {
+    const seq = ++refreshSeq.current;
     getAllProgress().then((rows) => {
+      if (seq !== refreshSeq.current) return; // stale completion
       const m: Record<string, any> = {};
       for (const r of rows as any[]) m[r.lessonId] = r;
       setProgressMap(m);
@@ -89,8 +92,15 @@ export function App() {
 
   useEffect(() => {
     if (!query.trim()) { setResults([]); return; }
-    const t = setTimeout(() => searchDictionary(query).then(setResults).catch(() => {}), 150);
-    return () => clearTimeout(t);
+    let alive = true;
+    const t = setTimeout(() => {
+      searchDictionary(query)
+        .then((r) => { if (alive) setResults(r); })
+        .catch(() => {});
+    }, 150);
+    // Cleanup also invalidates an in-flight search: clearing the
+    // timer alone let a slow older query overwrite newer results.
+    return () => { alive = false; clearTimeout(t); };
   }, [query]);
 
   // Serialised saves + rollback to last committed + no editing
@@ -264,8 +274,8 @@ export function App() {
             </div>
             <DataCard
               onImportStart={() => settingsCtl.current!.suspendForReplace()}
-              onImportFailed={() => { void settingsCtl.current!.load(); }}
-              onImported={() => { refresh(); void settingsCtl.current!.load(); }} />
+              onImportFailed={() => { void settingsCtl.current!.loadAfterReplace(); }}
+              onImported={() => { refresh(); void settingsCtl.current!.loadAfterReplace(); }} />
             <div class="card"><h2>Licenses &amp; Credits</h2>
               <p><a href="#/credits">View licenses and data sources</a></p>
               <p><a href="#/privacy">Privacy Policy</a></p></div>

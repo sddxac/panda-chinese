@@ -28,8 +28,18 @@ export function DataCard({ onImported, onImportStart, onImportFailed }: {
   const [pending, setPending] = useState<{ backup: Backup; summary: BackupSummary } | null>(null);
   const [busy, setBusy] = useState(false);
   const fileRef = useRef<HTMLInputElement>(null);
+  // Operation identity (review8 audit): every async completion
+  // (share/pick/update/file-read/import) may only write UI state
+  // while it is still the latest operation. A late callback from
+  // a superseded/timed-out operation must not overwrite the
+  // message or pending backup of a newer one.
+  const opSeq = useRef(0);
+  const nextOp = () => ++opSeq.current;
+  const isCurrentOp = (op: number) => op === opSeq.current;
 
   const doExport = async () => {
+    if (busy) return;
+    const op = nextOp();
     setBusy(true); setMsg('');
     try {
       const backup = await exportBackup();
@@ -47,17 +57,22 @@ export function DataCard({ onImported, onImportStart, onImportFailed }: {
         const requestId = nextRequestId('share');
         const w = globalThis as BridgeCallbacks;
         await new Promise<void>((resolve) => {
-          const timer = setTimeout(() => {
-            setMsg('Could not open the share sheet. Please try exporting again.');
+          let settled = false;
+          const finish = (text: string) => {
+            if (settled) return;
+            settled = true;
+            clearTimeout(timer);
+            if (isCurrentOp(op)) setMsg(text);
             resolve();
+          };
+          const timer = setTimeout(() => {
+            finish('Could not open the share sheet. Please try exporting again.');
           }, 15000);
           w.__backupShared = (ok, id, message) => {
             if (id !== requestId) return;
-            clearTimeout(timer);
-            setMsg(ok
+            finish(ok
               ? 'Share sheet opened — choose where to save or send the backup.'
               : `Export failed: ${message || 'the share sheet could not be opened.'}`);
-            resolve();
           };
           bridge.shareBackup!(json, name, requestId);
         });
@@ -66,11 +81,11 @@ export function DataCard({ onImported, onImportStart, onImportFailed }: {
         const a = document.createElement('a');
         a.href = url; a.download = name; a.click();
         setTimeout(() => URL.revokeObjectURL(url), 5000);
-        setMsg(`Backup downloaded: ${name}`);
+        if (isCurrentOp(op)) setMsg(`Backup downloaded: ${name}`);
       }
     } catch (e: any) {
-      setMsg(`Export failed: ${e?.message ?? e}`);
-    } finally { setBusy(false); }
+      if (isCurrentOp(op)) setMsg(`Export failed: ${e?.message ?? e}`);
+    } finally { if (isCurrentOp(op)) setBusy(false); }
   };
 
   const acceptText = (text: string) => {
@@ -90,13 +105,17 @@ export function DataCard({ onImported, onImportStart, onImportFailed }: {
   };
 
   const doImportPick = () => {
+    if (busy) return;
+    const op = nextOp();
     setMsg('');
     const bridge = getBridge();
     if (bridge?.pickBackupFile) {
       const requestId = nextRequestId('backup');
       const w = globalThis as BridgeCallbacks;
+      let consumed = false;
       w.__backupPicked = (ok, id, text) => {
-        if (id !== requestId) return;
+        if (id !== requestId || consumed || !isCurrentOp(op)) return;
+        consumed = true; // one pick, one result: duplicates ignored
         if (ok) acceptText(text);
         else if (text !== 'cancelled') setMsg(`Could not read that file (${text}).`);
       };
@@ -107,21 +126,30 @@ export function DataCard({ onImported, onImportStart, onImportFailed }: {
   };
 
   const confirmImport = async () => {
-    if (!pending) return;
+    if (!pending || busy) return;
+    const op = nextOp();
+    const chosen = pending;
     setBusy(true);
     try {
       await onImportStart?.();
-      const s = await applyBackup(pending.backup);
-      setPending(null);
-      setMsg(`Backup restored: ${s.cards} review cards, ${s.progress} lessons of progress, ${s.mistakes} mistakes.`);
+      const s = await applyBackup(chosen.backup);
+      // Only clear the pending slot if it still holds THIS backup.
+      setPending((cur) => (cur === chosen ? null : cur));
+      if (isCurrentOp(op)) {
+        setMsg(`Backup restored: ${s.cards} review cards, ${s.progress} lessons of progress, ${s.mistakes} mistakes.`);
+      }
       onImported?.();
     } catch (e: any) {
       onImportFailed?.();
-      setMsg(`Import failed, nothing was changed: ${e?.message ?? e}`);
-    } finally { setBusy(false); }
+      if (isCurrentOp(op)) {
+        setMsg(`Import failed, nothing was changed: ${e?.message ?? e}`);
+      }
+    } finally { if (isCurrentOp(op)) setBusy(false); }
   };
 
   const doCheckUpdate = () => {
+    if (busy) return;
+    const op = nextOp();
     const bridge = getBridge();
     if (!bridge?.checkUpdate) {
       setMsg('Update check is not configured yet (no release repository). You are on the latest build you installed.');
@@ -130,8 +158,10 @@ export function DataCard({ onImported, onImportStart, onImportFailed }: {
     const requestId = nextRequestId('update');
     const w = globalThis as BridgeCallbacks;
     setMsg('Checking for updates…');
+    let consumed = false;
     w.__updateResult = (id, json) => {
-      if (id !== requestId) return;
+      if (id !== requestId || consumed || !isCurrentOp(op)) return;
+      consumed = true;
       try {
         const r = JSON.parse(json);
         if (r.status === 'not-configured') {
@@ -167,7 +197,11 @@ export function DataCard({ onImported, onImportStart, onImportFailed }: {
         onChange={async (e) => {
           const f = (e.target as HTMLInputElement).files?.[0];
           (e.target as HTMLInputElement).value = '';
-          if (f) acceptText(await f.text());
+          if (!f) return;
+          const op = nextOp();
+          const text = await f.text();
+          // A newer pick/operation superseded this read.
+          if (isCurrentOp(op)) acceptText(text);
         }} />
       {pending && s && (
         <div class="backup-confirm" role="alertdialog" aria-label="Confirm backup import">

@@ -117,6 +117,11 @@ export class AudioPlayer {
     const prevStarted = w.__clipStarted;
     w.__clipStarted = (requestId) => {
       prevStarted?.(requestId);
+      // Exact wire-id match (review8 audit): a superseded clip's
+      // started event must not fire the current clip's onStarted
+      // (mock-exam play counting), even within one generation
+      // after a legacy-retune restart (clip-N vs clip-Nr1).
+      if (requestId !== this.currentNativeId) return;
       const m = /^clip-(\d+)(?:r\d+)?$/.exec(requestId);
       if (m) this.startedCallbacks.get(Number(m[1]))?.();
     };
@@ -147,6 +152,12 @@ export class AudioPlayer {
     // leftovers from clips stopped/superseded before they started,
     // or their entries (and component closures) leak forever.
     this.startedCallbacks.clear();
+    // Invalidate the old native wire id BEFORE stopping it
+    // (review8 #2): stopping produces its __clipDone, and if the
+    // new clip is temporary/file (never assigns a native id) the
+    // stale id still matched and finish()ed the NEW playback,
+    // marking it idle while speaking and un-stoppable by owner.
+    this.currentNativeId = null;
     this.stopInternal();
     const generation = this.state.generation + 1;
     this.last = { audioId: req.audioId, zh: req.zh, rate }; // onStarted is per-play, never replayed
@@ -190,8 +201,8 @@ export class AudioPlayer {
       const el = this.deps.createAudio(`${this.deps.baseUrl}${entry.file}`);
       el.playbackRate = rate;
       el.preservesPitch = true; // 0.75x keeps pitch (HTMLMediaElement)
-      el.onended = () => this.finish(generation);
-      el.onerror = () => { if (isCurrent(this.state, generation)) this.speakTemporary(req.zh, rate, generation, fireStarted); };
+      el.onended = () => { if (this.element === el) this.finish(generation); };
+      el.onerror = () => { if (this.element === el && isCurrent(this.state, generation)) this.speakTemporary(req.zh, rate, generation, fireStarted); };
       this.element = el;
       this.state.mode = 'file'; this.emit();
       let mode: PlayMode = 'file';
@@ -224,7 +235,7 @@ export class AudioPlayer {
       u.onstart = () => { if (seq === this.tempSeq) fireStarted?.(); };
       u.onend = () => { if (seq === this.tempSeq) this.finish(generation); };
       u.onerror = () => { if (seq === this.tempSeq) this.finish(generation); };
-      this.state.mode = 'temporary'; this.emit();
+      if (isCurrent(this.state, generation)) { this.state.mode = 'temporary'; this.emit(); }
       synth.speak(u);
       return 'temporary';
     } catch {
@@ -269,6 +280,9 @@ export class AudioPlayer {
         // the new rate under the SAME generation (review7 #3), so
         // the owning control/parent can still stop it. Restarting
         // via play() minted a new generation and orphaned them.
+        // Invalidate first: stopInternal's __clipDone for the old
+        // wire id must not finish this same-generation restart.
+        this.currentNativeId = null;
         this.stopInternal();
         this.appliedRate = r;
         this.currentNativeId =
@@ -304,8 +318,17 @@ export class AudioPlayer {
   }
 
   private stopInternal() {
-    try { this.element?.pause(); } catch { /* ignore */ }
-    this.element = null;
+    // Invalidate utterance identity BEFORE cancelling: a cancel
+    // can fire onend/onerror synchronously, and during a
+    // same-generation TTS retune restart that stale callback
+    // would finish() the clip being restarted (review8 audit).
+    this.tempSeq++;
+    if (this.element) {
+      this.element.onended = null;
+      this.element.onerror = null;
+      try { this.element.pause(); } catch { /* ignore */ }
+      this.element = null;
+    }
     try { this.deps.synth?.cancel(); } catch { /* ignore */ }
     try { this.deps.bridge?.stopAudio?.(); } catch { /* ignore */ }
   }
@@ -329,10 +352,9 @@ export class AudioPlayer {
   /** Stop playback (leaving a page/block must call this). */
   stop() {
     this.startedCallbacks.clear();
+    this.currentNativeId = null;
     this.stopInternal();
     this.currentFile = null;
-    this.currentNativeId = null;
-    this.tempSeq++;
     this.state = { ...this.state, status: 'idle', generation: this.state.generation + 1 };
     this.emit();
   }

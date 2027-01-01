@@ -86,15 +86,29 @@ export function MockExamPage() {
   const ownGen = useRef<number | null>(null);
   const stopOwn = () => player.stopGeneration(ownGen.current);
   const submittedRef = useRef(false);
+  const historySeq = useRef(0);
 
   useEffect(() => {
+    // Identity guard (review8 audit): a superseded load attempt's
+    // late success/failure must not overwrite the current one,
+    // and the initial history read must not overwrite history a
+    // submit already persisted meanwhile.
+    let alive = true;
     import('../../content/mock-exams.json')
-      .then((m) => { setData((m.default ?? m) as MockExamsFile); setLoadError(false); })
-      .catch(() => setLoadError(true));
+      .then((m) => {
+        if (!alive) return;
+        setData((m.default ?? m) as MockExamsFile); setLoadError(false);
+      })
+      .catch(() => { if (alive) setLoadError(true); });
+    const historyAtLoad = historySeq.current;
     getMeta(MOCK_HISTORY_KEY)
-      .then((v) => setHistory(parseMockHistory(v) ?? []))
+      .then((v) => {
+        if (alive && historySeq.current === historyAtLoad) {
+          setHistory(parseMockHistory(v) ?? []);
+        }
+      })
       .catch(() => {});
-    return () => { playToken.current += 1; stopOwn(); };
+    return () => { alive = false; playToken.current += 1; stopOwn(); };
   }, [loadAttempt]);
 
   // Exam-in-progress guard (Major 1): hardware back opens the quit
@@ -135,12 +149,16 @@ export function MockExamPage() {
     // cards Again here: an exam must not consume the new-word quota.
     const entry = historyEntryFrom(r, new Date());
     setHistorySaveFailed(false);
+    const seq = ++historySeq.current;
     persistMockHistory(entry)
       .then((next) => {
+        if (seq !== historySeq.current) return; // newer submit owns UI
         if (next) setHistory(next);
         else setHistorySaveFailed(true);
       })
-      .catch(() => setHistorySaveFailed(true));
+      .catch(() => {
+        if (seq === historySeq.current) setHistorySaveFailed(true);
+      });
     void applyMockMistakes(paper, answers, r).catch(() => {});
   };
 

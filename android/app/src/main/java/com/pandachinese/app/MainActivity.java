@@ -483,6 +483,11 @@ public class MainActivity extends Activity {
         clipPrepared = false;
         final int gen = audioGen;
         player.setOnPreparedListener(mp -> {
+            // Stale prepared (review8 audit): this clip was stopped
+            // or superseded while preparing. It must not start, and
+            // must not stamp clipPrepared/pending-rate state that
+            // now belongs to a newer clip.
+            if (gen != audioGen || mp != player) return;
             clipPrepared = true;
             // A setClipRate that arrived during prepare wins over
             // the dispatch rate (review6 #4).
@@ -510,10 +515,21 @@ public class MainActivity extends Activity {
             if (gen == audioGen) js("window.__clipStarted && window.__clipStarted(" + q(requestId) + ")");
         });
         player.setOnCompletionListener(mp -> {
-            if (gen == audioGen) js("window.__clipDone && window.__clipDone(true," + q(requestId) + ")");
+            if (gen != audioGen || mp != player) return;
+            // This clip is over: drop its identity so a later
+            // stopPlayer/setClipRate cannot act on it again.
+            currentClipRequestId = null;
+            pendingClipRate = null;
+            clipPrepared = false;
+            js("window.__clipDone && window.__clipDone(true," + q(requestId) + ")");
         });
         player.setOnErrorListener((mp, w, x) -> {
-            if (gen == audioGen) js("window.__clipDone && window.__clipDone(false," + q(requestId) + ")");
+            if (gen == audioGen && mp == player) {
+                currentClipRequestId = null;
+                pendingClipRate = null;
+                clipPrepared = false;
+                js("window.__clipDone && window.__clipDone(false," + q(requestId) + ")");
+            }
             return true;
         });
         player.prepareAsync();

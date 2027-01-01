@@ -182,7 +182,7 @@ describe('review7 #2 settings import/reload race', () => {
     // Import replaces storage; reload re-syncs and re-enables.
     stored = { ...DEFAULT_SETTINGS, wordVoice: 'female', dailyNewWords: 9 };
     expect(ctl.update({ dailyNewWords: 3 })).toBe(false); // still suspended
-    await ctl.load();
+    await ctl.loadAfterReplace();
     expect(ctl.state.settings.dailyNewWords).toBe(9);
     expect(ctl.update({ dailyNewWords: 3 })).toBe(true);
   });
@@ -208,7 +208,7 @@ describe('review7 #2 settings import/reload race', () => {
   it('DataCard suspends before applyBackup and reloads on failure', () => {
     const card = readFileSync('src/app/DataCard.tsx', 'utf8');
     const start = card.indexOf('await onImportStart?.()');
-    const apply = card.indexOf('await applyBackup(pending.backup)');
+    const apply = card.indexOf('await applyBackup(chosen.backup)');
     expect(start).toBeGreaterThan(-1);
     expect(start).toBeLessThan(apply);
     expect(card).toContain('onImportFailed?.()');

@@ -142,21 +142,21 @@ function BlockView({ block, lesson, settings, onWord, progress, onProgress, onPl
               <PlayControls audioId={s.audioId} zh={s.zh} compact onPlay={onPlay} />
             </div>
           ))}
-          {block.items && <QuizItems items={block.items} lessonId={lesson.lessonId} settings={settings} onWord={onWord} onPlay={onPlay} />}
+          {block.items && <QuizItems key={block.id} items={block.items} lessonId={lesson.lessonId} settings={settings} onWord={onWord} onPlay={onPlay} />}
         </div>
       );
     case 'listening':
     case 'quiz':
-      return <QuizItems items={block.items ?? []} lessonId={lesson.lessonId} settings={settings} onWord={onWord} onPlay={onPlay} />;
+      return <QuizItems key={block.id} items={block.items ?? []} lessonId={lesson.lessonId} settings={settings} onWord={onWord} onPlay={onPlay} />;
     case 'roleplay':
       return (
-        <RoleplayBlock block={block} lesson={lesson} settings={settings} onWord={onWord} onPlay={onPlay}
+        <RoleplayBlock key={block.id} block={block} lesson={lesson} settings={settings} onWord={onWord} onPlay={onPlay}
           saved={progress.roleplay?.[block.id] as RoleplayState | undefined}
           onSave={(st) => onProgress({ roleplay: { ...(progress.roleplay ?? {}), [block.id]: st } })} />
       );
     case 'speaking':
       return (
-        <SpeakingBlock block={block} lesson={lesson} settings={settings} onWord={onWord} onPlay={onPlay}
+        <SpeakingBlock key={block.id} block={block} lesson={lesson} settings={settings} onWord={onWord} onPlay={onPlay}
           ratings={(progress.speaking ?? {}) as Record<string, SelfRating>}
           onRate={(sid, r) => onProgress({ speaking: { ...(progress.speaking ?? {}), [sid]: r } })} />
       );
@@ -164,7 +164,7 @@ function BlockView({ block, lesson, settings, onWord, progress, onProgress, onPl
         For now, play each dialogue line and repeat out loud.</p>;
     case 'writing':
       return (
-        <WritingSection block={block} lesson={lesson} settings={settings}
+        <WritingSection key={block.id} block={block} lesson={lesson} settings={settings}
           progress={progress} onProgress={onProgress} />
       );
     case 'reading':
@@ -226,6 +226,12 @@ export function LessonPlayer({ lessonId, settings, onWord, onExit }: Props) {
   // advancing stops only that, never a dictionary-popup clip.
   const ownGen = useRef<number | null>(null);
   const trackPlay = (g: number) => { ownGen.current = g; };
+  // Save-completion identity (review8 audit): only the latest
+  // progress save may set/clear the save error; a slow older save
+  // succeeding must not clear a newer save's failure warning.
+  const saveSeq = useRef(0);
+  const lessonIdRef = useRef(lessonId);
+  lessonIdRef.current = lessonId;
 
   useEffect(() => {
     let alive = true;
@@ -251,20 +257,27 @@ export function LessonPlayer({ lessonId, settings, onWord, onExit }: Props) {
     setProgress(p);
     // Never swallow a progress-save failure (review5 #1): keep the
     // in-memory state, warn, and offer a retry that re-saves it.
+    const seq = ++saveSeq.current;
     putProgress(p as unknown as Record<string, unknown>)
-      .then(() => setSaveError(''))
-      .catch(() => setSaveError(
-        'Your progress could not be saved — storage may be full. Tap Retry save.'));
+      .then(() => { if (seq === saveSeq.current) setSaveError(''); })
+      .catch(() => {
+        if (seq === saveSeq.current) setSaveError(
+          'Your progress could not be saved — storage may be full. Tap Retry save.');
+      });
   };
   const retrySave = () => {
+    const seq = ++saveSeq.current;
     putProgress(progress as unknown as Record<string, unknown>)
-      .then(() => setSaveError(''))
-      .catch(() => setSaveError(
-        'Still could not save — storage may be full. Free some space, then tap Retry save.'));
+      .then(() => { if (seq === saveSeq.current) setSaveError(''); })
+      .catch(() => {
+        if (seq === saveSeq.current) setSaveError(
+          'Still could not save — storage may be full. Free some space, then tap Retry save.');
+      });
   };
   const isLast = index === lesson.blocks.length - 1;
   const next = async () => {
     if (advancing) return;
+    const forLessonId = lessonId;
     setAdvancing(true);
     try {
     player.stopGeneration(ownGen.current);
@@ -277,21 +290,28 @@ export function LessonPlayer({ lessonId, settings, onWord, onExit }: Props) {
       try {
         await ensureLessonCards(lesson.newWordIds);
       } catch {
-        setSaveError('Review cards for the new words could not be created — '
-          + 'storage may be full. Tap Continue to retry.');
+        if (lessonIdRef.current === forLessonId) {
+          setSaveError('Review cards for the new words could not be created — '
+            + 'storage may be full. Tap Continue to retry.');
+        }
         return;
       }
+      // Lesson changed/unmounted during the await: this advance
+      // belongs to the old lesson and must not move the new one.
+      if (lessonIdRef.current !== forLessonId) return;
     }
     const p = completeBlock(lesson, progress, index);
     try {
       await putProgress(p as unknown as Record<string, unknown>);
     } catch {
+      if (lessonIdRef.current !== forLessonId) return;
       // Stay on this step (review5 #1): advancing would pretend the
       // progress was saved. Continue retries the same save.
       setProgress(p);
       setSaveError('Your progress could not be saved — storage may be full. Tap Continue to retry.');
       return;
     }
+    if (lessonIdRef.current !== forLessonId) return;
     setSaveError('');
     setProgress(p);
     if (isLast) onExit();

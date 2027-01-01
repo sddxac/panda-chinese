@@ -20,6 +20,7 @@ export function TodayPage() {
   const [dailyNewWords, setDailyNewWords] = useState(6);
 
   useEffect(() => {
+    let alive = true;
     (async () => {
       const [cards, reviewLog, progress, recordings, mistakes, settings] = await Promise.all([
         getAllCards(), getAllReviewLog(), getAllProgress(),
@@ -36,6 +37,7 @@ export function TodayPage() {
           lessonBlockTypes[p.lessonId][id] = id.split('-blk-')[1] ?? '';
         }
       }
+      if (!alive) return;
       setProgressMap(map);
       setDailyNewWords(settings.dailyNewWords);
       setStats(computeTodayStats({
@@ -49,6 +51,7 @@ export function TodayPage() {
         lessonBlockTypes,
       }));
     })().catch(() => {});
+    return () => { alive = false; };
   }, []);
 
   const lessons = authoredLessons();

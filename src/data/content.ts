@@ -36,13 +36,21 @@ export function authoredLessons(): { lessonId: string; titleEn: string; titleZh?
   return out;
 }
 
-/** Seed dictionary + characters into IndexedDB on first run / content upgrade. */
-export async function ensureSeeded(): Promise<void> {
-  const seeded = await getMeta<string>('contentVersion');
-  if (seeded === CONTENT_VERSION) return;
-  await replaceDictionary(dictEntries);
-  await replaceCharacters(characterEntries);
-  await setMeta('contentVersion', CONTENT_VERSION);
+/** Seed dictionary + characters into IndexedDB on first run / content upgrade.
+ *  Concurrent callers share ONE run (review8 audit); a failure
+ *  clears the memo so a later call can retry. */
+let seededPromise: Promise<void> | null = null;
+export function ensureSeeded(): Promise<void> {
+  if (!seededPromise) {
+    seededPromise = (async () => {
+      const seeded = await getMeta<string>('contentVersion');
+      if (seeded === CONTENT_VERSION) return;
+      await replaceDictionary(dictEntries);
+      await replaceCharacters(characterEntries);
+      await setMeta('contentVersion', CONTENT_VERSION);
+    })().catch((e) => { seededPromise = null; throw e; });
+  }
+  return seededPromise;
 }
 
 /**
@@ -52,8 +60,16 @@ export async function ensureSeeded(): Promise<void> {
  * Unicode hex (u597d) — see tools/build-strokes.mjs.
  */
 let strokeCache: Map<string, StrokeData> | null = null;
-export async function loadStrokeData(): Promise<Map<string, StrokeData>> {
-  if (strokeCache) return strokeCache;
+let strokePromise: Promise<Map<string, StrokeData>> | null = null;
+export function loadStrokeData(): Promise<Map<string, StrokeData>> {
+  if (strokeCache) return Promise.resolve(strokeCache);
+  if (!strokePromise) {
+    strokePromise = loadStrokeDataOnce()
+      .catch((e) => { strokePromise = null; throw e; });
+  }
+  return strokePromise;
+}
+async function loadStrokeDataOnce(): Promise<Map<string, StrokeData>> {
   const mod: any = await import('../../content/strokes/hsk1-strokes.json');
   const data = mod.default ?? mod;
   const map = new Map<string, StrokeData>();

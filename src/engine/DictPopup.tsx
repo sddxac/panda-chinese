@@ -21,7 +21,11 @@ export function DictPopup({ dictId, onClose, wordVoice }: Props) {
   const [fetchedVoice, setFetchedVoice] = useState<'female' | 'male'>('female');
   useEffect(() => {
     if (wordVoice) return;
-    getSettings().then((s) => setFetchedVoice(s.wordVoice)).catch(() => {});
+    let alive = true;
+    getSettings()
+      .then((s) => { if (alive) setFetchedVoice(s.wordVoice); })
+      .catch(() => {});
+    return () => { alive = false; };
   }, [wordVoice]);
   const voice = wordVoice ?? fetchedVoice;
   // Generation this popup started (review6 #5): close/unmount
@@ -29,16 +33,32 @@ export function DictPopup({ dictId, onClose, wordVoice }: Props) {
   // playing -- or a newer same-word clip from elsewhere -- keeps
   // playing; resource-id matching could not tell them apart.
   const ownGen = useRef<number | null>(null);
+  const dictIdRef = useRef(dictId);
+  dictIdRef.current = dictId;
   const stopOwnAudio = () => { player.stopGeneration(ownGen.current); };
   const close = () => { stopOwnAudio(); onClose(); };
   useEffect(() => () => stopOwnAudio(), []);
   useEffect(() => {
-    getCardsForWord(dictId).then((c) => setSaved(c.length > 0)).catch(() => setSaved(false));
+    // Identity guard (review8 audit): a slow lookup for the
+    // previous word must not set saved-state for this one.
+    let alive = true;
+    setSaved(null);
+    getCardsForWord(dictId)
+      .then((c) => { if (alive) setSaved(c.length > 0); })
+      .catch(() => { if (alive) setSaved(false); });
+    return () => { alive = false; };
   }, [dictId]);
   if (!entry) return null;
   const save = async () => {
+    if (busy) return;
+    const forDictId = dictId;
     setBusy(true);
-    try { await favouriteWord(dictId); setSaved(true); } finally { setBusy(false); }
+    try {
+      await favouriteWord(forDictId);
+      if (dictIdRef.current === forDictId) setSaved(true);
+    } finally {
+      if (dictIdRef.current === forDictId) setBusy(false);
+    }
   };
   return (
     <div class="sheet-backdrop" onClick={close}>
