@@ -78,9 +78,9 @@ export function RecordCompare({ sentence, lessonId, onDone }: {
       )}
       {state === 'denied-permanent' && (
         <div class="feedback bad">
-          <p>Microphone access is turned off for PandaChinese, so recording
+          <p>Microphone access is turned off for PandaDuo, so recording
             cannot start. To enable it: open your system Settings → Apps →
-            PandaChinese → Permissions → Microphone → Allow, then come back.
+            PandaDuo → Permissions → Microphone → Allow, then come back.
             Or just skip — self-rating and the rest of the lesson still work.</p>
           {getBridge()?.openAppSettings && (
             <button class="chip-btn" onClick={() => getBridge()?.openAppSettings?.()}>

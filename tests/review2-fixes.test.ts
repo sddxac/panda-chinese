@@ -47,7 +47,7 @@ describe('review2 backup: missing tables are rejected, never filled', () => {
     expect(await getAllCards()).toHaveLength(1);
     const notBackup = { exportedAt: '2026-12-29T21:00:00.000Z' };
     expect(() => validateBackup(notBackup)).toThrow(/missing the "cards" table/);
-    await expect(applyBackup(notBackup as any)).rejects.toThrow(/not a PandaChinese backup/);
+    await expect(applyBackup(notBackup as any)).rejects.toThrow(/not a PandaDuo backup/);
     const cards = await getAllCards();
     expect(cards).toHaveLength(1);
     expect(cards[0].cardId).toBe('w-nihao:meaning');

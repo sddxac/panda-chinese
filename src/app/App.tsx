@@ -115,7 +115,7 @@ export function App() {
   return (
     <div class="shell">
       <header>
-        <h1>🐼 PandaChinese</h1>
+        <h1>🐼 PandaDuo</h1>
         <div class="sub">Learn Chinese for Adults · HSK 3.0 (2025 syllabus)</div>
       </header>
       <main>

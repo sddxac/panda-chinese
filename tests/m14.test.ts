@@ -45,7 +45,7 @@ function sampleBackup(): Backup {
 describe('backup validation (bad files rejected, DB untouched)', () => {
   it('rejects non-JSON, non-object, wrong version, missing lists', () => {
     expect(() => parseBackup('not json {')).toThrow(/not valid JSON/);
-    expect(() => parseBackup('[1,2]')).toThrow(/not a PandaChinese backup/);
+    expect(() => parseBackup('[1,2]')).toThrow(/not a PandaDuo backup/);
     expect(() => parseBackup('{"backupVersion":2}')).toThrow(/Unsupported backup version/);
     const b: any = sampleBackup(); delete b.cards;
     expect(() => validateBackup(b)).toThrow(/missing the "cards" list/);

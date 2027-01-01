@@ -97,7 +97,7 @@ const REQUIRED_TABLES = ['cards', 'reviewLog', 'progress', 'mistakes', 'settings
  * defaults; every value is still fully validated afterwards.
  */
 export function migrateBackup(raw: unknown): Record<string, unknown> {
-  if (!isObj(raw)) throw new BackupError('This file is not a PandaChinese backup (not a JSON object).');
+  if (!isObj(raw)) throw new BackupError('This file is not a PandaDuo backup (not a JSON object).');
   const version = raw.backupVersion;
   if (version === 1) return raw;
   if (version !== undefined && version !== 0) {
@@ -108,7 +108,7 @@ export function migrateBackup(raw: unknown): Record<string, unknown> {
     const ok = k === 'settings' ? (Array.isArray(v) || isObj(v)) : Array.isArray(v);
     if (!ok) {
       throw new BackupError(
-        `This file is not a PandaChinese backup (missing the "${k}" table).`);
+        `This file is not a PandaDuo backup (missing the "${k}" table).`);
     }
   }
   const out: Record<string, unknown> = { ...raw, backupVersion: 1 };
@@ -367,7 +367,7 @@ export function parseBackup(text: string): Backup {
   try {
     raw = JSON.parse(text);
   } catch {
-    throw new BackupError('This file is not valid JSON, so it cannot be a PandaChinese backup.');
+    throw new BackupError('This file is not valid JSON, so it cannot be a PandaDuo backup.');
   }
   return validateBackup(raw);
 }

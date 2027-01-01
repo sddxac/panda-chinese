@@ -33,7 +33,7 @@ async function idbCounts(page: Page) {
 test('mobile smoke: L1 -> tap-define favourite -> review rating -> reload persistence', async ({ page }) => {
   // Today
   await page.goto('/#/today');
-  await expect(page.getByRole('heading', { name: /PandaChinese/ })).toBeVisible();
+  await expect(page.getByRole('heading', { name: /PandaDuo/ })).toBeVisible();
   await expect(page.locator('nav.tabs a')).toHaveCount(5);
   await shot(page, '01-today.png');
 
@@ -93,7 +93,7 @@ test('mobile smoke: L1 -> tap-define favourite -> review rating -> reload persis
 
   // Reload: IndexedDB persistence (cards, progress, rating log survive)
   await page.reload();
-  await expect(page.getByRole('heading', { name: /PandaChinese/ })).toBeVisible();
+  await expect(page.getByRole('heading', { name: /PandaDuo/ })).toBeVisible();
   const after = await idbCounts(page);
   expect(after.cards).toBeGreaterThanOrEqual(before.cards);
   expect(after.progress).toBeGreaterThanOrEqual(1);

@@ -728,7 +728,7 @@ public class MainActivity extends Activity {
                     Intent send = new Intent(Intent.ACTION_SEND);
                     send.setType("application/json");
                     send.putExtra(Intent.EXTRA_STREAM, uri);
-                    send.putExtra(Intent.EXTRA_SUBJECT, "PandaChinese backup");
+                    send.putExtra(Intent.EXTRA_SUBJECT, "PandaDuo backup");
                     send.addFlags(Intent.FLAG_GRANT_READ_URI_PERMISSION);
                     ui.post(() -> startActivity(Intent.createChooser(send, "Save backup")));
                 } catch (Exception ignored) {
