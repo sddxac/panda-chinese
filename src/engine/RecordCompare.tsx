@@ -33,6 +33,7 @@ export function RecordCompare({ sentence, lessonId, onDone, onPlay }: {
   useEffect(() => () => recorder.dispose(), [recorder]);
   const [rating, setRating] = useState<SelfRating | null>(null);
   const [asrNote, setAsrNote] = useState('');
+  const [saveError, setSaveError] = useState('');
 
   const start = async () => setState(await recorder.start());
   const stop = async () => {
@@ -46,7 +47,11 @@ export function RecordCompare({ sentence, lessonId, onDone, onPlay }: {
         recordingId: `${forRecordingId}:${Date.now()}`,
         lessonId, sentenceId: sentence.id, blob: rec.blob,
         durationMs: rec.durationMs, createdAt: new Date().toISOString(),
-      }).catch(() => {});
+      }).then(() => setSaveError('')).catch(() => {
+        if (recorder.id === forRecordingId) {
+          setSaveError('Your recording could not be saved for later — storage may be full. You can still play it back now.');
+        }
+      });
     }
     const asr = await recognize();
     if (asr.status === 'unavailable'
@@ -102,6 +107,7 @@ export function RecordCompare({ sentence, lessonId, onDone, onPlay }: {
         <p class="feedback bad">Recording hit a problem. Try again, or skip for now.</p>
       )}
       {asrNote && state === 'ready' && <p class="muted small">{asrNote}</p>}
+      {saveError && <p class="feedback bad" role="alert">{saveError}</p>}
       <div class="rc-row">
         <span class="rc-label">Self-rate</span>
         {(['again', 'close', 'good'] as SelfRating[]).map((r) => (

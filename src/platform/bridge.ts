@@ -83,7 +83,7 @@ export function bridgeCapabilities(): {
 } {
   const b = getBridge();
   let parsed: any = {};
-  try { parsed = b?.getCapabilities ? JSON.parse(b.getCapabilities()) : {}; } catch { /* ignore */ }
+  try { parsed = b?.getCapabilities ? JSON.parse(b.getCapabilities()) : {}; } catch { /* malformed capabilities: fall back to feature-detect below */ }
   return {
     asr: !!parsed.asr,
     recorder: !!parsed.recorder || !!b?.startRecord,

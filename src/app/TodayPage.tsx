@@ -18,6 +18,8 @@ export function TodayPage() {
   const [stats, setStats] = useState<TodayStats | null>(null);
   const [progressMap, setProgressMap] = useState<Record<string, LessonProgress>>({});
   const [dailyNewWords, setDailyNewWords] = useState(6);
+  const [loadError, setLoadError] = useState(false);
+  const [attempt, setAttempt] = useState(0);
 
   useEffect(() => {
     let alive = true;
@@ -50,9 +52,9 @@ export function TodayPage() {
         openMistakes: (mistakes as { resolved: boolean }[]).filter((m) => !m.resolved).length,
         lessonBlockTypes,
       }));
-    })().catch(() => {});
+    })().catch(() => { if (alive) setLoadError(true); });
     return () => { alive = false; };
-  }, []);
+  }, [attempt]);
 
   const lessons = authoredLessons();
   const nextLesson = lessons.find((l) => progressMap[l.lessonId]?.status !== 'completed') ?? lessons[0];
@@ -79,6 +81,9 @@ export function TodayPage() {
                 ? ` · ${stats.newAvailable} new words waiting, ${stats.newAllowance} can start today` : ''}
               {' '}· next 7 days due: {stats.forecast.map((f) => f.count).join(' / ')}</p>
           </>
+        ) : loadError ? (
+          <p class="feedback bad" role="alert">Could not load your progress — storage may be unavailable.{' '}
+            <button class="chip-btn" onClick={() => { setLoadError(false); setAttempt((n) => n + 1); }}>Retry</button></p>
         ) : <p class="muted">Loading your progress…</p>}
         {nextLesson && (
           <p><a class="primary-link" href={`#/lesson/${nextLesson.lessonId}`}>

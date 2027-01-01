@@ -80,6 +80,8 @@ export function MockExamPage() {
   const [notice, setNotice] = useState('');
   const [result, setResult] = useState<MockResult | null>(null);
   const [historySaveFailed, setHistorySaveFailed] = useState(false);
+  const [historyLoadFailed, setHistoryLoadFailed] = useState(false);
+  const [mistakesSaveFailed, setMistakesSaveFailed] = useState(0);
   const playToken = useRef(0);
   // Generation this exam started (review6 #5): exam stops never
   // kill a clip another entry point started.
@@ -107,7 +109,7 @@ export function MockExamPage() {
           setHistory(parseMockHistory(v) ?? []);
         }
       })
-      .catch(() => {});
+      .catch(() => { if (alive) setHistoryLoadFailed(true); });
     return () => { alive = false; playToken.current += 1; stopOwn(); };
   }, [loadAttempt]);
 
@@ -159,7 +161,10 @@ export function MockExamPage() {
       .catch(() => {
         if (seq === historySeq.current) setHistorySaveFailed(true);
       });
-    void applyMockMistakes(paper, answers, r).catch(() => {});
+    setMistakesSaveFailed(0);
+    applyMockMistakes(paper, answers, r)
+      .then(({ failed }) => { if (failed > 0) setMistakesSaveFailed(failed); })
+      .catch(() => setMistakesSaveFailed(-1));
   };
 
   // Section clock + timeout transitions.
@@ -221,6 +226,9 @@ export function MockExamPage() {
             not an official paper, and not affiliated with CTI or the HSK
             programme. One difference: the real exam uses pictures for some
             listening items; here those are text options instead.</p>
+          {historyLoadFailed && (
+            <p class="feedback bad" role="alert">Could not load your past attempts — storage may be unavailable. New attempts still work.</p>
+          )}
           {overall.attempts > 0 && (
             <p class="muted small">Attempts: {overall.attempts} · best {overall.best?.totalScore}/{TOTAL_POINTS}
               {' '}· latest {overall.latest?.totalScore}/{TOTAL_POINTS}</p>
@@ -285,6 +293,13 @@ export function MockExamPage() {
           {notice && <p class="muted small">{notice}</p>}
           {historySaveFailed && (
             <p class="muted small">This attempt couldn't be saved to history.</p>
+          )}
+          {mistakesSaveFailed !== 0 && (
+            <p class="feedback bad" role="alert">
+              {mistakesSaveFailed > 0
+                ? `${mistakesSaveFailed} wrong answer(s) could not be saved to your mistake book — storage may be full.`
+                : 'Wrong answers could not be saved to your mistake book — storage may be full.'}
+            </p>
           )}
           <p>Listening {result.listeningScore}/100 ({result.listeningCorrect}/20) ·
             Reading {result.readingScore}/100 ({result.readingCorrect}/20) ·

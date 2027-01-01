@@ -135,6 +135,8 @@ export class AudioPlayer {
 
   private manifest() {
     if (!this.manifestPromise) {
+      // Manifest load failure degrades to labelled temporary TTS
+      // (mode 'temporary'), never to silent no-audio (review9 audit).
       this.manifestPromise = this.deps.loadManifest().catch(() => ({}));
     }
     return this.manifestPromise;

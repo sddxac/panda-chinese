@@ -18,13 +18,14 @@ export function DictPopup({ dictId, onClose, wordVoice }: Props) {
   const entry = dictById.get(dictId);
   const [saved, setSaved] = useState<boolean | null>(null);
   const [busy, setBusy] = useState(false);
+  const [note, setNote] = useState('');
   const [fetchedVoice, setFetchedVoice] = useState<'female' | 'male'>('female');
   useEffect(() => {
     if (wordVoice) return;
     let alive = true;
     getSettings()
       .then((s) => { if (alive) setFetchedVoice(s.wordVoice); })
-      .catch(() => {});
+      .catch(() => { if (alive) setNote('Could not load your voice setting — using the female voice.'); });
     return () => { alive = false; };
   }, [wordVoice]);
   const voice = wordVoice ?? fetchedVoice;
@@ -45,7 +46,7 @@ export function DictPopup({ dictId, onClose, wordVoice }: Props) {
     setSaved(null);
     getCardsForWord(dictId)
       .then((c) => { if (alive) setSaved(c.length > 0); })
-      .catch(() => { if (alive) setSaved(false); });
+      .catch(() => { if (alive) setNote('Could not check your review queue — storage may be unavailable.'); });
     return () => { alive = false; };
   }, [dictId]);
   if (!entry) return null;
@@ -55,7 +56,11 @@ export function DictPopup({ dictId, onClose, wordVoice }: Props) {
     setBusy(true);
     try {
       await favouriteWord(forDictId);
-      if (dictIdRef.current === forDictId) setSaved(true);
+      if (dictIdRef.current === forDictId) { setSaved(true); setNote(''); }
+    } catch {
+      if (dictIdRef.current === forDictId) {
+        setNote('Could not save to your review queue — storage may be full. Tap Save to retry.');
+      }
     } finally {
       if (dictIdRef.current === forDictId) setBusy(false);
     }
@@ -85,6 +90,7 @@ export function DictPopup({ dictId, onClose, wordVoice }: Props) {
             );
           })}
         </div>
+        {note && <p class="feedback bad" role="alert">{note}</p>}
         <div class="sheet-actions">
           <button class="primary-btn" disabled={busy || saved === true} onClick={save}>
             {saved ? '✓ In your review queue' : '★ Save to review'}

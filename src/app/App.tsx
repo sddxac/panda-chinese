@@ -53,6 +53,8 @@ export function App() {
   const [query, setQuery] = useState('');
   const [results, setResults] = useState<DictEntry[]>([]);
   const [examActive, setExamActive] = useState(examInProgress());
+  const [progressError, setProgressError] = useState(false);
+  const [searchError, setSearchError] = useState(false);
 
   const refreshSeq = useRef(0);
   const refresh = () => {
@@ -61,8 +63,9 @@ export function App() {
       if (seq !== refreshSeq.current) return; // stale completion
       const m: Record<string, any> = {};
       for (const r of rows as any[]) m[r.lessonId] = r;
+      setProgressError(false);
       setProgressMap(m);
-    }).catch(() => {});
+    }).catch(() => { if (seq === refreshSeq.current) setProgressError(true); });
   };
 
   useEffect(() => subscribeExamGuard(setExamActive), []);
@@ -85,7 +88,7 @@ export function App() {
       setRoute(routeFromHash()); refresh();
     };
     addEventListener('hashchange', onHash);
-    ensureSeeded().then(refresh).catch(() => {});
+    ensureSeeded().then(refresh).catch(() => setProgressError(true));
     void settingsCtl.current!.load();
     return () => removeEventListener('hashchange', onHash);
   }, []);
@@ -95,8 +98,8 @@ export function App() {
     let alive = true;
     const t = setTimeout(() => {
       searchDictionary(query)
-        .then((r) => { if (alive) setResults(r); })
-        .catch(() => {});
+        .then((r) => { if (alive) { setSearchError(false); setResults(r); } })
+        .catch(() => { if (alive) setSearchError(true); });
     }, 150);
     // Cleanup also invalidates an in-flight search: clearing the
     // timer alone let a slow older query overwrite newer results.
@@ -134,6 +137,11 @@ export function App() {
         <div class="sub">Learn Chinese for Adults · HSK 3.0 (2025 syllabus)</div>
       </header>
       <main>
+        {progressError && (
+          <div class="card"><p class="feedback bad" role="alert">
+            Could not load your saved progress — storage may be unavailable, so lesson status may be missing.{' '}
+            <button class="chip-btn" onClick={refresh}>Retry</button></p></div>
+        )}
         {lessonMatch ? (
           <LessonPlayer lessonId={lessonMatch[1]} settings={settings}
             onWord={setPopupWord} onExit={() => { location.hash = '#/courses'; }} />
@@ -207,7 +215,8 @@ export function App() {
                 <span class="vocab-en">{e.senses[0]}</span>
               </button>
             ))}
-            {query.trim() && results.length === 0 && <p class="muted">No matches in the HSK 1 list.</p>}
+            {searchError && <p class="feedback bad" role="alert">Dictionary search failed — storage may be unavailable. Try again.</p>}
+            {!searchError && query.trim() && results.length === 0 && <p class="muted">No matches in the HSK 1 list.</p>}
           </div>
         ) : route === 'review' ? (
           <ReviewPage onWord={setPopupWord} />

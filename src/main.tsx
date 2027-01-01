@@ -9,5 +9,7 @@ render(<App />, document.getElementById('app')!);
 // APK updates, so it is never registered when the native bridge exists.
 if ('serviceWorker' in navigator && import.meta.env.PROD
     && !(globalThis as any).AndroidBridge) {
+  // Best-effort offline shell: registration failure only loses
+  // offline caching, the page itself works online (review9 audit).
   navigator.serviceWorker.register('./sw.js').catch(() => {});
 }

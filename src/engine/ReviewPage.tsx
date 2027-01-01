@@ -268,16 +268,26 @@ export function ReviewPage({ onWord }: { onWord: (dictId: string) => void }) {
 
 export function MistakesCard({ onWord }: { onWord: (dictId: string) => void }) {
   const [mistakes, setMistakes] = useState<Mistake[]>([]);
+  const [loadError, setLoadError] = useState(false);
+  const [saveError, setSaveError] = useState('');
   const loadSeq = useRef(0);
   const load = () => {
     const seq = ++loadSeq.current;
     return getAllMistakes()
       .then((rows) => {
         if (seq === loadSeq.current) {
+          setLoadError(false);
           setMistakes((rows as Mistake[]).sort((a, b) => b.lastAt.localeCompare(a.lastAt)));
         }
       })
-      .catch(() => {});
+      .catch(() => { if (seq === loadSeq.current) setLoadError(true); });
+  };
+  const moveBack = (m: Mistake) => {
+    setSaveError('');
+    void reopenMistake(m).then(load).catch(() => {
+      // Row stays mastered; say so instead of swallowing (review9 P2).
+      setSaveError('Could not move that word back — storage may be full. Tap Move back to retry.');
+    });
   };
   useEffect(() => { load(); }, []);
   const open = mistakes.filter((m) => !m.resolved);
@@ -294,7 +304,7 @@ export function MistakesCard({ onWord }: { onWord: (dictId: string) => void }) {
             {!m.resolved && m.correctStreak > 0 ? ` · ${m.correctStreak}/2 correct` : ''}</span>
         </button>
         {m.resolved && (
-          <button class="chip-btn" onClick={() => { void reopenMistake(m).then(load).catch(() => {}); }}>Move back</button>
+          <button class="chip-btn" onClick={() => moveBack(m)}>Move back</button>
         )}
       </div>
     );
@@ -303,6 +313,11 @@ export function MistakesCard({ onWord }: { onWord: (dictId: string) => void }) {
     <div class="card">
       <h2>Mistake book · 错词本</h2>
       <p class="muted small">Wrong answers land here automatically. Two correct in a row moves a word to 已攻克.</p>
+      {loadError && (
+        <p class="feedback bad" role="alert">Could not load your mistake book — storage may be unavailable.{' '}
+          <button class="chip-btn" onClick={() => void load()}>Retry</button></p>
+      )}
+      {saveError && <p class="feedback bad" role="alert">{saveError}</p>}
       <h3 class="block-title">未攻克 · Still learning ({open.length})</h3>
       {open.length === 0 && <p class="muted">Nothing here — nice.</p>}
       {open.map(row)}

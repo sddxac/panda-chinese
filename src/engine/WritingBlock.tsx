@@ -28,15 +28,18 @@ export function WritingCanvas({ char, promptEn, initialMode = 'trace', onComplet
   const [session, setSession] = useState<WritingSession>(freshWritingSession());
   const [feedback, setFeedback] = useState('');
   const [watchIndex, setWatchIndex] = useState(0);
+  const [loadError, setLoadError] = useState(false);
+  const [attempt, setAttempt] = useState(0);
   const [drawing, setDrawing] = useState<Pt[]>([]); // screen coords (1024 box)
   const svgRef = useRef<SVGSVGElement>(null);
   const completedRef = useRef(false);
 
   useEffect(() => {
     let alive = true;
-    loadStrokeData().then((m) => { if (alive) setData(m.get(char) ?? null); }).catch(() => {});
+    loadStrokeData().then((m) => { if (alive) setData(m.get(char) ?? null); })
+      .catch(() => { if (alive) setLoadError(true); });
     return () => { alive = false; };
-  }, [char]);
+  }, [char, attempt]);
 
   useEffect(() => {
     setSession(freshWritingSession());
@@ -58,7 +61,10 @@ export function WritingCanvas({ char, promptEn, initialMode = 'trace', onComplet
     return () => clearInterval(t);
   }, [mode, data, char]);
 
-  if (!data) return <p class="muted">Loading stroke data…</p>;
+  if (!data) return loadError ? (
+    <p class="feedback bad" role="alert">Could not load stroke data.{' '}
+      <button class="chip-btn" onClick={() => { setLoadError(false); setAttempt((n) => n + 1); }}>Retry</button></p>
+  ) : <p class="muted">Loading stroke data…</p>;
   const strokeCount = data.strokes.length;
   const info = charByChar.get(char);
 

@@ -61,14 +61,19 @@ export async function applyMockMistakes(
   paper: MockPaper,
   answers: Record<string, number>,
   result: MockResult,
-): Promise<void> {
+): Promise<{ recorded: number; failed: number }> {
   const studied = new Set((await getAllCards()).map((c) => c.dictId));
+  let recorded = 0; let failed = 0;
   for (const [i, q] of paper.questions.entries()) {
     if (result.correct[i]) continue;
     if (answers[q.id] === undefined || !studied.has(q.focusDictId)) continue;
-    await recordWrong(q.focusDictId, {
-      kind: q.section === 'listening' ? 'mock-exam-listening' : 'mock-exam-reading',
-      lessonId: null,
-    }).catch(() => {});
+    try {
+      await recordWrong(q.focusDictId, {
+        kind: q.section === 'listening' ? 'mock-exam-listening' : 'mock-exam-reading',
+        lessonId: null,
+      });
+      recorded += 1;
+    } catch { failed += 1; } // aggregated + surfaced by caller, never silent
   }
+  return { recorded, failed };
 }
