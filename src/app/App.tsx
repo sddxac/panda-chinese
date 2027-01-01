@@ -1,10 +1,10 @@
-import { useEffect, useState } from 'preact/hooks';
+import { useEffect, useRef, useState } from 'preact/hooks';
 import credits from '../../content/credits.json';
 import { bonusDialogues, course, ensureSeeded } from '../data/content';
 import {
   getAllProgress, getSettings, saveSettings, searchDictionary,
 } from '../data/repositories';
-import { DEFAULT_SETTINGS, type DictEntry, type Settings } from '../data/types';
+import type { DictEntry, Settings } from '../data/types';
 import { LessonPlayer } from '../engine/LessonPlayer';
 import { ReviewPage } from '../engine/ReviewPage';
 import { TodayPage } from './TodayPage';
@@ -13,6 +13,7 @@ import { MockExamPage } from './MockExamPage';
 import { BonusDialoguesPage, ToneDrillPage } from './BonusPages';
 import { examInProgress, requestExamExit, subscribeExamGuard } from '../engine/mock-exam';
 import { DictPopup } from '../engine/DictPopup';
+import { SettingsController } from './settings-controller';
 import { getBridge, openExternal, type BridgeCallbacks } from '../platform/bridge';
 
 // Bottom nav: icon + English first (zero-basis friendly, no big hanzi).
@@ -41,13 +42,17 @@ function routeFromHash(): string {
 
 export function App() {
   const [route, setRoute] = useState(routeFromHash());
-  const [settings, setSettings] = useState<Settings>(DEFAULT_SETTINGS);
+  const settingsCtl = useRef<SettingsController>();
+  if (!settingsCtl.current) {
+    settingsCtl.current = new SettingsController(getSettings, saveSettings);
+  }
+  const [settingsState, setSettingsState] = useState(settingsCtl.current.state);
+  const settings = settingsState.settings;
   const [popupWord, setPopupWord] = useState<string | null>(null);
   const [progressMap, setProgressMap] = useState<Record<string, any>>({});
   const [query, setQuery] = useState('');
   const [results, setResults] = useState<DictEntry[]>([]);
   const [examActive, setExamActive] = useState(examInProgress());
-  const [settingsError, setSettingsError] = useState('');
 
   const refresh = () => {
     getAllProgress().then((rows) => {
@@ -58,6 +63,7 @@ export function App() {
   };
 
   useEffect(() => subscribeExamGuard(setExamActive), []);
+  useEffect(() => settingsCtl.current!.subscribe(setSettingsState), []);
 
   useEffect(() => {
     const onHash = () => {
@@ -77,7 +83,7 @@ export function App() {
     };
     addEventListener('hashchange', onHash);
     ensureSeeded().then(refresh).catch(() => {});
-    getSettings().then(setSettings).catch(() => {});
+    void settingsCtl.current!.load();
     return () => removeEventListener('hashchange', onHash);
   }, []);
 
@@ -87,18 +93,9 @@ export function App() {
     return () => clearTimeout(t);
   }, [query]);
 
-  const update = (patch: Partial<Settings>) => {
-    const prev = settings;
-    const next = { ...settings, ...patch };
-    setSettings(next);
-    setSettingsError('');
-    // A failed save must not leave the UI showing a setting that was
-    // never persisted (review5 #1): roll back and say so.
-    saveSettings(next).catch(() => {
-      setSettings(prev);
-      setSettingsError('Could not save that setting — storage may be full. Please try again.');
-    });
-  };
+  // Serialised saves + rollback to last committed + no editing
+  // before a successful load (review6 #1, settings-controller.ts).
+  const update = (patch: Partial<Settings>) => { settingsCtl.current!.update(patch); };
 
   const lessonMatch = route.match(/^lesson\/(.+)$/);
   const bonusMatch = route.match(/^bonus(?:\/(.+))?$/);
@@ -231,28 +228,33 @@ export function App() {
           <>
             <div class="card">
               <h2>Settings</h2>
-              {settingsError && <p class="feedback bad" role="alert">{settingsError}</p>}
+              {settingsState.loadError && (
+                <p class="feedback bad" role="alert">{settingsState.loadError}{' '}
+                  <button class="chip-btn" onClick={() => void settingsCtl.current!.load()}>Retry</button>
+                </p>
+              )}
+              {settingsState.saveError && <p class="feedback bad" role="alert">{settingsState.saveError}</p>}
               <label class="row"><span>New words per day (5–6 recommended)</span>
-                <input type="number" min={1} max={20} value={settings.dailyNewWords}
+                <input disabled={!settingsState.loaded} type="number" min={1} max={20} value={settings.dailyNewWords}
                   onChange={(e) => update({ dailyNewWords: Number((e.target as HTMLInputElement).value) || 6 })} />
               </label>
               <label class="row"><span>Writing reinforcement (adds writing cards)</span>
-                <input type="checkbox" checked={settings.writingReinforcement}
+                <input disabled={!settingsState.loaded} type="checkbox" checked={settings.writingReinforcement}
                   onChange={(e) => update({ writingReinforcement: (e.target as HTMLInputElement).checked })} />
               </label>
               <label class="row"><span>Gentle vibration (writing done / review cleared)</span>
-                <input type="checkbox" checked={settings.haptics}
+                <input disabled={!settingsState.loaded} type="checkbox" checked={settings.haptics}
                   onChange={(e) => update({ haptics: (e.target as HTMLInputElement).checked })} />
               </label>
               <label class="row"><span>Dictionary word voice</span>
-                <select value={settings.wordVoice}
+                <select disabled={!settingsState.loaded} value={settings.wordVoice}
                   onChange={(e) => update({ wordVoice: (e.target as HTMLSelectElement).value as Settings['wordVoice'] })}>
                   <option value="female">Female ♀</option>
                   <option value="male">Male ♂</option>
                 </select>
               </label>
               <label class="row"><span>Pinyin display</span>
-                <select value={settings.pinyinMode}
+                <select disabled={!settingsState.loaded} value={settings.pinyinMode}
                   onChange={(e) => update({ pinyinMode: (e.target as HTMLSelectElement).value as Settings['pinyinMode'] })}>
                   <option value="always">Always</option>
                   <option value="tap">Tap to show</option>
@@ -260,7 +262,7 @@ export function App() {
                 </select>
               </label>
             </div>
-            <DataCard onImported={() => { refresh(); getSettings().then(setSettings).catch(() => {}); }} />
+            <DataCard onImported={() => { refresh(); void settingsCtl.current!.load(); }} />
             <div class="card"><h2>Licenses &amp; Credits</h2>
               <p><a href="#/credits">View licenses and data sources</a></p>
               <p><a href="#/privacy">Privacy Policy</a></p></div>

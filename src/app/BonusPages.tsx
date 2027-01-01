@@ -1,4 +1,4 @@
-import { useEffect } from 'preact/hooks';
+import { useEffect, useRef } from 'preact/hooks';
 import { bonusDialogues, toneDrillItems } from '../data/content';
 import { PlayControls } from '../engine/PlayControls';
 import { player } from '../engine/audio';
@@ -11,11 +11,14 @@ import { player } from '../engine/audio';
  *  no unmount), so an unmount-only cleanup left audio playing after
  *  "← All dialogues". Pass the route identity as `key`. */
 function useStopOnLeave(key?: string) {
-  useEffect(() => () => player.stop(), [key]);
+  // Stop only the generation started on this page (review6 #5).
+  const ownGen = useRef<number | null>(null);
+  useEffect(() => () => { player.stopGeneration(ownGen.current); }, [key]);
+  return (g: number) => { ownGen.current = g; };
 }
 
 export function BonusDialoguesPage({ dialogueId }: { dialogueId?: string }) {
-  useStopOnLeave(dialogueId);
+  const trackPlay = useStopOnLeave(dialogueId);
   const dialogue = dialogueId
     ? bonusDialogues.find((d) => d.id === dialogueId)
     : undefined;
@@ -56,7 +59,7 @@ export function BonusDialoguesPage({ dialogueId }: { dialogueId?: string }) {
       <p><a href="#/bonus">← All dialogues</a></p>
       <h2>{dialogue.titleEn} · {dialogue.titleZh}</h2>
       <div class="bonus-full">
-        <PlayControls audioId={dialogue.fullAudioId} zh={fullZh} />
+        <PlayControls audioId={dialogue.fullAudioId} zh={fullZh} onPlay={trackPlay} />
         <span class="muted small">Play the whole conversation</span>
       </div>
       {dialogue.lines.map((l: any, i: number) => (
@@ -65,7 +68,7 @@ export function BonusDialoguesPage({ dialogueId }: { dialogueId?: string }) {
           <div class="bonus-zh">{l.zh}</div>
           <div class="bonus-py">{l.pinyin}</div>
           <div class="muted small">{l.en}</div>
-          <PlayControls audioId={l.audioId} zh={l.zh} compact />
+          <PlayControls audioId={l.audioId} zh={l.zh} compact onPlay={trackPlay} />
         </div>
       ))}
     </div>
@@ -80,7 +83,7 @@ const DRILL_GROUPS: { group: string; title: string; note: string }[] = [
 ];
 
 export function ToneDrillPage() {
-  useStopOnLeave();
+  const trackPlay = useStopOnLeave();
   return (
     <>
       <div class="card">
@@ -99,10 +102,10 @@ export function ToneDrillPage() {
               <span class="drill-en muted small">{it.en}</span>
               <span class="drill-voices">
                 <span class="drill-voice-label" aria-hidden="true">♀</span>
-                <PlayControls audioId={it.audioFemale} zh={it.hanzi} compact
+                <PlayControls audioId={it.audioFemale} zh={it.hanzi} compact onPlay={trackPlay}
                   label={`Play female voice for ${it.hanzi}`} />
                 <span class="drill-voice-label" aria-hidden="true">♂</span>
-                <PlayControls audioId={it.audioMale} zh={it.hanzi} compact
+                <PlayControls audioId={it.audioMale} zh={it.hanzi} compact onPlay={trackPlay}
                   label={`Play male voice for ${it.hanzi}`} />
               </span>
             </div>

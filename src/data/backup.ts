@@ -55,6 +55,36 @@ export function backupTooLarge(json: string): boolean {
   return backupByteLength(json) > MAX_BACKUP_BYTES;
 }
 
+/** Per-table row cap, enforced identically on import (requireArray)
+ *  and export (assertBackupExportable) -- review6 #3: a backup with
+ *  >200,000 review-log rows used to export fine (under 64 MiB) yet
+ *  be refused on import, stranding the user's own backup. */
+export const MAX_BACKUP_ROWS = 200_000;
+
+const BACKUP_TABLES = ['cards', 'reviewLog', 'progress', 'mistakes', 'settings', 'meta'] as const;
+
+/**
+ * Refuse to hand out a backup this app would refuse to read back:
+ * same byte cap and same per-table row cap as import. Throws
+ * BackupError with a user-readable reason; never truncates.
+ * `json` is the serialised form when the caller already has it.
+ */
+export function assertBackupExportable(b: Backup, json?: string): void {
+  for (const key of BACKUP_TABLES) {
+    if (b[key].length > MAX_BACKUP_ROWS) {
+      throw new BackupError(
+        `This backup has ${b[key].length.toLocaleString('en-GB')} "${key}" entries, `
+        + `more than the ${MAX_BACKUP_ROWS.toLocaleString('en-GB')} this app can import. `
+        + 'Nothing was exported — please contact support before deleting any data.');
+    }
+  }
+  if (json !== undefined && backupTooLarge(json)) {
+    throw new BackupError(
+      'This backup is larger than 64 MB, the largest this app can import. '
+      + 'Nothing was exported — please contact support before deleting any data.');
+  }
+}
+
 const SKILLS = ['meaning', 'listening', 'pinyin-tone', 'writing'];
 const SOURCES = ['lesson', 'favorite', 'mistake'];
 const PROGRESS_STATUS = ['not-started', 'in-progress', 'completed'];
@@ -78,7 +108,7 @@ export const isIsoDateTime = (v: unknown): v is string =>
 function requireArray(root: Record<string, unknown>, key: string): unknown[] {
   const v = root[key];
   if (!Array.isArray(v)) throw new BackupError(`Backup is missing the "${key}" list.`);
-  if (v.length > 200_000) throw new BackupError(`Backup "${key}" list is implausibly large.`);
+  if (v.length > MAX_BACKUP_ROWS) throw new BackupError(`Backup "${key}" list is implausibly large.`);
   return v;
 }
 
@@ -339,6 +369,10 @@ export function validateBackup(rawInput: unknown): Backup {
     if (m.detailEn !== undefined && typeof m.detailEn !== 'string') {
       throw new BackupError(`${at} has invalid "detailEn".`);
     }
+    if (m.lastQuizAttemptId !== undefined && m.lastQuizAttemptId !== null
+      && !isStr(m.lastQuizAttemptId)) {
+      throw new BackupError(`${at} has invalid "lastQuizAttemptId".`);
+    }
   }
   requireUnique(mistakes, 'mistakeId', 'mistake');
   const kv = (key: 'settings' | 'meta') => {
@@ -410,7 +444,7 @@ export async function exportBackup(now: Date = new Date()): Promise<Backup> {
     db.getAll('settings'),
     db.getAll('meta'),
   ]);
-  return {
+  const backup: Backup = {
     backupVersion: 1,
     exportedAt: now.toISOString(),
     cards,
@@ -422,6 +456,10 @@ export async function exportBackup(now: Date = new Date()): Promise<Backup> {
     settings,
     meta,
   };
+  // Row caps here; the byte cap is checked by the caller on the
+  // serialised JSON via assertBackupExportable(backup, json).
+  assertBackupExportable(backup);
+  return backup;
 }
 
 export function backupFilename(now: Date = new Date()): string {

@@ -376,6 +376,13 @@
        "type": "null"
       }
      ]
+    },
+    "lastQuizAttemptId": {
+     "type": [
+      "string",
+      "null"
+     ],
+     "minLength": 1
     }
    }
   },

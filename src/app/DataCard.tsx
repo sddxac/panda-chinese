@@ -1,8 +1,8 @@
 import { useRef, useState } from 'preact/hooks';
 import version from '../../version.json';
 import {
-  applyBackup, backupFilename, backupTooLarge, exportBackup, parseBackup,
-  summarizeBackup, type Backup, type BackupSummary,
+  applyBackup, assertBackupExportable, backupFilename, backupTooLarge,
+  exportBackup, parseBackup, summarizeBackup, type Backup, type BackupSummary,
 } from '../data/backup';
 import { getBridge, isNativeApp, nextRequestId, type BridgeCallbacks } from '../platform/bridge';
 import { CHANNEL, updateCheckAllowed } from '../platform/channel';
@@ -26,13 +26,10 @@ export function DataCard({ onImported }: { onImported?: () => void }) {
       const backup = await exportBackup();
       const json = JSON.stringify(backup, null, 1);
       const name = backupFilename();
-      // Same cap as import (review5 #2): never hand out a backup
-      // this app would refuse to read back.
-      if (backupTooLarge(json)) {
-        setMsg('This backup is larger than 64 MB, the largest this app can import. '
-          + 'Nothing was exported — please contact support before deleting any data.');
-        return;
-      }
+      // Same caps as import (review5 #2, review6 #3): byte size AND
+      // per-table row counts -- never hand out a backup this app
+      // would refuse to read back. Throws BackupError, shown below.
+      assertBackupExportable(backup, json);
       const bridge = getBridge();
       if (bridge?.shareBackup) {
         // Wait for the native result (review5 #3): only claim the

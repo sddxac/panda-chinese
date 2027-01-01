@@ -14,10 +14,11 @@ export type SelfRating = 'again' | 'close' | 'good' | 'skipped';
  * permission denial shows a clear message and the skip path, never
  * blocking progress.
  */
-export function RecordCompare({ sentence, lessonId, onDone }: {
+export function RecordCompare({ sentence, lessonId, onDone, onPlay }: {
   sentence: Sentence;
   lessonId: string;
   onDone?: (rating: SelfRating, recorded: boolean) => void;
+  onPlay?: (generation: number) => void;
 }) {
   const recordingId = `${lessonId}:${sentence.id}`;
   const recorderRef = useRef<Recorder>();
@@ -56,7 +57,7 @@ export function RecordCompare({ sentence, lessonId, onDone }: {
     <div class="record-compare">
       <div class="rc-row">
         <span class="rc-label">Original</span>
-        <PlayControls audioId={sentence.audioId} zh={sentence.zh} />
+        <PlayControls audioId={sentence.audioId} zh={sentence.zh} onPlay={onPlay} />
       </div>
       <div class="rc-row">
         <span class="rc-label">You</span>

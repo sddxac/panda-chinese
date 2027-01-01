@@ -51,6 +51,10 @@ export function ReviewPage({ onWord }: { onWord: (dictId: string) => void }) {
   // Synchronous re-entry lock (M3): set before any await, so a fast
   // double-tap cannot start a second rating for the same card.
   const rateLock = useRef(false);
+  // Generation of the clip started from this page (review6 #5):
+  // rating/unmount stops only that, never a newer clip another
+  // entry point (e.g. dictionary popup) started meanwhile.
+  const ownGen = useRef<number | null>(null);
   const requeues = useMemo(() => new Map<string, number>(), []);
 
   const load = async () => {
@@ -75,8 +79,8 @@ export function ReviewPage({ onWord }: { onWord: (dictId: string) => void }) {
       `Could not load your review queue (${String(e)}). Your data is still on this device.`));
   };
   useEffect(() => { loadWithError(); }, []);
-  // Leaving the review page stops its audio (review5 #5).
-  useEffect(() => () => player.stop(), []);
+  // Leaving the review page stops ITS audio (review5 #5, review6 #5).
+  useEffect(() => () => { player.stopGeneration(ownGen.current); }, []);
 
   const card = queue?.[0];
   const entry = card ? dictById.get(card.dictId) : undefined;
@@ -88,10 +92,10 @@ export function ReviewPage({ onWord }: { onWord: (dictId: string) => void }) {
 
   const rate = async (rating: RatingValue) => {
     if (!card || rateLock.current) return; // double-tap guard (M3)
-    // Stop this card's clip before moving on (review5 #5); stopIf
-    // only stops when the playing clip is still this card's, so a
-    // newer clip (e.g. from the dictionary popup) is never killed.
-    if (entry) player.stopIf(wordAudioId(entry, wordVoice), entry.hanzi);
+    // Stop this page's clip before moving on (review5 #5); bound to
+    // the generation this page started, so a newer clip (e.g. from
+    // the dictionary popup, even of the same word) is never killed.
+    player.stopGeneration(ownGen.current);
     rateLock.current = true;
     setSubmitting(true);
     setRateError('');
@@ -176,7 +180,8 @@ export function ReviewPage({ onWord }: { onWord: (dictId: string) => void }) {
             {card.skill === 'listening' && (
               <>
                 <div class="review-listen">
-                  <PlayControls audioId={wordAudioId(entry, wordVoice)} zh={entry.hanzi} />
+                  <PlayControls audioId={wordAudioId(entry, wordVoice)} zh={entry.hanzi}
+                    onPlay={(g) => { ownGen.current = g; }} />
                   <span class="muted small">Listen, then choose the meaning.</span>
                 </div>
                 <div class="options">

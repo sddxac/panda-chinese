@@ -38,6 +38,9 @@ export interface Mistake {
   kind: string; detailEn?: string;
   count: number; correctStreak: number; resolved: boolean;
   lastAt: string; resolvedAt?: string | null;
+  /** Idempotency marker for quiz-answer recording (review6 #2):
+   *  retrying the same attempt must not double-count. */
+  lastQuizAttemptId?: string | null;
 }
 
 export interface ReviewLogEntry {

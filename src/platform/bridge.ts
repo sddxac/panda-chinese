@@ -53,6 +53,9 @@ export interface BridgeCallbacks {
   __clipDone?: (ok: boolean, requestId: string) => void;
   /** Native clip actually started playing (mock-exam play counting). */
   __clipStarted?: (requestId: string) => void;
+  /** Native retune outcome: ok + the rate actually playing, so a
+   *  failed setClipRate rolls the UI back instead of diverging. */
+  __clipRateResult?: (ok: boolean, requestId: string, actualRate: number) => void;
   __recDone?: (ok: boolean, requestId: string, durationMs?: number) => void;
   __recError?: (requestId: string, reason: string) => void;
   /** Native recording actually started (M6: success is explicit). */

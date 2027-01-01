@@ -56,15 +56,17 @@ describe('review5 #4 native live rate change', () => {
   });
 });
 
-describe('review5 #5/#8 stopIf ownership + lifecycle callback', () => {
-  it('stopIf only stops the caller\'s own clip', async () => {
+describe('review5 #5/#8 stop ownership + lifecycle callback', () => {
+  // Ownership is by generation since review6 #5 (stopIf by audioId
+  // could stop a newer same-clip playback; see review6 tests).
+  it('stopGeneration only stops the caller\'s own clip', async () => {
     const p = new AudioPlayer(nativeDeps({
       playClip: () => {}, stopAudio: () => {},
     }));
-    await p.play({ audioId: 'aud-x', zh: '你好' });
-    expect(p.stopIf('aud-other', '别的')).toBe(false);
-    expect(p.state.status).toBe('playing'); // newer/other clip untouched
-    expect(p.stopIf('aud-x', '你好')).toBe(true);
+    const r = await p.play({ audioId: 'aud-x', zh: '你好' });
+    expect(p.stopGeneration(r.generation + 99)).toBe(false);
+    expect(p.state.status).toBe('playing'); // other clip untouched
+    expect(p.stopGeneration(r.generation)).toBe(true);
     expect(p.state.status).toBe('idle');
   });
 
@@ -220,8 +222,13 @@ describe('review5 #0/#1/#3 source guards', () => {
   });
 
   it('storage failures are surfaced, not swallowed', () => {
-    expect(app).toContain('setSettings(prev)'); // rollback
-    expect(app).toContain('Could not save that setting');
+    // Rollback lives in SettingsController since review6 #1
+    // (last-committed, serialised); App must route through it and
+    // never swallow a settings load failure again.
+    expect(app).toContain('SettingsController');
+    expect(app).not.toContain('getSettings().then(setSettings).catch(() => {})');
+    const ctl = readFileSync('src/app/settings-controller.ts', 'utf8');
+    expect(ctl).toContain('Could not save that setting');
     expect(lesson).toContain('Retry save');
     expect(lesson).not.toContain('putProgress(p as unknown as Record<string, unknown>).catch(() => {})');
     expect(review).toContain('Could not load your review queue');

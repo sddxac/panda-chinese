@@ -110,6 +110,13 @@ public class MainActivity extends Activity {
     // rate changes and lifecycle stops can be routed to exactly the
     // frontend generation that owns it (review5 #4/#8).
     private volatile String currentClipRequestId = null;
+    // Rate bookkeeping for the current clip (review6 #4): the rate
+    // actually applied, plus a pending rate requested while the
+    // player was still preparing (applied in onPrepared). Both are
+    // bound to currentClipRequestId and reset by stopPlayer().
+    private volatile float currentClipRate = 1f;
+    private volatile Float pendingClipRate = null;
+    private volatile boolean clipPrepared = false;
     private volatile String pendingPickRequestId = null;
     // Recording lifecycle (review M4-M6): pending permission request,
     // and the per-sentence recording currently being written (M5).
@@ -447,22 +454,58 @@ public class MainActivity extends Activity {
             // correct state there too.
             String stoppedId = currentClipRequestId;
             currentClipRequestId = null;
+            pendingClipRate = null;
+            clipPrepared = false;
+            currentClipRate = 1f;
             if (stoppedId != null) {
                 js("window.__clipDone && window.__clipDone(false," + q(stoppedId) + ")");
             }
         } else {
             currentClipRequestId = null;
+            pendingClipRate = null;
+            clipPrepared = false;
+            currentClipRate = 1f;
         }
+    }
+
+    /** Report a retune outcome to JS: ok + rate actually playing,
+     *  so a failure rolls the UI back (review6 #4). */
+    private void reportClipRate(boolean ok, String requestId, float actual) {
+        js("window.__clipRateResult && window.__clipRateResult("
+                + ok + "," + q(requestId) + "," + actual + ")");
     }
 
     /** Play a prepared MediaPlayer at rate (pitch preserved), report via __clipDone. */
     private void startPlayer(final float rate, final String requestId) {
         currentClipRequestId = requestId;
+        currentClipRate = rate;
+        pendingClipRate = null;
+        clipPrepared = false;
         final int gen = audioGen;
         player.setOnPreparedListener(mp -> {
-            try {
-                if (rate != 1f) mp.setPlaybackParams(mp.getPlaybackParams().setSpeed(rate));
-            } catch (Exception ignored) {}
+            clipPrepared = true;
+            // A setClipRate that arrived during prepare wins over
+            // the dispatch rate (review6 #4).
+            boolean hadPending = pendingClipRate != null;
+            float target = hadPending ? pendingClipRate : rate;
+            pendingClipRate = null;
+            if (target != 1f) {
+                try {
+                    mp.setPlaybackParams(mp.getPlaybackParams().setSpeed(target));
+                    currentClipRate = target;
+                    if (hadPending && gen == audioGen) {
+                        reportClipRate(true, requestId, target);
+                    }
+                } catch (Exception e) {
+                    currentClipRate = 1f;
+                    if (gen == audioGen) reportClipRate(false, requestId, 1f);
+                }
+            } else {
+                currentClipRate = 1f;
+                if (hadPending && gen == audioGen) {
+                    reportClipRate(true, requestId, 1f);
+                }
+            }
             mp.start();
             if (gen == audioGen) js("window.__clipStarted && window.__clipStarted(" + q(requestId) + ")");
         });
@@ -617,22 +660,32 @@ public class MainActivity extends Activity {
 
         @JavascriptInterface public void stopAudio() { ui.post(MainActivity.this::stopPlayer); }
 
-        /** Live speed change for the playing clip (review5 #4).
-         *  Bound to the clip's requestId; minSdk 24 so
-         *  setPlaybackParams (API 23+) is always available. */
+        /** Live speed change for the playing clip (review5 #4,
+         *  review6 #4). Bound to the clip's requestId; minSdk 24 so
+         *  setPlaybackParams (API 23+) is always available. During
+         *  prepare the rate is stored as pending for THIS requestId
+         *  and applied in onPrepared; the outcome is always
+         *  reported via __clipRateResult so JS never shows a speed
+         *  that is not actually playing. */
         @JavascriptInterface public void setClipRate(
                 final float rate, final String requestId) {
             final float r = Math.min(1.5f, Math.max(0.5f, rate));
             ui.post(() -> {
                 if (player == null || requestId == null
-                        || !requestId.equals(currentClipRequestId)) return;
+                        || !requestId.equals(currentClipRequestId)) {
+                    return; // stale owner: not our clip to retune
+                }
+                if (!clipPrepared) {
+                    pendingClipRate = r;
+                    return; // applied + reported in onPrepared
+                }
                 try {
                     player.setPlaybackParams(
                             player.getPlaybackParams().setSpeed(r));
-                } catch (Exception ignored) {
-                    // Player not prepared yet / already released: the
-                    // clip keeps its start rate; JS state was set from
-                    // the same toggle, next play uses the new rate.
+                    currentClipRate = r;
+                    reportClipRate(true, requestId, r);
+                } catch (Exception e) {
+                    reportClipRate(false, requestId, currentClipRate);
                 }
             });
         }

@@ -29,6 +29,7 @@ type Phase = 'list' | 'intro' | 'exam' | 'result';
 /** Play listening lines in sequence (dual voices), resolving when done. */
 async function playLines(
   lines: MockAudioLine[], token: number, tokenRef: { current: number },
+  genRef: { current: number | null },
   onStarted?: () => void,
 ) {
   for (const line of lines) {
@@ -50,11 +51,11 @@ async function playLines(
         if (s.generation !== generation || s.status === 'idle') done();
       });
       const timer = setTimeout(done, 30_000);
-      player.play({ audioId: line.audioId, zh: line.zh, onStarted })
-        .then((r) => {
-          generation = r.generation;
-          if (player.state.status === 'idle') done();
-        })
+      const started = player.start({ audioId: line.audioId, zh: line.zh, onStarted });
+      generation = started.generation;
+      genRef.current = generation;
+      started.result
+        .then(() => { if (player.state.status === 'idle') done(); })
         .catch(done);
     });
   }
@@ -80,6 +81,10 @@ export function MockExamPage() {
   const [result, setResult] = useState<MockResult | null>(null);
   const [historySaveFailed, setHistorySaveFailed] = useState(false);
   const playToken = useRef(0);
+  // Generation this exam started (review6 #5): exam stops never
+  // kill a clip another entry point started.
+  const ownGen = useRef<number | null>(null);
+  const stopOwn = () => player.stopGeneration(ownGen.current);
   const submittedRef = useRef(false);
 
   useEffect(() => {
@@ -89,7 +94,7 @@ export function MockExamPage() {
     getMeta(MOCK_HISTORY_KEY)
       .then((v) => setHistory(parseMockHistory(v) ?? []))
       .catch(() => {});
-    return () => { playToken.current += 1; player.stop(); };
+    return () => { playToken.current += 1; stopOwn(); };
   }, [loadAttempt]);
 
   // Exam-in-progress guard (Major 1): hardware back opens the quit
@@ -114,7 +119,7 @@ export function MockExamPage() {
     if (!paper || submittedRef.current) return;
     submittedRef.current = true;
     playToken.current += 1;
-    player.stop();
+    stopOwn();
     const r = scoreExam(paper, answers);
     setResult(r);
     setPhase('result');
@@ -150,7 +155,7 @@ export function MockExamPage() {
     if (secondsLeft(deadline, nowMs) > 0) return;
     if (section === 'listening') {
       playToken.current += 1;
-      player.stop();
+      stopOwn();
       setNotice('Listening time is up. Now the reading section — listening answers are locked.');
       startSection('reading', paper);
     } else {
@@ -297,7 +302,7 @@ export function MockExamPage() {
                   ))}
                   <button class="chip-btn" onClick={() => {
                     const token = ++playToken.current;
-                    void playLines(q.audio!, token, playToken);
+                    void playLines(q.audio!, token, playToken, ownGen);
                   }}>▶ Replay audio</button>
                 </div>
               )}
@@ -333,7 +338,7 @@ export function MockExamPage() {
 
   const goto = (i: number) => {
     playToken.current += 1;
-    player.stop();
+    stopOwn();
     setPlayingId(null);
     setIndex(Math.min(end - 1, Math.max(start, i)));
   };
@@ -360,7 +365,7 @@ export function MockExamPage() {
               // Count toward the 2-play limit only once playback
               // actually starts; a failed clip costs nothing.
               let counted = false;
-              void playLines(q.audio!, token, playToken, () => {
+              void playLines(q.audio!, token, playToken, ownGen, () => {
                 if (counted) return;
                 counted = true;
                 setPlays((prev) => ({ ...prev, [q.id]: (prev[q.id] ?? 0) + 1 }));
@@ -434,7 +439,7 @@ export function MockExamPage() {
           <div class="player-nav">
             <button class="ghost-btn" onClick={() => setConfirm(null)}>Keep listening</button>
             <button class="primary-btn" onClick={() => {
-              playToken.current += 1; player.stop(); setPlayingId(null);
+              playToken.current += 1; stopOwn(); setPlayingId(null);
               setNotice('');
               startSection('reading', paper);
             }}>Start reading</button>
@@ -459,7 +464,7 @@ export function MockExamPage() {
           <div class="player-nav">
             <button class="ghost-btn" onClick={() => setConfirm(null)}>Stay</button>
             <button class="primary-btn" onClick={() => {
-              playToken.current += 1; player.stop();
+              playToken.current += 1; stopOwn();
               setConfirm(null); setPhase('list'); setPaper(null);
             }}>Quit exam</button>
           </div>

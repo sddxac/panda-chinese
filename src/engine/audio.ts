@@ -71,6 +71,9 @@ export class AudioPlayer {
   private element: AudioLike | null = null;
   private manifestPromise: Promise<Record<string, { file: string }>> | null = null;
   private last: PlayRequest | null = null;
+  /** Rate the current clip is actually playing at (native-confirmed
+   *  when the bridge reports; dispatch rate otherwise). */
+  private appliedRate = 1;
   private startedCallbacks = new Map<number, () => void>();
 
   constructor(private deps: AudioDeps = defaultDeps()) {
@@ -79,6 +82,22 @@ export class AudioPlayer {
     w.__clipDone = (ok, requestId) => {
       prev?.(ok, requestId);
       if (requestId === `clip-${this.state.generation}`) this.finish(this.state.generation);
+    };
+    const prevRate = w.__clipRateResult;
+    w.__clipRateResult = (ok, requestId, actualRate) => {
+      prevRate?.(ok, requestId, actualRate);
+      // Native retune outcome (review6 #4): on failure the UI must
+      // fall back to the rate actually playing, not keep showing
+      // the requested one. Only the owning generation is touched.
+      if (requestId !== `clip-${this.state.generation}`) return;
+      if (typeof actualRate === 'number' && actualRate > 0) {
+        this.appliedRate = clampRate(actualRate);
+      }
+      if (!ok && this.state.status === 'playing') {
+        this.state.rate = this.appliedRate;
+        if (this.last) this.last.rate = this.appliedRate;
+        this.emit();
+      }
     };
     const prevStarted = w.__clipStarted;
     w.__clipStarted = (requestId) => {
@@ -101,7 +120,13 @@ export class AudioPlayer {
     return this.manifestPromise;
   }
 
-  async play(req: PlayRequest): Promise<PlayResult> {
+  /**
+   * Start a clip and return its generation SYNCHRONOUSLY (review6
+   * #5): the caller owns exactly this generation and can stop it
+   * via stopGeneration() even while the manifest/native prepare is
+   * still pending. play() is the fire-and-forget wrapper.
+   */
+  start(req: PlayRequest): { generation: number; result: Promise<PlayResult> } {
     const rate = clampRate(req.rate ?? this.state.rate ?? 1);
     // Only the current clip's started-callback matters: drop any
     // leftovers from clips stopped/superseded before they started,
@@ -110,9 +135,17 @@ export class AudioPlayer {
     this.stopInternal();
     const generation = this.state.generation + 1;
     this.last = { audioId: req.audioId, zh: req.zh, rate }; // onStarted is per-play, never replayed
+    this.appliedRate = rate;
     this.state = { status: 'playing', audioId: req.audioId ?? null, zh: req.zh, rate, mode: null, generation };
     this.emit();
+    return { generation, result: this.dispatch(req, generation) };
+  }
 
+  async play(req: PlayRequest): Promise<PlayResult> {
+    return this.start(req).result;
+  }
+
+  private async dispatch(req: PlayRequest, generation: number): Promise<PlayResult> {
     let started = false;
     const fireStarted = () => {
       if (started || !isCurrent(this.state, generation)) return;
@@ -122,6 +155,12 @@ export class AudioPlayer {
     };
     const entry = req.audioId ? (await this.manifest())[req.audioId] : undefined;
     if (!isCurrent(this.state, generation)) return { mode: 'unavailable', generation };
+    // Latest target rate for THIS generation (review6 #4): a 0.75x
+    // toggle during the manifest wait updated state.rate; dispatch
+    // must use that, not the rate captured before the await.
+    const rate = clampRate(this.state.rate);
+    this.appliedRate = rate;
+    if (this.last) this.last.rate = rate;
 
     if (entry?.file && this.deps.bridge?.playClip) {
       this.state.mode = 'native'; this.emit();
@@ -186,16 +225,24 @@ export class AudioPlayer {
    *  Native (review5 #4): the bridge retunes the live MediaPlayer
    *  for THIS generation; without that bridge method, replay the
    *  clip at the new rate so UI and actual speed never diverge. */
-  async setRate(rate: number): Promise<void> {
+  async setRate(rate: number, generation?: number): Promise<void> {
+    // A stale owner must not retune a newer clip (review6 #5).
+    if (generation !== undefined && generation !== this.state.generation) return;
     const r = clampRate(rate);
     this.state.rate = r;
     if (this.last) this.last.rate = r;
-    if (this.state.status === 'playing' && this.element) {
+    if (this.state.status !== 'playing') { this.emit(); return; }
+    if (this.element) {
       this.element.playbackRate = r;
+      this.appliedRate = r;
       this.element.preservesPitch = true;
       this.emit();
-    } else if (this.state.status === 'playing' && this.state.mode === 'native') {
+    } else if (this.state.mode === 'native') {
       if (this.deps.bridge?.setClipRate) {
+        // Optimistic UI; native reports __clipRateResult and a
+        // failure rolls state.rate back to the applied rate. While
+        // the clip is still preparing, native stores the pending
+        // rate by requestId and applies it in onPrepared.
         this.deps.bridge.setClipRate(r, `clip-${this.state.generation}`);
         this.emit();
       } else if (this.last) {
@@ -203,9 +250,12 @@ export class AudioPlayer {
       } else {
         this.emit();
       }
-    } else if (this.state.status === 'playing' && this.state.mode === 'temporary' && this.last) {
+    } else if (this.state.mode === 'temporary' && this.last) {
       await this.play({ ...this.last, rate: r });
     } else {
+      // Still preparing (manifest await, mode === null): state.rate
+      // IS the pending target; dispatch() reads it when it sends
+      // the clip (review6 #4).
       this.emit();
     }
   }
@@ -225,16 +275,18 @@ export class AudioPlayer {
     try { this.deps.bridge?.stopAudio?.(); } catch { /* ignore */ }
   }
 
-  /** Stop only if the currently playing clip is the caller's own
-   *  (review5 #5): a page/popup leaving must not kill a newer clip
-   *  another component just started. Matches by audioId when given,
-   *  else by spoken text. Returns whether it stopped anything. */
-  stopIf(audioId?: string | null, zh?: string): boolean {
+  /**
+   * Stop only the caller's OWN playback generation (review6 #5).
+   * The previous stopIf(audioId) matched by resource id, so an old
+   * owner cleaning up could stop a newer playback of the same clip
+   * started by another entry point. Generation identity (from
+   * start()) is the only ownership proof. Returns whether it
+   * stopped anything.
+   */
+  stopGeneration(generation: number | null | undefined): boolean {
+    if (generation == null) return false;
     if (this.state.status !== 'playing') return false;
-    const mine = audioId
-      ? this.state.audioId === audioId
-      : zh !== undefined && this.state.zh === zh;
-    if (!mine) return false;
+    if (this.state.generation !== generation) return false;
     this.stop();
     return true;
   }

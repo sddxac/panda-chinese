@@ -187,12 +187,12 @@ export async function ensureWritingCardsForChar(
  * Released as soon as the transaction settles, so legitimately
  * re-rating the same card later in the session still works.
  */
-const ratingInFlight = new Map<string, Promise<FsrsCard>>();
-export function withRatingLock(
-  cardId: string, run: () => Promise<FsrsCard>,
-): Promise<FsrsCard> {
+const ratingInFlight = new Map<string, Promise<unknown>>();
+export function withRatingLock<T>(
+  cardId: string, run: () => Promise<T>,
+): Promise<T> {
   const existing = ratingInFlight.get(cardId);
-  if (existing) return existing;
+  if (existing) return existing as Promise<T>;
   const p = run().finally(() => {
     if (ratingInFlight.get(cardId) === p) ratingInFlight.delete(cardId);
   });

@@ -2,10 +2,12 @@ import { getDb } from '../data/db';
 import { getMistakesByDict, putMistake } from '../data/repositories';
 import type { FsrsCard, Mistake, ReviewLogEntry, Skill } from '../data/types';
 import {
-  applyRating, earliestKnownStudy, ensureCardsForWord, rateAndLog,
-  withRatingLock, type RatingValue,
+  applyRating, earliestKnownStudy, newCard, withRatingLock,
+  type RatingValue,
 } from './fsrs';
-import { cardIdFor } from './fsrs-queue';
+import { cardIdFor, skillsForNewWord } from './fsrs-queue';
+import { dictById } from '../data/content';
+import { DEFAULT_SETTINGS } from '../data/types';
 
 /**
  * Mistake book linkage (M1.3): the mistake book tracks WHAT was wrong,
@@ -78,24 +80,108 @@ export async function recordCorrect(
  * Quiz/listening answer hook used by LessonPlayer.
  * Wrong: mistake book + matching card rated Again.
  * Correct: advances the mistake-book streak (2 in a row = resolved).
+ *
+ * Review6 #2: ONE IndexedDB transaction (mistakes + cards +
+ * reviewLog + settings read), so a storage failure can no longer
+ * leave the mistake counted but the card unrated (or vice versa),
+ * and an `attemptId` idempotency marker on the mistake row makes
+ * UI retries safe: re-recording the same attempt is a no-op
+ * instead of double-counting the mistake / streak / Again rating.
+ * Callers that retry MUST pass the same attemptId; without one a
+ * fresh id is generated (single-shot callers keep old behaviour).
  */
 export async function recordQuizAnswer(
   dictId: string, correct: boolean,
-  opts: { kind: string; lessonId?: string | null; now?: Date },
+  opts: { kind: string; lessonId?: string | null; now?: Date; attemptId?: string },
 ): Promise<void> {
   const now = opts.now ?? new Date();
-  if (correct) {
-    await recordCorrect(dictId, now);
-    return;
-  }
-  await recordWrong(dictId, { ...opts, now });
-  await ensureCardsForWord(dictId, { source: 'mistake', now });
+  const attemptId = opts.attemptId
+    ?? `quiz-${now.getTime()}-${Math.random().toString(36).slice(2, 10)}`;
   const skill = skillForKind(opts.kind);
-  // Writing cards are never auto-created; a writing mistake without a
-  // writing card still lands in the mistake book, just no Again rating.
-  try {
-    await rateAndLog(cardIdFor(dictId, skill), 1, { now, source: 'quiz' });
-  } catch { /* card does not exist (writing) — mistake book already updated */ }
+  // Serialise with review ratings of the same card (rating lock),
+  // so a quiz Again cannot race a review rating of that card.
+  await withRatingLock(cardIdFor(dictId, skill), async () => {
+    const db = await getDb();
+    const tx = db.transaction(
+      ['mistakes', 'cards', 'reviewLog', 'settings'], 'readwrite');
+    try {
+      const rows = await tx.objectStore('mistakes')
+        .index('dictId').getAll(dictId) as Mistake[];
+      const existing = rows.find((m) => m.mistakeId === `m-${dictId}`)
+        ?? rows.sort((a, b) => b.lastAt.localeCompare(a.lastAt))[0];
+      if (existing?.lastQuizAttemptId === attemptId) {
+        await tx.done; // already recorded: retry is a no-op
+        return;
+      }
+      if (correct) {
+        if (existing && !existing.resolved) {
+          const correctStreak = existing.correctStreak + 1;
+          const resolved = correctStreak >= 2;
+          await tx.objectStore('mistakes').put({
+            ...existing, mistakeId: `m-${dictId}`, correctStreak,
+            resolved, lastAt: now.toISOString(),
+            resolvedAt: resolved ? now.toISOString() : null,
+            lastQuizAttemptId: attemptId,
+          } satisfies Mistake);
+        }
+        // Never missed / already resolved: nothing to record, and a
+        // retry recomputes the same nothing -- idempotent by shape.
+        await tx.done;
+        return;
+      }
+      // Wrong: mistake book first (same transaction).
+      await tx.objectStore('mistakes').put({
+        mistakeId: `m-${dictId}`, dictId,
+        lessonId: opts.lessonId ?? existing?.lessonId ?? null,
+        kind: opts.kind,
+        count: (existing?.count ?? 0) + 1,
+        correctStreak: 0, resolved: false,
+        lastAt: now.toISOString(), resolvedAt: null,
+        lastQuizAttemptId: attemptId,
+      } satisfies Mistake);
+      // Create the word's cards if missing (source=mistake), reading
+      // settings inside the transaction. Writing cards are never
+      // auto-created unless reinforcement is on.
+      const entry = dictById.get(dictId);
+      if (entry) {
+        const row = await tx.objectStore('settings').get('app') as
+          { value?: Partial<typeof DEFAULT_SETTINGS> } | undefined;
+        const settings = { ...DEFAULT_SETTINGS, ...(row?.value ?? {}) };
+        const skills = skillsForNewWord(entry.characters, {
+          writingReinforcement: settings.writingReinforcement,
+        });
+        for (const sk of skills) {
+          const cid = cardIdFor(dictId, sk);
+          if (!(await tx.objectStore('cards').get(cid))) {
+            await tx.objectStore('cards').put(
+              newCard(dictId, sk, 'mistake', entry.introducedIn ?? null, now));
+          }
+        }
+      }
+      // Rate the matching skill card Again. A writing mistake with
+      // no writing card still lands in the mistake book, just with
+      // no Again rating (previous behaviour, now explicit).
+      const cardId = cardIdFor(dictId, skill);
+      const card = await tx.objectStore('cards').get(cardId) as FsrsCard | undefined;
+      if (card) {
+        const priorLog = card.firstReviewedAt ? []
+          : await tx.objectStore('reviewLog').index('cardId').getAll(cardId) as ReviewLogEntry[];
+        const updated = applyRating(card, 1, now, earliestKnownStudy(card, priorLog));
+        await tx.objectStore('cards').put(updated);
+        await tx.objectStore('reviewLog').add({
+          cardId, dictId, skill, rating: 1,
+          stateBefore: card.state, reviewedAt: now.toISOString(),
+          dueAfter: updated.due, source: 'quiz',
+        } satisfies ReviewLogEntry);
+      }
+      await tx.done;
+    } catch (e) {
+      // Roll the whole attempt back so a retry starts clean.
+      try { tx.abort(); } catch { /* already finished */ }
+      await tx.done.catch(() => {});
+      throw e;
+    }
+  });
 }
 
 /**

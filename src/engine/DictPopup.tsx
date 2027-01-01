@@ -24,17 +24,12 @@ export function DictPopup({ dictId, onClose, wordVoice }: Props) {
     getSettings().then((s) => setFetchedVoice(s.wordVoice)).catch(() => {});
   }, [wordVoice]);
   const voice = wordVoice ?? fetchedVoice;
-  // Generation at open time: only a clip started while this popup is
-  // open is ours to stop on close (review5 #5) -- a clip the page
-  // underneath was already playing keeps playing.
-  const openedAtGen = useRef(player.state.generation);
-  const voiceRef = useRef(voice); voiceRef.current = voice;
-  const stopOwnAudio = () => {
-    if (!entry) return;
-    if (player.state.generation !== openedAtGen.current) {
-      player.stopIf(wordAudioId(entry, voiceRef.current), entry.hanzi);
-    }
-  };
+  // Generation this popup started (review6 #5): close/unmount
+  // stops exactly that clip. A clip the page underneath was
+  // playing -- or a newer same-word clip from elsewhere -- keeps
+  // playing; resource-id matching could not tell them apart.
+  const ownGen = useRef<number | null>(null);
+  const stopOwnAudio = () => { player.stopGeneration(ownGen.current); };
   const close = () => { stopOwnAudio(); onClose(); };
   useEffect(() => () => stopOwnAudio(), []);
   useEffect(() => {
@@ -52,7 +47,8 @@ export function DictPopup({ dictId, onClose, wordVoice }: Props) {
         <div class="dict-head">
           <span class="dict-hanzi">{entry.hanzi}</span>
           <span class="dict-pinyin">{entry.pinyin}</span>
-          <PlayControls audioId={wordAudioId(entry, voice)} zh={entry.hanzi} compact />
+          <PlayControls audioId={wordAudioId(entry, voice)} zh={entry.hanzi} compact
+            onPlay={(g) => { ownGen.current = g; }} />
         </div>
         <div class="dict-senses">{entry.senses.join('; ')}</div>
         <div class="muted small">

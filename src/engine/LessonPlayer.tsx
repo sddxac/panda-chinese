@@ -1,4 +1,4 @@
-import { useEffect, useState } from 'preact/hooks';
+import { useEffect, useRef, useState } from 'preact/hooks';
 import { dictById, loadLesson } from '../data/content';
 import { getProgress, putProgress } from '../data/repositories';
 import { ensureLessonCards, ensureWritingCardsForChar } from './fsrs';
@@ -21,20 +21,34 @@ interface Props {
 }
 
 
-function QuizItems({ items, lessonId, settings, onWord }: {
+function QuizItems({ items, lessonId, settings, onWord, onPlay }: {
   items: QuizItem[]; lessonId: string; settings: Settings; onWord: (id: string) => void;
+  onPlay?: (generation: number) => void;
 }) {
   const [picked, setPicked] = useState<Record<string, string>>({});
+  // Answer-recording failures are explicit + retryable (review6 #2):
+  // the attemptId is stable per pick, and recordQuizAnswer is
+  // idempotent on it, so Retry can never double-count.
+  const [saveFailed, setSaveFailed] = useState<Record<string, boolean>>({});
+  const attempts = useState(() => new Map<string, string>())[0];
+  const record = (item: QuizItem, opt: string) => {
+    if (!item.dictId) return;
+    let attemptId = attempts.get(item.id);
+    if (!attemptId) {
+      attemptId = `quiz-${lessonId}-${item.id}-${Date.now()}`;
+      attempts.set(item.id, attemptId);
+    }
+    recordQuizAnswer(item.dictId, opt === item.answer, {
+      kind: item.kind, lessonId, attemptId,
+    }).then(() => setSaveFailed((f) => ({ ...f, [item.id]: false })))
+      .catch(() => setSaveFailed((f) => ({ ...f, [item.id]: true })));
+  };
   const choose = (item: QuizItem, opt: string) => {
     if (picked[item.id]) return;
     setPicked({ ...picked, [item.id]: opt });
-    if (item.dictId) {
-      // Wrong: mistake book + matching card Again. Correct: advances
-      // the mistake-book streak (2 in a row = 已攻克).
-      recordQuizAnswer(item.dictId, opt === item.answer, {
-        kind: item.kind, lessonId,
-      }).catch(() => {});
-    }
+    // Wrong: mistake book + matching card Again. Correct: advances
+    // the mistake-book streak (2 in a row = 已攻克).
+    record(item, opt);
   };
   return (
     <div>
@@ -45,7 +59,7 @@ function QuizItems({ items, lessonId, settings, onWord }: {
             {item.sentence && item.kind !== 'dictation' && (
               <TokenText sentence={item.sentence} pinyinMode={settings.pinyinMode} onWord={onWord} showEnglish={false} />
             )}
-            {item.sentence && <PlayControls audioId={item.sentence.audioId} zh={item.sentence.zh} compact />}
+            {item.sentence && <PlayControls audioId={item.sentence.audioId} zh={item.sentence.zh} compact onPlay={onPlay} />}
             <p class="quiz-prompt">{item.promptEn}</p>
             <div class="options">
               {(item.options ?? []).map((opt) => (
@@ -60,6 +74,12 @@ function QuizItems({ items, lessonId, settings, onWord }: {
                 {item.explainEn ? ` ${item.explainEn}` : ''}
               </p>
             )}
+            {done && saveFailed[item.id] && (
+              <p class="feedback bad" role="alert">
+                This answer could not be saved — storage may be full.{' '}
+                <button class="chip-btn" onClick={() => record(item, done)}>Retry save</button>
+              </p>
+            )}
           </div>
         );
       })}
@@ -67,10 +87,11 @@ function QuizItems({ items, lessonId, settings, onWord }: {
   );
 }
 
-function BlockView({ block, lesson, settings, onWord, progress, onProgress }: {
+function BlockView({ block, lesson, settings, onWord, progress, onProgress, onPlay }: {
   block: Block; lesson: Lesson; settings: Settings; onWord: (id: string) => void;
   progress: LessonProgress;
   onProgress: (patch: Partial<LessonProgress>) => void;
+  onPlay?: (generation: number) => void;
 }) {
   switch (block.type) {
     case 'dialogue':
@@ -81,7 +102,7 @@ function BlockView({ block, lesson, settings, onWord, progress, onProgress }: {
             <div class={`bubble ${s.speaker === 'Anna' ? 'me' : ''}`} key={s.id}>
               {s.speaker && <div class="speaker">{s.speaker}</div>}
               <TokenText sentence={s} pinyinMode={settings.pinyinMode} onWord={onWord} />
-              <PlayControls audioId={s.audioId} zh={s.zh} compact />
+              <PlayControls audioId={s.audioId} zh={s.zh} compact onPlay={onPlay} />
             </div>
           ))}
           <p class="muted small">Tap any word to look it up and save it to review.</p>
@@ -118,24 +139,24 @@ function BlockView({ block, lesson, settings, onWord, progress, onProgress }: {
           {(block.examples ?? []).map((s) => (
             <div class="example" key={s.id}>
               <TokenText sentence={s} pinyinMode={settings.pinyinMode} onWord={onWord} />
-              <PlayControls audioId={s.audioId} zh={s.zh} compact />
+              <PlayControls audioId={s.audioId} zh={s.zh} compact onPlay={onPlay} />
             </div>
           ))}
-          {block.items && <QuizItems items={block.items} lessonId={lesson.lessonId} settings={settings} onWord={onWord} />}
+          {block.items && <QuizItems items={block.items} lessonId={lesson.lessonId} settings={settings} onWord={onWord} onPlay={onPlay} />}
         </div>
       );
     case 'listening':
     case 'quiz':
-      return <QuizItems items={block.items ?? []} lessonId={lesson.lessonId} settings={settings} onWord={onWord} />;
+      return <QuizItems items={block.items ?? []} lessonId={lesson.lessonId} settings={settings} onWord={onWord} onPlay={onPlay} />;
     case 'roleplay':
       return (
-        <RoleplayBlock block={block} lesson={lesson} settings={settings} onWord={onWord}
+        <RoleplayBlock block={block} lesson={lesson} settings={settings} onWord={onWord} onPlay={onPlay}
           saved={progress.roleplay?.[block.id] as RoleplayState | undefined}
           onSave={(st) => onProgress({ roleplay: { ...(progress.roleplay ?? {}), [block.id]: st } })} />
       );
     case 'speaking':
       return (
-        <SpeakingBlock block={block} lesson={lesson} settings={settings} onWord={onWord}
+        <SpeakingBlock block={block} lesson={lesson} settings={settings} onWord={onWord} onPlay={onPlay}
           ratings={(progress.speaking ?? {}) as Record<string, SelfRating>}
           onRate={(sid, r) => onProgress({ speaking: { ...(progress.speaking ?? {}), [sid]: r } })} />
       );
@@ -143,17 +164,8 @@ function BlockView({ block, lesson, settings, onWord, progress, onProgress }: {
         For now, play each dialogue line and repeat out loud.</p>;
     case 'writing':
       return (
-        <WritingBlock charIds={block.charIds ?? []} haptics={settings.haptics}
-          onTraced={(char, mode, errors) => {
-            onProgress({
-              writing: {
-                ...(progress.writing ?? {}),
-                [char]: { mode, errors, completedAt: new Date().toISOString() },
-              },
-            });
-            // Only now (actual tracing done) does a writing card exist.
-            ensureWritingCardsForChar(char, lesson.newWordIds).catch(() => {});
-          }} />
+        <WritingSection block={block} lesson={lesson} settings={settings}
+          progress={progress} onProgress={onProgress} />
       );
     case 'reading':
       return (
@@ -166,12 +178,54 @@ function BlockView({ block, lesson, settings, onWord, progress, onProgress }: {
   }
 }
 
+/** Writing block + writing-card creation with explicit failure
+ *  (review6 #2): ensureWritingCardsForChar is idempotent (creates
+ *  only missing cards), so Retry is always safe. */
+function WritingSection({ block, lesson, settings, progress, onProgress }: {
+  block: Block; lesson: Lesson; settings: Settings;
+  progress: LessonProgress;
+  onProgress: (patch: Partial<LessonProgress>) => void;
+}) {
+  const [failedChars, setFailedChars] = useState<string[]>([]);
+  const ensure = (char: string) => {
+    ensureWritingCardsForChar(char, lesson.newWordIds)
+      .then(() => setFailedChars((f) => f.filter((c) => c !== char)))
+      .catch(() => setFailedChars((f) => (f.includes(char) ? f : [...f, char])));
+  };
+  return (
+    <div>
+      <WritingBlock charIds={block.charIds ?? []} haptics={settings.haptics}
+        onTraced={(char, mode, errors) => {
+          onProgress({
+            writing: {
+              ...(progress.writing ?? {}),
+              [char]: { mode, errors, completedAt: new Date().toISOString() },
+            },
+          });
+          // Only now (actual tracing done) does a writing card exist.
+          ensure(char);
+        }} />
+      {failedChars.map((char) => (
+        <p class="feedback bad" role="alert" key={char}>
+          The writing card for {char} could not be saved — storage may be full.{' '}
+          <button class="chip-btn" onClick={() => ensure(char)}>Retry save</button>
+        </p>
+      ))}
+    </div>
+  );
+}
+
 export function LessonPlayer({ lessonId, settings, onWord, onExit }: Props) {
   const [lesson, setLesson] = useState<Lesson | null>(null);
   const [progress, setProgress] = useState<LessonProgress | null>(null);
   const [index, setIndex] = useState(0);
   const [error, setError] = useState('');
   const [saveError, setSaveError] = useState('');
+  const [advancing, setAdvancing] = useState(false);
+  // Generation started inside this lesson (review6 #5): leaving /
+  // advancing stops only that, never a dictionary-popup clip.
+  const ownGen = useRef<number | null>(null);
+  const trackPlay = (g: number) => { ownGen.current = g; };
 
   useEffect(() => {
     let alive = true;
@@ -185,7 +239,7 @@ export function LessonPlayer({ lessonId, settings, onWord, onExit }: Props) {
         setIndex(resumeBlockIndex(l, p));
       } catch (e) { if (alive) setError(String(e)); }
     })();
-    return () => { alive = false; player.stop(); };
+    return () => { alive = false; player.stopGeneration(ownGen.current); };
   }, [lessonId]);
 
   if (error) return <div class="card"><p>Could not load lesson. {error}</p></div>;
@@ -210,11 +264,23 @@ export function LessonPlayer({ lessonId, settings, onWord, onExit }: Props) {
   };
   const isLast = index === lesson.blocks.length - 1;
   const next = async () => {
-    player.stop();
+    if (advancing) return;
+    setAdvancing(true);
+    try {
+    player.stopGeneration(ownGen.current);
     // Finishing the vocab block introduces the lesson's new words into
     // FSRS (meaning/listening/pinyin-tone; writing only per settings).
+    // Awaited (review6 #2): if card creation fails we stay on this
+    // step instead of silently completing it without review cards;
+    // Continue retries (ensureLessonCards is idempotent).
     if (block.type === 'vocab' && lesson.newWordIds.length) {
-      ensureLessonCards(lesson.newWordIds).catch(() => {});
+      try {
+        await ensureLessonCards(lesson.newWordIds);
+      } catch {
+        setSaveError('Review cards for the new words could not be created — '
+          + 'storage may be full. Tap Continue to retry.');
+        return;
+      }
     }
     const p = completeBlock(lesson, progress, index);
     try {
@@ -230,6 +296,7 @@ export function LessonPlayer({ lessonId, settings, onWord, onExit }: Props) {
     setProgress(p);
     if (isLast) onExit();
     else setIndex(index + 1);
+    } finally { setAdvancing(false); }
   };
 
   return (
@@ -246,7 +313,7 @@ export function LessonPlayer({ lessonId, settings, onWord, onExit }: Props) {
       </div>
       <div class="card">
         {block.titleEn && <h3 class="block-title">{block.titleEn}</h3>}
-        <BlockView block={block} lesson={lesson} settings={settings} onWord={onWord} progress={progress} onProgress={patchProgress} />
+        <BlockView block={block} lesson={lesson} settings={settings} onWord={onWord} progress={progress} onProgress={patchProgress} onPlay={trackPlay} />
         {lesson.cultureNote && block.type === 'dialogue' && (
           <aside class="culture-note">
             <span class="culture-note-label">Culture note</span>
@@ -260,8 +327,8 @@ export function LessonPlayer({ lessonId, settings, onWord, onExit }: Props) {
         </p>
       )}
       <div class="player-nav">
-        <button class="ghost-btn" disabled={index === 0} onClick={() => { player.stop(); setIndex(index - 1); }}>Back</button>
-        <button class="primary-btn" onClick={next}>{isLast ? 'Finish lesson ✓' : 'Continue →'}</button>
+        <button class="ghost-btn" disabled={index === 0} onClick={() => { player.stopGeneration(ownGen.current); setIndex(index - 1); }}>Back</button>
+        <button class="primary-btn" disabled={advancing} onClick={next}>{isLast ? 'Finish lesson ✓' : 'Continue →'}</button>
       </div>
     </div>
   );

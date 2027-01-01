@@ -20,11 +20,12 @@ export function speakingSentences(lesson: Lesson, block: Block): Sentence[] {
     .map((id) => byId.get(id)).filter((s): s is Sentence => !!s);
 }
 
-export function SpeakingBlock({ block, lesson, settings, onWord, ratings, onRate }: {
+export function SpeakingBlock({ block, lesson, settings, onWord, ratings, onRate, onPlay }: {
   block: Block; lesson: Lesson; settings: Settings;
   onWord: (id: string) => void;
   ratings: Record<string, SelfRating>;
   onRate: (sentenceId: string, rating: SelfRating) => void;
+  onPlay?: (generation: number) => void;
 }) {
   const sentences = speakingSentences(lesson, block);
   return (
@@ -35,7 +36,7 @@ export function SpeakingBlock({ block, lesson, settings, onWord, ratings, onRate
         <div class="bubble" key={s.id}>
           {s.speaker && <div class="speaker">{s.speaker}</div>}
           <TokenText sentence={s} pinyinMode={settings.pinyinMode} onWord={onWord} />
-          <RecordCompare sentence={s} lessonId={lesson.lessonId}
+          <RecordCompare sentence={s} lessonId={lesson.lessonId} onPlay={onPlay}
             onDone={(r) => onRate(s.id, r)} />
           {ratings[s.id] && <p class="muted small">Last rating: {ratings[s.id]}</p>}
         </div>
@@ -44,11 +45,12 @@ export function SpeakingBlock({ block, lesson, settings, onWord, ratings, onRate
   );
 }
 
-export function RoleplayBlock({ block, lesson, settings, onWord, saved, onSave }: {
+export function RoleplayBlock({ block, lesson, settings, onWord, saved, onSave, onPlay }: {
   block: Block; lesson: Lesson; settings: Settings;
   onWord: (id: string) => void;
   saved?: RoleplayState;
   onSave: (state: RoleplayState) => void;
+  onPlay?: (generation: number) => void;
 }) {
   const [state, setState] = useState<RoleplayState>(() => saved ?? initRoleplay(block));
   const node = currentNode(block, state);
@@ -57,7 +59,7 @@ export function RoleplayBlock({ block, lesson, settings, onWord, saved, onSave }
   // Auto-play each NPC line once when it appears (replay/0.75x remain).
   useEffect(() => {
     if (state.phase === 'npc' && node?.sentence) {
-      void player.play({ audioId: node.sentence.audioId, zh: node.sentence.zh, rate: 1 });
+      onPlay?.(player.start({ audioId: node.sentence.audioId, zh: node.sentence.zh, rate: 1 }).generation);
     }
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [state.nodeId, state.phase]);
@@ -83,7 +85,7 @@ export function RoleplayBlock({ block, lesson, settings, onWord, saved, onSave }
         <div class="bubble">
           <div class="speaker">{node.sentence.speaker ?? 'Partner'}</div>
           <TokenText sentence={node.sentence} pinyinMode={settings.pinyinMode} onWord={onWord} />
-          <PlayControls audioId={node.sentence.audioId} zh={node.sentence.zh} />
+          <PlayControls audioId={node.sentence.audioId} zh={node.sentence.zh} onPlay={onPlay} />
           <div class="rc-row">
             <button class="primary-btn" onClick={() => update(advanceFromNpc(block, state))}>
               Your turn →</button>
@@ -114,7 +116,7 @@ export function RoleplayBlock({ block, lesson, settings, onWord, saved, onSave }
           <TokenText sentence={shadow} pinyinMode={settings.pinyinMode} onWord={onWord} />
           {state.feedbackEn && <p class="feedback ok">✓ {state.feedbackEn}</p>}
           <p class="muted small">Now say it yourself — record and compare, or skip.</p>
-          <RecordCompare sentence={shadow} lessonId={lesson.lessonId}
+          <RecordCompare sentence={shadow} lessonId={lesson.lessonId} onPlay={onPlay}
             onDone={(rating, recorded) =>
               update(finishShadow(block, state, recorded && rating !== 'skipped'))} />
         </div>
