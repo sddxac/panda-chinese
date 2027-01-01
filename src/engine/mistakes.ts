@@ -2,7 +2,7 @@ import { getDb } from '../data/db';
 import { getMistakesByDict, putMistake } from '../data/repositories';
 import type { FsrsCard, Mistake, ReviewLogEntry, Skill } from '../data/types';
 import {
-  applyRating, earliestKnownStudy, newCard, withRatingLock,
+  applyRating, dictIdOfCard, earliestKnownStudy, newCard, withRatingLock,
   type RatingValue,
 } from './fsrs';
 import { cardIdFor, skillsForNewWord } from './fsrs-queue';
@@ -35,10 +35,13 @@ async function loadMistake(dictId: string): Promise<Mistake | undefined> {
     ?? rows.sort((a, b) => b.lastAt.localeCompare(a.lastAt))[0];
 }
 
-export async function recordWrong(
+export function recordWrong(
   dictId: string,
   opts: { kind: string; lessonId?: string | null; now?: Date },
 ): Promise<Mistake> {
+  // Per-word queue (review7 #1 audit): the mistake row is shared
+  // with quiz/review writes of the same word.
+  return withRatingLock(dictId, async () => {
   const now = opts.now ?? new Date();
   const existing = await loadMistake(dictId);
   const mistake: Mistake = {
@@ -54,12 +57,14 @@ export async function recordWrong(
   };
   await putMistake(mistake as unknown as Record<string, unknown>);
   return mistake;
+  });
 }
 
 /** Returns the updated mistake, or undefined if the word was never missed. */
-export async function recordCorrect(
+export function recordCorrect(
   dictId: string, now: Date = new Date(),
 ): Promise<Mistake | undefined> {
+  return withRatingLock(dictId, async () => {
   const existing = await loadMistake(dictId);
   if (!existing || existing.resolved) return existing;
   const correctStreak = existing.correctStreak + 1;
@@ -74,6 +79,7 @@ export async function recordCorrect(
   };
   await putMistake(mistake as unknown as Record<string, unknown>);
   return mistake;
+  });
 }
 
 /**
@@ -100,7 +106,7 @@ export async function recordQuizAnswer(
   const skill = skillForKind(opts.kind);
   // Serialise with review ratings of the same card (rating lock),
   // so a quiz Again cannot race a review rating of that card.
-  await withRatingLock(cardIdFor(dictId, skill), async () => {
+  await withRatingLock(dictId, async () => {
     const db = await getDb();
     const tx = db.transaction(
       ['mistakes', 'cards', 'reviewLog', 'settings'], 'readwrite');
@@ -181,7 +187,7 @@ export async function recordQuizAnswer(
       await tx.done.catch(() => {});
       throw e;
     }
-  });
+  }, `quiz:${attemptId}`);
 }
 
 /**
@@ -193,7 +199,7 @@ export async function recordQuizAnswer(
 export function rateCardWithMistakes(
   cardId: string, rating: RatingValue, now: Date = new Date(),
 ): Promise<FsrsCard> {
-  return withRatingLock(cardId, async () => {
+  return withRatingLock(dictIdOfCard(cardId), async () => {
     const db = await getDb();
     const tx = db.transaction(['cards', 'reviewLog', 'mistakes'], 'readwrite');
     const card = await tx.objectStore('cards').get(cardId) as FsrsCard | undefined;
@@ -232,15 +238,17 @@ export function rateCardWithMistakes(
     }
     await tx.done;
     return updated;
-  });
+  }, `rate:${cardId}:${rating}:${now.getTime()}`);
 }
 
 /** Manual move back to 未攻克 from the mistake-book page. */
-export async function reopenMistake(mistake: Mistake, now: Date = new Date()): Promise<Mistake> {
+export function reopenMistake(mistake: Mistake, now: Date = new Date()): Promise<Mistake> {
+  return withRatingLock(mistake.dictId, async () => {
   const next: Mistake = {
     ...mistake, resolved: false, correctStreak: 0,
     resolvedAt: null, lastAt: now.toISOString(),
   };
   await putMistake(next as unknown as Record<string, unknown>);
   return next;
+  });
 }

@@ -53,13 +53,22 @@ export function RoleplayBlock({ block, lesson, settings, onWord, saved, onSave, 
   onPlay?: (generation: number) => void;
 }) {
   const [state, setState] = useState<RoleplayState>(() => saved ?? initRoleplay(block));
+  // Generation of the NPC auto-play clip, handed to the visible
+  // PlayControls so it shows Stop / retunes (review7 #4).
+  const [autoGen, setAutoGen] = useState<number | null>(null);
   const node = currentNode(block, state);
   const update = (s: RoleplayState) => { setState(s); onSave(s); };
 
   // Auto-play each NPC line once when it appears (replay/0.75x remain).
   useEffect(() => {
     if (state.phase === 'npc' && node?.sentence) {
-      onPlay?.(player.start({ audioId: node.sentence.audioId, zh: node.sentence.zh, rate: 1 }).generation);
+      // Start FIRST, then notify (review7 P2): wrapping the start
+      // call in the optional callback's argument skipped playback
+      // entirely when that callback was absent.
+      const { generation } = player.start(
+        { audioId: node.sentence.audioId, zh: node.sentence.zh, rate: 1 });
+      setAutoGen(generation);
+      onPlay?.(generation);
     }
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [state.nodeId, state.phase]);
@@ -85,7 +94,8 @@ export function RoleplayBlock({ block, lesson, settings, onWord, saved, onSave, 
         <div class="bubble">
           <div class="speaker">{node.sentence.speaker ?? 'Partner'}</div>
           <TokenText sentence={node.sentence} pinyinMode={settings.pinyinMode} onWord={onWord} />
-          <PlayControls audioId={node.sentence.audioId} zh={node.sentence.zh} onPlay={onPlay} />
+          <PlayControls key={state.nodeId} audioId={node.sentence.audioId}
+            zh={node.sentence.zh} onPlay={onPlay} adoptGeneration={autoGen} />
           <div class="rc-row">
             <button class="primary-btn" onClick={() => update(advanceFromNpc(block, state))}>
               Your turn →</button>

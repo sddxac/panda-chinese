@@ -262,7 +262,10 @@ export function App() {
                 </select>
               </label>
             </div>
-            <DataCard onImported={() => { refresh(); void settingsCtl.current!.load(); }} />
+            <DataCard
+              onImportStart={() => settingsCtl.current!.suspendForReplace()}
+              onImportFailed={() => { void settingsCtl.current!.load(); }}
+              onImported={() => { refresh(); void settingsCtl.current!.load(); }} />
             <div class="card"><h2>Licenses &amp; Credits</h2>
               <p><a href="#/credits">View licenses and data sources</a></p>
               <p><a href="#/privacy">Privacy Policy</a></p></div>

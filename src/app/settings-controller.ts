@@ -1,28 +1,32 @@
 import { DEFAULT_SETTINGS, type Settings } from '../data/types';
 
 /**
- * Settings load/save state machine (review6 #1).
+ * Settings load/save/import state machine (review6 #1, review7 #2).
  *
- * The old code swallowed getSettings() failures and rolled failed
- * saves back to a render snapshot:
- *  - a failed initial read showed defaults, and the first edit then
- *    persisted those defaults over the user's real preferences;
- *  - two rapid edits whose saves both failed rolled back to a
- *    snapshot that already contained the first unsaved edit, so the
- *    UI showed e.g. male voice while storage still said female.
+ * Every state transition -- initial load, retry, post-import
+ * reload, backup-import suspension, and each save -- runs on ONE
+ * serial chain, and editing is refused whenever settings are not
+ * in the loaded state:
  *
- * This controller fixes both:
- *  - editing is refused until a load has succeeded (loadError +
- *    retryLoad() instead of silent defaults);
+ *  - initial load / retry: `loaded` is false until a load succeeds,
+ *    so defaults can never be persisted over real preferences;
+ *  - reload (post-import): `loaded` drops to false SYNCHRONOUSLY
+ *    when load() is called, not when it finishes. The old code left
+ *    it true during the reload, so an edit built from pre-import
+ *    settings could overwrite the imported preferences and leave
+ *    UI and storage disagreeing;
+ *  - backup import: suspendForReplace() drops `loaded` and drains
+ *    queued saves BEFORE the caller replaces storage, and editing
+ *    stays refused until the post-import load() completes (or the
+ *    import fails and the caller reloads);
  *  - saves are serialised, and rollback always targets the last
- *    COMMITTED settings (last snapshot storage confirmed), never an
- *    arbitrary render snapshot. A failure only rolls the UI back
- *    when no newer edit is queued behind it -- the newer snapshot
- *    includes the older edit, so its outcome decides the final UI.
+ *    COMMITTED settings, never a render snapshot. A failure only
+ *    rolls the UI back when no newer edit is queued behind it.
  */
 export interface SettingsState {
   settings: Settings;
-  /** True only after a successful load; edits are refused before. */
+  /** True only in the loaded state; edits are refused otherwise
+   *  (initial load, reload, import suspension, load failure). */
   loaded: boolean;
   loadError: string;
   saveError: string;
@@ -62,35 +66,60 @@ export class SettingsController {
     for (const fn of this.listeners) fn(s);
   }
 
-  /** Initial load and post-import reload share this path. A failed
-   *  (re)load marks settings not-loaded so edits cannot persist
-   *  stale/default values over what storage actually holds. */
-  async load(): Promise<boolean> {
-    try {
-      // Wait for any in-flight saves to settle first so a reload
-      // cannot resurrect a snapshot a queued save is about to
-      // overwrite (post-import reload has no queued saves in
-      // practice, but ordering keeps the invariant simple).
-      await this.chain;
-      const s = await this.loadFn();
-      this.committed = s;
-      this.desired = s;
-      this.loaded = true;
-      this.loadError = '';
-      this.saveError = '';
-      this.emit();
-      return true;
-    } catch {
-      this.loaded = false;
-      this.loadError = 'Could not load your settings — storage may be '
-        + 'unavailable. Your saved settings are unchanged; tap Retry.';
-      this.emit();
-      return false;
-    }
+  /** Append a task to the single serial chain; the chain itself
+   *  never rejects, each caller still sees its own outcome. */
+  private enqueue<T>(task: () => Promise<T>): Promise<T> {
+    const result = this.chain.then(task, task);
+    this.chain = result.then(() => {}, () => {});
+    return result;
   }
 
-  /** Apply a patch optimistically; returns false (no-op) when
-   *  settings have not loaded successfully yet. */
+  /**
+   * Load / reload settings from storage. Editing is disabled from
+   * the moment this is called until it succeeds; queued saves drain
+   * first (chain order), so a reload can neither resurrect a
+   * snapshot a queued save is about to overwrite nor be overwritten
+   * by an edit made from pre-reload values.
+   */
+  load(): Promise<boolean> {
+    this.loaded = false;
+    this.emit();
+    return this.enqueue(async () => {
+      try {
+        const s = await this.loadFn();
+        this.committed = s;
+        this.desired = s;
+        this.loaded = true;
+        this.loadError = '';
+        this.saveError = '';
+        this.emit();
+        return true;
+      } catch {
+        this.loaded = false;
+        this.loadError = 'Could not load your settings — storage may be '
+          + 'unavailable. Your saved settings are unchanged; tap Retry.';
+        this.emit();
+        return false;
+      }
+    });
+  }
+
+  /**
+   * Suspend editing ahead of an external storage replace (backup
+   * import): refuse edits immediately, drain every queued save so
+   * none can land after the replace and overwrite it, and stay
+   * suspended until the caller finishes with load() -- after a
+   * successful import AND after a failed one (reload either way,
+   * so UI always re-syncs to storage truth).
+   */
+  suspendForReplace(): Promise<void> {
+    this.loaded = false;
+    this.emit();
+    return this.enqueue(async () => {});
+  }
+
+  /** Apply a patch optimistically; returns false (no-op) unless
+   *  settings are in the loaded state. */
   update(patch: Partial<Settings>): boolean {
     if (!this.loaded) return false;
     const next = { ...this.desired, ...patch };
@@ -98,13 +127,15 @@ export class SettingsController {
     this.saveError = '';
     this.emit();
     const mySeq = ++this.seq;
-    this.chain = this.chain.then(async () => {
+    void this.enqueue(async () => {
       try {
         await this.saveFn(next);
         this.committed = next;
       } catch {
-        if (mySeq === this.seq) {
-          // No newer edit queued: roll back to last committed.
+        if (mySeq === this.seq && this.loaded) {
+          // No newer edit queued and no reload/import intervened:
+          // roll back to last committed. If a reload is queued or
+          // running, it re-syncs desired from storage anyway.
           this.desired = this.committed;
           this.saveError = 'Could not save that setting — storage '
             + 'may be full. Please try again.';

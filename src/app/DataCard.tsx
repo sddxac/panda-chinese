@@ -14,7 +14,16 @@ import { CHANNEL, updateCheckAllowed } from '../platform/channel';
  * validated and summarised first, and only replaces user data after an
  * explicit confirm tap.
  */
-export function DataCard({ onImported }: { onImported?: () => void }) {
+export function DataCard({ onImported, onImportStart, onImportFailed }: {
+  onImported?: () => void;
+  /** Awaited before storage is replaced (review7 #2): the settings
+   *  controller suspends editing and drains queued saves so no
+   *  pre-import edit can land after the import and overwrite it. */
+  onImportStart?: () => Promise<void>;
+  /** Import failed: caller reloads settings to re-sync UI/storage
+   *  and lift the suspension. */
+  onImportFailed?: () => void;
+}) {
   const [msg, setMsg] = useState('');
   const [pending, setPending] = useState<{ backup: Backup; summary: BackupSummary } | null>(null);
   const [busy, setBusy] = useState(false);
@@ -101,11 +110,13 @@ export function DataCard({ onImported }: { onImported?: () => void }) {
     if (!pending) return;
     setBusy(true);
     try {
+      await onImportStart?.();
       const s = await applyBackup(pending.backup);
       setPending(null);
       setMsg(`Backup restored: ${s.cards} review cards, ${s.progress} lessons of progress, ${s.mistakes} mistakes.`);
       onImported?.();
     } catch (e: any) {
+      onImportFailed?.();
       setMsg(`Import failed, nothing was changed: ${e?.message ?? e}`);
     } finally { setBusy(false); }
   };

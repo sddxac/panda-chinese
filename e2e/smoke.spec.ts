@@ -274,3 +274,33 @@ test('native inset vars lift the tab bar clear of the system nav bar', async ({ 
     .evaluate((el) => getComputedStyle(el).paddingTop);
   expect(headerPad).toBe('52px'); // 28 base + 24 injected
 });
+
+test('roleplay NPC auto-play is owned by its visible controls (review7 #4)', async ({ page }) => {
+  // Hold mp3 responses briefly so the auto-play clip stays in the
+  // playing state while we assert on the controls.
+  await page.route('**/audio/*.mp3', async (route) => {
+    await new Promise((r) => setTimeout(r, 2500));
+    await route.continue().catch(() => {});
+  });
+  await page.goto('/#/courses');
+  await page.locator('a.lesson-row', { hasText: 'Hello, nice to meet you' }).click();
+  // dialogue -> vocab -> grammar -> listening -> speaking -> roleplay
+  for (let i = 0; i < 5; i++) {
+    await page.getByRole('button', { name: /Continue/ }).click();
+  }
+  await expect(page.getByRole('button', { name: /Your turn/ })).toBeVisible();
+  // Auto-play started on entering the NPC turn: the visible control
+  // must show Stop (aria-label Playing), not Play.
+  const playBtn = page.locator('.bubble .play-btn').first();
+  await expect(playBtn).toHaveAttribute('aria-label', 'Playing');
+  await expect(playBtn).toHaveText('■');
+  // Slow toggle retunes the ongoing auto-play clip.
+  const slow = page.getByRole('button', { name: 'Toggle slow playback' }).first();
+  await slow.click();
+  await expect(slow).toHaveText('0.75x ✓');
+  await expect(playBtn).toHaveAttribute('aria-label', 'Playing');
+  // Stop actually stops it.
+  await playBtn.click();
+  await expect(playBtn).toHaveAttribute('aria-label', 'Play audio');
+  await expect(playBtn).toHaveText('▶');
+});

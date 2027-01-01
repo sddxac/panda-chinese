@@ -74,6 +74,19 @@ export class AudioPlayer {
   /** Rate the current clip is actually playing at (native-confirmed
    *  when the bridge reports; dispatch rate otherwise). */
   private appliedRate = 1;
+  /** Bundled file of the current native clip, for same-generation
+   *  restart when the bridge has no live retune (review7 #3). */
+  private currentFile: string | null = null;
+  /** Wire requestId of the current native clip. A same-generation
+   *  restart (legacy retune) gets a fresh suffix so the stopped
+   *  clip's __clipDone cannot finish the restarted one, while the
+   *  ownership generation the UI holds stays the same. */
+  private currentNativeId: string | null = null;
+  private nativeSeq = 0;
+  /** Utterance identity for temporary TTS: cancelling for a
+   *  same-generation restart can fire the old utterance's
+   *  onend/onerror, which must not finish the new one. */
+  private tempSeq = 0;
   private startedCallbacks = new Map<number, () => void>();
 
   constructor(private deps: AudioDeps = defaultDeps()) {
@@ -81,7 +94,9 @@ export class AudioPlayer {
     const prev = w.__clipDone;
     w.__clipDone = (ok, requestId) => {
       prev?.(ok, requestId);
-      if (requestId === `clip-${this.state.generation}`) this.finish(this.state.generation);
+      if (requestId !== null && requestId === this.currentNativeId) {
+        this.finish(this.state.generation);
+      }
     };
     const prevRate = w.__clipRateResult;
     w.__clipRateResult = (ok, requestId, actualRate) => {
@@ -89,7 +104,7 @@ export class AudioPlayer {
       // Native retune outcome (review6 #4): on failure the UI must
       // fall back to the rate actually playing, not keep showing
       // the requested one. Only the owning generation is touched.
-      if (requestId !== `clip-${this.state.generation}`) return;
+      if (requestId !== this.currentNativeId) return;
       if (typeof actualRate === 'number' && actualRate > 0) {
         this.appliedRate = clampRate(actualRate);
       }
@@ -102,7 +117,7 @@ export class AudioPlayer {
     const prevStarted = w.__clipStarted;
     w.__clipStarted = (requestId) => {
       prevStarted?.(requestId);
-      const m = /^clip-(\d+)$/.exec(requestId);
+      const m = /^clip-(\d+)(?:r\d+)?$/.exec(requestId);
       if (m) this.startedCallbacks.get(Number(m[1]))?.();
     };
   }
@@ -135,6 +150,7 @@ export class AudioPlayer {
     this.stopInternal();
     const generation = this.state.generation + 1;
     this.last = { audioId: req.audioId, zh: req.zh, rate }; // onStarted is per-play, never replayed
+    this.currentFile = null;
     this.appliedRate = rate;
     this.state = { status: 'playing', audioId: req.audioId ?? null, zh: req.zh, rate, mode: null, generation };
     this.emit();
@@ -164,8 +180,10 @@ export class AudioPlayer {
 
     if (entry?.file && this.deps.bridge?.playClip) {
       this.state.mode = 'native'; this.emit();
+      this.currentFile = entry.file;
+      this.currentNativeId = `clip-${generation}`;
       this.startedCallbacks.set(generation, fireStarted);
-      this.deps.bridge.playClip(entry.file, rate, `clip-${generation}`);
+      this.deps.bridge.playClip(entry.file, rate, this.currentNativeId);
       return { mode: 'native', generation };
     }
     if (entry?.file) {
@@ -197,14 +215,15 @@ export class AudioPlayer {
     if (!synth) { this.finish(generation); return 'unavailable'; }
     try {
       synth.cancel();
+      const seq = ++this.tempSeq;
       const u = this.deps.utterance(zh);
       u.lang = 'zh-CN';
       u.rate = 0.85 * rate;
       const voice = synth.getVoices?.().find((v: any) => v.lang?.startsWith('zh'));
       if (voice) u.voice = voice;
-      u.onstart = () => fireStarted?.();
-      u.onend = () => this.finish(generation);
-      u.onerror = () => this.finish(generation);
+      u.onstart = () => { if (seq === this.tempSeq) fireStarted?.(); };
+      u.onend = () => { if (seq === this.tempSeq) this.finish(generation); };
+      u.onerror = () => { if (seq === this.tempSeq) this.finish(generation); };
       this.state.mode = 'temporary'; this.emit();
       synth.speak(u);
       return 'temporary';
@@ -243,15 +262,29 @@ export class AudioPlayer {
         // failure rolls state.rate back to the applied rate. While
         // the clip is still preparing, native stores the pending
         // rate by requestId and applies it in onPrepared.
-        this.deps.bridge.setClipRate(r, `clip-${this.state.generation}`);
+        this.deps.bridge.setClipRate(r, this.currentNativeId ?? `clip-${this.state.generation}`);
         this.emit();
-      } else if (this.last) {
-        await this.play({ ...this.last, rate: r });
+      } else if (this.currentFile && this.deps.bridge?.playClip) {
+        // Legacy bridge without live retune: restart the clip at
+        // the new rate under the SAME generation (review7 #3), so
+        // the owning control/parent can still stop it. Restarting
+        // via play() minted a new generation and orphaned them.
+        this.stopInternal();
+        this.appliedRate = r;
+        this.currentNativeId =
+          `clip-${this.state.generation}r${++this.nativeSeq}`;
+        this.deps.bridge.playClip(this.currentFile, r, this.currentNativeId);
+        this.emit();
       } else {
         this.emit();
       }
     } else if (this.state.mode === 'temporary' && this.last) {
-      await this.play({ ...this.last, rate: r });
+      // Temporary voice cannot retune mid-utterance: restart it at
+      // the new rate under the SAME generation (review7 #3).
+      this.stopInternal();
+      this.appliedRate = r;
+      this.speakTemporary(this.last.zh, r, this.state.generation);
+      this.emit();
     } else {
       // Still preparing (manifest await, mode === null): state.rate
       // IS the pending target; dispatch() reads it when it sends
@@ -265,6 +298,8 @@ export class AudioPlayer {
     if (!isCurrent(this.state, generation)) return; // stale callback
     this.state = { ...this.state, status: 'idle' };
     this.element = null;
+    this.currentFile = null;
+    this.currentNativeId = null;
     this.emit();
   }
 
@@ -295,6 +330,9 @@ export class AudioPlayer {
   stop() {
     this.startedCallbacks.clear();
     this.stopInternal();
+    this.currentFile = null;
+    this.currentNativeId = null;
+    this.tempSeq++;
     this.state = { ...this.state, status: 'idle', generation: this.state.generation + 1 };
     this.emit();
   }

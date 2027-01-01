@@ -119,6 +119,56 @@ export function intervalPreview(card: FsrsCard, rating: RatingValue, now: Date):
 }
 
 /**
+ * Per-word serial queue for every operation that reads-then-writes a
+ * word's cards / mistake row (review7 #1).
+ *
+ * The old in-flight lock COALESCED concurrent calls for the same
+ * card: a second, different operation (another quiz attempt, or a
+ * review rating racing a quiz) received the first operation's
+ * promise and its own callback never ran -- a review could even
+ * resolve to a quiz's `undefined` instead of the updated card.
+ *
+ * Now different operations QUEUE and each runs to completion with
+ * its own result. Only a genuinely identical attempt joins an
+ * in-flight one, via an explicit `dedupeKey` (quiz attemptId, or
+ * card+rating+timestamp for a rating double-submit; the review UI
+ * additionally has a synchronous double-tap lock). The queue key is
+ * the dictId, not the cardId, because the mistake row is per-word:
+ * a listening quiz and a meaning rating of the same word must not
+ * race each other's mistake update either. Card creation
+ * (ensureCardsForWord / ensureWritingCardsForChar) runs on the same
+ * queue so its check-then-put cannot overwrite a just-rated card.
+ */
+const wordQueues = new Map<string, Promise<unknown>>();
+const dedupeInFlight = new Map<string, Promise<unknown>>();
+export function withRatingLock<T>(
+  dictId: string, run: () => Promise<T>, dedupeKey?: string,
+): Promise<T> {
+  const dkey = dedupeKey ? `${dictId}\0${dedupeKey}` : null;
+  if (dkey) {
+    const existing = dedupeInFlight.get(dkey);
+    if (existing) return existing as Promise<T>;
+  }
+  const tail = wordQueues.get(dictId) ?? Promise.resolve();
+  const p: Promise<T> = tail.then(run, run);
+  const settled = p.then(() => {}, () => {});
+  wordQueues.set(dictId, settled);
+  void settled.then(() => {
+    if (wordQueues.get(dictId) === settled) wordQueues.delete(dictId);
+  });
+  if (dkey) {
+    dedupeInFlight.set(dkey, p);
+    void settled.then(() => {
+      if (dedupeInFlight.get(dkey) === p) dedupeInFlight.delete(dkey);
+    });
+  }
+  return p;
+}
+
+/** dictId part of a `dictId:skill` cardId (dictIds contain no ':'). */
+export const dictIdOfCard = (cardId: string) => cardId.split(':')[0];
+
+/**
  * Create the skill cards for a word if missing (never resets existing).
  * Writing card only when writing reinforcement is on or a character of
  * the word was actually traced. Returns created card ids.
@@ -133,20 +183,24 @@ export async function ensureCardsForWord(
 ): Promise<string[]> {
   const entry = dictById.get(dictId);
   if (!entry) throw new Error(`unknown dictId: ${dictId}`);
-  const settings = await getSettings();
-  const skills = skillsForNewWord(entry.characters, {
-    writingReinforcement: settings.writingReinforcement,
-    tracedChars: opts.tracedChars,
+  // On the per-word queue (review7 #1 audit): check-then-put must
+  // not race a rating/quiz of the same word and overwrite its card.
+  return withRatingLock(dictId, async () => {
+    const settings = await getSettings();
+    const skills = skillsForNewWord(entry.characters, {
+      writingReinforcement: settings.writingReinforcement,
+      tracedChars: opts.tracedChars,
+    });
+    const now = opts.now ?? new Date();
+    const created: string[] = [];
+    for (const skill of skills) {
+      const cardId = cardIdFor(dictId, skill);
+      if (await getCard(cardId)) continue;
+      await putCard(newCard(dictId, skill, opts.source ?? 'lesson', entry.introducedIn ?? null, now));
+      created.push(cardId);
+    }
+    return created;
   });
-  const now = opts.now ?? new Date();
-  const created: string[] = [];
-  for (const skill of skills) {
-    const cardId = cardIdFor(dictId, skill);
-    if (await getCard(cardId)) continue;
-    await putCard(newCard(dictId, skill, opts.source ?? 'lesson', entry.introducedIn ?? null, now));
-    created.push(cardId);
-  }
-  return created;
 }
 
 /** 学完 vocab block 后为本课新词建卡 (source=lesson). Idempotent. */
@@ -174,30 +228,15 @@ export async function ensureWritingCardsForChar(
     const entry = dictById.get(dictId);
     if (!entry || !entry.characters.includes(char)) continue;
     const cardId = cardIdFor(dictId, 'writing');
-    if (await getCard(cardId)) continue;
-    await putCard(newCard(dictId, 'writing', 'lesson', entry.introducedIn ?? null, now));
-    created.push(cardId);
+    // Per-word queue (review7 #1 audit), same as ensureCardsForWord.
+    const made = await withRatingLock(dictId, async () => {
+      if (await getCard(cardId)) return false;
+      await putCard(newCard(dictId, 'writing', 'lesson', entry.introducedIn ?? null, now));
+      return true;
+    });
+    if (made) created.push(cardId);
   }
   return created;
-}
-
-/**
- * In-flight rating lock (review M3): a double-tap / concurrent call
- * for the same card joins the first call instead of rating twice.
- * Released as soon as the transaction settles, so legitimately
- * re-rating the same card later in the session still works.
- */
-const ratingInFlight = new Map<string, Promise<unknown>>();
-export function withRatingLock<T>(
-  cardId: string, run: () => Promise<T>,
-): Promise<T> {
-  const existing = ratingInFlight.get(cardId);
-  if (existing) return existing as Promise<T>;
-  const p = run().finally(() => {
-    if (ratingInFlight.get(cardId) === p) ratingInFlight.delete(cardId);
-  });
-  ratingInFlight.set(cardId, p);
-  return p;
 }
 
 /**
@@ -212,8 +251,10 @@ export function rateAndLog(
   cardId: string, rating: RatingValue,
   opts: { now?: Date; source?: ReviewLogEntry['source'] } = {},
 ): Promise<FsrsCard> {
-  return withRatingLock(cardId, async () => {
-    const now = opts.now ?? new Date();
+  const now = opts.now ?? new Date();
+  // Queue per word; dedupe only an identical re-submit (same card,
+  // rating and timestamp -- a double-tap), never a different op.
+  return withRatingLock(dictIdOfCard(cardId), async () => {
     const db = await getDb();
     const tx = db.transaction(['cards', 'reviewLog'], 'readwrite');
     const card = await tx.objectStore('cards').get(cardId) as FsrsCard | undefined;
@@ -235,7 +276,7 @@ export function rateAndLog(
     } satisfies ReviewLogEntry);
     await tx.done;
     return updated;
-  });
+  }, `rateAndLog:${cardId}:${rating}:${now.getTime()}`);
 }
 
 const dayKey = (d: Date) => d.toISOString().slice(0, 10);
