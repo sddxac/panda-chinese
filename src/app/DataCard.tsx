@@ -1,7 +1,7 @@
 import { useRef, useState } from 'preact/hooks';
 import version from '../../version.json';
 import {
-  applyBackup, backupFilename, exportBackup, parseBackup,
+  applyBackup, backupFilename, backupTooLarge, exportBackup, parseBackup,
   summarizeBackup, type Backup, type BackupSummary,
 } from '../data/backup';
 import { getBridge, isNativeApp, nextRequestId, type BridgeCallbacks } from '../platform/bridge';
@@ -26,10 +26,35 @@ export function DataCard({ onImported }: { onImported?: () => void }) {
       const backup = await exportBackup();
       const json = JSON.stringify(backup, null, 1);
       const name = backupFilename();
+      // Same cap as import (review5 #2): never hand out a backup
+      // this app would refuse to read back.
+      if (backupTooLarge(json)) {
+        setMsg('This backup is larger than 64 MB, the largest this app can import. '
+          + 'Nothing was exported — please contact support before deleting any data.');
+        return;
+      }
       const bridge = getBridge();
       if (bridge?.shareBackup) {
-        bridge.shareBackup(json, name);
-        setMsg('Backup ready — choose where to save or send it.');
+        // Wait for the native result (review5 #3): only claim the
+        // share sheet opened when it actually did; never claim the
+        // user saved the file.
+        const requestId = nextRequestId('share');
+        const w = globalThis as BridgeCallbacks;
+        await new Promise<void>((resolve) => {
+          const timer = setTimeout(() => {
+            setMsg('Could not open the share sheet. Please try exporting again.');
+            resolve();
+          }, 15000);
+          w.__backupShared = (ok, id, message) => {
+            if (id !== requestId) return;
+            clearTimeout(timer);
+            setMsg(ok
+              ? 'Share sheet opened — choose where to save or send the backup.'
+              : `Export failed: ${message || 'the share sheet could not be opened.'}`);
+            resolve();
+          };
+          bridge.shareBackup!(json, name, requestId);
+        });
       } else {
         const url = URL.createObjectURL(new Blob([json], { type: 'application/json' }));
         const a = document.createElement('a');
@@ -43,6 +68,11 @@ export function DataCard({ onImported }: { onImported?: () => void }) {
   };
 
   const acceptText = (text: string) => {
+    if (backupTooLarge(text)) {
+      setPending(null);
+      setMsg('That file is larger than 64 MB, the largest backup this app can import.');
+      return;
+    }
     try {
       const backup = parseBackup(text);
       setPending({ backup, summary: summarizeBackup(backup) });

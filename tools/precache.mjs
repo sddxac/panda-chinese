@@ -79,7 +79,11 @@ self.addEventListener('activate', (e) => {
   // deleting superseded caches here cannot break an open page.
   e.waitUntil(
     caches.keys()
-      .then((keys) => Promise.all(keys.filter((k) => k !== CACHE).map((k) => caches.delete(k)))),
+      // Only OUR superseded caches (review5 #7): other apps on the
+      // same origin (e.g. sibling GitHub Pages projects) keep theirs.
+      .then((keys) => Promise.all(keys
+        .filter((k) => k.startsWith('panda-chinese-shell-') && k !== CACHE)
+        .map((k) => caches.delete(k)))),
   );
 });
 

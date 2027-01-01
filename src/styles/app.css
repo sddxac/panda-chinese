@@ -10,7 +10,8 @@ body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
 /* Top breathing room below the status bar on every page (header is shared):
    base 28px + --inset-top (env() on web, native-injected in the APK). */
 header { padding: calc(28px + var(--inset-top)) 20px 8px; }
-header h1 { margin: 0; font-size: 26px; }
+header h1 { margin: 0; font-size: 26px; display: flex; align-items: center; gap: 10px; }
+header .brand-icon { width: 34px; height: 34px; border-radius: 9px; }
 header .sub { color: var(--muted); margin-top: 2px; }
 main { flex: 1; padding: 12px 20px calc(96px + var(--inset-bottom)); }
 .card { background: var(--card); border-radius: 16px; padding: 16px; margin: 12px 0; box-shadow: 0 1px 4px rgba(0,0,0,.06); }

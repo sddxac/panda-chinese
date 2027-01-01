@@ -40,6 +40,21 @@ export interface BackupSummary {
 
 export class BackupError extends Error {}
 
+/** One size policy for export AND import, web and native
+ *  (review5 #2): a backup the app exports must be importable.
+ *  Mirrored as MAX_BACKUP_BYTES in MainActivity.java. 64 MiB is far
+ *  beyond years of review log, while still bounding the in-memory
+ *  JSON string/parse on import. */
+export const MAX_BACKUP_BYTES = 64 * 1024 * 1024;
+
+export function backupByteLength(json: string): number {
+  return new TextEncoder().encode(json).length;
+}
+
+export function backupTooLarge(json: string): boolean {
+  return backupByteLength(json) > MAX_BACKUP_BYTES;
+}
+
 const SKILLS = ['meaning', 'listening', 'pinyin-tone', 'writing'];
 const SOURCES = ['lesson', 'favorite', 'mistake'];
 const PROGRESS_STATUS = ['not-started', 'in-progress', 'completed'];

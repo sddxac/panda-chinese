@@ -1,8 +1,9 @@
-import { useEffect, useState } from 'preact/hooks';
+import { useEffect, useRef, useState } from 'preact/hooks';
 import { charByChar, dictById, wordAudioId } from '../data/content';
 import { getCardsForWord, getSettings } from '../data/repositories';
 import { favouriteWord } from './favorites';
 import { PlayControls } from './PlayControls';
+import { player } from './audio';
 
 interface Props {
   dictId: string; onClose: () => void;
@@ -23,6 +24,19 @@ export function DictPopup({ dictId, onClose, wordVoice }: Props) {
     getSettings().then((s) => setFetchedVoice(s.wordVoice)).catch(() => {});
   }, [wordVoice]);
   const voice = wordVoice ?? fetchedVoice;
+  // Generation at open time: only a clip started while this popup is
+  // open is ours to stop on close (review5 #5) -- a clip the page
+  // underneath was already playing keeps playing.
+  const openedAtGen = useRef(player.state.generation);
+  const voiceRef = useRef(voice); voiceRef.current = voice;
+  const stopOwnAudio = () => {
+    if (!entry) return;
+    if (player.state.generation !== openedAtGen.current) {
+      player.stopIf(wordAudioId(entry, voiceRef.current), entry.hanzi);
+    }
+  };
+  const close = () => { stopOwnAudio(); onClose(); };
+  useEffect(() => () => stopOwnAudio(), []);
   useEffect(() => {
     getCardsForWord(dictId).then((c) => setSaved(c.length > 0)).catch(() => setSaved(false));
   }, [dictId]);
@@ -32,9 +46,9 @@ export function DictPopup({ dictId, onClose, wordVoice }: Props) {
     try { await favouriteWord(dictId); setSaved(true); } finally { setBusy(false); }
   };
   return (
-    <div class="sheet-backdrop" onClick={onClose}>
+    <div class="sheet-backdrop" onClick={close}>
       <div class="sheet" onClick={(e) => e.stopPropagation()} role="dialog" aria-label={entry.hanzi}>
-        <button class="sheet-close" onClick={onClose} aria-label="Close">✕</button>
+        <button class="sheet-close" onClick={close} aria-label="Close">✕</button>
         <div class="dict-head">
           <span class="dict-hanzi">{entry.hanzi}</span>
           <span class="dict-pinyin">{entry.pinyin}</span>

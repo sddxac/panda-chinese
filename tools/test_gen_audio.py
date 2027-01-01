@@ -204,5 +204,75 @@ class ProtectedManifestTest(unittest.TestCase):
         self.assertTrue(entry["doNotRegenerate"])
 
 
+class FinalizeManifestTest(unittest.TestCase):
+    """review5 #6: a failed re-synthesis must not bless the stale mp3."""
+
+    def manifest(self, text="新文本", status="generated", hash_="old-hash"):
+        return {"entries": {"aud-x": {
+            "text": text, "status": status,
+            "file": "audio/aud-x.mp3", "hash": hash_}}}
+
+    def test_failed_synthesis_stays_planned_and_retry_has_work(self):
+        manifest = self.manifest()
+        plan = ga.plan_entries(manifest)  # new text -> new hash
+        self.assertNotEqual(plan[0]["hash"], "old-hash")
+        # Old mp3 still on disk, synthesis attempted and failed.
+        ga.finalize_manifest(manifest, plan, succeeded=set(),
+                             attempted={"aud-x"},
+                             exists=lambda _p: True,
+                             probe=lambda _p: 1.0)
+        entry = manifest["entries"]["aud-x"]
+        self.assertEqual(entry["status"], "planned")
+        self.assertIsNone(entry["file"])
+        # Rerun planning sees real work again (not 0 tasks).
+        work = ga.plan_work(ga.plan_entries(manifest),
+                            exists=lambda path: str(path).endswith("aud-x.mp3"))
+        self.assertEqual(len(work["synth"]), 1)  # retry re-synthesizes
+
+    def test_successful_synthesis_marks_generated(self):
+        manifest = self.manifest()
+        plan = ga.plan_entries(manifest)
+        ga.finalize_manifest(manifest, plan, succeeded={"aud-x"},
+                             attempted={"aud-x"},
+                             exists=lambda _p: True,
+                             probe=lambda _p: 1.0)
+        self.assertEqual(manifest["entries"]["aud-x"]["status"], "generated")
+
+    def test_unchanged_trusted_entry_stays_generated(self):
+        manifest = self.manifest()
+        plan = ga.plan_entries(manifest)
+        manifest["entries"]["aud-x"]["hash"] = plan[0]["hash"]
+        plan = ga.plan_entries(manifest)  # prevHash == hash, generated
+        ga.finalize_manifest(manifest, plan, succeeded=set(),
+                             attempted=set(),
+                             exists=lambda _p: True,
+                             probe=lambda _p: 1.0)
+        self.assertEqual(manifest["entries"]["aud-x"]["status"], "generated")
+
+    def test_force_failure_unmarks_even_same_hash(self):
+        manifest = self.manifest()
+        plan = ga.plan_entries(manifest)
+        manifest["entries"]["aud-x"]["hash"] = plan[0]["hash"]
+        plan = ga.plan_entries(manifest)
+        ga.finalize_manifest(manifest, plan, succeeded=set(),
+                             attempted={"aud-x"},
+                             exists=lambda _p: True,
+                             probe=lambda _p: 1.0)
+        self.assertEqual(manifest["entries"]["aud-x"]["status"], "planned")
+
+    def test_protected_entry_stays_generated(self):
+        manifest = {"entries": {"aud-bonus-d01-full": {
+            "text": "你好。谢谢。", "status": "generated",
+            "file": "audio/aud-bonus-d01-full.mp3", "hash": "stale",
+            "concatenated": True, "doNotRegenerate": True}}}
+        plan = ga.plan_entries(manifest)
+        ga.finalize_manifest(manifest, plan, succeeded=set(),
+                             attempted=set(),
+                             exists=lambda _p: True,
+                             probe=lambda _p: 1.0)
+        self.assertEqual(
+            manifest["entries"]["aud-bonus-d01-full"]["status"], "generated")
+
+
 if __name__ == "__main__":
     unittest.main()

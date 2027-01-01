@@ -11,6 +11,9 @@ export interface AndroidBridge {
   getCapabilities?: () => string; // JSON {asr, recorder, filePicker, ...}
   /** Play a bundled asset clip, e.g. "audio/aud-hsk1-01-dlg-01.mp3". */
   playClip?: (path: string, rate: number, requestId: string) => void;
+  /** Live-retune the playing clip's speed (review5 #4); bound to the
+   *  clip's requestId so a stale call cannot retune a newer clip. */
+  setClipRate?: (rate: number, requestId: string) => void;
   stopAudio?: () => void;
   /** Start recording into a per-sentence file (M5 isolation: the
    *  recordingId keys the native file, so playing sentence A can
@@ -34,8 +37,10 @@ export interface AndroidBridge {
    *  host allowlist; arbitrary URLs are refused. */
   openUrl?: (url: string) => void;
   exitApp?: () => void;
-  /** Share a backup JSON document via the system share sheet. */
-  shareBackup?: (json: string, filename: string) => void;
+  /** Share a backup JSON document via the system share sheet.
+   *  Result via __backupShared(ok, requestId, message): ok means the
+   *  share sheet opened, NOT that the user saved the file. */
+  shareBackup?: (json: string, filename: string, requestId?: string) => void;
   /** Pick a backup file; result via __backupPicked(ok, requestId, text). */
   pickBackupFile?: (requestId: string) => void;
   /** Dual-source (GitHub+Gitee) update check; result via
@@ -59,6 +64,7 @@ export interface BridgeCallbacks {
   __asrResult?: (requestId: string, transcript: string, confidence: number) => void;
   __asrError?: (requestId: string, reason: string) => void;
   __backupPicked?: (ok: boolean, requestId: string, text: string) => void;
+  __backupShared?: (ok: boolean, requestId: string, message: string) => void;
   __updateResult?: (requestId: string, json: string) => void;
   /** Android back button: return true when handled in-app. */
   __back?: () => boolean;

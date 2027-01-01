@@ -181,8 +181,11 @@ export class AudioPlayer {
     return this.play({ ...this.last, rate: rate ?? this.last.rate });
   }
 
-  /** Live rate change: file playback adjusts in place; temporary voice
-   *  restarts the utterance at the new rate. */
+  /** Live rate change: file/native playback adjusts in place;
+   *  temporary voice restarts the utterance at the new rate.
+   *  Native (review5 #4): the bridge retunes the live MediaPlayer
+   *  for THIS generation; without that bridge method, replay the
+   *  clip at the new rate so UI and actual speed never diverge. */
   async setRate(rate: number): Promise<void> {
     const r = clampRate(rate);
     this.state.rate = r;
@@ -191,6 +194,15 @@ export class AudioPlayer {
       this.element.playbackRate = r;
       this.element.preservesPitch = true;
       this.emit();
+    } else if (this.state.status === 'playing' && this.state.mode === 'native') {
+      if (this.deps.bridge?.setClipRate) {
+        this.deps.bridge.setClipRate(r, `clip-${this.state.generation}`);
+        this.emit();
+      } else if (this.last) {
+        await this.play({ ...this.last, rate: r });
+      } else {
+        this.emit();
+      }
     } else if (this.state.status === 'playing' && this.state.mode === 'temporary' && this.last) {
       await this.play({ ...this.last, rate: r });
     } else {
@@ -211,6 +223,20 @@ export class AudioPlayer {
     this.element = null;
     try { this.deps.synth?.cancel(); } catch { /* ignore */ }
     try { this.deps.bridge?.stopAudio?.(); } catch { /* ignore */ }
+  }
+
+  /** Stop only if the currently playing clip is the caller's own
+   *  (review5 #5): a page/popup leaving must not kill a newer clip
+   *  another component just started. Matches by audioId when given,
+   *  else by spoken text. Returns whether it stopped anything. */
+  stopIf(audioId?: string | null, zh?: string): boolean {
+    if (this.state.status !== 'playing') return false;
+    const mine = audioId
+      ? this.state.audioId === audioId
+      : zh !== undefined && this.state.zh === zh;
+    if (!mine) return false;
+    this.stop();
+    return true;
   }
 
   /** Stop playback (leaving a page/block must call this). */

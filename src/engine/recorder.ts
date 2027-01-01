@@ -132,7 +132,7 @@ export class Recorder {
     if (id === this.recordingId) return;
     this.cancelActive();
     this.recordingId = id;
-    this.recording = null;
+    this.clearRecording();
     this.setState('idle');
   }
 
@@ -207,18 +207,39 @@ export class Recorder {
   dispose() {
     this.disposed = true;
     this.cancelActive();
-    if (this.recording?.url) (globalThis as any).URL?.revokeObjectURL?.(this.recording.url);
-    this.recording = null;
+    this.clearRecording();
     this.setState('idle');
     this.listeners.clear();
   }
 
   private stopWaiter:
-    ((r: { cancelled: boolean; durationMs?: number }) => void) | null = null;
+    ((r: { cancelled: boolean; ok?: boolean; durationMs?: number }) => void) | null = null;
+  /** Web playback element for playMine(), so it can be stopped when
+   *  the take is replaced/disposed (review5 #10). */
+  private playbackEl: any = null;
+  private playingMineNative = false;
+
+  /** Drop the current take: stop its playback and revoke its Blob
+   *  URL (review5 #10 -- overwriting `recording` without revoking
+   *  leaked one URL + blob per re-record). */
+  private clearRecording() {
+    if (this.playbackEl) {
+      try { this.playbackEl.pause(); } catch { /* ignore */ }
+      this.playbackEl = null;
+    }
+    if (this.playingMineNative) {
+      this.playingMineNative = false;
+      try { getBridge()?.stopAudio?.(); } catch { /* ignore */ }
+    }
+    if (this.recording?.url) {
+      (globalThis as any).URL?.revokeObjectURL?.(this.recording.url);
+    }
+    this.recording = null;
+  }
 
   async start(): Promise<RecorderState> {
     this.disposed = false;
-    this.recording = null;
+    this.clearRecording();
     const gen = ++this.generation;
     // Unique owner: a new start explicitly ends the previous
     // recorder's request (second-review M5), native or web.
@@ -244,9 +265,9 @@ export class Recorder {
             /permanent/i.test(reason) ? 'denied-permanent'
               : /denied|permission/i.test(reason) ? 'denied' : 'error'));
         },
-        done: (_ok, durationMs) => {
+        done: (ok, durationMs) => {
           if (this.requestId === requestId) {
-            this.stopWaiter?.({ cancelled: false, durationMs });
+            this.stopWaiter?.({ cancelled: false, ok, durationMs });
           }
         },
         stopped: (reason) => {
@@ -322,7 +343,7 @@ export class Recorder {
       if (this.state !== 'recording') return null;
       const gen = ++this.generation;
       const requestId = this.requestId;
-      const done = new Promise<{ cancelled: boolean; durationMs?: number }>(
+      const done = new Promise<{ cancelled: boolean; ok?: boolean; durationMs?: number }>(
         (resolve) => {
           // The timeout only resolves THIS stop's promise; the
           // checks after the await decide whether it may still
@@ -332,7 +353,9 @@ export class Recorder {
           // (fourth-review fix).
           const timer = setTimeout(() => {
             this.stopWaiter = null;
-            resolve({ cancelled: false });
+            // No native confirmation within 2s = failed stop
+            // (review5 #9), never a playable 'ready' take.
+            resolve({ cancelled: false, ok: false });
           }, 2000);
           this.stopWaiter = (r) => {
             clearTimeout(timer);
@@ -353,6 +376,14 @@ export class Recorder {
         return null; // superseded while stopping: newer state wins
       }
       nativePending.delete(requestId);
+      if (!result.ok) {
+        // Native stop failed/timed out (review5 #9): the file may
+        // be unusable, so surface a retryable error, not 'ready'.
+        if (nativeOwner === this) nativeOwner = null;
+        this.clearRecording();
+        this.setState(recorderTransition(this.state, 'error'));
+        return null;
+      }
       // Third-review fix: release native ownership as soon as the
       // take is complete ('ready'), so the next start() takeover
       // has nothing to reset and this take stays playable.
@@ -370,13 +401,30 @@ export class Recorder {
     const stream = this.stream;
     const chunks = this.chunks;
     const done = new Promise<void>((resolve) => { media.onstop = () => resolve(); });
-    media.stop();
+    try {
+      media.stop();
+    } catch {
+      stream?.getTracks?.().forEach((t: any) => t.stop());
+      if (gen === this.generation && !this.disposed) {
+        if (nativeOwner === this) nativeOwner = null;
+        this.clearRecording();
+        this.setState(recorderTransition(this.state, 'error'));
+      }
+      return null;
+    }
     await done;
     stream?.getTracks?.().forEach((t: any) => t.stop());
     if (gen !== this.generation || this.disposed) return null;
     if (this.stream === stream) this.stream = null;
     const blob = new Blob(chunks, { type: media.mimeType || 'audio/webm' });
     if (nativeOwner === this) nativeOwner = null;
+    if (blob.size === 0) {
+      // Nothing captured: retryable error, not a playable take.
+      this.clearRecording();
+      if (this.media === media) this.media = null;
+      this.setState(recorderTransition(this.state, 'error'));
+      return null;
+    }
     this.recording = {
       recordingId: this.recordingId,
       blob,
@@ -393,13 +441,17 @@ export class Recorder {
     if (!this.recording || this.recording.recordingId !== this.recordingId) return false;
     const bridge = getBridge();
     if (this.recording.native && bridge?.playRecording) {
+      this.playingMineNative = true;
       bridge.playRecording(rate, nextRequestId('recplay'), this.recordingId);
       return true;
     }
     if (this.recording.url) {
+      if (this.playbackEl) { try { this.playbackEl.pause(); } catch { /* ignore */ } }
       const el = new Audio(this.recording.url);
       el.playbackRate = rate;
       (el as any).preservesPitch = true;
+      el.onended = () => { if (this.playbackEl === el) this.playbackEl = null; };
+      this.playbackEl = el;
       void el.play().catch(() => {});
       return true;
     }
@@ -408,8 +460,7 @@ export class Recorder {
 
   reset() {
     this.cancelActive();
-    if (this.recording?.url) (globalThis as any).URL?.revokeObjectURL?.(this.recording.url);
-    this.recording = null;
+    this.clearRecording();
     this.setState(recorderTransition(this.state, 'reset'));
   }
 }

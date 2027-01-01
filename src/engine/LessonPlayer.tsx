@@ -171,6 +171,7 @@ export function LessonPlayer({ lessonId, settings, onWord, onExit }: Props) {
   const [progress, setProgress] = useState<LessonProgress | null>(null);
   const [index, setIndex] = useState(0);
   const [error, setError] = useState('');
+  const [saveError, setSaveError] = useState('');
 
   useEffect(() => {
     let alive = true;
@@ -194,7 +195,18 @@ export function LessonPlayer({ lessonId, settings, onWord, onExit }: Props) {
   const patchProgress = (patch: Partial<LessonProgress>) => {
     const p = { ...progress, ...patch, updatedAt: new Date().toISOString() };
     setProgress(p);
-    putProgress(p as unknown as Record<string, unknown>).catch(() => {});
+    // Never swallow a progress-save failure (review5 #1): keep the
+    // in-memory state, warn, and offer a retry that re-saves it.
+    putProgress(p as unknown as Record<string, unknown>)
+      .then(() => setSaveError(''))
+      .catch(() => setSaveError(
+        'Your progress could not be saved — storage may be full. Tap Retry save.'));
+  };
+  const retrySave = () => {
+    putProgress(progress as unknown as Record<string, unknown>)
+      .then(() => setSaveError(''))
+      .catch(() => setSaveError(
+        'Still could not save — storage may be full. Free some space, then tap Retry save.'));
   };
   const isLast = index === lesson.blocks.length - 1;
   const next = async () => {
@@ -205,8 +217,17 @@ export function LessonPlayer({ lessonId, settings, onWord, onExit }: Props) {
       ensureLessonCards(lesson.newWordIds).catch(() => {});
     }
     const p = completeBlock(lesson, progress, index);
+    try {
+      await putProgress(p as unknown as Record<string, unknown>);
+    } catch {
+      // Stay on this step (review5 #1): advancing would pretend the
+      // progress was saved. Continue retries the same save.
+      setProgress(p);
+      setSaveError('Your progress could not be saved — storage may be full. Tap Continue to retry.');
+      return;
+    }
+    setSaveError('');
     setProgress(p);
-    await putProgress(p as unknown as Record<string, unknown>).catch(() => {});
     if (isLast) onExit();
     else setIndex(index + 1);
   };
@@ -233,6 +254,11 @@ export function LessonPlayer({ lessonId, settings, onWord, onExit }: Props) {
           </aside>
         )}
       </div>
+      {saveError && (
+        <p class="feedback bad" role="alert">{saveError}{' '}
+          <button class="chip-btn" onClick={retrySave}>Retry save</button>
+        </p>
+      )}
       <div class="player-nav">
         <button class="ghost-btn" disabled={index === 0} onClick={() => { player.stop(); setIndex(index - 1); }}>Back</button>
         <button class="primary-btn" onClick={next}>{isLast ? 'Finish lesson ✓' : 'Continue →'}</button>

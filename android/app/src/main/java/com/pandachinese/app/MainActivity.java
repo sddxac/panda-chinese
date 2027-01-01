@@ -70,7 +70,11 @@ public class MainActivity extends Activity {
     private static final String LOCAL_HOST = "pandachinese.local";
     private static final int REQ_MIC = 42;
     private static final int REQ_PICK_BACKUP = 43;
-    private static final long MAX_BACKUP_BYTES = 10L * 1024 * 1024;
+    // Mirrors MAX_BACKUP_BYTES in src/data/backup.ts (review5 #2):
+    // one cap for export and import so an exported backup always
+    // re-imports. The file is read fully into memory; 64 MiB bounds
+    // that while covering years of review log.
+    private static final long MAX_BACKUP_BYTES = 64L * 1024 * 1024;
 
     /** Hosts openUrl may hand to the system browser (credits links). */
     private static final Set<String> OPEN_URL_HOSTS = new HashSet<>(Arrays.asList(
@@ -102,6 +106,10 @@ public class MainActivity extends Activity {
     private volatile boolean recording = false;
     private volatile long recStartedAt = 0;
     private volatile int audioGen = 0;
+    // RequestId of the clip currently loaded in `player`, so live
+    // rate changes and lifecycle stops can be routed to exactly the
+    // frontend generation that owns it (review5 #4/#8).
+    private volatile String currentClipRequestId = null;
     private volatile String pendingPickRequestId = null;
     // Recording lifecycle (review M4-M6): pending permission request,
     // and the per-sentence recording currently being written (M5).
@@ -430,11 +438,26 @@ public class MainActivity extends Activity {
             try { player.stop(); } catch (Exception ignored) {}
             try { player.release(); } catch (Exception ignored) {}
             player = null;
+            // Tell JS this exact clip stopped (review5 #8): without
+            // it, backgrounding left the frontend showing "playing"
+            // and the first tap back only cleared stale state. The
+            // requestId routes it to the owning generation; a newer
+            // clip's generation simply ignores it. Permission/share
+            // dialogs also pause us -- stopping + notifying is the
+            // correct state there too.
+            String stoppedId = currentClipRequestId;
+            currentClipRequestId = null;
+            if (stoppedId != null) {
+                js("window.__clipDone && window.__clipDone(false," + q(stoppedId) + ")");
+            }
+        } else {
+            currentClipRequestId = null;
         }
     }
 
     /** Play a prepared MediaPlayer at rate (pitch preserved), report via __clipDone. */
     private void startPlayer(final float rate, final String requestId) {
+        currentClipRequestId = requestId;
         final int gen = audioGen;
         player.setOnPreparedListener(mp -> {
             try {
@@ -506,13 +529,18 @@ public class MainActivity extends Activity {
         }
     }
 
-    private void stopRecorderQuietly() {
+    /** Returns false when MediaRecorder.stop() itself failed (e.g.
+     *  stopped too soon after start): the file may be unusable and
+     *  the caller must not report a successful take (review5 #9). */
+    private boolean stopRecorderQuietly() {
+        boolean ok = true;
         if (recorder != null) {
-            try { recorder.stop(); } catch (Exception ignored) {}
+            try { recorder.stop(); } catch (Exception e) { ok = false; }
             try { recorder.release(); } catch (Exception ignored) {}
             recorder = null;
         }
         recording = false;
+        return ok;
     }
 
     private boolean openExternal(String url) {
@@ -589,6 +617,26 @@ public class MainActivity extends Activity {
 
         @JavascriptInterface public void stopAudio() { ui.post(MainActivity.this::stopPlayer); }
 
+        /** Live speed change for the playing clip (review5 #4).
+         *  Bound to the clip's requestId; minSdk 24 so
+         *  setPlaybackParams (API 23+) is always available. */
+        @JavascriptInterface public void setClipRate(
+                final float rate, final String requestId) {
+            final float r = Math.min(1.5f, Math.max(0.5f, rate));
+            ui.post(() -> {
+                if (player == null || requestId == null
+                        || !requestId.equals(currentClipRequestId)) return;
+                try {
+                    player.setPlaybackParams(
+                            player.getPlaybackParams().setSpeed(r));
+                } catch (Exception ignored) {
+                    // Player not prepared yet / already released: the
+                    // clip keeps its start rate; JS state was set from
+                    // the same toggle, next play uses the new rate.
+                }
+            });
+        }
+
         @JavascriptInterface public void startRecord(
                 final String requestId, final String recordingId) {
             // Bridge methods run on the JS bridge thread; ALL
@@ -645,10 +693,12 @@ public class MainActivity extends Activity {
                 long duration = owner && recording
                         ? System.currentTimeMillis() - recStartedAt : 0;
                 boolean wasRecording = owner && recording;
+                boolean stopOk = true;
                 if (owner) {
-                    stopRecorderQuietly();
+                    stopOk = stopRecorderQuietly();
                     currentRecRequestId = null;
                 }
+                wasRecording = wasRecording && stopOk;
                 js("window.__recDone && window.__recDone(" + wasRecording + ","
                         + q(requestId) + "," + duration + ")");
             });
@@ -706,8 +756,11 @@ public class MainActivity extends Activity {
 
         @JavascriptInterface public void exitApp() { ui.post(MainActivity.this::finish); }
 
-        /** Write backup JSON to cache and open the system share sheet. */
-        @JavascriptInterface public void shareBackup(final String json, final String filename) {
+        /** Write backup JSON to cache and open the system share
+         *  sheet. Result via __backupShared(ok, requestId, message)
+         *  (review5 #3): ok only means the sheet opened. */
+        @JavascriptInterface public void shareBackup(
+                final String json, final String filename, final String requestId) {
             io.execute(() -> {
                 try {
                     String safe = (filename == null ? "panda-chinese-backup.json" : filename)
@@ -730,10 +783,21 @@ public class MainActivity extends Activity {
                     send.putExtra(Intent.EXTRA_STREAM, uri);
                     send.putExtra(Intent.EXTRA_SUBJECT, "PandaDuo backup");
                     send.addFlags(Intent.FLAG_GRANT_READ_URI_PERMISSION);
-                    ui.post(() -> startActivity(Intent.createChooser(send, "Save backup")));
-                } catch (Exception ignored) {
-                    // Share sheet unavailable: JS already told the user a
-                    // backup was prepared; nothing else can be done here.
+                    ui.post(() -> {
+                        try {
+                            startActivity(Intent.createChooser(send, "Save backup"));
+                            js("window.__backupShared && window.__backupShared(true,"
+                                    + q(requestId) + ",'')");
+                        } catch (Exception e) {
+                            js("window.__backupShared && window.__backupShared(false,"
+                                    + q(requestId) + ",'no share target available')");
+                        }
+                    });
+                } catch (Exception e) {
+                    js("window.__backupShared && window.__backupShared(false,"
+                            + q(requestId) + ","
+                            + q("could not prepare the backup file ("
+                                + String.valueOf(e.getMessage()) + ")") + ")");
                 }
             });
         }

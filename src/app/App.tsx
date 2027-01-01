@@ -47,6 +47,7 @@ export function App() {
   const [query, setQuery] = useState('');
   const [results, setResults] = useState<DictEntry[]>([]);
   const [examActive, setExamActive] = useState(examInProgress());
+  const [settingsError, setSettingsError] = useState('');
 
   const refresh = () => {
     getAllProgress().then((rows) => {
@@ -87,9 +88,16 @@ export function App() {
   }, [query]);
 
   const update = (patch: Partial<Settings>) => {
+    const prev = settings;
     const next = { ...settings, ...patch };
     setSettings(next);
-    saveSettings(next).catch(() => {});
+    setSettingsError('');
+    // A failed save must not leave the UI showing a setting that was
+    // never persisted (review5 #1): roll back and say so.
+    saveSettings(next).catch(() => {
+      setSettings(prev);
+      setSettingsError('Could not save that setting — storage may be full. Please try again.');
+    });
   };
 
   const lessonMatch = route.match(/^lesson\/(.+)$/);
@@ -115,7 +123,7 @@ export function App() {
   return (
     <div class="shell">
       <header>
-        <h1>🐼 PandaDuo</h1>
+        <h1><img class="brand-icon" src="icons/icon-192.png" alt="" width={34} height={34} /> PandaDuo</h1>
         <div class="sub">Learn Chinese for Adults · HSK 3.0 (2025 syllabus)</div>
       </header>
       <main>
@@ -223,6 +231,7 @@ export function App() {
           <>
             <div class="card">
               <h2>Settings</h2>
+              {settingsError && <p class="feedback bad" role="alert">{settingsError}</p>}
               <label class="row"><span>New words per day (5–6 recommended)</span>
                 <input type="number" min={1} max={20} value={settings.dailyNewWords}
                   onChange={(e) => update({ dailyNewWords: Number((e.target as HTMLInputElement).value) || 6 })} />

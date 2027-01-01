@@ -35,7 +35,7 @@ describe('review4 recorder: permission-query catch generation guard', () => {
       ondataavailable: any = null;
       onstop: any = null;
       mimeType = 'audio/webm';
-      start() {}
+      start() { this.ondataavailable?.({ data: new Blob(['x']) }); }
       stop() { this.onstop?.(); }
     };
     try {
@@ -132,7 +132,9 @@ describe('review4 recorder: background cancel during stop', () => {
     expect(a.state).toBe('recording');
     const stopPromise = a.stop();
     (globalThis as any).__recStopped('paused', reqOld); // stale id
-    // New stop still completes via its timeout as a normal take.
+    // New stop still completes normally when native confirms it
+    // (review5 #9: timeout alone no longer counts as success).
+    (globalThis as any).__recDone(true, reqNew, 900);
     await vi.advanceTimersByTimeAsync(2100);
     const take = await stopPromise;
     expect(a.state).toBe('ready');

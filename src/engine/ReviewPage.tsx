@@ -7,6 +7,7 @@ import type { FsrsCard, Mistake } from '../data/types';
 import { forecastDue, intervalPreview, queueFromCards, RATING_LABELS, type RatingValue } from './fsrs';
 import { rateCardWithMistakes, reopenMistake } from './mistakes';
 import { PlayControls } from './PlayControls';
+import { player } from './audio';
 import { WritingCanvas } from './WritingBlock';
 
 const SKILL_LABEL: Record<FsrsCard['skill'], string> = {
@@ -45,6 +46,7 @@ export function ReviewPage({ onWord }: { onWord: (dictId: string) => void }) {
   const [meta, setMeta] = useState({ due: 0, newAllowance: 0, newAvailable: 0 });
   const [submitting, setSubmitting] = useState(false);
   const [rateError, setRateError] = useState('');
+  const [loadError, setLoadError] = useState('');
   const [hapticsOn, setHapticsOn] = useState(true);
   // Synchronous re-entry lock (M3): set before any await, so a fast
   // double-tap cannot start a second rating for the same card.
@@ -65,7 +67,16 @@ export function ReviewPage({ onWord }: { onWord: (dictId: string) => void }) {
     setMeta({ due: q.dueCount, newAllowance: q.newAllowance, newAvailable: q.newAvailable });
     setForecast(forecastDue(cards, now, 7));
   };
-  useEffect(() => { load().catch(() => setQueue([])); }, []);
+  // Load failure is NOT an empty queue (review5 #1): show the error
+  // with a retry instead of a false "Nothing due".
+  const loadWithError = () => {
+    setLoadError('');
+    load().catch((e) => setLoadError(
+      `Could not load your review queue (${String(e)}). Your data is still on this device.`));
+  };
+  useEffect(() => { loadWithError(); }, []);
+  // Leaving the review page stops its audio (review5 #5).
+  useEffect(() => () => player.stop(), []);
 
   const card = queue?.[0];
   const entry = card ? dictById.get(card.dictId) : undefined;
@@ -77,6 +88,10 @@ export function ReviewPage({ onWord }: { onWord: (dictId: string) => void }) {
 
   const rate = async (rating: RatingValue) => {
     if (!card || rateLock.current) return; // double-tap guard (M3)
+    // Stop this card's clip before moving on (review5 #5); stopIf
+    // only stops when the playing clip is still this card's, so a
+    // newer clip (e.g. from the dictionary popup) is never killed.
+    if (entry) player.stopIf(wordAudioId(entry, wordVoice), entry.hanzi);
     rateLock.current = true;
     setSubmitting(true);
     setRateError('');
@@ -118,7 +133,14 @@ export function ReviewPage({ onWord }: { onWord: (dictId: string) => void }) {
     // the learner has seen the correct answer).
   };
 
-  if (queue === null) return <div class="card"><p class="muted">Loading review…</p></div>;
+  if (queue === null) {
+    return loadError ? (
+      <div class="card">
+        <p class="feedback bad" role="alert">{loadError}</p>
+        <button class="primary-btn" onClick={loadWithError}>Retry</button>
+      </div>
+    ) : <div class="card"><p class="muted">Loading review…</p></div>;
+  }
 
   return (
     <>

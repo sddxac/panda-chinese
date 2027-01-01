@@ -303,6 +303,49 @@ def enrich_manifest(manifest: dict, planned: list[dict]) -> dict:
     return manifest
 
 
+def finalize_manifest(manifest: dict, full_plan: list[dict],
+                      succeeded: set[str], attempted: set[str],
+                      exists=lambda path: Path(path).exists(),
+                      probe=None) -> dict:
+    """Mark generated ONLY from proof (review5 #6).
+
+    enrich_manifest writes the NEW hash into every entry, so "file
+    exists + hash matches" afterwards proves nothing: a failed
+    re-synthesis left the OLD mp3 in place and the old backfill loop
+    re-marked it generated for the new text, and every later run
+    skipped it forever. An entry is generated here only when:
+      - it is protected (doNotRegenerate) and its file exists, or
+      - this run actually synthesized/copied/post-processed it
+        (audioId in `succeeded`) and the file exists, or
+      - it was already trusted for the same hash before this run
+        (prevStatus generated + prevHash == hash), was not attempted
+        this run, and its file exists.
+    Attempted-but-failed entries stay "planned" so a rerun retries.
+    """
+    if probe is None:
+        probe = probe_seconds
+    enrich_manifest(manifest, full_plan)
+    planned_by_id = {p["audioId"]: p for p in full_plan}
+    for audio_id, e in manifest["entries"].items():
+        plan = planned_by_id[audio_id]
+        f = OUT_DIR / f"{audio_id}.mp3"
+        trusted_before = (plan["prevStatus"] == "generated"
+                          and plan["prevHash"] == plan["hash"])
+        proven = exists(f) and (
+            plan.get("doNotRegenerate")
+            or audio_id in succeeded
+            or (trusted_before and audio_id not in attempted))
+        if proven:
+            e["status"] = "generated"
+            e["file"] = f"audio/{audio_id}.mp3"
+            e["sizeBytes"] = f.stat().st_size if isinstance(f, Path) and f.exists() else e.get("sizeBytes")
+            e["durationSec"] = probe(f)
+        elif not plan.get("doNotRegenerate"):
+            e["status"] = "planned"
+            e["file"] = None
+    return manifest
+
+
 def write_manifest(manifest: dict) -> None:
     MANIFEST.write_text(json.dumps(manifest, ensure_ascii=False, indent=1) + "\n",
                         encoding="utf-8")
@@ -456,6 +499,8 @@ def main() -> int:
 
     CACHE_DIR.mkdir(parents=True, exist_ok=True)
     failures = []
+    succeeded: set[str] = set()
+    attempted: set[str] = set()
     # Resumable + deduped: synthesize each missing unique hash once,
     # in parallel; cache + existing outputs are skipped on rerun.
     from concurrent.futures import ThreadPoolExecutor, as_completed
@@ -484,6 +529,7 @@ def main() -> int:
     # so they are disjoint from the post-process set below.
     import shutil
     for src, dst in work["copy"]:
+        attempted.add(dst["audioId"])
         try:
             dst["outFile"].parent.mkdir(parents=True, exist_ok=True)
             shutil.copyfile(src["outFile"], dst["outFile"])
@@ -492,6 +538,7 @@ def main() -> int:
                       "file": f"audio/{dst['audioId']}.mp3",
                       "durationSec": probe_seconds(dst["outFile"]),
                       "sizeBytes": dst["outFile"].stat().st_size})
+            succeeded.add(dst["audioId"])
             print(f"copy-filled {dst['audioId']} from {src['audioId']}",
                   flush=True)
         except Exception as exc:
@@ -506,6 +553,7 @@ def main() -> int:
     # Only outputs the plan selected, whose cache is present and whose
     # synthesis (if any) succeeded -- a failed --force re-synthesis must
     # not silently re-post the stale cache as if it were fresh.
+    attempted.update(p["audioId"] for p in work["post"])
     post_todo = [p for p in work["post"]
                  if p["cacheFile"].exists() and p["hash"] not in failed_hashes]
     with ThreadPoolExecutor(max_workers=max(1, args.jobs)) as pool:
@@ -514,6 +562,7 @@ def main() -> int:
             p = futs[fut]
             try:
                 fut.result()
+                succeeded.add(p["audioId"])
                 e = manifest["entries"][p["audioId"]]
                 e.update({"status": "generated",
                           "file": f"audio/{p['audioId']}.mp3",
@@ -525,19 +574,10 @@ def main() -> int:
                       file=sys.stderr, flush=True)
 
     full_plan = plan_entries(manifest)
-    enrich_manifest(manifest, full_plan)
-    # enrich resets non-generated; restore generated marks from disk truth
-    # (full plan, so a partial --only run never un-marks other entries)
-    planned_by_id = {p["audioId"]: p for p in full_plan}
-    for audio_id, e in manifest["entries"].items():
-        f = OUT_DIR / f"{audio_id}.mp3"
-        # Protected concatenated reads: an existing file is generated
-        # truth even if the descriptive hash drifted.
-        if f.exists() and (e.get("hash") == by_hash(full_plan, audio_id)
-                           or planned_by_id[audio_id].get("doNotRegenerate")):
-            e["status"] = "generated"; e["file"] = f"audio/{audio_id}.mp3"
-            e["sizeBytes"] = f.stat().st_size
-            e["durationSec"] = probe_seconds(f)
+    # Mark generated only from proof (review5 #6): enrich writes the
+    # new hash everywhere, so file-exists+hash-match after a failed
+    # synthesis would bless the stale mp3 and skip it forever.
+    finalize_manifest(manifest, full_plan, succeeded, attempted)
     import datetime
     manifest["generation"] = {
         "generatedAt": datetime.datetime.now(datetime.timezone.utc)
